@@ -103,3 +103,24 @@ export function Sheet({ open, title, onClose, children }: { open: boolean; title
     </AnimatePresence>
   );
 }
+
+/** Açma-kapama düğmesi (ayarlar). */
+export function Toggle({ label, on, onChange }: { label: string; on: boolean; onChange: (next: boolean) => void }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      onClick={() => {
+        tap();
+        onChange(!on);
+      }}
+      className="flex items-center gap-3 rounded-2xl bg-ink-850 px-4 py-3 text-left"
+    >
+      <span className="flex-1 text-lg font-bold">{label}</span>
+      <span className={`flex h-7 w-12 items-center rounded-full p-1 ${on ? "justify-end bg-zumrut" : "justify-start bg-ink-600"}`}>
+        <span className="size-5 rounded-full bg-cream" />
+      </span>
+    </button>
+  );
+}

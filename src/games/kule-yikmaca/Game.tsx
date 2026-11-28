@@ -1,6 +1,6 @@
 "use client";
 
-import { BOT_SIDE, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botShot } from "./bot";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Check, Flag, Flame, Hand, Pause, Play, X } from "lucide-react";
@@ -121,7 +121,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
     lastLocked.current = lockedCount;
   }, [lockedCount]);
 
-  useSolo(solo, {
+  const duel = useSolo(solo, {
     seed: config.seed,
     ready: s.phase === "ready",
     start: () => dispatch({ type: "start", now: clock() }),
@@ -137,7 +137,14 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   const drag = useRef<{ id: number; x: number; y: number } | null>(null);
   // Parmağın çekiş çizgisi (sahne kutusuna göre): sapanın lastiği gibi, dokunulan yerden parmağa uzanır.
   const [band, setBand] = useState<{ x0: number; y0: number; x1: number; y1: number } | null>(null);
-  const botPlan = botTurn && s.phase === "aim" && s.aimStart !== null ? botShot(config.seed, String(roundOf(s)), solo!.bot.skill, s.aimStart, wind) : null;
+  // Gerçek rakipte sapanın açısı, gücü ve bırakıldığı an onun kaydından gelir.
+  const stoneMove = rivalMove(solo, `tas:${roundOf(s)}`);
+  const botPlan =
+    botTurn && s.phase === "aim" && s.aimStart !== null
+      ? stoneMove && stoneMove.v.length === 2
+        ? { at: s.aimStart + stoneMove.t, launch: { angle: stoneMove.v[0], power: stoneMove.v[1] } }
+        : botShot(config.seed, String(roundOf(s)), solo!.bot.skill, s.aimStart, wind)
+      : null;
   // Rakip ateşlemeden önce mancınığını çeker: oyuncu rakibin nişanını da görür.
   useBotAction(botPlan !== null, `cek:${roundOf(s)}`, { at: (botPlan?.at ?? 0) - 900 }, () => botPlan && setPull(botPlan.launch));
   useBotAction(botPlan !== null, `tas:${roundOf(s)}`, { at: botPlan?.at ?? 0 }, () => {
@@ -149,9 +156,11 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   const fire = useCallback(
     (launch: Launch) => {
       if (!armed) return;
-      dispatch({ type: "fire", launch, now: clock() });
+      const now = clock();
+      if (s.aimStart !== null) recordMove(solo, `tas:${roundOf(s)}`, now - s.aimStart, [launch.angle, launch.power]);
+      dispatch({ type: "fire", launch, now });
     },
-    [armed, dispatch],
+    [armed, dispatch, solo, s],
   );
   /** Parmağın çekiş vektöründen açı ve güç: geri ve aşağı çekilen sapan ileri ve yukarı atar. */
   const pullFrom = (e: React.PointerEvent<HTMLDivElement>): Launch | null => {
@@ -361,7 +370,10 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                 revealed={s.phase === "reveal"}
                 only={solo ? 0 : undefined}
                 disabled={paused}
-                onAnswer={(side, option) => dispatch({ type: "answer", side, option, now: clock() })}
+                onAnswer={(side, option) => {
+                  if (side === 0) duel.answered(option);
+                  dispatch({ type: "answer", side, option, now: clock() });
+                }}
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
                     <span className="tabular font-semibold text-cream">

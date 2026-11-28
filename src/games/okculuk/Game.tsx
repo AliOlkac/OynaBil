@@ -18,7 +18,7 @@ import { dur, ease, spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
 import { okculuk } from "../registry";
 import { optionOrder } from "../shared/duel";
-import { BOT_SIDE, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botShot } from "./bot";
 import { archeryAudio } from "./audio";
 import { TEAM_STYLES } from "../teams";
@@ -67,7 +67,7 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
   const paused = s.phase === "question" && s.deadline === null && s.remaining !== null;
   // Tek oyunculu modda sağdaki takımı bilgisayar oynar.
   const botTurn = Boolean(solo) && s.shooter === BOT_SIDE;
-  useSolo(solo, {
+  const duel = useSolo(solo, {
     seed: config.seed,
     ready: s.phase === "ready",
     start: () => {
@@ -97,9 +97,17 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
     draw.current = null;
     setDrawAt(null);
     if (!d || !canShoot) return;
+    if (s.aimStart !== null) recordMove(solo, `ok:${s.asked}`, d.drawAt - s.aimStart, [now - d.drawAt]);
     dispatch({ type: "shoot", drawAt: d.drawAt, now });
   };
-  const botPlan = botTurn && s.phase === "aim" && s.aimStart !== null ? botShot(config.seed, String(s.asked), solo!.bot.skill, s.aimStart, s.wind, difficultyOf(settings)) : null;
+  // Gerçek rakipte yayın gerildiği ve okun çıktığı an onun kaydından gelir.
+  const shotMove = rivalMove(solo, `ok:${s.asked}`);
+  const botPlan =
+    botTurn && s.phase === "aim" && s.aimStart !== null
+      ? shotMove
+        ? { drawAt: s.aimStart + shotMove.t, at: s.aimStart + shotMove.t + (shotMove.v[0] ?? 0) }
+        : botShot(config.seed, String(s.asked), solo!.bot.skill, s.aimStart, s.wind, difficultyOf(settings))
+      : null;
   useBotAction(botPlan !== null, `yay:${s.asked}`, { at: botPlan?.drawAt ?? 0 }, () => {
     if (!botPlan) return;
     draw.current = { id: null, drawAt: botPlan.drawAt };
@@ -325,7 +333,10 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
                 revealed={s.phase === "reveal"}
                 only={solo ? 0 : undefined}
                 disabled={paused}
-                onAnswer={(side, option) => dispatch({ type: "answer", side, option, now: clock() })}
+                onAnswer={(side, option) => {
+                  if (side === 0) duel.answered(option);
+                  dispatch({ type: "answer", side, option, now: clock() });
+                }}
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
                     <span className="tabular font-semibold text-cream">{s.overtime ? `Uzatma: ${OVERTIME_WIN} ve üstünü vuran kazanır` : `Soru ${s.asked}/${settings.questions}`}</span>

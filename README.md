@@ -40,7 +40,7 @@ Kule Yıkmaca, Penaltı, Basketbol ve Okçuluk'ta iki takıma aynı soru sorulur
 
 **Ders videoları (`/dersler`):** Her konu için sesli anlatımlı, canlandırmalı kısa dersler. Türkiye Yüzyılı Maarif Modeli'nin akışını izler: merak uyandıran bir soruyla başlar, keşfeder, öğretir, günlük hayatla ilişkilendirir, oynatıcı durup öğrenciye bir soru sorar ve ders özetle biter. Altyazıda okunan kelime vurgulanır; tahtada tam ekran açılır, telefonda da oynar, internetsiz çalışır. Şu an Din Kültürü 5. sınıf "Allah İnancı" ünitesinin dört konusu hazırdır. Ayrıntılar ve yeni ders ekleme: [docs/DERSLER.md](docs/DERSLER.md).
 
-**Mobil prototip (`/mobil`):** Telefonda tek kişilik, dereceli maçlar. Oyuncu takma adını ve sınıfını seçer, oyun kartlarından birini seçer (ya da "Sırayla"), **OYNA**'ya dokunur ve altı oyunun herhangi birinde bilgisayar rakibe karşı kısa bir maç yapar (6 soru; Halat Çekme'de 90 saniye). Kazandıkça lig puanı toplar (Bronz III'ten Usta'ya); maç sonunda yanlışlarını ve zayıf konusunu görür, kısa bir çalışmayla kalkan kazanır. Kayıt telefonda durur, sunucu yoktur. Telefonda tarayıcının "Ana ekrana ekle" seçeneğiyle uygulama gibi açılır. Yön ve sonraki aşamalar: [docs/MOBIL-PLATFORM.md](docs/MOBIL-PLATFORM.md).
+**Mobil uygulama (`/mobil`, Android ve iOS):** Telefonda dereceli maçlar. Oyuncu takma adını ve sınıfını seçer, oyun kartlarından birini seçer (ya da "Sırayla"), **OYNA**'ya dokunur ve altı oyunun herhangi birinde kısa bir maç yapar (6 soru; Halat Çekme'de 90 saniye). Rakip önce **gerçek bir oyuncudur**: aynı maçı daha önce oynamış birinin hamleleri birebir tekrarlanır (Supabase; ayar ya da ağ yoksa bilgisayar oynar). Kazandıkça lig puanı toplar (Bronz III'ten Usta'ya), sınıf grubunun sıralamasında yükselir; maç sonunda yanlışlarını ve zayıf konusunu görür, kısa bir çalışmayla kalkan kazanır. Uygulama Capacitor ile Android ve iOS'a paketlenir. Belgeler: [docs/MOBIL-UYGULAMA.md](docs/MOBIL-UYGULAMA.md) (derleme ve mağazalar), [docs/CEVRIMICI.md](docs/CEVRIMICI.md) (çevrimiçi oyun ve Supabase kurulumu), [docs/MOBIL-PLATFORM.md](docs/MOBIL-PLATFORM.md) (yön).
 
 **Üç boyutlu sahne ve eski tahtalar:** Bütün oyunların üç boyutlu sahnesi vardır ve ekran kartı olan tahtalarda kendiliğinden açılır; Bilgi Yarışması'nda bu, soru ekranının üstündeki stüdyo şerididir. Oyun tahtanın gücünü kendisi ölçer: sahne akmıyorsa ayrıntıyı azaltır, yine akmıyorsa aynı oyunu çizim sahnesiyle sürdürür. Üst çubuktaki **3D** düğmesiyle sahneyi siz de açıp kapatabilirsiniz; tercih o tahtada hatırlanır. Üç boyutlu sahne ve sesler ilk açılışta indirilir, sonra internetsiz de çalışır.
 
@@ -83,7 +83,9 @@ src/
   components/              Ortak arayüz: düğmeler, takım amblemleri, oyun çerçevesi, sonuç ekranı
   app/                     Sayfalar: ana sayfa, /kurulum, /oyun/[oyun], /sorular, /dersler, /dersler/[ders]
 public/ses/                Kayıtlı sesler (oyunların spikeri ve ortam sesleri, ders anlatımları)
-docs/                      Mimari, tasarım sistemi, sesler, içerik kontrol listesi, mobil platform planı
+docs/                      Mimari, tasarım sistemi, sesler, içerik kontrol listesi, mobil platform, mağazalar, çevrimiçi oyun
+android/, ios/             Capacitor yerel projeleri (mobil uygulama)
+supabase/                  Çevrimiçi oyunun veritabanı şeması ve sınamaları
 scripts/                   Service worker üretimi, LGS soru üretim hattı (lgs-uret.ts), ses hazırlama (sesleri-hazirla.sh, dersleri-hazirla.mjs)
 ```
 

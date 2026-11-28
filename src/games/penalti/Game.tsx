@@ -18,7 +18,7 @@ import { dur, ease, spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
 import { penalti } from "../registry";
 import { optionOrder } from "../shared/duel";
-import { BOT_SIDE, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botKick } from "./bot";
 import { penaltyAudio } from "./audio";
 import { TEAM_STYLES } from "../teams";
@@ -77,7 +77,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   const paused = s.phase === "question" && s.deadline === null && s.remaining !== null;
   // Tek oyunculu modda sağdaki takımı bilgisayar oynar.
   const botTurn = Boolean(solo) && s.shooter === BOT_SIDE;
-  useSolo(solo, {
+  const duel = useSolo(solo, {
     seed: config.seed,
     ready: s.phase === "ready",
     start: () => {
@@ -140,8 +140,23 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   }, [s.phase, s.suddenDeath, s.kicks.length, showResults]);
 
   // Kaydırmalı şut: sahnede kaleye doğru çizilen çizgi hedefi, gücü ve falsoyu verir (sayı tuşları da vurur).
-  const shoot = useCallback((sw: Swipe) => !botTurn && dispatch({ type: "kick", ...sw, now: clock() }), [dispatch, botTurn]);
-  const botPlan = botTurn && s.phase === "kick" && s.kickStart !== null ? botKick(config.seed, String(s.asked), solo!.bot.skill, s.kickStart) : null;
+  const shoot = useCallback(
+    (sw: Swipe) => {
+      if (botTurn) return;
+      const now = clock();
+      if (s.kickStart !== null) recordMove(solo, `sut:${s.asked}`, now - s.kickStart, [sw.x, sw.y, sw.power, sw.curve]);
+      dispatch({ type: "kick", ...sw, now });
+    },
+    [dispatch, botTurn, solo, s.kickStart, s.asked],
+  );
+  // Gerçek rakipte şutun yönü, gücü, falsosu ve zamanı onun kaydından gelir.
+  const kickMove = rivalMove(solo, `sut:${s.asked}`);
+  const botPlan =
+    botTurn && s.phase === "kick" && s.kickStart !== null
+      ? kickMove && kickMove.v.length === 4
+        ? { kickAt: s.kickStart + kickMove.t, x: kickMove.v[0], y: kickMove.v[1], power: kickMove.v[2], curve: kickMove.v[3] }
+        : botKick(config.seed, String(s.asked), solo!.bot.skill, s.kickStart)
+      : null;
   useBotAction(botPlan !== null, `sut:${s.asked}`, { at: botPlan?.kickAt ?? 0 }, () => botPlan && dispatch({ type: "kick", x: botPlan.x, y: botPlan.y, power: botPlan.power, curve: botPlan.curve, now: botPlan.kickAt }));
   // Parmağın izi: sahne şutu kendisi okur; burada yalnızca çizilen çizgi gösterilir.
   const [trail, setTrail] = useState<{ points: [number, number][]; done: boolean } | null>(null);
@@ -313,7 +328,10 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
                 revealed={s.phase === "reveal"}
                 only={solo ? 0 : undefined}
                 disabled={paused}
-                onAnswer={(side, option) => dispatch({ type: "answer", side, option, now: clock() })}
+                onAnswer={(side, option) => {
+                  if (side === 0) duel.answered(option);
+                  dispatch({ type: "answer", side, option, now: clock() });
+                }}
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
                     <span className="tabular font-semibold text-cream">{s.suddenDeath ? "Seri penaltı: ilk golü atan kazanır" : `Soru ${s.asked}/${settings.questions}`}</span>

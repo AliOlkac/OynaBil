@@ -3,6 +3,7 @@
 import type { Grade } from "@/core/model";
 import type { GameConfig, TeamColor } from "@/games/types";
 import type { AnswerLog } from "@/games/types";
+import type { Trace } from "@/games/shared/solo";
 import { createLocalStore } from "@/lib/store";
 import { applyMatch, startRank, type MatchChange, type Outcome, type Rank } from "./league";
 
@@ -26,6 +27,8 @@ export type MatchRecord = {
   outcome: Outcome;
   score: [number, number];
   delta: number;
+  /** Rakip gerçek bir oyuncuydu (kaydı oynatıldı). */
+  online?: boolean;
 };
 
 export type Profile = {
@@ -45,11 +48,17 @@ export type Profile = {
   stats: Record<string, { right: number; total: number }>;
   /** Günlük görevin ödülünün verildiği gün (YYYY-AA-GG). */
   questDay: string | null;
+  /** Gerçek rakiplerle eşleş (çevrimiçi); kapalıysa ya da ağ yoksa rakip bilgisayardır. */
+  online: boolean;
   /** Yarıda kalan maç: sayfa yenilense de sürer. */
-  active: { config: GameConfig; opponent: string; skill: number } | null;
+  active: ActiveMatch | null;
 };
 
-const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, active: null };
+/** Gerçek rakip: başka bir oyuncunun aynı maçtaki kaydı (docs/CEVRIMICI.md). */
+export type OnlineOpponent = { recordingId: string; step: number; trace: Trace };
+export type ActiveMatch = { config: GameConfig; opponent: string; skill: number; online?: OnlineOpponent };
+
+const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, online: true, active: null };
 
 export const profileStore = createLocalStore<Profile>("oynabil.mobil.v1", FRESH);
 export const useProfile = () => ({ ...FRESH, ...profileStore.use() });
@@ -88,13 +97,13 @@ export type MatchOutcome = MatchChange & { record: MatchRecord; questDone: boole
 /** Biten maçı kayda işler. Aynı maç (sessionId) ikinci kez işlenmez. */
 export function recordMatch(
   p: Profile,
-  m: { sessionId: string; gameId: string; subjectId: string; opponent: string; winner: 0 | 1 | "draw"; score: [number, number]; log: readonly AnswerLog[] },
+  m: { sessionId: string; gameId: string; subjectId: string; opponent: string; online?: boolean; winner: 0 | 1 | "draw"; score: [number, number]; log: readonly AnswerLog[] },
   now: number,
 ): { profile: Profile; outcome: MatchOutcome } | null {
   if (p.history.some((h) => h.sessionId === m.sessionId)) return null;
   const outcome: Outcome = m.winner === "draw" ? "draw" : m.winner === 0 ? "win" : "loss";
   const change = applyMatch(p.rank, outcome, p.shields > 0);
-  const record: MatchRecord = { sessionId: m.sessionId, at: now, gameId: m.gameId, subjectId: m.subjectId, opponent: m.opponent, outcome, score: m.score, delta: change.delta };
+  const record: MatchRecord = { sessionId: m.sessionId, at: now, gameId: m.gameId, subjectId: m.subjectId, opponent: m.opponent, outcome, score: m.score, delta: change.delta, ...(m.online ? { online: true } : {}) };
   const history = [...p.history, record].slice(-40);
   let shields = p.shields - (change.shieldUsed ? 1 : 0);
   // Günlük görev: günde üç maç bir kalkan kazandırır.

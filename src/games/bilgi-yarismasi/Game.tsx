@@ -93,7 +93,9 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
   const botId = solo ? s.teams[BOT_SIDE].id : null;
   const botAsking = botId !== null && s.phase === "question" && team.id === botId;
   const botStealing = botId !== null && s.phase === "steal" && team.id !== botId;
-  useSolo(solo, {
+  // Sıradaki takımın kaçıncı sorusu: gerçek rakibin kaydı bu sıraya göre eşleşir (iki oyuncuya farklı sorular düşer).
+  const turn = s.log.filter((l) => l.teamId === team.id && !l.stolen).length;
+  const duel = useSolo(solo, {
     seed: config.seed,
     ready: s.phase === "ready",
     start: () => dispatch({ type: "start", now: clock() }),
@@ -103,7 +105,8 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
       return { winner: score[0] === score[1] ? "draw" : score[0] > score[1] ? 0 : 1, score, log: s.log, deck };
     },
     asking: botAsking && !paused,
-    questionKey: `soru:${s.cursor}`,
+    open: botId !== null && s.phase === "question" && team.id !== botId && !paused,
+    questionKey: `sira:${turn}`,
     question: q,
     answer: (option) => dispatch({ type: "answer", option, now: clock() }),
   });
@@ -227,6 +230,7 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
     if (botAsking || (botStealing && s.stealTeam !== null)) return;
     if (s.phase === "question" && !paused) {
       if (option === q.correctIndex && !s.hidden.includes(option)) celebrate(option, team, POINTS_CORRECT);
+      duel.answered(option);
       dispatch({ type: "answer", option, now: clock() });
     } else if (s.phase === "steal" && s.stealTeam) {
       const thief = s.teams.find((t) => t.id === s.stealTeam)!;

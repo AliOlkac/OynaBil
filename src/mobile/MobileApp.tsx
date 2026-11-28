@@ -15,17 +15,20 @@ import { createRng, randomSeed, shuffle } from "@/core/random";
 import { findUnit, getSubject, loadPool, unitsFor, useGradePool } from "@/core/repository";
 import { getGame } from "@/games/registry";
 import { GAME_SCREENS } from "@/games/screens";
-import type { SoloMode, SoloResult } from "@/games/shared/solo";
+import type { Move, SoloMode, SoloResult } from "@/games/shared/solo";
 import { setStage3dPref, useStage3d } from "@/games/shared/stage3d/support";
 import { TEAM_ORDER, TEAM_STYLES } from "@/games/teams";
-import type { GameConfig } from "@/games/types";
+import type { GameConfig, TeamColor } from "@/games/types";
 import { cssColor } from "@/lib/color";
 import { getSeen, memoryScope } from "@/lib/memory";
 import { ease, spring } from "@/lib/motion";
 import { newSessionId } from "@/lib/session";
 import { isSoundOn, setSoundOn, sfx } from "@/lib/sound";
+import { findRival, reportDuel, syncPlayer, uploadRecording, type OnlineRival } from "@/online/api";
+import { cleanName, NAME_MAX, onlineConfigured } from "@/online/config";
+import { OnlineBoard, OnlineSettings } from "./online";
 import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
-import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap } from "./parts";
+import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap, Toggle } from "./parts";
 import {
   addStats,
   BOT_NAMES,
@@ -43,14 +46,16 @@ import {
   useProfile,
   weakUnits,
   winStreak,
+  type ActiveMatch,
   type MatchOutcome,
   type MobileGameId,
   type Profile,
 } from "./profile";
 
 /**
- * OynaBil Mobil prototipi: telefonda tek kişilik, bilgisayar rakibe karşı dereceli maçlar.
- * Lobi, eşleşme, maç, maç sonu, lig, çalışma ve profil ekranları. Sunucu yoktur; kayıt telefonda durur.
+ * OynaBil Mobil: telefonda dereceli maçlar. Rakip önce gerçek bir oyuncunun aynı maçtaki kaydıdır
+ * (çevrimiçi, docs/CEVRIMICI.md); bulunamazsa ya da ağ yoksa bilgisayar oynar. Lobi, eşleşme, maç,
+ * maç sonu, lig, çalışma ve profil ekranları. Lig ve geçmiş telefonda durur, sunucuya da yazılır.
  * Yön ve sonraki aşamalar: docs/MOBIL-PLATFORM.md.
  */
 
@@ -70,14 +75,53 @@ type Flow =
   | { kind: "tabs" }
   | { kind: "search" }
   | { kind: "match" }
-  | { kind: "result"; outcome: MatchOutcome; before: Rank; result: SoloResult; gameId: string }
+  | { kind: "result"; outcome: MatchOutcome; before: Rank; result: SoloResult; gameId: string; rival: TeamColor }
   | { kind: "practice"; unit: string };
 
 const subjectsFor = (grade: Grade) => SUBJECTS.filter((s) => s.grades.includes(grade) && unitsFor(s, grade).length > 0);
 const isChoice = (q: Question) => q.type === "multiple-choice";
 
-/** Yeni bir maç kurar: oyun, ders, deste ve rakip. Yeterli sorusu olan ilk ders seçilir. */
-async function createMatch(p: Profile): Promise<Profile["active"]> {
+/** Yeni bir maç kurar: önce gerçek rakip aranır, yoksa bilgisayara karşı bir maç kurulur. */
+async function createMatch(p: Profile): Promise<ActiveMatch | null> {
+  if (p.online && onlineConfigured()) {
+    const rival = await findRival(p.grade, p.game === "sirayla" ? null : p.game, p.subject === "karisik" ? null : p.subject);
+    const match = rival && (await matchFromRival(p, rival));
+    if (match) return match;
+  }
+  return createBotMatch(p);
+}
+
+/**
+ * Gerçek rakibin kaydından maçı kurar: aynı oyun, ders, tohum ve deste. Bu telefonda o ders ya da
+ * destenin soruları yoksa (eski ya da yeni sürüm) kayıt kullanılmaz.
+ */
+async function matchFromRival(p: Profile, rival: OnlineRival): Promise<ActiveMatch | null> {
+  const subject = subjectsFor(p.grade).find((s) => s.id === rival.subjectId);
+  if (!subject || !getGame(rival.gameId)) return null;
+  const pool = await loadPool(subject.id, p.grade);
+  const ids = new Set(pool.map((q) => q.id));
+  if (rival.config.deckIds.some((id) => !ids.has(id))) return null;
+  const color = rival.color === p.color ? rivalColor(p.color) : rival.color;
+  const config: GameConfig = {
+    gameId: rival.gameId,
+    subjectId: subject.id,
+    grade: p.grade,
+    unitIds: rival.config.unitIds,
+    section: SECTION,
+    teams: [
+      { id: PLAYER_ID, name: p.name || "Sen", color: p.color },
+      { id: "rakip", name: rival.nickname, color },
+    ],
+    settings: rival.config.settings,
+    seed: rival.config.seed,
+    deckIds: rival.config.deckIds,
+    sessionId: newSessionId(),
+  };
+  return { config, opponent: rival.nickname, skill: botSkill(rival.mmr), online: { recordingId: rival.recordingId, step: rival.step, trace: rival.trace } };
+}
+
+/** Bilgisayar rakibe karşı maç: oyun, ders, deste ve rakip. Yeterli sorusu olan ilk ders seçilir. */
+async function createBotMatch(p: Profile): Promise<ActiveMatch | null> {
   const seed = randomSeed();
   const rng = createRng(seed);
   const gameId: MobileGameId = p.game === "sirayla" ? MOBILE_GAMES[p.history.length % MOBILE_GAMES.length] : p.game;
@@ -111,8 +155,24 @@ async function createMatch(p: Profile): Promise<Profile["active"]> {
   return null;
 }
 
+/**
+ * Biten maçı sunucuya yazar (arka planda, sonucu beklenmez): lig durumu, oyuncunun kaydı (başkalarına
+ * rakip olur) ve gerçek rakibe karşı oynandıysa düellonun sonucu.
+ */
+async function publishMatch(before: Profile, after: Profile, active: ActiveMatch, result: SoloResult, outcome: MatchOutcome["record"]["outcome"]) {
+  await syncPlayer({ name: after.name, grade: after.grade, color: after.color, rank: after.rank, outcome });
+  if (result.trace) await uploadRecording({ config: active.config, trace: result.trace, score: result.score, outcome, mmr: before.rank.mmr, step: before.rank.step });
+  if (active.online) await reportDuel(active.online.recordingId, outcome, result.score);
+}
+
 export function MobileApp() {
   const p = useProfile();
+  // Takma ad, sınıf ya da renk değişince sunucudaki oyuncu kaydı da güncellenir (yazmayı bitirince).
+  useEffect(() => {
+    if (!p.ready || !p.online || !onlineConfigured()) return;
+    const id = window.setTimeout(() => void syncPlayer({ name: p.name, grade: p.grade, color: p.color }), 1500);
+    return () => window.clearTimeout(id);
+  }, [p.ready, p.online, p.name, p.grade, p.color]);
   const [tab, setTab] = useState<Tab>("ana");
   const [flow, setFlow] = useState<Flow>(() => (getProfile().active ? { kind: "match" } : { kind: "tabs" }));
   const [busy, setBusy] = useState(false);
@@ -144,11 +204,13 @@ export function MobileApp() {
         }}
         onResult={(result) => {
           const before = getProfile();
-          const { config, opponent } = before.active!;
-          const done = recordMatch(before, { sessionId: config.sessionId, gameId: config.gameId, subjectId: config.subjectId, opponent, ...result }, Date.now());
+          const active = before.active!;
+          const { config, opponent } = active;
+          const done = recordMatch(before, { sessionId: config.sessionId, gameId: config.gameId, subjectId: config.subjectId, opponent, online: Boolean(active.online), ...result }, Date.now());
           if (!done) return setFlow({ kind: "tabs" });
           profileStore.set(done.profile);
-          setFlow({ kind: "result", outcome: done.outcome, before: before.rank, result, gameId: config.gameId });
+          if (before.online) void publishMatch(before, done.profile, active, result, done.outcome.record.outcome);
+          setFlow({ kind: "result", outcome: done.outcome, before: before.rank, result, gameId: config.gameId, rival: config.teams[1].color });
         }}
       />
     );
@@ -219,11 +281,13 @@ function Welcome() {
       <input
         id="mobil-ad"
         value={name}
-        maxLength={14}
-        onChange={(e) => setName(e.target.value)}
+        maxLength={NAME_MAX}
+        onChange={(e) => setName(cleanName(e.target.value))}
         placeholder="Örn. Kartal07"
+        autoComplete="off"
         className="-mt-3 rounded-2xl bg-ink-950 px-4 py-3 text-xl font-bold text-cream placeholder:text-ink-600"
       />
+      <p className="-mt-3 text-sm text-ink-400">Gerçek adını yazma; bu adı diğer oyuncular görür.</p>
       <p className="text-base font-bold text-ink-300">Sınıfın</p>
       <GradePicker grade={grade} onPick={setGrade} />
       <GameButton onPress={() => updateProfile({ ready: true, name: name.trim() || "Oyuncu", grade })} className="mt-2 !text-2xl">
@@ -382,7 +446,9 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
           {Math.min(today, QUEST_MATCHES)}/{QUEST_MATCHES}
         </p>
       </div>
-      <p className="text-center text-xs text-ink-400">Prototip: rakipler şimdilik bilgisayardır.</p>
+      <p className="text-center text-xs text-ink-400">
+        {p.online && onlineConfigured() ? "Rakiplerin gerçek oyunculardır; bulunamazsa bilgisayar oynar." : "Rakipler bilgisayardır. Gerçek rakipler için Profil'den çevrimiçi oyunu aç."}
+      </p>
 
       <Sheet open={picking} title="Hangi dersten?" onClose={() => setPicking(false)}>
         <div className="flex flex-col gap-2">
@@ -410,12 +476,14 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
 function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["active"]>; me: Profile; onReady: () => void }) {
   const [found, setFound] = useState(false);
   useEffect(() => {
+    // Gerçek rakip zaten bulundu (arama lobide yapıldı); bilgisayar rakipte kısa bir arama gösterilir.
+    const wait = active.online ? 700 : 1500;
     const a = window.setTimeout(() => {
       setFound(true);
       sfx.go();
       tap();
-    }, 1500);
-    const b = window.setTimeout(onReady, 4200);
+    }, wait);
+    const b = window.setTimeout(onReady, wait + 2700);
     return () => {
       window.clearTimeout(a);
       window.clearTimeout(b);
@@ -426,7 +494,7 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
   const game = getGame(active.config.gameId)!;
   const subject = getSubject(active.config.subjectId);
   const art = GAME_ART[active.config.gameId as MobileGameId];
-  const rival = rivalColor(me.color);
+  const rival = active.config.teams[1].color;
   return (
     <Frame className="items-center justify-center gap-6 px-6">
       <span className="scale-150 rounded-xl" style={{ background: `linear-gradient(165deg, ${art.from}, ${art.to})` }}>
@@ -452,7 +520,8 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
               <p className="max-w-full truncate text-xl font-bold" style={{ color: TEAM_STYLES[rival].base }}>
                 {active.opponent}
               </p>
-              <p className="text-sm font-semibold text-ink-300">Bilgisayar rakip</p>
+              <p className="text-sm font-semibold text-ink-300">{active.online ? rankName(active.online.step) : "Bilgisayar rakip"}</p>
+              {active.online && <p className="-mt-1.5 rounded-full bg-zumrut/20 px-2.5 py-0.5 text-xs font-bold text-zumrut">Gerçek oyuncu</p>}
             </motion.div>
           ) : (
             <>
@@ -485,7 +554,18 @@ function Match({ active, onResult, onQuit }: { active: NonNullable<Profile["acti
   const stage3d = useStage3d();
   // Maç boyunca aynı nesne kalmalı: oyun ekranı sonucu bir kez bildirir.
   const [handlers] = useState(() => ({ onResult }));
-  const solo = useMemo<SoloMode>(() => ({ bot: { skill: active.skill }, onResult: (r) => handlers.onResult(r) }), [active.skill, handlers]);
+  // Oyuncunun hamleleri: maç bitince sunucuya yazılır ve başka oyunculara rakip olur.
+  const [trace] = useState(() => new Map<string, Move>());
+  const solo = useMemo<SoloMode>(
+    () => ({
+      bot: { skill: active.skill, trace: active.online?.trace },
+      onResult: (r) => handlers.onResult({ ...r, trace: Object.fromEntries(trace) }),
+      record: (key: string, move: Move) => {
+        if (!trace.has(key)) trace.set(key, move);
+      },
+    }),
+    [active.skill, active.online, handlers, trace],
+  );
   const Screen = GAME_SCREENS[config.gameId];
   return (
     <div className="board relative flex h-dvh flex-col overflow-hidden bg-ink-900">
@@ -592,7 +672,7 @@ function MatchEnd({
   }, [outcome.delta]);
   const [ceremony, setCeremony] = useState(outcome.promoted);
   const streak = winStreak(me);
-  const rival = rivalColor(me.color);
+  const rival = flow.rival;
 
   const mine = result.log.filter((l) => l.teamId === PLAYER_ID);
   const rightCount = mine.filter((l) => l.correct).length;
@@ -759,6 +839,7 @@ function LeagueTab({ p }: { p: Profile }) {
         <p>Galibiyet lig puanı kazandırır, 100 puanda basamak atlarsın.</p>
         <p className="mt-1.5">{"Bronz ve Gümüş'te lig düşmez. Kalkan, yenilgide kaybı yarıya indirir."}</p>
       </Panel>
+      {p.online && onlineConfigured() && <OnlineBoard p={p} />}
       <h2 className="text-xl font-bold">Son maçlar</h2>
       {p.history.length === 0 ? (
         <p className="text-base text-ink-300">Henüz maç yok. Ana ekrandan ilk maçına başla.</p>
@@ -956,26 +1037,6 @@ function Practice({ unit, grade, onClose }: { unit: string; grade: Grade; onClos
   );
 }
 
-function Toggle({ label, on, onChange }: { label: string; on: boolean; onChange: (next: boolean) => void }) {
-  return (
-    <button
-      type="button"
-      role="switch"
-      aria-checked={on}
-      onClick={() => {
-        tap();
-        onChange(!on);
-      }}
-      className="flex items-center gap-3 rounded-2xl bg-ink-850 px-4 py-3 text-left"
-    >
-      <span className="flex-1 text-lg font-bold">{label}</span>
-      <span className={`flex h-7 w-12 items-center rounded-full p-1 ${on ? "justify-end bg-zumrut" : "justify-start bg-ink-600"}`}>
-        <span className="size-5 rounded-full bg-cream" />
-      </span>
-    </button>
-  );
-}
-
 function ProfileTab({ p }: { p: Profile }) {
   const [confirming, setConfirming] = useState(false);
   const [sound, setSound] = useState(isSoundOn);
@@ -991,7 +1052,7 @@ function ProfileTab({ p }: { p: Profile }) {
           <label className="text-sm font-bold text-ink-300" htmlFor="profil-ad">
             Takma ad
           </label>
-          <input id="profil-ad" value={p.name} maxLength={14} onChange={(e) => updateProfile({ name: e.target.value })} className="mt-1 w-full rounded-xl bg-ink-950 px-3 py-2 text-xl font-bold text-cream" />
+          <input id="profil-ad" value={p.name} maxLength={NAME_MAX} autoComplete="off" onChange={(e) => updateProfile({ name: cleanName(e.target.value) })} className="mt-1 w-full rounded-xl bg-ink-950 px-3 py-2 text-xl font-bold text-cream" />
         </div>
       </div>
       <p className="text-base font-bold text-ink-300">Amblemin</p>
@@ -1036,6 +1097,7 @@ function ProfileTab({ p }: { p: Profile }) {
         }}
       />
       {stage3d.available && <Toggle label="3D sahne (yavaşsa kapat)" on={stage3d.enabled} onChange={(next) => setStage3dPref(next ? "acik" : "kapali")} />}
+      {onlineConfigured() && <OnlineSettings p={p} />}
       {!isNative() && (
         <Link href="/" className="rounded-2xl bg-ink-850 px-4 py-3 text-lg font-bold">
           Tahta sürümüne git

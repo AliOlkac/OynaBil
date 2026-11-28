@@ -1,6 +1,6 @@
 "use client";
 
-import { BOT_SIDE, botAnswerPlan, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, botAnswerPlan, recordMove, rivalMove, tracedOption, useBotAction, useSolo } from "../shared/solo";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Check, Flame, Snowflake, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
@@ -30,6 +30,12 @@ function formatClock(ms: number) {
 }
 
 /** Bir takımın son cevaplarından üst üste kaç doğru geldiği. */
+/** Bir tarafın şu anki soruyu cevaplamaya başladığı an: başlangıç, son cevabı ya da donmanın bitişi. */
+function answeringFrom(s: TugState, side: 0 | 1) {
+  const me = s.sides[side];
+  return Math.max(s.startsAt ?? 0, me.last?.at ?? 0, me.frozenUntil ?? 0);
+}
+
 function streakOf(log: AnswerLog[], teamId: string) {
   let n = 0;
   for (let i = log.length - 1; i >= 0; i--) {
@@ -91,8 +97,11 @@ export default function HalatCekme({ config, deck, onRestart, solo }: GameProps)
   const bot = s.sides[BOT_SIDE];
   const botKey = String(bot.correct + bot.wrong);
   const botQuestion = deck[bot.question % deck.length];
-  const botPlan = solo && botQuestion ? botAnswerPlan(config.seed, `halat:${botKey}`, solo.bot.skill, botQuestion) : null;
-  const botFrom = Math.max(s.startsAt ?? 0, bot.last?.at ?? 0, bot.frozenUntil ?? 0);
+  // Gerçek rakipte her cevabın hızı ve doğruluğu onun kaydından gelir (n. cevabı, bir öncekinden bu kadar sonra).
+  const answerMove = rivalMove(solo, `halat:${botKey}`);
+  const botPlan =
+    solo && botQuestion ? (answerMove ? { delay: answerMove.t, option: tracedOption(answerMove, botQuestion) } : botAnswerPlan(config.seed, `halat:${botKey}`, solo.bot.skill, botQuestion)) : null;
+  const botFrom = answeringFrom(s, BOT_SIDE);
   useBotAction(botPlan !== null && playing, botKey, { at: botFrom + (botPlan?.delay ?? 0) }, () => botPlan && dispatch({ type: "answer", side: BOT_SIDE, option: botPlan.option, now: clock() }));
 
   const winnerIndex = s.winner === null ? null : s.winner === "draw" ? "draw" : s.winner === teams[0].id ? 0 : 1;
@@ -200,7 +209,13 @@ export default function HalatCekme({ config, deck, onRestart, solo }: GameProps)
             deck={deck}
             now={now}
             locked={countdown > 0 || finished}
-            onAnswer={(option) => dispatch({ type: "answer", side: i, option, now: clock() })}
+            onAnswer={(option) => {
+              const now = clock();
+              const me = s.sides[i];
+              const asked = deck[me.question % deck.length];
+              if (i === 0 && asked) recordMove(solo, `halat:${me.correct + me.wrong}`, now - answeringFrom(s, 0), [option === asked.correctIndex ? 1 : 0, option]);
+              dispatch({ type: "answer", side: i, option, now });
+            }}
           />
         ))}
         {finished && (
