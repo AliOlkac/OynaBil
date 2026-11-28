@@ -9,7 +9,13 @@ import { GAMES } from "@/games/registry";
 import { GameGlyph } from "@/components/game/GameGlyph";
 import { ResumeCard } from "./ResumeCard";
 
+import MobilePage from "./mobil/page";
+
+/** Uygulama derlemesi (`npm run build:app`): kök sayfa doğrudan mobil uygulamadır (bkz. docs/MOBIL-UYGULAMA.md). */
+const APP_SHELL = process.env.NEXT_PUBLIC_APP_SHELL === "1";
+
 export default async function Home() {
+  if (APP_SHELL) return <MobilePage />;
   // Derleme sırasında sayılır: kartlardan üretilenler dahil, uygulamayla gelen bütün sorular.
   const counts = await countBuiltIn();
   const total = counts.reduce((sum, c) => sum + c.total, 0);

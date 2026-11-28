@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Capacitor yerel projeleri: içlerine kopyalanan web paketi ve Gradle çıktıları.
+    "android/**",
+    "ios/**",
   ]),
 ]);
 

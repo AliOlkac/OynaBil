@@ -4,16 +4,13 @@ import { AnimatePresence, motion } from "motion/react";
 import type { CSSProperties, ReactNode } from "react";
 import { spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
+import { haptic } from "@/native/NativeBoot";
 import { rankName, tierOf, TOP_STEP } from "./league";
 
 /** Dokunuşa küçük bir titreşim ve tık sesi: mobilde her eylem karşılık verir. */
 export function tap() {
   sfx.tap();
-  try {
-    navigator.vibrate?.(8);
-  } catch {
-    // Titreşim desteklenmiyorsa sessizce geçilir.
-  }
+  haptic();
 }
 
 /** Lig rozeti: kalkan biçimi, lig renginde; ortasında basamak (III, II, I). */

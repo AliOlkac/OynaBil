@@ -1,5 +1,6 @@
 "use client";
 
+import { isNative } from "@/native/platform";
 import confetti from "canvas-confetti";
 import { AnimatePresence, motion } from "motion/react";
 import { BookOpen, Box, Check, ChevronRight, Flame, Home, RotateCcw, Shield, Shuffle, Swords, Trophy, User, Volume2, VolumeX, X } from "lucide-react";
@@ -1035,9 +1036,11 @@ function ProfileTab({ p }: { p: Profile }) {
         }}
       />
       {stage3d.available && <Toggle label="3D sahne (yavaşsa kapat)" on={stage3d.enabled} onChange={(next) => setStage3dPref(next ? "acik" : "kapali")} />}
-      <Link href="/" className="rounded-2xl bg-ink-850 px-4 py-3 text-lg font-bold">
-        Tahta sürümüne git
-      </Link>
+      {!isNative() && (
+        <Link href="/" className="rounded-2xl bg-ink-850 px-4 py-3 text-lg font-bold">
+          Tahta sürümüne git
+        </Link>
+      )}
       {confirming ? (
         <Panel className="flex flex-col gap-3">
           <p className="text-lg font-bold">Lig, kalkanlar ve geçmiş silinsin mi?</p>
