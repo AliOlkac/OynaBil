@@ -25,7 +25,7 @@ import { ease, spring } from "@/lib/motion";
 import { newSessionId } from "@/lib/session";
 import { isSoundOn, setSoundOn, sfx } from "@/lib/sound";
 import { findRival, reportDuel, syncPlayer, uploadRecording, type OnlineRival } from "@/online/api";
-import { cleanName, NAME_MAX, onlineConfigured } from "@/online/config";
+import { APP_VERSION, cleanName, NAME_MAX, onlineConfigured } from "@/online/config";
 import { OnlineBoard, OnlineSettings } from "./online";
 import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
 import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap, Toggle } from "./parts";
@@ -1120,6 +1120,9 @@ function ProfileTab({ p }: { p: Profile }) {
           Kaydı sıfırla
         </button>
       )}
+      <p className="text-center text-xs text-ink-500">
+        OynaBil {APP_VERSION} · {onlineConfigured() ? "çevrimiçi" : "çevrimdışı"}
+      </p>
     </div>
   );
 }

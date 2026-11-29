@@ -104,3 +104,6 @@ app/src/main/res/xml/config.xml
 keystore.properties
 *.jks
 *.keystore
+# Arkadaşlarla deneme sürümlerinin ortak imzası (Android hata ayıklama anahtarı, parola "android").
+# Her APK aynı imzayla çıkar; telefondaki sürüm silinmeden güncellenir. Mağazada kullanılmaz.
+!app/test-imza.keystore
