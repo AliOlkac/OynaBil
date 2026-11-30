@@ -63,7 +63,10 @@ import {
 const MATCH_SETTINGS = { questions: 6, seconds: 20 };
 const TUG_SETTINGS = { target: 4, seconds: 90 };
 const QUIZ_SETTINGS = { rounds: 3, seconds: 20, lgs: 0, jokers: true, steal: true };
-const settingsFor = (gameId: string) => (gameId === "halat-cekme" ? TUG_SETTINGS : gameId === "bilgi-yarismasi" ? QUIZ_SETTINGS : MATCH_SETTINGS);
+/** Penaltıda kaleyi rakip korur: şutu çekmeyen taraf sol, orta ya da sağa atlar. */
+const PENALTY_SETTINGS = { ...MATCH_SETTINGS, keeperChoice: true };
+const settingsFor = (gameId: string) =>
+  gameId === "halat-cekme" ? TUG_SETTINGS : gameId === "bilgi-yarismasi" ? QUIZ_SETTINGS : gameId === "penalti" ? PENALTY_SETTINGS : MATCH_SETTINGS;
 /** Mobil maçların sorulanlar hafızası tahtadakinden ayrıdır. */
 const SECTION = "mobil";
 const PRACTICE_SIZE = 8;
@@ -112,7 +115,8 @@ async function matchFromRival(p: Profile, rival: OnlineRival): Promise<ActiveMat
       { id: PLAYER_ID, name: p.name || "Sen", color: p.color },
       { id: "rakip", name: rival.nickname, color },
     ],
-    settings: rival.config.settings,
+    // Kayıt eski sürümden gelse de bu sürümün kuralı geçerlidir (penaltıda kaleci seçimi).
+    settings: { ...rival.config.settings, ...(rival.gameId === "penalti" ? { keeperChoice: true } : {}) },
     seed: rival.config.seed,
     deckIds: rival.config.deckIds,
     sessionId: newSessionId(),

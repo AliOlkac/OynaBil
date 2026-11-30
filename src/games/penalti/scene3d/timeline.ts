@@ -1,4 +1,4 @@
-import { BALL_X, type Kick } from "../logic";
+import { BALL_X, missHeight, type Kick } from "../logic";
 import { BALL_R, BOARD_H, BOARD_Z, GOAL_H, GOAL_HALF, guessPoint, hitsBar, KEEPER_HIP_Y, KEEPER_REACH, KEEPER_Z, KICKER_READY, KICKER_STRIKE, NET_DEPTH_BOTTOM, NET_DEPTH_TOP, SPOT, STAND_Z, standHeightAt, type V3 } from "./world";
 
 /**
@@ -106,7 +106,7 @@ export type KickPlan = {
 export function planKick(kick: Kick, index: number): KickPlan {
   const target = kickTarget(kick.x, kick.y);
   const save = kick.result === "kurtardi";
-  const guess = save ? { x: target.x, y: target.y } : guessPoint(kick.keeper, guessHeight(index));
+  const guess = save ? { x: target.x, y: target.y } : guessPoint(kick.keeper, missHeight(kick, guessHeight(index)));
   const held = save && kick.third === "orta";
   const n = Math.ceil(SIM_SECONDS / STEP) + 1;
   const plan: KickPlan = { kick, index, target, guess, held, samples: n, pos: new Float32Array(n * 3), quat: new Float32Array(n * 4), push: new Float32Array(n), visible: new Uint8Array(n), net: null, bounces: [], boardAt: -1 };

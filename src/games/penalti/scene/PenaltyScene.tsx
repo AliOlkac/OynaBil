@@ -7,7 +7,7 @@ import { sfx } from "@/lib/sound";
 import { fmt, reach, type Vec } from "../../shared/skeleton";
 import { penaltyAudio } from "../audio";
 import { readSwipe, type Swipe, type SwipeSample } from "../swipe";
-import { classify, GOAL_KIND_TEXT, goalKind, KICK_LOCK_MS, type Kick, type PenaltyState } from "../logic";
+import { classify, GOAL_KIND_TEXT, goalKind, KICK_LOCK_MS, missHeight, type Kick, type PenaltyState } from "../logic";
 import { DUST_COUNT, netGrid, SceneArt, type ArtTeam } from "./art";
 import {
   ballAt,
@@ -375,7 +375,7 @@ export function PenaltyScene({ input, teams, reducedMotion, onKick, onContact, o
         st.seenKicks = inp.kicks.length;
         const target = toScreen(kick.x, kick.y);
         const save = kick.result === "kurtardi";
-        st.anim = { index, kick, start: st.sceneTime, target, guess: save ? target : guessPoint(kick.keeper, guessHeight(index)), struck: false, contacted: false, landed: false, bannered: false, doneCalled: false, loose: null };
+        st.anim = { index, kick, start: st.sceneTime, target, guess: save ? target : guessPoint(kick.keeper, missHeight(kick, guessHeight(index))), struck: false, contacted: false, landed: false, bannered: false, doneCalled: false, loose: null };
         st.aiming = null;
       }
 

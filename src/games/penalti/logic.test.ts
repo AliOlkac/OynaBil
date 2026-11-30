@@ -25,6 +25,10 @@ import {
   weakReach,
   SUDDEN_DEATH_MAX,
   thirdOf,
+  choiceResult,
+  IDLE_SHOT,
+  KICK_WINDOW_MS,
+  missHeight,
   type PenaltySettings,
   type PenaltyState,
   type Third,
@@ -305,5 +309,78 @@ describe("Penaltı: kaydırmalı şut", () => {
     s = reduce(s, { type: "answer", side: 0, option: right(s), now: 0 });
     s = reduce(s, { type: "kick", x, y: 0.4, power: POWER_SWEET, curve: -1, now: KICK_LOCK_MS });
     expect(s.kicks[0]).toMatchObject({ result: "gol", curve: -1 });
+  });
+});
+
+describe("Penaltı: kaleyi rakip oyuncu korur", () => {
+  const kickOff = () => reduce(start({ keeperChoice: true }), { type: "answer", side: 0, option: right(start({ keeperChoice: true })), now: 0 });
+
+  it("top kalecinin seçtiği üçlüye giderse kurtarılır, başka üçlüye giderse gol olur", () => {
+    for (const keeper of ["sol", "orta", "sag"] as const) {
+      const dived = reduce(kickOff(), { type: "dive", side: 1, third: keeper, now: 300 });
+      expect(dived.dive).toBe(keeper);
+      for (const [x, third] of [[-0.7, "sol"], [0, "orta"], [0.7, "sag"]] as const) {
+        const done = scoreKick(dived, x, 0.4);
+        const last = done.kicks.at(-1)!;
+        expect(last.keeper).toBe(keeper);
+        expect(last.result).toBe(third === keeper ? "kurtardi" : "gol");
+      }
+    }
+  });
+
+  it("doğru köşeye atlayan kaleci doksanı da kurtarır, dışarı giden top auttur", () => {
+    expect(choiceResult(0.85, 0.85, "sag")).toBe("kurtardi");
+    expect(choiceResult(0.85, 0.85, "sol")).toBe("gol");
+    expect(choiceResult(1.6, 0.4, "sag")).toBe("aut");
+  });
+
+  it("iki taraf birbirini görmeden seçer: şut kaleci seçene kadar bekler", () => {
+    const shot = scoreKick(kickOff(), -0.7, 0.4);
+    expect(shot.phase).toBe("kick");
+    expect(shot.kicks).toHaveLength(0);
+    expect(shot.pending).toMatchObject({ x: -0.7, y: 0.4 });
+    // İkinci çizgi ilkini değiştirmez.
+    expect(reduce(shot, { type: "kick", x: 0.7, y: 0.4, power: POWER_SWEET, curve: 0, now: 1500 })).toBe(shot);
+    const saved = reduce(shot, { type: "dive", side: 1, third: "sol", now: 2000 });
+    expect(saved.kicks.at(-1)).toMatchObject({ keeper: "sol", result: "kurtardi", at: 2000 });
+    expect(saved.phase).toBe("result");
+  });
+
+  it("süre dolunca kim seçtiyse onunla çekilir: seçmeyen kaleci ortada, vurmayan şutçu yavaşça ortaya", () => {
+    const early = reduce(scoreKick(kickOff(), 0.1, 0.3), { type: "settle", now: KICK_WINDOW_MS - 1 });
+    expect(early.phase).toBe("kick");
+    const noKeeper = reduce(scoreKick(kickOff(), 0.1, 0.3), { type: "settle", now: KICK_WINDOW_MS });
+    expect(noKeeper.kicks.at(-1)).toMatchObject({ keeper: "orta", result: "kurtardi" });
+    expect(reduce(scoreKick(kickOff(), -0.7, 0.3), { type: "settle", now: KICK_WINDOW_MS }).kicks.at(-1)!.result).toBe("gol");
+    const idle = reduce(reduce(kickOff(), { type: "dive", side: 1, third: "sag", now: 400 }), { type: "settle", now: KICK_WINDOW_MS });
+    expect(idle.kicks.at(-1)).toMatchObject({ keeper: "sag", third: "orta", result: "gol", power: IDLE_SHOT.power });
+    // Süre dolduktan sonra gelen seçim sayılmaz.
+    const late = reduce(kickOff(), { type: "dive", side: 1, third: "sol", now: KICK_WINDOW_MS + 1 });
+    expect(late.dive).toBeNull();
+  });
+
+  it("şutu çeken kaleci olamaz, kaleci bir kez seçer, seçim sonraki şuta taşınmaz", () => {
+    const s = kickOff();
+    expect(reduce(s, { type: "dive", side: 0, third: "sol", now: 300 })).toBe(s);
+    const once = reduce(s, { type: "dive", side: 1, third: "sol", now: 300 });
+    expect(reduce(once, { type: "dive", side: 1, third: "sag", now: 400 }).dive).toBe("sol");
+    const after = scoreKick(once, 0.7, 0.4);
+    expect(after.phase).toBe("result");
+    expect(after.dive).toBeNull();
+    expect(after.pending).toBeNull();
+    const nextQ = reduce(after, { type: "next", now: 9000 });
+    expect(nextQ.dive).toBeNull();
+    expect(nextQ.kickDeadline).toBeNull();
+  });
+
+  it("ayar kapalıyken (tahta) kaleci bilgisayardır ve atlama eylemi yok sayılır", () => {
+    const s = reduce(start(), { type: "answer", side: 0, option: right(start()), now: 0 });
+    expect(reduce(s, { type: "dive", side: 1, third: "sol", now: 300 })).toBe(s);
+  });
+
+  it("kaçırılan şutta kaleci topun yakınından geçmesin diye öbür yüksekliğe uzanır", () => {
+    expect(missHeight({ keeper: "sol", x: -0.4, y: 0.2 }, 0.25)).toBe(0.88);
+    expect(missHeight({ keeper: "sol", x: -0.4, y: 0.8 }, 0.25)).toBe(0.12);
+    expect(missHeight({ keeper: "sol", x: 0.7, y: 0.2 }, 0.25)).toBe(0.25);
   });
 });

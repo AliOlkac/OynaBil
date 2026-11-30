@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Check, Flag, Hand, Pause, Play, X } from "lucide-react";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { AutoAdvance } from "@/components/game/AutoAdvance";
 import { DuelQuestion } from "@/components/game/DuelQuestion";
 import { GameIntro } from "@/components/game/GameIntro";
@@ -25,13 +25,14 @@ import { TEAM_STYLES } from "../teams";
 import type { GameProps, Team } from "../types";
 import { difficultyOf } from "../shared/difficulty";
 import type { Swipe } from "./swipe";
-import { createPenalty, goalKind, KICK_LOCK_MS, POWER_SWEET, penaltyReducer, SCATTER, type Kick, type KickResult, type PenaltyAction, type PenaltySettings, type PenaltyState } from "./logic";
+import { createPenalty, goalKind, KICK_LOCK_MS, KICK_WINDOW_MS, keeperFor, POWER_SWEET, penaltyReducer, SCATTER, THIRDS, type Kick, type KickResult, type PenaltyAction, type PenaltySettings, type PenaltyState } from "./logic";
 import type { ArtTeam } from "./scene/art";
 import type { SceneInput } from "./scene/PenaltyScene";
 import { PenaltyStage, preloadPenaltyStage } from "./scene3d/PenaltyStage";
 
 /** Şut bittikten sonra sıradaki soruya kendiliğinden geçiş; açıklama okunur. */
 const AFTER_KICK_MS = 5_000;
+const DIVE_LABEL = { sol: "Sol", orta: "Orta", sag: "Sağ" } as const;
 /** İki takım da bilemediğinde açıklama daha uzun kalır. */
 const AFTER_MISS_MS = 7_000;
 /** Öğretmen klavyeyle de şut çektirebilir: sayı tuşları kaleyi 3x3 böler (sayısal tuş takımı gibi). */
@@ -92,7 +93,8 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
   });
   const remaining = s.deadline !== null ? Math.max(0, s.deadline - now) : (s.remaining ?? settings.seconds * 1000);
-  const armed = kicking && now - s.kickStart! >= KICK_LOCK_MS;
+  // Kaleci seçiminde şut çizildikten sonra yeni çizgi alınmaz (penaltı iki taraf seçince çekilir).
+  const armed = kicking && now - s.kickStart! >= KICK_LOCK_MS && !s.pending;
   const lastKick: Kick | undefined = s.kicks[s.kicks.length - 1];
 
   const shownGoals = [...s.goals] as [number, number];
@@ -101,6 +103,10 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   useEffect(() => {
     if (s.phase === "question" && s.deadline !== null && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
   }, [s.phase, s.deadline, now, dispatch]);
+  // Kaleci seçiminde süre dolunca penaltı, kim seçtiyse onunla çekilir.
+  useEffect(() => {
+    if (s.phase === "kick" && s.kickDeadline != null && now >= s.kickDeadline) dispatch({ type: "settle", now: clock() });
+  }, [s.phase, s.kickDeadline, now, dispatch]);
 
   // Cevap sesleri: doğru cevapta zil, bir takım yanlış cevap verince kısa uyarı.
   const lockedCount = s.duel.locked.filter(Boolean).length;
@@ -151,13 +157,39 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   );
   // Gerçek rakipte şutun yönü, gücü, falsosu ve zamanı onun kaydından gelir.
   const kickMove = rivalMove(solo, `sut:${s.asked}`);
-  const botPlan =
+  const planned =
     botTurn && s.phase === "kick" && s.kickStart !== null
       ? kickMove && kickMove.v.length === 4
         ? { kickAt: s.kickStart + kickMove.t, x: kickMove.v[0], y: kickMove.v[1], power: kickMove.v[2], curve: kickMove.v[3] }
         : botKick(config.seed, String(s.asked), solo!.bot.skill, s.kickStart)
       : null;
-  useBotAction(botPlan !== null, `sut:${s.asked}`, { at: botPlan?.kickAt ?? 0 }, () => botPlan && dispatch({ type: "kick", x: botPlan.x, y: botPlan.y, power: botPlan.power, curve: botPlan.curve, now: botPlan.kickAt }));
+  // Kaleci seçiminde iki taraf aynı sürede, birbirini görmeden seçer; rakibin şutu süre bitmeden gelir.
+  const keeperChoice = Boolean(settings.keeperChoice);
+  const playerKeeper = keeperChoice && botTurn && kicking;
+  const windowEnd = s.kickDeadline ?? null;
+  const botPlan =
+    planned && windowEnd !== null && s.kickStart !== null
+      ? { ...planned, kickAt: Math.min(Math.max(planned.kickAt, s.kickStart + KICK_LOCK_MS + 200), windowEnd - 300) }
+      : planned;
+  useBotAction(botPlan !== null, `sut:${s.asked}`, { at: botPlan?.kickAt ?? 0 }, () =>
+    botPlan && dispatch({ type: "kick", x: botPlan.x, y: botPlan.y, power: botPlan.power, curve: botPlan.curve, now: botPlan.kickAt }),
+  );
+  // Oyuncu şut çekerken kaleyi rakip korur: süre içinde bir köşe seçer (gerçek rakipte kendi seçtiği köşe ve an).
+  const diveMove = rivalMove(solo, `kaleci:${s.asked}`);
+  const rivalKeeps = keeperChoice && Boolean(solo) && kicking && s.shooter === 0 && !s.dive;
+  const diveAfter = Math.min(Math.max(diveMove?.t ?? 1200 + (s.asked % 4) * 600, 300), KICK_WINDOW_MS - 300);
+  useBotAction(rivalKeeps, `kaleci:${s.asked}`, { at: (s.kickStart ?? 0) + diveAfter }, () => {
+    const habits = s.kicks.filter((k) => k.side === 0).map((k) => k.third);
+    const third = diveMove ? (THIRDS[diveMove.v[0]] ?? "orta") : keeperFor(config.seed, s.kicks.length, habits);
+    dispatch({ type: "dive", side: BOT_SIDE, third, now: clock() });
+  });
+  const dive = (third: (typeof THIRDS)[number]) => {
+    if (!playerKeeper || s.dive || s.kickStart === null) return;
+    const now = clock();
+    recordMove(solo, `kaleci:${s.asked}`, now - s.kickStart, [THIRDS.indexOf(third)]);
+    sfx.tap();
+    dispatch({ type: "dive", side: 0, third, now });
+  };
   // Parmağın izi: sahne şutu kendisi okur; burada yalnızca çizilen çizgi gösterilir.
   const [trail, setTrail] = useState<{ points: [number, number][]; done: boolean } | null>(null);
   const tracing = useRef<number | null>(null);
@@ -380,15 +412,28 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
               transition={{ duration: dur.base, ease }}
             >
               <TurnBadge team={shooter} label="Penaltıda" />
-              <div className="min-w-[14rem] flex-1">
-                <p className="flex items-center gap-2 text-lg font-bold sm:text-2xl">
-                  {armed && !botTurn && <Hand className="size-7 shrink-0 text-kehribar" />}
-                  {botTurn ? "Rakip şuta hazırlanıyor…" : armed ? "Kaleye doğru hızlıca bir çizgi çiz!" : "Oyuncu topun başına geçiyor…"}
-                </p>
-                <p className="mt-0.5 hidden text-base text-ink-300 sm:block sm:text-lg">
-                  Çizgi nerede biterse top oraya gider; hızlı çizersen sert, yavaş çizersen yavaş vurur. Kavisli çizersen top falso alır. Çok sert vuruş yükselir, direğin dibi risklidir.
-                </p>
-              </div>
+              {s.kickDeadline != null && <ChoiceClock left={s.kickDeadline - now} />}
+              {playerKeeper ? (
+                <KeeperPick team={teams[0]} picked={s.dive ?? null} onPick={dive} />
+              ) : (
+                <div className="min-w-[14rem] flex-1">
+                  <p className="flex items-center gap-2 text-lg font-bold sm:text-2xl">
+                    {armed && !botTurn && <Hand className="size-7 shrink-0 text-kehribar" />}
+                    {botTurn
+                      ? "Rakip şuta hazırlanıyor…"
+                      : s.pending
+                        ? "Şutunu çektin! Kaleci ne yapacak…"
+                        : armed
+                          ? "Kaleye doğru hızlıca bir çizgi çiz!"
+                          : "Oyuncu topun başına geçiyor…"}
+                  </p>
+                  <p className="mt-0.5 text-base text-ink-300 sm:text-lg">
+                    {keeperChoice && !botTurn
+                      ? "Kaleyi rakibin koruyor, o da şu an köşesini seçiyor. Süre bitmeden vur, onu şaşırt!"
+                      : "Çizgi nerede biterse top oraya gider; hızlı çizersen sert, yavaş çizersen yavaş vurur. Kavisli çizersen top falso alır. Çok sert vuruş yükselir, direğin dibi risklidir."}
+                  </p>
+                </div>
+              )}
             </motion.section>
           )}
 
@@ -555,5 +600,46 @@ function ResultBadge({ kick, team }: { kick: Kick; team: Team }) {
         <span className="block text-base font-semibold opacity-80">{text.detail}</span>
       </span>
     </motion.div>
+  );
+}
+
+/**
+ * Kaleci oyuncunun seçimi: rakip şut çekmeden sola, ortaya ya da sağa atlar (ekranda göründüğü gibi).
+ * Top seçilen üçlüye giderse kurtarılır; seçim yapılmazsa kaleci ortada kalır.
+ */
+function KeeperPick({ team, picked, onPick }: { team: Team; picked: (typeof THIRDS)[number] | null; onPick: (third: (typeof THIRDS)[number]) => void }) {
+  const style = TEAM_STYLES[team.color];
+  return (
+    <div className="flex min-w-[14rem] flex-1 flex-col gap-2">
+      <p className="text-lg font-bold sm:text-2xl">{picked ? `${DIVE_LABEL[picked]} seçtin! Rakip şutunu çekiyor…` : "Kaleci sensin! Süre bitmeden yerini seç."}</p>
+      <div className="grid grid-cols-3 gap-2" role="group" aria-label="Kalecinin atlayacağı yer">
+        {THIRDS.map((t) => {
+          const on = picked === t;
+          return (
+            <button
+              key={t}
+              type="button"
+              disabled={picked !== null}
+              aria-pressed={on}
+              onClick={() => onPick(t)}
+              className="pressable h-16 rounded-xl text-2xl font-bold transition-opacity disabled:opacity-40 aria-pressed:opacity-100 sm:h-20"
+              style={on ? ({ background: style.base, color: "var(--color-ink-950)", "--edge": style.deep } as CSSProperties) : ({ background: "var(--color-ink-800)", "--edge": "var(--color-ink-950)" } as CSSProperties)}
+            >
+              {t === "sol" ? "← Sol" : t === "sag" ? "Sağ →" : "Orta"}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+/** Kaleci seçiminde kalan süre: iki taraf bu süre içinde seçer. */
+function ChoiceClock({ left }: { left: number }) {
+  const sec = Math.max(0, Math.ceil(left / 1000));
+  return (
+    <p className={`tabular grid size-14 shrink-0 place-items-center rounded-full text-3xl font-bold ${sec <= 2 ? "bg-mercan text-ink-950" : "bg-ink-950 text-cream"}`} aria-live="polite" aria-label={`${sec} saniye`}>
+      {sec}
+    </p>
   );
 }
