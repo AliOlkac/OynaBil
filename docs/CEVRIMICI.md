@@ -26,6 +26,8 @@ Sonraki adım canlı maçtır: aynı hamle biçimi Supabase Realtime kanalından
 
 ## Kurulum (bir kez)
 
+OynaBil'in projesi kuruldu (`rplsuvgycbgtjweuoqwt`, Frankfurt); adres ve yayın anahtarı `.env.production` dosyasındadır, her derlemeye kendiliğinden girer. Aşağıdaki adımlar yeni bir proje için.
+
 1. **Proje aç:** [supabase.com](https://supabase.com) → New project. Bölge olarak Avrupa (ör. Frankfurt) seç. Ücretsiz plan başlangıç için yeter.
 2. **Anonim oturumu aç:** Authentication → Sign In / Providers → "Allow anonymous sign-ins" açık. İsteğe bağlı: Attack Protection → CAPTCHA (hCaptcha/Turnstile) ile kötüye kullanımı sınırla.
 3. **Şemayı kur:** SQL Editor → `supabase/migrations/20261128000000_cevrimici.sql` dosyasının içeriğini yapıştır → Run. (Supabase CLI kullanılıyorsa: `supabase link` ve `supabase db push`.)
