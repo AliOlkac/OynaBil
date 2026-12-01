@@ -734,7 +734,8 @@ function Match({ active, onResult, onQuit }: { active: NonNullable<Profile["acti
   };
   const Screen = GAME_SCREENS[config.gameId];
   return (
-    <div className="board relative flex h-dvh flex-col overflow-hidden bg-ink-900">
+    // Alttaki düğmeler (Sonuçlar, Devam, kaleci seçimi) telefonun gezinme çubuğunun altında kalmasın.
+    <div className="board relative flex h-dvh flex-col overflow-hidden bg-ink-900 pb-[env(safe-area-inset-bottom)]">
       <header className="relative z-20 flex h-12 shrink-0 items-center gap-2 px-3 pt-[env(safe-area-inset-top)]">
         <button type="button" aria-label="Maçtan çık" onClick={() => setConfirming(true)} className="grid size-10 place-items-center rounded-xl text-ink-300">
           <X className="size-6" />
