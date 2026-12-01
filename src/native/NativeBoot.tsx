@@ -18,7 +18,10 @@ export function NativeBoot() {
       StatusBar.setStyle({ style: Style.Dark }).catch(() => undefined);
       SplashScreen.hide({ fadeOutDuration: 250 }).catch(() => undefined);
       const handle = await App.addListener("backButton", ({ canGoBack }) => {
-        // Lobide geri tuşu uygulamayı arka plana alır; başka sayfalarda bir önceki sayfaya döner.
+        // Önce uygulama kendisi geri gider (maçtan çıkma sorusu, ana ekrana dönüş); karşılayan olmazsa
+        // önceki sayfaya döner ya da uygulama arka plana alınır.
+        const back = new Event(BACK_EVENT, { cancelable: true });
+        if (!window.dispatchEvent(back)) return;
         if (canGoBack) history.back();
         else void App.minimizeApp();
       });
@@ -28,6 +31,9 @@ export function NativeBoot() {
   }, []);
   return null;
 }
+
+/** Android geri tuşu: ekranlar bu olayı dinler, karşıladıklarında `preventDefault` çağırır. */
+export const BACK_EVENT = "oynabil:geri";
 
 /** Dokunuşa titreşim: uygulamada telefonun titreşim motoru, tarayıcıda Vibration API. */
 export function haptic() {

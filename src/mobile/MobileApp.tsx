@@ -1,11 +1,12 @@
 "use client";
 
+import { BACK_EVENT } from "@/native/NativeBoot";
 import { isNative } from "@/native/platform";
 import confetti from "canvas-confetti";
 import { AnimatePresence, motion } from "motion/react";
 import { BookOpen, Box, Check, ChevronRight, Flame, Home, RotateCcw, Shield, Shuffle, Swords, Trophy, User, Users, Volume2, VolumeX, X } from "lucide-react";
 import Link from "next/link";
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { GameGlyph } from "@/components/game/GameGlyph";
 import { TeamEmblem } from "@/components/ui/TeamEmblem";
 import { SUBJECTS } from "@/content";
@@ -24,11 +25,11 @@ import { getSeen, memoryScope } from "@/lib/memory";
 import { ease, spring } from "@/lib/motion";
 import { newSessionId } from "@/lib/session";
 import { isSoundOn, setSoundOn, sfx } from "@/lib/sound";
-import { findRival, friendRival, recordedConfig, reportDuel, syncPlayer, uploadRecording, type FriendRow, type OnlineRival } from "@/online/api";
+import { findRival, recordedConfig, reportDuel, syncPlayer, uploadRecording, type FriendRow, type OnlineRival } from "@/online/api";
 import { declineLive, joinLive, liveSession, listenInvites, myPlayerId, type Invite, type LiveGameId, type LivePlayer, type LiveSession, type LiveStart } from "@/online/live";
 import { APP_VERSION, cleanName, NAME_MAX, onlineConfigured } from "@/online/config";
 import { InviteCard, LiveHost } from "./live";
-import { ChallengeBanner, FriendsTab, OnlineBoard, OnlineSettings } from "./online";
+import { FriendsTab, OnlineBoard, OnlineSettings } from "./online";
 import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, stepMmr, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
 import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap, Toggle } from "./parts";
 import {
@@ -67,8 +68,18 @@ const TUG_SETTINGS = { target: 4, seconds: 90 };
 const QUIZ_SETTINGS = { rounds: 3, seconds: 20, lgs: 0, jokers: true, steal: true };
 /** Penaltıda kaleyi rakip korur: şutu çekmeyen taraf sol, orta ya da sağa atlar. */
 const PENALTY_SETTINGS = { ...MATCH_SETTINGS, keeperChoice: true };
+/** Kule Yıkmaca'da sorular bir kule yıkılana kadar sürer. */
+const SIEGE_SETTINGS = { ...MATCH_SETTINGS, untilCollapse: true };
 const settingsFor = (gameId: string) =>
-  gameId === "halat-cekme" ? TUG_SETTINGS : gameId === "bilgi-yarismasi" ? QUIZ_SETTINGS : gameId === "penalti" ? PENALTY_SETTINGS : MATCH_SETTINGS;
+  gameId === "halat-cekme"
+    ? TUG_SETTINGS
+    : gameId === "bilgi-yarismasi"
+      ? QUIZ_SETTINGS
+      : gameId === "penalti"
+        ? PENALTY_SETTINGS
+        : gameId === "kule-yikmaca"
+          ? SIEGE_SETTINGS
+          : MATCH_SETTINGS;
 /** Mobil maçların sorulanlar hafızası tahtadakinden ayrıdır. */
 const SECTION = "mobil";
 const PRACTICE_SIZE = 8;
@@ -89,24 +100,13 @@ const isChoice = (q: Question) => q.type === "multiple-choice";
 
 /** Yeni bir maç kurar: önce gerçek rakip aranır, yoksa bilgisayara karşı bir maç kurulur. */
 async function createMatch(p: Profile): Promise<ActiveMatch | null> {
-  if (p.online && onlineConfigured()) {
+  // Tek bir konu seçildiyse kayıtlı rakip aranmaz (kayıtlar dersin bütün konularından olabilir).
+  if (p.online && onlineConfigured() && !(p.subject !== "karisik" && p.unit !== "hepsi")) {
     const rival = await findRival(p.grade, p.game === "sirayla" ? null : p.game, p.subject === "karisik" ? null : p.subject);
     const match = rival && (await matchFromRival(p, rival));
     if (match) return match;
   }
   return createBotMatch(p);
-}
-
-/**
- * Arkadaşa meydan okuma: arkadaşın bekleyen kaydı varsa ona karşı oynanır; yoksa bilgisayara karşı
- * oynanır ve maçın kaydı arkadaşa meydan okuma olarak gider.
- */
-async function createFriendMatch(p: Profile, friend: Pick<FriendRow, "friend_id" | "nickname">): Promise<ActiveMatch | null> {
-  const rival = await friendRival(friend.friend_id);
-  const match = rival && (await matchFromRival(p, rival, true));
-  if (match) return match;
-  const bot = await createBotMatch(p);
-  return bot && { ...bot, forFriend: { id: friend.friend_id, name: friend.nickname } };
 }
 
 /**
@@ -176,11 +176,15 @@ async function createBotMatch(p: Profile): Promise<ActiveMatch | null> {
   const all = subjectsFor(p.grade);
   const wanted = all.find((s) => s.id === p.subject);
   const order = wanted ? [wanted, ...shuffle(all.filter((s) => s !== wanted), rng)] : shuffle(all, rng);
-  const needed = Math.max(12, getGame(gameId)!.questionsNeeded(settingsFor(gameId), 2));
+  const perMatch = getGame(gameId)!.questionsNeeded(settingsFor(gameId), 2);
+  const needed = Math.max(12, perMatch);
   for (const subject of order) {
     const pool = (await loadPool(subject.id, p.grade)).filter(isChoice);
     if (pool.length < needed) continue;
-    const unitIds = unitsFor(subject, p.grade).map((u) => u.id);
+    // Seçilen konuda maça yetecek soru varsa yalnız o konu sorulur; yoksa dersin bütün konuları.
+    const allUnits = unitsFor(subject, p.grade).map((u) => u.id);
+    const chosen = subject.id === p.subject && allUnits.includes(p.unit) ? p.unit : null;
+    const unitIds = chosen && pool.filter((q) => q.unit === chosen).length >= Math.max(6, perMatch) ? [chosen] : allUnits;
     const deckIds = buildDeckIds(pool, { unitIds, types: ["multiple-choice"], seed, seen: getSeen(memoryScope(subject.id, p.grade, SECTION)) });
     const opponent = BOT_NAMES[Math.floor(rng() * BOT_NAMES.length)];
     const config: GameConfig = {
@@ -279,11 +283,35 @@ export function MobileApp() {
     return { active, start };
   };
 
-  const play = async (friend?: Pick<FriendRow, "friend_id" | "nickname">) => {
+  // Android geri tuşu: açık ekrana göre bir adım geri gider; ana ekrandaysa uygulama arka plana alınır.
+  const matchBack = useRef<(() => void) | null>(null);
+  const nav = useRef({ flow, tab, invite });
+  useEffect(() => {
+    nav.current = { flow, tab, invite };
+  });
+  useEffect(() => {
+    const onBack = (e: Event) => {
+      const { flow: f, tab: t, invite: inv } = nav.current;
+      if (inv && f.kind === "tabs") {
+        void declineLive(inv);
+        setInvite(null);
+      } else if (f.kind === "match") matchBack.current?.();
+      else if (f.kind === "search") {
+        // Eşleşme birkaç saniye sürer; bu sırada geri tuşu bir şey yapmaz.
+      } else if (f.kind !== "tabs") setFlow({ kind: "tabs" });
+      else if (t !== "ana") setTab("ana");
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener(BACK_EVENT, onBack);
+    return () => window.removeEventListener(BACK_EVENT, onBack);
+  }, []);
+
+  const play = async () => {
     if (busy) return;
     setBusy(true);
     setNotice(null);
-    const active = friend ? await createFriendMatch(getProfile(), friend) : await createMatch(getProfile());
+    const active = await createMatch(getProfile());
     setBusy(false);
     if (!active) {
       setNotice("Bu sınıf ve ders için yeterli soru bulunamadı. Başka bir ders seç.");
@@ -298,6 +326,7 @@ export function MobileApp() {
   if (flow.kind === "match" && p.active)
     return (
       <Match
+        backRef={matchBack}
         active={p.active}
         onQuit={() => {
           updateProfile({ active: null });
@@ -354,11 +383,11 @@ export function MobileApp() {
       )}
       <div className="min-h-0 flex-1 overflow-y-auto px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-4">
         <motion.div key={tab} className="min-h-full" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, ease }}>
-          {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={() => void play()} onFriends={() => setTab("arkadas")} />}
+          {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={() => void play()} />}
           {tab === "lig" && <LeagueTab p={p} />}
           {tab === "calis" && <StudyTab p={p} onStudy={(unit) => setFlow({ kind: "practice", unit })} />}
           {tab === "profil" && <ProfileTab p={p} />}
-          {tab === "arkadas" && <FriendsTab p={p} busy={busy} notice={notice} onChallenge={(f) => void play(f)} onLive={(friend) => setFlow({ kind: "live-host", friend })} />}
+          {tab === "arkadas" && <FriendsTab p={p} busy={busy} notice={notice} onLive={(friend) => setFlow({ kind: "live-host", friend })} />}
         </motion.div>
       </div>
       <nav className="grid shrink-0 grid-cols-5 bg-ink-950 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]" aria-label="Bölümler">
@@ -498,10 +527,21 @@ function GameCard({ id, on, onPick }: { id: MobileGameId | "sirayla"; on: boolea
   );
 }
 
-function Lobby({ p, busy, notice, onPlay, onFriends }: { p: Profile; busy: boolean; notice: string | null; onPlay: () => void; onFriends: () => void }) {
+function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice: string | null; onPlay: () => void }) {
   const tier = tierOf(p.rank.step);
   const [openedAt] = useState(() => Date.now());
-  const [picking, setPicking] = useState(false);
+  // Ders seçimi iki adımlıdır: önce ders, sonra o dersin konusu.
+  const [picking, setPicking] = useState<null | "ders" | string>(null);
+  // Pencere açıkken geri tuşu pencerede bir adım geri gider (konudan derse, dersten kapanmaya).
+  useEffect(() => {
+    if (picking === null) return;
+    const onBack = (e: Event) => {
+      e.preventDefault();
+      setPicking((cur) => (cur === "ders" || cur === null ? null : "ders"));
+    };
+    window.addEventListener(BACK_EVENT, onBack);
+    return () => window.removeEventListener(BACK_EVENT, onBack);
+  }, [picking]);
   const today = matchesToday(p, openedAt);
   const streak = winStreak(p);
   const subjects = subjectsFor(p.grade);
@@ -524,8 +564,6 @@ function Lobby({ p, busy, notice, onPlay, onFriends }: { p: Profile; busy: boole
           <Shield className="size-5 fill-firuze text-firuze" /> {p.shields}
         </p>
       </header>
-
-      <ChallengeBanner p={p} onOpen={onFriends} />
 
       <motion.div className="flex items-center gap-4 rounded-3xl bg-ink-950/45 p-3.5" initial={{ scale: 0.94, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={spring.enter}>
         <LeagueShield step={p.rank.step} className="size-24 shrink-0 drop-shadow-[0_0.4rem_0_rgb(0_0_0/0.35)]" />
@@ -552,13 +590,16 @@ function Lobby({ p, busy, notice, onPlay, onFriends }: { p: Profile; busy: boole
         type="button"
         onClick={() => {
           tap();
-          setPicking(true);
+          setPicking("ders");
         }}
         className="flex items-center gap-3 rounded-2xl bg-ink-950/45 px-4 py-3 text-left"
       >
         <BookOpen className="size-6 shrink-0 text-firuze" />
         <span className="text-base font-semibold text-ink-300">Ders</span>
-        <span className="min-w-0 flex-1 truncate text-right text-lg font-bold">{subject?.name ?? "Karışık"}</span>
+        <span className="min-w-0 flex-1 text-right leading-tight">
+          <span className="block truncate text-lg font-bold">{subject?.name ?? "Karışık"}</span>
+          {subject && <span className="block truncate text-sm font-semibold text-ink-300">{unitsFor(subject, p.grade).find((u) => u.id === p.unit)?.title ?? "Tüm konular"}</span>}
+        </span>
         <ChevronRight className="size-5 shrink-0 text-ink-400" />
       </button>
 
@@ -586,24 +627,57 @@ function Lobby({ p, busy, notice, onPlay, onFriends }: { p: Profile; busy: boole
         {p.online && onlineConfigured() ? "Rakiplerin gerçek oyunculardır; bulunamazsa bilgisayar oynar." : "Rakipler bilgisayardır. Gerçek rakipler için Profil'den çevrimiçi oyunu aç."}
       </p>
 
-      <Sheet open={picking} title="Hangi dersten?" onClose={() => setPicking(false)}>
-        <div className="flex flex-col gap-2">
-          {[{ id: "karisik", name: "Karışık", note: "Her maçta başka bir ders" }, ...subjects.map((s) => ({ id: s.id, name: s.name, note: `${unitsFor(s, p.grade).length} ünite` }))].map((s) => (
-            <button
-              key={s.id}
-              type="button"
-              onClick={() => {
-                tap();
-                updateProfile({ subject: s.id });
-                setPicking(false);
-              }}
-              className={`flex items-center gap-3 rounded-2xl px-4 py-3 text-left ${p.subject === s.id ? "bg-kehribar text-ink-950" : "bg-ink-850"}`}
-            >
-              <span className="min-w-0 flex-1 text-lg font-bold">{s.name}</span>
-              <span className={`text-sm font-semibold ${p.subject === s.id ? "opacity-70" : "text-ink-400"}`}>{s.note}</span>
-            </button>
-          ))}
-        </div>
+      <Sheet open={picking !== null} title={picking === "ders" ? "Hangi dersten?" : "Hangi konudan?"} onClose={() => setPicking(null)}>
+        {picking === "ders" ? (
+          <div className="flex flex-col gap-2">
+            {[{ id: "karisik", name: "Karışık", note: "Her maçta başka bir ders" }, ...subjects.map((s) => ({ id: s.id, name: s.name, note: `${unitsFor(s, p.grade).length} konu` }))].map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => {
+                  tap();
+                  if (s.id === "karisik") {
+                    updateProfile({ subject: "karisik", unit: "hepsi" });
+                    setPicking(null);
+                  } else setPicking(s.id);
+                }}
+                className={`flex items-center gap-3 rounded-2xl px-4 py-3 text-left ${p.subject === s.id ? "bg-kehribar text-ink-950" : "bg-ink-850"}`}
+              >
+                <span className="min-w-0 flex-1 text-lg font-bold">{s.name}</span>
+                <span className={`text-sm font-semibold ${p.subject === s.id ? "opacity-70" : "text-ink-400"}`}>{s.note}</span>
+                {s.id !== "karisik" && <ChevronRight className="size-5 shrink-0 opacity-60" />}
+              </button>
+            ))}
+          </div>
+        ) : (
+          picking && (
+            <div className="flex flex-col gap-2">
+              <button type="button" onClick={() => setPicking("ders")} className="self-start rounded-xl px-1 py-1 text-base font-bold text-firuze">
+                ‹ Dersler
+              </button>
+              {[
+                { id: "hepsi", title: "Tüm konular" },
+                ...(subjects.find((x) => x.id === picking) ? unitsFor(subjects.find((x) => x.id === picking)!, p.grade) : []),
+              ].map((u) => {
+                const on = p.subject === picking && p.unit === u.id;
+                return (
+                  <button
+                    key={u.id}
+                    type="button"
+                    onClick={() => {
+                      tap();
+                      updateProfile({ subject: picking, unit: u.id });
+                      setPicking(null);
+                    }}
+                    className={`rounded-2xl px-4 py-3 text-left text-lg font-bold ${on ? "bg-kehribar text-ink-950" : "bg-ink-850"}`}
+                  >
+                    {u.title}
+                  </button>
+                );
+              })}
+            </div>
+          )
+        )}
       </Sheet>
     </div>
   );
@@ -690,12 +764,29 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
   );
 }
 
-function Match({ active, onResult, onQuit }: { active: NonNullable<Profile["active"]>; onResult: (r: SoloResult) => void; onQuit: () => void }) {
+function Match({
+  active,
+  onResult,
+  onQuit,
+  backRef,
+}: {
+  active: NonNullable<Profile["active"]>;
+  onResult: (r: SoloResult) => void;
+  onQuit: () => void;
+  /** Geri tuşu: maçtan çıkma sorusunu açar ya da kapatır. */
+  backRef: React.RefObject<(() => void) | null>;
+}) {
   const { config } = active;
   const pool = useGradePool(config.subjectId, config.grade, { includeHidden: true });
   const deck = useMemo(() => (pool ? deckFromIds(pool, config.deckIds, config.seed) : null), [pool, config]);
   const [sound, setSound] = useState(isSoundOn);
   const [confirming, setConfirming] = useState(false);
+  useEffect(() => {
+    backRef.current = () => setConfirming((c) => !c);
+    return () => {
+      backRef.current = null;
+    };
+  }, [backRef]);
   const stage3d = useStage3d();
   // Maç boyunca aynı nesne kalmalı: oyun ekranı sonucu bir kez bildirir.
   const [handlers] = useState(() => ({ onResult }));
@@ -1247,7 +1338,7 @@ function ProfileTab({ p }: { p: Profile }) {
         ))}
       </div>
       <p className="text-base font-bold text-ink-300">Sınıf</p>
-      <GradePicker grade={p.grade} onPick={(grade) => updateProfile({ grade, subject: "karisik" })} />
+      <GradePicker grade={p.grade} onPick={(grade) => updateProfile({ grade, subject: "karisik", unit: "hepsi" })} />
       <div className="grid grid-cols-3 gap-2">
         {[
           [p.history.length, "maç"],

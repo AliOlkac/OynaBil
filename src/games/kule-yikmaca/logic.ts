@@ -80,7 +80,15 @@ export type SiegeSettings = {
   questions: number;
   /** Soru süresi (saniye); 0 süresiz. */
   seconds: number;
+  /**
+   * Bir kule yıkılana kadar sorular sürer (telefonda). `questions` yalnızca hasarın ölçeğini belirler;
+   * deste biterse ya da `COLLAPSE_CAP` soruya ulaşılırsa kalan cana bakılır.
+   */
+  untilCollapse?: boolean;
 };
+
+/** Kule yıkılana kadar süren oyunda en fazla soru sayısı. */
+export const COLLAPSE_CAP = 40;
 
 /** Mancınığın çekilişi: açı (radyan, yataydan yukarı) ve güç (0..1). */
 export type Launch = { angle: number; power: number };
@@ -227,7 +235,7 @@ export function roundOf(s: SiegeState): number {
 }
 
 export function totalQuestions(s: SiegeState): number {
-  return s.settings.questions;
+  return s.settings.untilCollapse ? COLLAPSE_CAP : s.settings.questions;
 }
 
 /** Bir takımın karşı kuleye verdiği toplam hasar. */

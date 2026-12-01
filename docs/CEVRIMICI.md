@@ -29,7 +29,7 @@ Sonraki adım canlı maçtır: aynı hamle biçimi Supabase Realtime kanalından
 ## Arkadaşlar ve meydan okuma
 
 - Her oyuncunun 6 harflik bir **arkadaş kodu** vardır (`friend_codes`; yalnızca sahibi görür). Kodu bilen oyuncuyu **Arkadaş** sekmesinden ekler; arkadaşlık iki yönlüdür ve iki taraf da çıkarabilir. Kod tahmini saatte 20 denemeyle sınırlıdır.
-- **Meydan oku:** arkadaşın bekleyen bir kaydı varsa ona karşı oynanır (önce sana gönderilenler). Yoksa bilgisayara karşı oynanır ve maçın kaydı arkadaşa meydan okuma olarak gider (`recordings.for_friend`); arkadaş lobide "… sana meydan okudu!" duyurusunu görür.
+- **Meydan oku** (uygulamadan kaldırıldı, sunucu işlevleri duruyor; arkadaşla oyun artık canlı maçtır): arkadaşın bekleyen bir kaydı varsa ona karşı oynanır (önce sana gönderilenler). Yoksa bilgisayara karşı oynanır ve maçın kaydı arkadaşa meydan okuma olarak gider (`recordings.for_friend`); arkadaş lobide "… sana meydan okudu!" duyurusunu görür.
 - Arkadaşa gönderilen kayıt rastgele eşleşmede başkasına çıkmaz. Bir kayda karşı oynanmış maçın kaydı (`rematch_of`) aynı soruları içerdiği için ilk kaydın sahibine rakip olarak gelmez.
 - Arkadaşların sınıfı farklı olabilir: maç kaydın sınıfının sorularıyla oynanır.
 - Arkadaş listesinde aradaki galibiyet ve yenilgiler görünür (`my_friends`). Sohbet yoktur.

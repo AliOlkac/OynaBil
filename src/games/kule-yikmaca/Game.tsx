@@ -88,6 +88,8 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   // Tek oyunculu modda sağdaki takımı bilgisayar oynar.
   const botTurn = Boolean(solo) && s.shooter === BOT_SIDE;
   const armed = !botTurn && aiming && now - s.aimStart! >= AIM_LOCK_MS;
+  // Oyuncu atışta: sapana parmak konabilir (kilit açılmadan bırakılırsa taş kilit açılınca gider).
+  const pulling = !botTurn && aiming;
   const lastShot = s.shots[s.shots.length - 1];
   const impactShown = impacted >= s.shots.length;
   const wind = windFor(s.seed, roundOf(s));
@@ -158,12 +160,13 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
 
   const fire = useCallback(
     (launch: Launch) => {
-      if (!armed) return;
-      const now = clock();
+      if (!pulling || s.aimStart === null) return;
+      // Kilit açılmadan bırakılan sapan, kilidin açıldığı anda atmış sayılır.
+      const now = Math.max(clock(), s.aimStart + AIM_LOCK_MS);
       if (s.aimStart !== null) recordMove(solo, `tas:${roundOf(s)}`, now - s.aimStart, [launch.angle, launch.power]);
       dispatch({ type: "fire", launch, now });
     },
-    [armed, dispatch, solo, s],
+    [pulling, dispatch, solo, s],
   );
   /** Parmağın çekiş vektöründen açı ve güç: geri ve aşağı çekilen sapan ileri ve yukarı atar. */
   const pullFrom = (e: React.PointerEvent<HTMLDivElement>): Launch | null => {
@@ -171,7 +174,9 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
     if (!from) return null;
     const forward = (from.x - e.clientX) * (s.shooter === 1 ? -1 : 1);
     const up = e.clientY - from.y;
-    const reach = Math.max(120, e.currentTarget.clientHeight * 0.42);
+    // Tam güç için gereken çekiş: telefonda sapan ekranın kenarına yakındır, geri çekecek yer azdır.
+    const box = e.currentTarget;
+    const reach = Math.max(70, Math.min(150, Math.min(box.clientWidth, box.clientHeight) * 0.28));
     const power = Math.min(1, Math.hypot(Math.max(0, forward), Math.max(0, up)) / reach);
     return clampLaunch({ angle: Math.atan2(Math.max(0, up), Math.max(1, forward)), power });
   };
@@ -287,10 +292,11 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
       <div
         className={`relative mx-3 min-h-[12rem] shrink-0 overflow-hidden rounded-xl bg-ink-950 shadow-[var(--surface-light)] sm:mx-6 ${
           expanded ? "h-[calc(100%-15rem)] sm:h-[calc(100%-9rem)]" : "h-[34%] sm:h-[44%]"
-        } ${armed ? "cursor-grab touch-none" : ""}`}
+        } ${pulling ? "cursor-grab touch-none" : ""}`}
         style={{ transition: `height var(--dur-scene) var(--ease-out)` }}
         onPointerDown={(e) => {
-          if (!armed || e.button !== 0) return;
+          // Atış sırası gelince parmak hemen konabilir; sapan kilidi açılana kadar gerili tutulur.
+          if (!pulling || e.button !== 0) return;
           e.preventDefault();
           e.currentTarget.setPointerCapture(e.pointerId);
           drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
@@ -382,7 +388,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
                     <span className="tabular font-semibold text-cream">
-                      Soru {s.asked}/{totalQuestions(s)}
+                      {settings.untilCollapse ? `Soru ${s.asked}` : `Soru ${s.asked}/${totalQuestions(s)}`}
                     </span>
                     {findUnit(q.unit) && <span className="truncate">{findUnit(q.unit)!.title}</span>}
                     {ammo === "ates" && (
@@ -438,8 +444,8 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
               <TurnBadge team={teams[shooter]} label="Atışta" />
               <div className="min-w-[14rem] flex-1">
                 <p className="flex items-center gap-2 text-lg font-bold sm:text-2xl">
-                  {armed && <Hand className="size-7 shrink-0 text-kehribar" />}
-                  {botTurn ? "Rakip sapanını geriyor…" : armed ? "Sapanı geri çek, nişan al ve bırak!" : "Taş sapana yükleniyor…"}
+                  {pulling && <Hand className="size-7 shrink-0 text-kehribar" />}
+                  {botTurn ? "Rakip sapanını geriyor…" : pulling ? "Parmağını sahneye koy, geri ve aşağı çek, bırak!" : "Taş sapana yükleniyor…"}
                 </p>
                 <p className="mt-0.5 hidden text-base text-ink-300 sm:block sm:text-lg">
                   {windHint(wind, shooter)}

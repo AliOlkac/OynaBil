@@ -40,6 +40,8 @@ export type Profile = {
   color: TeamColor;
   /** Seçili ders; "karisik" her maçta başka bir ders getirir. */
   subject: string;
+  /** Seçili dersin konusu (ünite kimliği); "hepsi" dersin bütün konuları. */
+  unit: string;
   game: MobileGameId | "sirayla";
   rank: Rank;
   shields: number;
@@ -67,7 +69,7 @@ export type ActiveMatch = {
   live?: { room: string; host: boolean; step: number };
 };
 
-const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, online: true, active: null };
+const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", unit: "hepsi", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, online: true, active: null };
 
 export const profileStore = createLocalStore<Profile>("oynabil.mobil.v1", FRESH);
 export const useProfile = () => ({ ...FRESH, ...profileStore.use() });

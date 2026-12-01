@@ -169,12 +169,14 @@ function DuelSidePanel({
               key={`${question.id}-${original}`}
               type="button"
               disabled={closed}
-              // İki öğrenci aynı anda dokunabilsin: tıklama olayı çoklu dokunuşta yalnız birine gider.
+              // Tahtada iki öğrenci aynı anda dokunabilsin: tıklama olayı çoklu dokunuşta yalnız birine gider.
+              // Telefonda (tek taraf) ise parmak kalkınca seçilir: ekranı kaydırırken şık seçilmez.
               onPointerDown={(e) => {
-                if (e.button !== 0 || closed) return;
+                if (solo || e.button !== 0 || closed) return;
                 e.preventDefault();
                 onAnswer(original);
               }}
+              onClick={() => solo && !closed && onAnswer(original)}
               onKeyDown={(e) => {
                 if (closed || (e.key !== "Enter" && e.key !== " ")) return;
                 e.preventDefault();

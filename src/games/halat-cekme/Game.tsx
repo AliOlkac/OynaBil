@@ -209,6 +209,7 @@ export default function HalatCekme({ config, deck, onRestart, solo }: GameProps)
             deck={deck}
             now={now}
             locked={countdown > 0 || finished}
+            single={Boolean(solo)}
             onAnswer={(option) => {
               const now = clock();
               const me = s.sides[i];
@@ -350,8 +351,11 @@ function SidePanel({
   deck,
   now,
   locked,
+  single = false,
   onAnswer,
 }: {
+  /** Tek oyunculu mod (telefon): yalnızca bu taraf ekrandadır. */
+  single?: boolean;
   side: 0 | 1;
   team: Team;
   state: SideState;
@@ -405,11 +409,13 @@ function SidePanel({
                   type="button"
                   disabled={frozen || locked}
                   // Çoklu dokunuş: iki öğrenci aynı anda bastığında tıklama olayı yalnız birine gider; pointerdown ikisine de gelir.
+                  // Telefonda (tek taraf) parmak kalkınca seçilir: ekranı kaydırırken şık seçilmez.
                   onPointerDown={(e) => {
-                    if (e.button !== 0) return;
+                    if (single || e.button !== 0) return;
                     e.preventDefault();
                     onAnswer(i);
                   }}
+                  onClick={() => single && !frozen && !locked && onAnswer(i)}
                   onKeyDown={(e) => {
                     if (e.key === "Enter" || e.key === " ") {
                       e.preventDefault();
