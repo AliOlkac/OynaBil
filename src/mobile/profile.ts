@@ -55,8 +55,15 @@ export type Profile = {
 };
 
 /** Gerçek rakip: başka bir oyuncunun aynı maçtaki kaydı (docs/CEVRIMICI.md). */
-export type OnlineOpponent = { recordingId: string; step: number; trace: Trace };
-export type ActiveMatch = { config: GameConfig; opponent: string; skill: number; online?: OnlineOpponent };
+export type OnlineOpponent = { recordingId: string; step: number; trace: Trace; /** Rakip arkadaşın. */ friend?: boolean };
+export type ActiveMatch = {
+  config: GameConfig;
+  opponent: string;
+  skill: number;
+  online?: OnlineOpponent;
+  /** Arkadaşın bekleyen maçı yoktu: bu maçın kaydı ona meydan okuma olarak gider. */
+  forFriend?: { id: string; name: string };
+};
 
 const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, online: true, active: null };
 

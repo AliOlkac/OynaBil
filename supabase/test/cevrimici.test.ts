@@ -11,6 +11,9 @@ const DIR = join(__dirname, "..", "migrations");
 const A = "00000000-0000-4000-8000-00000000000a";
 const B = "00000000-0000-4000-8000-00000000000b";
 const C = "00000000-0000-4000-8000-00000000000c";
+const D = "00000000-0000-4000-8000-00000000000d";
+const E = "00000000-0000-4000-8000-00000000000e";
+const F = "00000000-0000-4000-8000-00000000000f";
 
 let db: PGlite;
 
@@ -36,7 +39,7 @@ beforeAll(async () => {
     create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
     grant usage on schema public, auth to anon, authenticated;
     grant execute on function auth.uid() to anon, authenticated;
-    insert into auth.users values ('${A}'), ('${B}'), ('${C}');
+    insert into auth.users values ('${A}'), ('${B}'), ('${C}'), ('${D}'), ('${E}'), ('${F}');
   `);
   for (const f of readdirSync(DIR).filter((f) => f.endsWith(".sql")).sort()) await db.exec(readFileSync(join(DIR, f), "utf8"));
   // Supabase'de tablo izinleri varsayılan olarak bu rollere verilir; satır güvenliği sınırı çizer.
@@ -120,5 +123,87 @@ describe("çevrimiçi şema", () => {
     expect(await db.query(`select * from recordings where player_id = $1`, [B]).then((r) => r.rows)).toHaveLength(0);
     expect(await db.query(`select * from duels`).then((r) => r.rows)).toHaveLength(0);
     expect(await db.query(`select * from auth.users where id = $1`, [B]).then((r) => r.rows)).toHaveLength(0);
+  });
+});
+
+describe("arkadaşlar ve meydan okuma", () => {
+  const codeOf = async (u: string) => (await as<{ my_friend_code: string }>(u, `select my_friend_code()`))[0].my_friend_code;
+  const recordFor = (user: string, extra: { for_friend?: string; rematch_of?: string } = {}) =>
+    as<{ id: string }>(
+      user,
+      `insert into recordings (player_id, game_id, subject_id, grade, config, trace, score, outcome, mmr, step, for_friend, rematch_of)
+       values ($1, 'penalti', 'matematik', 5, $2, $3, '{3,1}', 'win', 1000, 0, $4, $5) returning id`,
+      [user, config, trace, extra.for_friend ?? null, extra.rematch_of ?? null],
+    );
+
+  it("her oyuncunun yalnızca kendisinin gördüğü bir arkadaş kodu olur", async () => {
+    await as(D, `select sync_player('Deniz', 5::smallint, 'kobalt')`);
+    await as(E, `select sync_player('Ece', 6::smallint, 'mercan')`);
+    await as(F, `select sync_player('Fatih', 5::smallint, 'zumrut')`);
+    const d = await codeOf(D);
+    expect(d).toMatch(/^[A-HJ-NP-Z2-9]{6}$/);
+    expect(await codeOf(E)).not.toBe(d);
+    expect(await as(E, `select * from friend_codes`)).toHaveLength(1);
+    // Eski oyuncuların da kodu vardır.
+    expect(await codeOf(A)).toMatch(/^[A-HJ-NP-Z2-9]{6}$/);
+  });
+
+  it("kodla iki yönlü arkadaş eklenir; yanlış kod ve kendi kodu reddedilir", async () => {
+    const [{ add_friend }] = await as<{ add_friend: string }>(D, `select add_friend($1)`, [(await codeOf(E)).toLowerCase()]);
+    expect(add_friend).toBe("Ece");
+    expect((await as<{ nickname: string }>(D, `select * from my_friends()`)).map((f) => f.nickname)).toEqual(["Ece"]);
+    expect((await as<{ nickname: string }>(E, `select * from my_friends()`)).map((f) => f.nickname)).toEqual(["Deniz"]);
+    expect((await as<{ add_friend: string | null }>(D, `select add_friend('ZZZZZZ')`))[0].add_friend).toBeNull();
+    await expect(as(D, `select add_friend($1)`, [await codeOf(D)])).rejects.toThrow(/kendi kodun/);
+    // Başkasının arkadaş listesi görülmez.
+    expect(await as(F, `select * from friendships`)).toHaveLength(0);
+  });
+
+  it("arkadaşa gönderilen kayıt ona meydan okuma olur, başkasına çıkmaz", async () => {
+    const [sent] = await recordFor(D, { for_friend: E });
+    const challenges = await as<{ recording_id: string; nickname: string }>(E, `select * from my_challenges()`);
+    expect(challenges).toEqual([expect.objectContaining({ recording_id: sent.id, nickname: "Deniz" })]);
+    // Fatih aynı sınıfta olsa da Ece'ye gönderilen kaydı rastgele eşleşmede bulamaz.
+    expect(await as(F, `select * from find_rival(5::smallint)`)).toHaveLength(0);
+    // Arkadaş olmayana gönderilen kaydın alıcısı boşaltılır.
+    const [stray] = await recordFor(D, { for_friend: F });
+    expect((await db.query<{ for_friend: string | null }>(`select for_friend from recordings where id = $1`, [stray.id])).rows[0].for_friend).toBeNull();
+  });
+
+  it("arkadaş eşleşmesi önce gönderilen kaydı verir, sınıf farkını önemsemez", async () => {
+    const [first] = await as<{ recording_id: string; grade: number; nickname: string }>(E, `select * from friend_rival($1)`, [D]);
+    expect(first).toMatchObject({ nickname: "Deniz", grade: 5 });
+    const [{ recording_id }] = await as<{ recording_id: string }>(E, `select recording_id from my_challenges()`);
+    expect(first.recording_id).toBe(recording_id);
+    // Arkadaş olmayanın kaydı istenemez.
+    expect(await as(F, `select * from friend_rival($1)`, [D])).toHaveLength(0);
+  });
+
+  it("oynanan meydan okuma düşer, sonuç iki tarafın arkadaş listesine işlenir", async () => {
+    const [{ recording_id }] = await as<{ recording_id: string }>(E, `select recording_id from my_challenges()`);
+    await as(E, `select report_duel($1, 'win', '{4,3}')`, [recording_id]);
+    expect(await as(E, `select * from my_challenges()`)).toHaveLength(0);
+    const [ece] = await as<{ wins: number; losses: number }>(E, `select * from my_friends()`);
+    expect(ece).toMatchObject({ wins: 1, losses: 0 });
+    const [deniz] = await as<{ wins: number; losses: number }>(D, `select * from my_friends()`);
+    expect(deniz).toMatchObject({ wins: 0, losses: 1 });
+  });
+
+  it("bir kayda karşı oynanmış maçın kaydı (aynı sorular) ilk kaydın sahibine gelmez", async () => {
+    const [mine] = await recordFor(D);
+    await recordFor(E, { rematch_of: mine.id });
+    expect(await as(D, `select * from friend_rival($1)`, [E])).toHaveLength(0);
+    expect(await as(D, `select * from find_rival(6::smallint)`)).toHaveLength(0);
+  });
+
+  it("arkadaşlıktan çıkarma iki yönlüdür", async () => {
+    await as(E, `select remove_friend($1)`, [D]);
+    expect(await as(D, `select * from my_friends()`)).toHaveLength(0);
+    expect(await as(E, `select * from my_friends()`)).toHaveLength(0);
+  });
+
+  it("kod tahmini saatte 20 denemeyle sınırlıdır", async () => {
+    for (let i = 0; i < 20; i++) await as(F, `select add_friend('AAAAAA')`);
+    await expect(as(F, `select add_friend('AAAAAA')`)).rejects.toThrow(/çok deneme/);
   });
 });

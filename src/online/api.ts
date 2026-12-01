@@ -29,6 +29,7 @@ const rivalSchema = z.object({
   recording_id: z.string().uuid(),
   game_id: z.enum(GAMES),
   subject_id: z.string().min(1).max(40),
+  grade: z.number().int().min(1).max(12).optional(),
   config: configSchema,
   trace: traceSchema,
   mmr: z.number().int(),
@@ -42,6 +43,8 @@ export type OnlineRival = {
   recordingId: string;
   gameId: (typeof GAMES)[number];
   subjectId: string;
+  /** Kaydın sınıfı: arkadaş maçında soru havuzu buna göre seçilir. */
+  grade: number | null;
   config: RecordedConfig;
   trace: Trace;
   mmr: number;
@@ -55,7 +58,7 @@ export function parseRival(row: unknown): OnlineRival | null {
   const r = rivalSchema.safeParse(row);
   if (!r.success) return null;
   const d = r.data;
-  return { recordingId: d.recording_id, gameId: d.game_id, subjectId: d.subject_id, config: d.config, trace: d.trace, mmr: d.mmr, nickname: d.nickname, color: d.color, step: d.step };
+  return { recordingId: d.recording_id, gameId: d.game_id, subjectId: d.subject_id, grade: d.grade ?? null, config: d.config, trace: d.trace, mmr: d.mmr, nickname: d.nickname, color: d.color, step: d.step };
 }
 
 /** Kayda yazılacak maç ayarı: maçı başka bir telefonda aynen kurmaya yeter, takım adları yazılmaz. */
@@ -96,7 +99,18 @@ export async function findRival(grade: Grade, gameId: string | null, subjectId: 
 }
 
 /** Biten maçın kaydını yükler: başka oyunculara rakip olur. */
-export async function uploadRecording(m: { config: GameConfig; trace: Trace; score: [number, number]; outcome: Outcome; mmr: number; step: number }): Promise<boolean> {
+export async function uploadRecording(m: {
+  config: GameConfig;
+  trace: Trace;
+  score: [number, number];
+  outcome: Outcome;
+  mmr: number;
+  step: number;
+  /** Kayıt bu arkadaşa meydan okuma olarak gider. */
+  forFriend?: string;
+  /** Maç bu kayda karşı oynandı (aynı sorular): kayıt ilk kaydın sahibine rakip olmaz. */
+  rematchOf?: string;
+}): Promise<boolean> {
   if (Object.keys(m.trace).length === 0) return false;
   const c = await online();
   if (!c) return false;
@@ -116,6 +130,8 @@ export async function uploadRecording(m: { config: GameConfig; trace: Trace; sco
       mmr: Math.round(m.mmr),
       step: m.step,
       app_version: APP_VERSION,
+      for_friend: m.forFriend ?? null,
+      rematch_of: m.rematchOf ?? null,
     }),
   );
   return Boolean(r && !r.error);
@@ -167,4 +183,85 @@ export async function deleteMyData(): Promise<boolean> {
   if (!r || r.error) return false;
   await forget();
   return true;
+}
+
+// ---- Arkadaşlar ----
+
+/** Oyuncunun 6 harflik arkadaş kodu (yalnızca kendisi görür). */
+export async function myFriendCode(): Promise<string | null> {
+  const c = await online();
+  if (!c) return null;
+  const r = await withTimeout(c.rpc("my_friend_code"));
+  return r && !r.error && typeof r.data === "string" ? r.data : null;
+}
+
+export type AddFriendResult = { ok: true; name: string } | { ok: false; reason: "yok" | "kendi" | "cok-deneme" | "cok-arkadas" | "ag" };
+
+/** Kodla arkadaş ekler. */
+export async function addFriend(code: string): Promise<AddFriendResult> {
+  const c = await online();
+  if (!c) return { ok: false, reason: "ag" };
+  const r = await withTimeout(c.rpc("add_friend", { p_code: code.trim().toUpperCase() }));
+  if (!r) return { ok: false, reason: "ag" };
+  if (r.error) {
+    const m = r.error.message ?? "";
+    return { ok: false, reason: m.includes("kendi") ? "kendi" : m.includes("deneme") ? "cok-deneme" : m.includes("arkadaş") ? "cok-arkadas" : "ag" };
+  }
+  return typeof r.data === "string" ? { ok: true, name: r.data } : { ok: false, reason: "yok" };
+}
+
+export async function removeFriend(friendId: string): Promise<boolean> {
+  const c = await online();
+  if (!c) return false;
+  const r = await withTimeout(c.rpc("remove_friend", { p_friend: friendId }));
+  return Boolean(r && !r.error);
+}
+
+const friendRow = z.object({
+  friend_id: z.string().uuid(),
+  nickname: z.string(),
+  color: z.enum(COLORS),
+  grade: z.number(),
+  step: z.number(),
+  wins: z.coerce.number(),
+  losses: z.coerce.number(),
+  draws: z.coerce.number(),
+  waiting: z.coerce.number(),
+});
+export type FriendRow = z.infer<typeof friendRow>;
+
+/** Arkadaş listesi: aradaki maçlar ve arkadaşın bekleyen meydan okumaları. */
+export async function myFriends(): Promise<FriendRow[] | null> {
+  const c = await online();
+  if (!c) return null;
+  const r = await withTimeout(c.rpc("my_friends"));
+  if (!r || r.error || !Array.isArray(r.data)) return null;
+  return r.data.flatMap((row) => {
+    const p = friendRow.safeParse(row);
+    return p.success ? [p.data] : [];
+  });
+}
+
+const challengeRow = z.object({ recording_id: z.string().uuid(), friend_id: z.string().uuid(), nickname: z.string(), color: z.enum(COLORS), game_id: z.string(), created_at: z.string() });
+export type ChallengeRow = z.infer<typeof challengeRow>;
+
+/** Oyuncuya gönderilmiş, henüz oynanmamış meydan okumalar. */
+export async function myChallenges(): Promise<ChallengeRow[] | null> {
+  const c = await online();
+  if (!c) return null;
+  const r = await withTimeout(c.rpc("my_challenges"));
+  if (!r || r.error || !Array.isArray(r.data)) return null;
+  return r.data.flatMap((row) => {
+    const p = challengeRow.safeParse(row);
+    return p.success ? [p.data] : [];
+  });
+}
+
+/** Arkadaşın, oyuncunun karşı oynayabileceği kaydı (önce ona gönderilen); yoksa `null`. */
+export async function friendRival(friendId: string): Promise<OnlineRival | null> {
+  const c = await online();
+  if (!c) return null;
+  const r = await withTimeout(c.rpc("friend_rival", { p_friend: friendId }));
+  if (!r || r.error || !Array.isArray(r.data) || r.data.length === 0) return null;
+  return parseRival(r.data[0]);
 }

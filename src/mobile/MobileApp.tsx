@@ -3,7 +3,7 @@
 import { isNative } from "@/native/platform";
 import confetti from "canvas-confetti";
 import { AnimatePresence, motion } from "motion/react";
-import { BookOpen, Box, Check, ChevronRight, Flame, Home, RotateCcw, Shield, Shuffle, Swords, Trophy, User, Volume2, VolumeX, X } from "lucide-react";
+import { BookOpen, Box, Check, ChevronRight, Flame, Home, RotateCcw, Shield, Shuffle, Swords, Trophy, User, Users, Volume2, VolumeX, X } from "lucide-react";
 import Link from "next/link";
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { GameGlyph } from "@/components/game/GameGlyph";
@@ -24,9 +24,9 @@ import { getSeen, memoryScope } from "@/lib/memory";
 import { ease, spring } from "@/lib/motion";
 import { newSessionId } from "@/lib/session";
 import { isSoundOn, setSoundOn, sfx } from "@/lib/sound";
-import { findRival, reportDuel, syncPlayer, uploadRecording, type OnlineRival } from "@/online/api";
+import { findRival, friendRival, reportDuel, syncPlayer, uploadRecording, type FriendRow, type OnlineRival } from "@/online/api";
 import { APP_VERSION, cleanName, NAME_MAX, onlineConfigured } from "@/online/config";
-import { OnlineBoard, OnlineSettings } from "./online";
+import { ChallengeBanner, FriendsTab, OnlineBoard, OnlineSettings } from "./online";
 import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
 import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap, Toggle } from "./parts";
 import {
@@ -73,7 +73,7 @@ const PRACTICE_SIZE = 8;
 /** Çalışmanın kalkan kazandırması için gereken en az doğru. */
 const PRACTICE_PASS = 5;
 
-type Tab = "ana" | "lig" | "calis" | "profil";
+type Tab = "ana" | "arkadas" | "lig" | "calis" | "profil";
 type Flow =
   | { kind: "tabs" }
   | { kind: "search" }
@@ -95,20 +95,34 @@ async function createMatch(p: Profile): Promise<ActiveMatch | null> {
 }
 
 /**
- * Gerçek rakibin kaydından maçı kurar: aynı oyun, ders, tohum ve deste. Bu telefonda o ders ya da
+ * Arkadaşa meydan okuma: arkadaşın bekleyen kaydı varsa ona karşı oynanır; yoksa bilgisayara karşı
+ * oynanır ve maçın kaydı arkadaşa meydan okuma olarak gider.
+ */
+async function createFriendMatch(p: Profile, friend: Pick<FriendRow, "friend_id" | "nickname">): Promise<ActiveMatch | null> {
+  const rival = await friendRival(friend.friend_id);
+  const match = rival && (await matchFromRival(p, rival, true));
+  if (match) return match;
+  const bot = await createBotMatch(p);
+  return bot && { ...bot, forFriend: { id: friend.friend_id, name: friend.nickname } };
+}
+
+/**
+ * Gerçek rakibin kaydından maçı kurar: aynı oyun, ders, sınıf, tohum ve deste. Bu telefonda o ders ya da
  * destenin soruları yoksa (eski ya da yeni sürüm) kayıt kullanılmaz.
  */
-async function matchFromRival(p: Profile, rival: OnlineRival): Promise<ActiveMatch | null> {
-  const subject = subjectsFor(p.grade).find((s) => s.id === rival.subjectId);
+async function matchFromRival(p: Profile, rival: OnlineRival, friend = false): Promise<ActiveMatch | null> {
+  // Arkadaşın sınıfı farklı olabilir: maç kaydın sınıfının sorularıyla oynanır.
+  const grade = (rival.grade ?? p.grade) as Grade;
+  const subject = subjectsFor(grade).find((s) => s.id === rival.subjectId);
   if (!subject || !getGame(rival.gameId)) return null;
-  const pool = await loadPool(subject.id, p.grade);
+  const pool = await loadPool(subject.id, grade);
   const ids = new Set(pool.map((q) => q.id));
   if (rival.config.deckIds.some((id) => !ids.has(id))) return null;
   const color = rival.color === p.color ? rivalColor(p.color) : rival.color;
   const config: GameConfig = {
     gameId: rival.gameId,
     subjectId: subject.id,
-    grade: p.grade,
+    grade,
     unitIds: rival.config.unitIds,
     section: SECTION,
     teams: [
@@ -121,7 +135,7 @@ async function matchFromRival(p: Profile, rival: OnlineRival): Promise<ActiveMat
     deckIds: rival.config.deckIds,
     sessionId: newSessionId(),
   };
-  return { config, opponent: rival.nickname, skill: botSkill(rival.mmr), online: { recordingId: rival.recordingId, step: rival.step, trace: rival.trace } };
+  return { config, opponent: rival.nickname, skill: botSkill(rival.mmr), online: { recordingId: rival.recordingId, step: rival.step, trace: rival.trace, ...(friend ? { friend: true } : {}) } };
 }
 
 /** Bilgisayar rakibe karşı maç: oyun, ders, deste ve rakip. Yeterli sorusu olan ilk ders seçilir. */
@@ -165,7 +179,17 @@ async function createBotMatch(p: Profile): Promise<ActiveMatch | null> {
  */
 async function publishMatch(before: Profile, after: Profile, active: ActiveMatch, result: SoloResult, outcome: MatchOutcome["record"]["outcome"]) {
   await syncPlayer({ name: after.name, grade: after.grade, color: after.color, rank: after.rank, outcome });
-  if (result.trace) await uploadRecording({ config: active.config, trace: result.trace, score: result.score, outcome, mmr: before.rank.mmr, step: before.rank.step });
+  if (result.trace)
+    await uploadRecording({
+      config: active.config,
+      trace: result.trace,
+      score: result.score,
+      outcome,
+      mmr: before.rank.mmr,
+      step: before.rank.step,
+      forFriend: active.forFriend?.id,
+      rematchOf: active.online?.recordingId,
+    });
   if (active.online) await reportDuel(active.online.recordingId, outcome, result.score);
 }
 
@@ -182,11 +206,11 @@ export function MobileApp() {
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
 
-  const play = async () => {
+  const play = async (friend?: Pick<FriendRow, "friend_id" | "nickname">) => {
     if (busy) return;
     setBusy(true);
     setNotice(null);
-    const active = await createMatch(getProfile());
+    const active = friend ? await createFriendMatch(getProfile(), friend) : await createMatch(getProfile());
     setBusy(false);
     if (!active) {
       setNotice("Bu sınıf ve ders için yeterli soru bulunamadı. Başka bir ders seç.");
@@ -219,23 +243,25 @@ export function MobileApp() {
       />
     );
   if (flow.kind === "result")
-    return <MatchEnd flow={flow} me={p} busy={busy} onAgain={play} onLobby={() => setFlow({ kind: "tabs" })} onStudy={(unit) => setFlow({ kind: "practice", unit })} />;
+    return <MatchEnd flow={flow} me={p} busy={busy} onAgain={() => void play()} onLobby={() => setFlow({ kind: "tabs" })} onStudy={(unit) => setFlow({ kind: "practice", unit })} />;
   if (flow.kind === "practice") return <Practice unit={flow.unit} grade={p.grade} onClose={() => setFlow({ kind: "tabs" })} />;
 
   return (
     <Frame>
       <div className="min-h-0 flex-1 overflow-y-auto px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-4">
         <motion.div key={tab} className="min-h-full" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, ease }}>
-          {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={play} />}
+          {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={() => void play()} onFriends={() => setTab("arkadas")} />}
           {tab === "lig" && <LeagueTab p={p} />}
           {tab === "calis" && <StudyTab p={p} onStudy={(unit) => setFlow({ kind: "practice", unit })} />}
           {tab === "profil" && <ProfileTab p={p} />}
+          {tab === "arkadas" && <FriendsTab p={p} busy={busy} notice={notice} onChallenge={(f) => void play(f)} />}
         </motion.div>
       </div>
-      <nav className="grid shrink-0 grid-cols-4 bg-ink-950 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]" aria-label="Bölümler">
+      <nav className="grid shrink-0 grid-cols-5 bg-ink-950 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]" aria-label="Bölümler">
         {(
           [
             ["ana", "Ana", Home],
+            ["arkadas", "Arkadaş", Users],
             ["lig", "Lig", Trophy],
             ["calis", "Çalış", BookOpen],
             ["profil", "Profil", User],
@@ -368,7 +394,7 @@ function GameCard({ id, on, onPick }: { id: MobileGameId | "sirayla"; on: boolea
   );
 }
 
-function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice: string | null; onPlay: () => void }) {
+function Lobby({ p, busy, notice, onPlay, onFriends }: { p: Profile; busy: boolean; notice: string | null; onPlay: () => void; onFriends: () => void }) {
   const tier = tierOf(p.rank.step);
   const [openedAt] = useState(() => Date.now());
   const [picking, setPicking] = useState(false);
@@ -394,6 +420,8 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
           <Shield className="size-5 fill-firuze text-firuze" /> {p.shields}
         </p>
       </header>
+
+      <ChallengeBanner p={p} onOpen={onFriends} />
 
       <motion.div className="flex items-center gap-4 rounded-3xl bg-ink-950/45 p-3.5" initial={{ scale: 0.94, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={spring.enter}>
         <LeagueShield step={p.rank.step} className="size-24 shrink-0 drop-shadow-[0_0.4rem_0_rgb(0_0_0/0.35)]" />
@@ -525,7 +553,7 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
                 {active.opponent}
               </p>
               <p className="text-sm font-semibold text-ink-300">{active.online ? rankName(active.online.step) : "Bilgisayar rakip"}</p>
-              {active.online && <p className="-mt-1.5 rounded-full bg-zumrut/20 px-2.5 py-0.5 text-xs font-bold text-zumrut">Gerçek oyuncu</p>}
+              {active.online && <p className="-mt-1.5 rounded-full bg-zumrut/20 px-2.5 py-0.5 text-xs font-bold text-zumrut">{active.online.friend ? "Arkadaşın" : "Gerçek oyuncu"}</p>}
             </motion.div>
           ) : (
             <>
@@ -536,6 +564,11 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
           )}
         </div>
       </div>
+      {active.forFriend && (
+        <p className="-mt-2 rounded-2xl bg-ink-950/60 px-4 py-2.5 text-center text-base font-semibold text-kehribar">
+          {active.forFriend.name} henüz maç oynamadı. Sen oyna; maçın ona meydan okuma olarak gidecek.
+        </p>
+      )}
       <Panel className="w-full text-center">
         <p className="text-sm font-bold tracking-wide text-ink-400 uppercase">Nasıl oynanır</p>
         <p className="mt-1 text-lg leading-snug font-semibold">{art.tip}</p>
