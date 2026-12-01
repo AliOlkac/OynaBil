@@ -28,6 +28,7 @@ export function DuelQuestion({
   timer,
   onAnswer,
   only,
+  pending = null,
 }: {
   question: PlayableQuestion;
   teams: [Team, Team];
@@ -41,6 +42,8 @@ export function DuelQuestion({
   meta?: ReactNode;
   timer?: ReactNode;
   onAnswer: (side: 0 | 1, option: number) => void;
+  /** Canlı maçta oyuncunun gönderdiği, henüz uygulanmamış cevap (`only` tarafının şıkkı). */
+  pending?: number | null;
 }) {
   return (
     <section className="flex min-h-0 flex-1 flex-col px-3 pt-3 pb-3 sm:px-8">
@@ -63,6 +66,7 @@ export function DuelQuestion({
             revealed={revealed}
             disabled={disabled}
             solo={only !== undefined}
+            pending={side === only ? pending : null}
             onAnswer={(option) => onAnswer(side, option)}
           />
         ))}
@@ -71,7 +75,11 @@ export function DuelQuestion({
         // Tek oyunculu modda rakibin durumu tek satırda görünür.
         <p className="mt-2 flex items-center gap-2 px-1 text-base font-semibold text-ink-300">
           <TeamEmblem color={teams[1 - only].color} className="size-5 shrink-0" />
-          {duel.locked[1 - only] ? `${teams[1 - only].name} yanlış cevap verdi. Sıra sende!` : `${teams[1 - only].name} düşünüyor…`}
+          {pending !== null && !duel.locked[only]
+            ? "Cevabın gönderildi…"
+            : duel.locked[1 - only]
+              ? `${teams[1 - only].name} yanlış cevap verdi. Sıra sende!`
+              : `${teams[1 - only].name} düşünüyor…`}
         </p>
       )}
     </section>
@@ -87,9 +95,11 @@ function DuelSidePanel({
   revealed,
   disabled,
   solo = false,
+  pending = null,
   onAnswer,
 }: {
   solo?: boolean;
+  pending?: number | null;
   side: 0 | 1;
   team: Team;
   question: PlayableQuestion;
@@ -104,7 +114,7 @@ function DuelSidePanel({
   const locked = duel.locked[side];
   const decided = duel.winner !== null || revealed;
   const waiting = locked && !decided;
-  const closed = disabled || decided || locked;
+  const closed = disabled || decided || locked || pending !== null;
 
   return (
     <div data-side={side} className="relative flex min-h-0 flex-col rounded-xl p-2 sm:p-3" style={{ background: style.soft, boxShadow: won ? `inset 0 0 0 0.25rem ${style.base}` : undefined }}>
@@ -142,14 +152,16 @@ function DuelSidePanel({
         {order.map((original, shown) => {
           const correct = original === question.correctIndex;
           const picked = duel.picked[side] === original;
-          let tone: "idle" | "correct" | "wrong" | "dim" = "idle";
+          let tone: "idle" | "correct" | "wrong" | "dim" | "sent" = "idle";
           if (decided) tone = correct && (revealed || won) ? "correct" : picked && revealed ? "wrong" : "dim";
           else if (locked) tone = "dim";
+          else if (pending !== null) tone = pending === original ? "sent" : "dim";
           const colors = {
             idle: { bg: "var(--color-ink-800)", fg: "var(--color-cream)", edge: "var(--color-ink-950)" },
             correct: { bg: "var(--color-zumrut)", fg: "var(--color-ink-950)", edge: "var(--color-zumrut-deep)" },
             wrong: { bg: "var(--color-mercan)", fg: "var(--color-ink-950)", edge: "var(--color-mercan-deep)" },
             dim: { bg: "var(--color-ink-850)", fg: "var(--color-ink-400)", edge: "var(--color-ink-900)" },
+            sent: { bg: style.base, fg: "var(--color-ink-950)", edge: style.deep },
           }[tone];
           const text = question.options[original];
           return (
@@ -174,6 +186,7 @@ function DuelSidePanel({
               <span
                 className="grid size-9 shrink-0 place-items-center rounded-md text-lg font-bold sm:size-10"
                 style={{ background: tone === "idle" ? "var(--color-ink-700)" : "rgb(7 18 40 / 0.18)", color: tone === "idle" ? style.base : "inherit" }}
+                aria-label={tone === "sent" ? "Gönderilen cevap" : undefined}
               >
                 {tone === "correct" ? <Check className="size-6" strokeWidth={3} /> : tone === "wrong" ? <X className="size-6" strokeWidth={3} /> : LETTERS[shown]}
               </span>

@@ -18,7 +18,7 @@ import { dur, ease, spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
 import { okculuk } from "../registry";
 import { optionOrder } from "../shared/duel";
-import { BOT_SIDE, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botShot } from "./bot";
 import { archeryAudio } from "./audio";
 import { TEAM_STYLES } from "../teams";
@@ -77,6 +77,7 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
     done: s.phase === "finished" && showResults,
     result: () => ({ winner: s.winner === null || s.winner === "draw" ? "draw" : s.winner === teams[0].id ? 0 : 1, score: s.score, log: s.log, deck }),
     asking: s.phase === "question" && !paused && s.duel.winner === null && !s.duel.locked[BOT_SIDE],
+    openedAt: s.phase === "question" && s.deadline !== null ? s.deadline - settings.seconds * 1000 : null,
     questionKey: String(s.asked),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
@@ -106,7 +107,9 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
     botTurn && s.phase === "aim" && s.aimStart !== null
       ? shotMove
         ? { drawAt: s.aimStart + shotMove.t, at: s.aimStart + shotMove.t + (shotMove.v[0] ?? 0) }
-        : botShot(config.seed, String(s.asked), solo!.bot.skill, s.aimStart, s.wind, difficultyOf(settings))
+        : isLive(solo)
+          ? null
+          : botShot(config.seed, String(s.asked), solo!.bot.skill, s.aimStart, s.wind, difficultyOf(settings))
       : null;
   useBotAction(botPlan !== null, `yay:${s.asked}`, { at: botPlan?.drawAt ?? 0 }, () => {
     if (!botPlan) return;
@@ -125,8 +128,8 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
   for (let i = contacted; i < s.shots.length; i++) shownScore[s.shots[i].side] -= s.shots[i].scored;
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
-  }, [s.phase, s.deadline, now, dispatch]);
+    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+  }, [s.phase, s.deadline, now, dispatch, solo]);
 
   // Cevap sesleri: doğru cevapta zil, bir takım yanlış cevap verince kısa uyarı.
   const lockedCount = s.duel.locked.filter(Boolean).length;
@@ -186,7 +189,7 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
       } else if ((key === " " || key === "enter") && ((s.phase === "result" && shotDone >= s.shots.length) || s.phase === "reveal")) {
         e.preventDefault();
         next();
-      } else if (key === "p" && s.phase === "question") dispatch({ type: paused ? "resume" : "pause", now: clock() });
+      } else if (key === "p" && s.phase === "question" && !isLive(solo)) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     const onKeyUp = (e: KeyboardEvent) => {
       const key = e.key.toLowerCase();
@@ -333,9 +336,11 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
                 revealed={s.phase === "reveal"}
                 only={solo ? 0 : undefined}
                 disabled={paused}
+                pending={duel.pending}
                 onAnswer={(side, option) => {
-                  if (side === 0) duel.answered(option);
-                  dispatch({ type: "answer", side, option, now: clock() });
+                  const apply = () => dispatch({ type: "answer", side, option, now: clock() });
+                  if (side === 0) duel.answer(option, apply);
+                  else apply();
                 }}
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
@@ -349,7 +354,7 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
                   s.phase === "question" && (
                     <button
                       type="button"
-                      onClick={() => dispatch({ type: paused ? "resume" : "pause", now: clock() })}
+                      onClick={() => !isLive(solo) && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
                       className="group relative shrink-0 rounded-full"
                       aria-label={paused ? "Süreyi devam ettir" : "Süreyi duraklat"}
                     >

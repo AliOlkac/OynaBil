@@ -24,10 +24,12 @@ import { getSeen, memoryScope } from "@/lib/memory";
 import { ease, spring } from "@/lib/motion";
 import { newSessionId } from "@/lib/session";
 import { isSoundOn, setSoundOn, sfx } from "@/lib/sound";
-import { findRival, friendRival, reportDuel, syncPlayer, uploadRecording, type FriendRow, type OnlineRival } from "@/online/api";
+import { findRival, friendRival, recordedConfig, reportDuel, syncPlayer, uploadRecording, type FriendRow, type OnlineRival } from "@/online/api";
+import { declineLive, joinLive, liveSession, listenInvites, myPlayerId, type Invite, type LiveGameId, type LivePlayer, type LiveSession, type LiveStart } from "@/online/live";
 import { APP_VERSION, cleanName, NAME_MAX, onlineConfigured } from "@/online/config";
+import { InviteCard, LiveHost } from "./live";
 import { ChallengeBanner, FriendsTab, OnlineBoard, OnlineSettings } from "./online";
-import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
+import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, stepMmr, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
 import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap, Toggle } from "./parts";
 import {
   addStats,
@@ -79,7 +81,8 @@ type Flow =
   | { kind: "search" }
   | { kind: "match" }
   | { kind: "result"; outcome: MatchOutcome; before: Rank; result: SoloResult; gameId: string; rival: TeamColor }
-  | { kind: "practice"; unit: string };
+  | { kind: "practice"; unit: string }
+  | { kind: "live-host"; friend: Pick<FriendRow, "friend_id" | "nickname" | "color"> };
 
 const subjectsFor = (grade: Grade) => SUBJECTS.filter((s) => s.grades.includes(grade) && unitsFor(s, grade).length > 0);
 const isChoice = (q: Question) => q.type === "multiple-choice";
@@ -136,6 +139,33 @@ async function matchFromRival(p: Profile, rival: OnlineRival, friend = false): P
     sessionId: newSessionId(),
   };
   return { config, opponent: rival.nickname, skill: botSkill(rival.mmr), online: { recordingId: rival.recordingId, step: rival.step, trace: rival.trace, ...(friend ? { friend: true } : {}) } };
+}
+
+/** Canlı maçta katılanın maçı: kuranın oyunu, dersi, sınıfı ve destesi; kendisi soldaki takımdır. */
+async function matchFromLive(p: Profile, start: LiveStart, room: string): Promise<ActiveMatch | null> {
+  const grade = start.grade as Grade;
+  const subject = subjectsFor(grade).find((s) => s.id === start.subjectId);
+  if (!subject || !getGame(start.gameId)) return null;
+  const pool = await loadPool(subject.id, grade);
+  const ids = new Set(pool.map((q) => q.id));
+  if (start.config.deckIds.some((id) => !ids.has(id))) return null;
+  const color = start.host.color === p.color ? rivalColor(p.color) : start.host.color;
+  const config: GameConfig = {
+    gameId: start.gameId,
+    subjectId: subject.id,
+    grade,
+    unitIds: start.config.unitIds,
+    section: SECTION,
+    teams: [
+      { id: PLAYER_ID, name: p.name || "Sen", color: p.color },
+      { id: "rakip", name: start.host.name, color },
+    ],
+    settings: start.config.settings,
+    seed: start.config.seed,
+    deckIds: start.config.deckIds,
+    sessionId: newSessionId(),
+  };
+  return { config, opponent: start.host.name, skill: botSkill(stepMmr(start.host.step)), live: { room, host: false, step: start.host.step } };
 }
 
 /** Bilgisayar rakibe karşı maç: oyun, ders, deste ve rakip. Yeterli sorusu olan ilk ders seçilir. */
@@ -206,6 +236,49 @@ export function MobileApp() {
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
 
+  // Canlı maç davetleri: uygulama açıkken arkadaşların davetleri gelir.
+  const [invite, setInvite] = useState<Invite | null>(null);
+  const [joining, setJoining] = useState<"idle" | "busy" | "failed">("idle");
+  useEffect(() => {
+    if (!p.ready || !p.online || !onlineConfigured()) return;
+    let stop = () => {};
+    let live = true;
+    listenInvites(
+      (inv) => setInvite((cur) => (cur?.room === inv.room ? cur : inv)),
+      (room) => setInvite((cur) => (cur?.room === room ? null : cur)),
+    ).then((s) => (live ? (stop = s) : s()));
+    return () => {
+      live = false;
+      stop();
+    };
+  }, [p.ready, p.online]);
+  const me = (id: string): LivePlayer => ({ id, name: p.name || "Oyuncu", color: p.color, step: p.rank.step });
+  const [myId, setMyId] = useState<string | null>(null);
+  useEffect(() => {
+    if (p.ready && p.online && onlineConfigured()) void myPlayerId().then(setMyId);
+  }, [p.ready, p.online]);
+  const acceptInvite = async () => {
+    if (!invite || !myId) return;
+    setJoining("busy");
+    const joined = await joinLive(invite, me(myId));
+    const active = joined && (await matchFromLive(getProfile(), joined.start, invite.room));
+    if (!joined || !active) {
+      joined?.session.end(true);
+      setJoining("failed");
+      return;
+    }
+    setJoining("idle");
+    setInvite(null);
+    updateProfile({ active });
+    setFlow({ kind: "search" });
+  };
+  const prepareLive = async (game: LiveGameId) => {
+    const active = await createBotMatch({ ...getProfile(), game });
+    if (!active || !myId) return null;
+    const start: LiveStart = { gameId: game, subjectId: active.config.subjectId, grade: active.config.grade, config: recordedConfig(active.config), host: me(myId) };
+    return { active, start };
+  };
+
   const play = async (friend?: Pick<FriendRow, "friend_id" | "nickname">) => {
     if (busy) return;
     setBusy(true);
@@ -245,16 +318,47 @@ export function MobileApp() {
   if (flow.kind === "result")
     return <MatchEnd flow={flow} me={p} busy={busy} onAgain={() => void play()} onLobby={() => setFlow({ kind: "tabs" })} onStudy={(unit) => setFlow({ kind: "practice", unit })} />;
   if (flow.kind === "practice") return <Practice unit={flow.unit} grade={p.grade} onClose={() => setFlow({ kind: "tabs" })} />;
+  if (flow.kind === "live-host")
+    return (
+      <LiveHost
+        p={p}
+        me={myId ? me(myId) : null}
+        friend={flow.friend}
+        prepare={prepareLive}
+        onClose={() => setFlow({ kind: "tabs" })}
+        onStart={(active, session: LiveSession, room) => {
+          const color = session.opponent.color === p.color ? rivalColor(p.color) : session.opponent.color;
+          const teams: GameConfig["teams"] = [active.config.teams[0], { id: "rakip", name: session.opponent.name, color }];
+          updateProfile({
+            active: { ...active, config: { ...active.config, teams }, opponent: session.opponent.name, skill: botSkill(stepMmr(session.opponent.step)), live: { room, host: true, step: session.opponent.step } },
+          });
+          setFlow({ kind: "search" });
+        }}
+      />
+    );
 
   return (
     <Frame>
+      {invite && (
+        <InviteCard
+          invite={invite}
+          busy={joining === "busy"}
+          failed={joining === "failed"}
+          onAccept={() => void acceptInvite()}
+          onDecline={() => {
+            void declineLive(invite);
+            setInvite(null);
+            setJoining("idle");
+          }}
+        />
+      )}
       <div className="min-h-0 flex-1 overflow-y-auto px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-4">
         <motion.div key={tab} className="min-h-full" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, ease }}>
           {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={() => void play()} onFriends={() => setTab("arkadas")} />}
           {tab === "lig" && <LeagueTab p={p} />}
           {tab === "calis" && <StudyTab p={p} onStudy={(unit) => setFlow({ kind: "practice", unit })} />}
           {tab === "profil" && <ProfileTab p={p} />}
-          {tab === "arkadas" && <FriendsTab p={p} busy={busy} notice={notice} onChallenge={(f) => void play(f)} />}
+          {tab === "arkadas" && <FriendsTab p={p} busy={busy} notice={notice} onChallenge={(f) => void play(f)} onLive={(friend) => setFlow({ kind: "live-host", friend })} />}
         </motion.div>
       </div>
       <nav className="grid shrink-0 grid-cols-5 bg-ink-950 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]" aria-label="Bölümler">
@@ -509,7 +613,7 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
   const [found, setFound] = useState(false);
   useEffect(() => {
     // Gerçek rakip zaten bulundu (arama lobide yapıldı); bilgisayar rakipte kısa bir arama gösterilir.
-    const wait = active.online ? 700 : 1500;
+    const wait = active.online || active.live ? 700 : 1500;
     const a = window.setTimeout(() => {
       setFound(true);
       sfx.go();
@@ -552,8 +656,12 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
               <p className="max-w-full truncate text-xl font-bold" style={{ color: TEAM_STYLES[rival].base }}>
                 {active.opponent}
               </p>
-              <p className="text-sm font-semibold text-ink-300">{active.online ? rankName(active.online.step) : "Bilgisayar rakip"}</p>
-              {active.online && <p className="-mt-1.5 rounded-full bg-zumrut/20 px-2.5 py-0.5 text-xs font-bold text-zumrut">{active.online.friend ? "Arkadaşın" : "Gerçek oyuncu"}</p>}
+              <p className="text-sm font-semibold text-ink-300">{active.live ? rankName(active.live.step) : active.online ? rankName(active.online.step) : "Bilgisayar rakip"}</p>
+              {active.live ? (
+                <p className="-mt-1.5 rounded-full bg-mercan px-2.5 py-0.5 text-xs font-bold text-ink-950">● CANLI</p>
+              ) : (
+                active.online && <p className="-mt-1.5 rounded-full bg-zumrut/20 px-2.5 py-0.5 text-xs font-bold text-zumrut">{active.online.friend ? "Arkadaşın" : "Gerçek oyuncu"}</p>
+              )}
             </motion.div>
           ) : (
             <>
@@ -573,7 +681,7 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
         <p className="text-sm font-bold tracking-wide text-ink-400 uppercase">Nasıl oynanır</p>
         <p className="mt-1 text-lg leading-snug font-semibold">{art.tip}</p>
       </Panel>
-      {found && (
+      {found && !active.live && (
         <button type="button" onClick={onReady} className="text-base font-bold text-kehribar underline">
           Hemen başla
         </button>
@@ -591,18 +699,39 @@ function Match({ active, onResult, onQuit }: { active: NonNullable<Profile["acti
   const stage3d = useStage3d();
   // Maç boyunca aynı nesne kalmalı: oyun ekranı sonucu bir kez bildirir.
   const [handlers] = useState(() => ({ onResult }));
-  // Oyuncunun hamleleri: maç bitince sunucuya yazılır ve başka oyunculara rakip olur.
+  // Canlı maç: rakibin hamleleri bağlantıdan gelir; her yeni hamlede oyun yeniden çizilir.
+  const session = active.live ? liveSession(active.live.room) : null;
+  const [version, setVersion] = useState(0);
+  useEffect(() => {
+    if (!session) return;
+    session.begin();
+    return session.subscribe(() => setVersion(session.version));
+  }, [session]);
+  const connected = Boolean(session && !session.lost);
+  // Oyuncunun hamleleri: maç bitince sunucuya yazılır ve başka oyunculara rakip olur; canlı maçta rakibe de gider.
   const [trace] = useState(() => new Map<string, Move>());
   const solo = useMemo<SoloMode>(
     () => ({
-      bot: { skill: active.skill, trace: active.online?.trace },
-      onResult: (r) => handlers.onResult({ ...r, trace: Object.fromEntries(trace) }),
-      record: (key: string, move: Move) => {
-        if (!trace.has(key)) trace.set(key, move);
+      bot: { skill: active.skill, trace: session ? { ...session.remote } : active.online?.trace },
+      onResult: (r) => {
+        session?.end();
+        handlers.onResult({ ...r, trace: Object.fromEntries(trace) });
       },
+      record: (key: string, move: Move) => {
+        if (trace.has(key)) return;
+        trace.set(key, move);
+        session?.send(key, move);
+      },
+      ...(active.live ? { live: { connected, host: active.live.host } } : {}),
     }),
-    [active.skill, active.online, handlers, trace],
+    // `version`: rakipten yeni hamle geldi.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [active.skill, active.online, active.live, handlers, trace, session, connected, version],
   );
+  const quit = () => {
+    session?.end(true);
+    onQuit();
+  };
   const Screen = GAME_SCREENS[config.gameId];
   return (
     <div className="board relative flex h-dvh flex-col overflow-hidden bg-ink-900">
@@ -637,10 +766,15 @@ function Match({ active, onResult, onQuit }: { active: NonNullable<Profile["acti
           {sound ? <Volume2 className="size-5" /> : <VolumeX className="size-5" />}
         </button>
       </header>
+      {active.live && !connected && (
+        <p className="relative z-20 mx-3 rounded-xl bg-mercan/20 px-3 py-1.5 text-center text-sm font-bold text-mercan" role="status">
+          Rakibinin bağlantısı koptu; maçı bilgisayar sürdürüyor.
+        </p>
+      )}
       <main className="relative z-10 flex min-h-0 flex-1 flex-col">
         {deck && Screen && (
           <Suspense fallback={null}>
-            <Screen key={config.sessionId} config={config} deck={deck} onExit={onQuit} onRestart={onQuit} solo={solo} />
+            <Screen key={config.sessionId} config={config} deck={deck} onExit={quit} onRestart={quit} solo={solo} />
           </Suspense>
         )}
       </main>
@@ -653,7 +787,7 @@ function Match({ active, onResult, onQuit }: { active: NonNullable<Profile["acti
               <GameButton tone="ghost" onPress={() => setConfirming(false)}>
                 Devam et
               </GameButton>
-              <GameButton tone="red" onPress={onQuit}>
+              <GameButton tone="red" onPress={quit}>
                 Çık
               </GameButton>
             </div>

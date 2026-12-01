@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { hashSeed } from "@/core/cards";
 import type { PlayableQuestion } from "@/core/deck";
 import { createRng } from "@/core/random";
@@ -31,7 +31,23 @@ export type SoloMode = {
   onResult: (result: SoloResult) => void;
   /** Oyuncunun (soldaki takımın) hamlelerini kaydeder; çevrimiçi maçlarda başka oyunculara rakip olur. */
   record?: (key: string, move: Move) => void;
+  /**
+   * Canlı maç: rakip aynı anda başka bir telefonda oynar, hamleleri geldikçe `bot.trace`e eklenir.
+   * Bağlantı sürerken bilgisayar hiç oynamaz; rakibin hamlesi gelene kadar beklenir. Bağlantı koparsa
+   * (`connected` false) maç bilgisayarla sürer.
+   */
+  live?: { connected: boolean; host: boolean };
 };
+
+/**
+ * Canlı maçta iki telefonun aynı sırayı görmesi için her cevap, sorunun açılışından cevap süresi artı bu
+ * kadar sonra uygulanır: rakibin daha erken verdiği cevap bu sürede yetişir. Soru süresi de bu kadar uzar.
+ */
+export const LIVE_GRACE_MS = 1200;
+/** Canlı maç sürüyor mu (bağlantı kopmadı). */
+export const isLive = (solo: SoloMode | undefined) => Boolean(solo?.live?.connected);
+/** Soru süresinin bitişine eklenecek pay: canlı maçta geç uygulanan cevaplar süre dolmadan işlensin. */
+export const liveLag = (solo: SoloMode | undefined) => (isLive(solo) ? LIVE_GRACE_MS + 150 : 0);
 
 export const BOT_SIDE = 1 as const;
 
@@ -101,6 +117,8 @@ export function useSolo(
     asking: boolean;
     /** Oyuncu bu soruyu şu an cevaplayabilir (cevap süresi bu andan ölçülür). Verilmezse `asking`. */
     open?: boolean;
+    /** Sorunun açıldığı an (oyun durumundan); canlı maçta iki telefonun ortak saat başlangıcıdır. */
+    openedAt?: number | null;
     questionKey: string;
     question: PlayableQuestion | undefined;
     answer: (option: number) => void;
@@ -125,15 +143,48 @@ export function useSolo(
   useEffect(() => {
     if (open && opened.current?.key !== o.questionKey) opened.current = { key: o.questionKey, at: Date.now() };
   }, [open, o.questionKey]);
+  const openAt = () => o.openedAt ?? (opened.current?.key === o.questionKey ? opened.current.at : null);
   const move = rivalMove(solo, `cevap:${o.questionKey}`);
-  const plan = solo && o.question ? (move ? { delay: move.t, option: tracedOption(move, o.question) } : botAnswerPlan(o.seed, o.questionKey, solo.bot.skill, o.question)) : null;
-  useBotAction(Boolean(solo) && o.asking && plan !== null, o.questionKey, { delay: plan?.delay ?? 0 }, () => plan && live.current.answer(plan.option));
-  /** Oyuncunun bu soruya verdiği cevabı kaydeder. */
-  return {
-    answered: (option: number) => {
-      const q = live.current.question;
-      const at = opened.current?.key === live.current.questionKey ? opened.current.at : Date.now();
-      if (q) recordMove(solo, `cevap:${live.current.questionKey}`, Date.now() - at, [option === q.correctIndex ? 1 : 0, option]);
+  const canned = solo && o.question ? (move ? { delay: move.t, option: tracedOption(move, o.question) } : botAnswerPlan(o.seed, o.questionKey, solo.bot.skill, o.question)) : null;
+  const onLine = isLive(solo);
+  // Canlı maçta rakibin cevabı geldiyse, açılıştan cevap süresi artı pay kadar sonra uygulanır; gelmediyse beklenir.
+  const liveAt = onLine && move && o.openedAt != null ? o.openedAt + move.t + LIVE_GRACE_MS : null;
+  useBotAction(Boolean(solo) && o.asking && (onLine ? liveAt !== null : canned !== null), `${o.questionKey}${onLine ? ":canli" : ""}`, onLine ? { at: liveAt ?? 0 } : { delay: canned?.delay ?? 0 }, () => canned && live.current.answer(canned.option));
+
+  // Canlı maçta oyuncunun cevabı da aynı payla uygulanır; o ana kadar seçtiği şık bekler.
+  const [pending, setPending] = useState<{ key: string; option: number } | null>(null);
+  const timer = useRef<number | null>(null);
+  useEffect(
+    () => () => {
+      if (timer.current !== null) window.clearTimeout(timer.current);
+      timer.current = null;
     },
+    [o.questionKey],
+  );
+  const recordAnswer = (option: number) => {
+    const q = live.current.question;
+    const at = openAt() ?? Date.now();
+    const t = Date.now() - at;
+    if (q) recordMove(solo, `cevap:${live.current.questionKey}`, t, [option === q.correctIndex ? 1 : 0, option]);
+    return at + t;
+  };
+  return {
+    /** Oyuncunun bu soruya verdiği cevabı kaydeder (cevabı oyun kendisi uygular). */
+    answered: (option: number) => void recordAnswer(option),
+    /** Oyuncunun cevabı: kaydedilir ve uygulanır; canlı maçta pay kadar bekledikten sonra. */
+    answer: (option: number, apply: () => void) => {
+      if (pending?.key === o.questionKey) return;
+      const answeredAt = recordAnswer(option);
+      if (!isLive(solo)) return apply();
+      const key = o.questionKey;
+      setPending({ key, option });
+      timer.current = window.setTimeout(() => {
+        timer.current = null;
+        apply();
+        setPending(null);
+      }, Math.max(0, answeredAt + LIVE_GRACE_MS - Date.now()));
+    },
+    /** Canlı maçta gönderilmiş, henüz uygulanmamış cevap. */
+    pending: pending?.key === o.questionKey ? pending.option : null,
   };
 }

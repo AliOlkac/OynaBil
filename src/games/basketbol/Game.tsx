@@ -19,7 +19,7 @@ import { sfx } from "@/lib/sound";
 import { basketbol } from "../registry";
 import { difficultyOf } from "../shared/difficulty";
 import { optionOrder } from "../shared/duel";
-import { BOT_SIDE, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botRange, botShot } from "./bot";
 import { basketAudio } from "./audio";
 import { TEAM_STYLES } from "../teams";
@@ -74,6 +74,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
     done: s.phase === "finished" && showResults,
     result: () => ({ winner: s.winner === null || s.winner === "draw" ? "draw" : s.winner === teams[0].id ? 0 : 1, score: s.score, log: s.log, deck }),
     asking: s.phase === "question" && !paused && s.duel.winner === null && !s.duel.locked[BOT_SIDE],
+    openedAt: s.phase === "question" && s.deadline !== null ? s.deadline - settings.seconds * 1000 : null,
     questionKey: String(s.asked),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
@@ -84,7 +85,8 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
   const botAiming = botTurn && s.phase === "aim";
   // Gerçek rakipte mesafe ve atış, onun kaydından aynı zamanlamayla gelir.
   const rangeMove = rivalMove(solo, `mesafe:${s.asked}`);
-  useBotAction(botAiming && s.range === null, `mesafe:${s.asked}`, { at: (s.aimStart ?? 0) + Math.max(AIM_LOCK_MS, rangeMove?.t ?? AIM_LOCK_MS + 900) }, () =>
+  // Canlı maçta rakibin seçimi gelene kadar beklenir; bilgisayar seçmez.
+  useBotAction(botAiming && s.range === null && (rangeMove !== undefined || !isLive(solo)), `mesafe:${s.asked}`, { at: (s.aimStart ?? 0) + Math.max(AIM_LOCK_MS, rangeMove?.t ?? AIM_LOCK_MS + 900) }, () =>
     dispatch({ type: "range", range: rangeMove?.v[0] === 3 ? 3 : rangeMove ? 2 : botRange(config.seed, String(s.asked)), now: clock() }),
   );
   // Topa basılı tutulduğu an: güç çubuğu ve şutçunun çömelmesi buradan dolar, bırakınca atar.
@@ -95,7 +97,9 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
     botAiming && s.range !== null && s.meterStart !== null
       ? shotMove
         ? { pressAt: s.meterStart + shotMove.t, at: s.meterStart + shotMove.t + (shotMove.v[0] ?? 0) }
-        : botShot(config.seed, String(s.asked), solo!.bot.skill, s.meterStart, s.range, difficultyOf(settings))
+        : isLive(solo)
+          ? null
+          : botShot(config.seed, String(s.asked), solo!.bot.skill, s.meterStart, s.range, difficultyOf(settings))
       : null;
   useBotAction(botPlan !== null, `bas:${s.asked}`, { at: botPlan?.pressAt ?? 0 }, () => botPlan && setPressAt(botPlan.pressAt));
   useBotAction(botPlan !== null, `atis:${s.asked}`, { at: botPlan?.at ?? 0 }, () => {
@@ -110,8 +114,8 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
   for (let i = contacted; i < s.shots.length; i++) shownScore[s.shots[i].side] -= s.shots[i].points;
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
-  }, [s.phase, s.deadline, now, dispatch]);
+    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+  }, [s.phase, s.deadline, now, dispatch, solo]);
 
   // Cevap sesleri: doğru cevapta zil, bir takım yanlış cevap verince kısa uyarı.
   const lockedCount = s.duel.locked.filter(Boolean).length;
@@ -194,7 +198,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
       } else if ((key === " " || key === "enter") && ((s.phase === "result" && shotDone >= s.shots.length) || s.phase === "reveal")) {
         e.preventDefault();
         next();
-      } else if (key === "p" && s.phase === "question") dispatch({ type: paused ? "resume" : "pause", now: clock() });
+      } else if (key === "p" && s.phase === "question" && !isLive(solo)) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     const onKeyUp = (e: KeyboardEvent) => {
       const key = e.key.toLowerCase();
@@ -331,9 +335,11 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
                 revealed={s.phase === "reveal"}
                 only={solo ? 0 : undefined}
                 disabled={paused}
+                pending={duel.pending}
                 onAnswer={(side, option) => {
-                  if (side === 0) duel.answered(option);
-                  dispatch({ type: "answer", side, option, now: clock() });
+                  const apply = () => dispatch({ type: "answer", side, option, now: clock() });
+                  if (side === 0) duel.answer(option, apply);
+                  else apply();
                 }}
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
@@ -347,7 +353,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
                   s.phase === "question" && (
                     <button
                       type="button"
-                      onClick={() => dispatch({ type: paused ? "resume" : "pause", now: clock() })}
+                      onClick={() => !isLive(solo) && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
                       className="group relative shrink-0 rounded-full"
                       aria-label={paused ? "Süreyi devam ettir" : "Süreyi duraklat"}
                     >

@@ -18,7 +18,7 @@ import { dur, ease, spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
 import { penalti } from "../registry";
 import { optionOrder } from "../shared/duel";
-import { BOT_SIDE, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botKick } from "./bot";
 import { penaltyAudio } from "./audio";
 import { TEAM_STYLES } from "../teams";
@@ -88,6 +88,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
     done: s.phase === "finished" && showResults,
     result: () => ({ winner: s.winner === null || s.winner === "draw" ? "draw" : s.winner === teams[0].id ? 0 : 1, score: s.goals, log: s.log, deck }),
     asking: s.phase === "question" && !paused && s.duel.winner === null && !s.duel.locked[BOT_SIDE],
+    openedAt: s.phase === "question" && s.deadline !== null ? s.deadline - settings.seconds * 1000 : null,
     questionKey: String(s.asked),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
@@ -101,12 +102,31 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   for (let i = contacted; i < s.kicks.length; i++) if (s.kicks[i].result === "gol") shownGoals[s.kicks[i].side] -= 1;
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
-  }, [s.phase, s.deadline, now, dispatch]);
-  // Kaleci seçiminde süre dolunca penaltı, kim seçtiyse onunla çekilir.
+    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+  }, [s.phase, s.deadline, now, dispatch, solo]);
+  // Kaleci seçiminde süre dolunca penaltı, kim seçtiyse onunla çekilir. Canlı maçta iki tarafın da
+  // seçimi (ya da seçmediği) bilinene kadar beklenir: rakibin geç gelen seçimi sonucu değiştirmesin.
+  const liveKick = isLive(solo) && Boolean(settings.keeperChoice);
+  // Süresi dolup seçmediği bildirilen hamle (sayaç her 100 ms'de bu etkiyi yeniden çalıştırır).
+  const skipped = useRef<string | null>(null);
+  const kickKey = s.shooter === 0 ? `sut:${s.asked}` : `kaleci:${s.asked}`;
+  const remoteKey = s.shooter === 0 ? `kaleci:${s.asked}` : `sut:${s.asked}`;
+  const remoteMove = rivalMove(solo, remoteKey);
+  const localDone = s.shooter === 0 ? Boolean(s.pending) : Boolean(s.dive);
+  const remoteDone = remoteMove !== undefined && (remoteMove.v.length === 0 || (s.shooter === 0 ? Boolean(s.dive) : Boolean(s.pending)));
   useEffect(() => {
-    if (s.phase === "kick" && s.kickDeadline != null && now >= s.kickDeadline) dispatch({ type: "settle", now: clock() });
-  }, [s.phase, s.kickDeadline, now, dispatch]);
+    if (s.phase !== "kick" || s.kickDeadline == null || now < s.kickDeadline) return;
+    if (!liveKick) {
+      dispatch({ type: "settle", now: clock() });
+      return;
+    }
+    // Süresi dolan oyuncu seçmediğini rakibine bildirir.
+    if (!localDone && skipped.current !== kickKey && s.kickStart !== null) {
+      recordMove(solo, kickKey, s.kickDeadline - s.kickStart, []);
+      skipped.current = kickKey;
+    }
+    if ((localDone || skipped.current === kickKey) && remoteDone) dispatch({ type: "settle", now: s.kickDeadline });
+  }, [s.phase, s.kickDeadline, s.kickStart, now, dispatch, liveKick, localDone, remoteDone, kickKey, solo]);
 
   // Cevap sesleri: doğru cevapta zil, bir takım yanlış cevap verince kısa uyarı.
   const lockedCount = s.duel.locked.filter(Boolean).length;
@@ -150,10 +170,12 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
     (sw: Swipe) => {
       if (botTurn) return;
       const now = clock();
+      // Canlı maçta süre dolduktan sonra çizilen şut sayılmaz (iki telefon aynı sonucu görsün).
+      if (liveKick && s.kickDeadline != null && now > s.kickDeadline) return;
       if (s.kickStart !== null) recordMove(solo, `sut:${s.asked}`, now - s.kickStart, [sw.x, sw.y, sw.power, sw.curve]);
       dispatch({ type: "kick", ...sw, now });
     },
-    [dispatch, botTurn, solo, s.kickStart, s.asked],
+    [dispatch, botTurn, solo, s.kickStart, s.asked, liveKick, s.kickDeadline],
   );
   // Gerçek rakipte şutun yönü, gücü, falsosu ve zamanı onun kaydından gelir.
   const kickMove = rivalMove(solo, `sut:${s.asked}`);
@@ -161,14 +183,16 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
     botTurn && s.phase === "kick" && s.kickStart !== null
       ? kickMove && kickMove.v.length === 4
         ? { kickAt: s.kickStart + kickMove.t, x: kickMove.v[0], y: kickMove.v[1], power: kickMove.v[2], curve: kickMove.v[3] }
-        : botKick(config.seed, String(s.asked), solo!.bot.skill, s.kickStart)
+        : isLive(solo)
+          ? null
+          : botKick(config.seed, String(s.asked), solo!.bot.skill, s.kickStart)
       : null;
   // Kaleci seçiminde iki taraf aynı sürede, birbirini görmeden seçer; rakibin şutu süre bitmeden gelir.
   const keeperChoice = Boolean(settings.keeperChoice);
   const playerKeeper = keeperChoice && botTurn && kicking;
   const windowEnd = s.kickDeadline ?? null;
   const botPlan =
-    planned && windowEnd !== null && s.kickStart !== null
+    planned && windowEnd !== null && s.kickStart !== null && !isLive(solo)
       ? { ...planned, kickAt: Math.min(Math.max(planned.kickAt, s.kickStart + KICK_LOCK_MS + 200), windowEnd - 300) }
       : planned;
   useBotAction(botPlan !== null, `sut:${s.asked}`, { at: botPlan?.kickAt ?? 0 }, () =>
@@ -176,16 +200,19 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   );
   // Oyuncu şut çekerken kaleyi rakip korur: süre içinde bir köşe seçer (gerçek rakipte kendi seçtiği köşe ve an).
   const diveMove = rivalMove(solo, `kaleci:${s.asked}`);
-  const rivalKeeps = keeperChoice && Boolean(solo) && kicking && s.shooter === 0 && !s.dive;
+  // Canlı maçta rakibin seçimi gelene kadar beklenir; seçmediyse (boş hamle) kaleci ortada kalır.
+  const rivalKeeps = keeperChoice && Boolean(solo) && kicking && s.shooter === 0 && !s.dive && (isLive(solo) ? diveMove !== undefined && diveMove.v.length > 0 : true);
   const diveAfter = Math.min(Math.max(diveMove?.t ?? 1200 + (s.asked % 4) * 600, 300), KICK_WINDOW_MS - 300);
-  useBotAction(rivalKeeps, `kaleci:${s.asked}`, { at: (s.kickStart ?? 0) + diveAfter }, () => {
+  const diveAt = (s.kickStart ?? 0) + (isLive(solo) ? (diveMove?.t ?? 0) : diveAfter);
+  useBotAction(rivalKeeps, `kaleci:${s.asked}${isLive(solo) ? ":canli" : ""}`, { at: diveAt }, () => {
     const habits = s.kicks.filter((k) => k.side === 0).map((k) => k.third);
     const third = diveMove ? (THIRDS[diveMove.v[0]] ?? "orta") : keeperFor(config.seed, s.kicks.length, habits);
-    dispatch({ type: "dive", side: BOT_SIDE, third, now: clock() });
+    dispatch({ type: "dive", side: BOT_SIDE, third, now: isLive(solo) ? diveAt : clock() });
   });
   const dive = (third: (typeof THIRDS)[number]) => {
     if (!playerKeeper || s.dive || s.kickStart === null) return;
     const now = clock();
+    if (liveKick && s.kickDeadline != null && now > s.kickDeadline) return;
     recordMove(solo, `kaleci:${s.asked}`, now - s.kickStart, [THIRDS.indexOf(third)]);
     sfx.tap();
     dispatch({ type: "dive", side: 0, third, now });
@@ -213,7 +240,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
       } else if ((key === " " || key === "enter") && ((s.phase === "result" && kickDone >= s.kicks.length) || s.phase === "reveal")) {
         e.preventDefault();
         next();
-      } else if (key === "p" && s.phase === "question") dispatch({ type: paused ? "resume" : "pause", now: clock() });
+      } else if (key === "p" && s.phase === "question" && !isLive(solo)) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -360,9 +387,11 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
                 revealed={s.phase === "reveal"}
                 only={solo ? 0 : undefined}
                 disabled={paused}
+                pending={duel.pending}
                 onAnswer={(side, option) => {
-                  if (side === 0) duel.answered(option);
-                  dispatch({ type: "answer", side, option, now: clock() });
+                  const apply = () => dispatch({ type: "answer", side, option, now: clock() });
+                  if (side === 0) duel.answer(option, apply);
+                  else apply();
                 }}
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
@@ -376,7 +405,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
                   s.phase === "question" && (
                     <button
                       type="button"
-                      onClick={() => dispatch({ type: paused ? "resume" : "pause", now: clock() })}
+                      onClick={() => !isLive(solo) && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
                       className="group relative shrink-0 rounded-full"
                       aria-label={paused ? "Süreyi devam ettir" : "Süreyi duraklat"}
                     >

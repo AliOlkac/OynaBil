@@ -63,6 +63,8 @@ export type ActiveMatch = {
   online?: OnlineOpponent;
   /** Arkadaşın bekleyen maçı yoktu: bu maçın kaydı ona meydan okuma olarak gider. */
   forFriend?: { id: string; name: string };
+  /** Canlı maç: rakip aynı anda oynuyor (oda kodu, maçı kuran mı, rakibin lig basamağı). */
+  live?: { room: string; host: boolean; step: number };
 };
 
 const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, online: true, active: null };

@@ -1,6 +1,6 @@
 "use client";
 
-import { BOT_SIDE, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botShot } from "./bot";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Check, Flag, Flame, Hand, Pause, Play, X } from "lucide-react";
@@ -101,8 +101,8 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   }
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
-  }, [s.phase, s.deadline, now, dispatch]);
+    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+  }, [s.phase, s.deadline, now, dispatch, solo]);
 
   // Cevap sesleri
   const lastOutcome = useRef(s.outcome);
@@ -128,6 +128,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
     done: s.phase === "finished" && showResults,
     result: () => ({ winner: s.winner === null || s.winner === "draw" ? "draw" : s.winner === teams[0].id ? 0 : 1, score: [dealt(s, 0), dealt(s, 1)], log: s.log, deck }),
     asking: s.phase === "question" && !paused && s.duel.winner === null && !s.duel.locked[BOT_SIDE],
+    openedAt: s.phase === "question" && s.deadline !== null ? s.deadline - settings.seconds * 1000 : null,
     questionKey: String(roundOf(s)),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
@@ -143,7 +144,9 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
     botTurn && s.phase === "aim" && s.aimStart !== null
       ? stoneMove && stoneMove.v.length === 2
         ? { at: s.aimStart + stoneMove.t, launch: { angle: stoneMove.v[0], power: stoneMove.v[1] } }
-        : botShot(config.seed, String(roundOf(s)), solo!.bot.skill, s.aimStart, wind)
+        : isLive(solo)
+          ? null
+          : botShot(config.seed, String(roundOf(s)), solo!.bot.skill, s.aimStart, wind)
       : null;
   // Rakip ateşlemeden önce mancınığını çeker: oyuncu rakibin nişanını da görür.
   useBotAction(botPlan !== null, `cek:${roundOf(s)}`, { at: (botPlan?.at ?? 0) - 900 }, () => botPlan && setPull(botPlan.launch));
@@ -200,7 +203,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
         const base = pull ?? { angle: Math.PI / 4, power: 0.55 };
         const step = { arrowup: [0.03, 0], arrowdown: [-0.03, 0], arrowright: [0, 0.02], arrowleft: [0, -0.02] }[key] ?? [0, 0];
         setPull(clampLaunch({ angle: base.angle + step[0], power: base.power + step[1] }));
-      } else if (key === "p" && s.phase === "question") dispatch({ type: paused ? "resume" : "pause", now: clock() });
+      } else if (key === "p" && s.phase === "question" && !isLive(solo)) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -370,9 +373,11 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                 revealed={s.phase === "reveal"}
                 only={solo ? 0 : undefined}
                 disabled={paused}
+                pending={duel.pending}
                 onAnswer={(side, option) => {
-                  if (side === 0) duel.answered(option);
-                  dispatch({ type: "answer", side, option, now: clock() });
+                  const apply = () => dispatch({ type: "answer", side, option, now: clock() });
+                  if (side === 0) duel.answer(option, apply);
+                  else apply();
                 }}
                 meta={
                   <div className="flex flex-wrap items-center gap-3 text-lg text-ink-300">
@@ -393,7 +398,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                   s.phase === "question" && (
                     <button
                       type="button"
-                      onClick={() => dispatch({ type: paused ? "resume" : "pause", now: clock() })}
+                      onClick={() => !isLive(solo) && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
                       className="group relative shrink-0 rounded-full"
                       aria-label={paused ? "Süreyi devam ettir" : "Süreyi duraklat"}
                     >

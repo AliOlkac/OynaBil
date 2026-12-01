@@ -1,6 +1,6 @@
 "use client";
 
-import { Copy, Share2, Swords, UserPlus } from "lucide-react";
+import { Copy, Radio, Share2, Swords, UserPlus } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { TeamEmblem } from "@/components/ui/TeamEmblem";
 import type { Grade } from "@/core/model";
@@ -196,7 +196,20 @@ type Friend = Pick<FriendRow, "friend_id" | "nickname">;
  * Arkadaşlar sekmesi: oyuncunun arkadaş kodu, kodla arkadaş ekleme, gelen meydan okumalar ve arkadaş
  * listesi. Meydan okunan arkadaşın bekleyen maçı varsa ona karşı oynanır, yoksa maç ona gönderilir.
  */
-export function FriendsTab({ p, busy, notice, onChallenge }: { p: Profile; busy: boolean; notice: string | null; onChallenge: (friend: Friend) => void }) {
+export function FriendsTab({
+  p,
+  busy,
+  notice,
+  onChallenge,
+  onLive,
+}: {
+  p: Profile;
+  busy: boolean;
+  notice: string | null;
+  onChallenge: (friend: Friend) => void;
+  /** Canlı maça davet: arkadaş aynı anda oynar. */
+  onLive: (friend: Pick<FriendRow, "friend_id" | "nickname" | "color">) => void;
+}) {
   const [code, setCode] = useState<string | null>(null);
   const [friends, setFriends] = useState<Loaded<FriendRow>>({ state: "loading" });
   const [challenges, setChallenges] = useState<ChallengeRow[]>([]);
@@ -360,8 +373,13 @@ export function FriendsTab({ p, busy, notice, onChallenge }: { p: Profile; busy:
                     {f.grade}. sınıf · {rankName(f.step)}
                   </p>
                 </div>
-                <GameButton tone="green" onPress={() => onChallenge(f)} disabled={busy} className="shrink-0 !px-4">
-                  <Swords className="size-5" /> {f.waiting > 0 ? "Oyna" : "Meydan oku"}
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                <GameButton onPress={() => onLive(f)} disabled={busy} className="!px-3">
+                  <Radio className="size-5" /> Canlı oyna
+                </GameButton>
+                <GameButton tone="green" onPress={() => onChallenge(f)} disabled={busy} className="!px-3">
+                  <Swords className="size-5" /> {f.waiting > 0 ? "Bekleyen maç" : "Meydan oku"}
                 </GameButton>
               </div>
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold text-ink-300">
@@ -392,8 +410,12 @@ export function FriendsTab({ p, busy, notice, onChallenge }: { p: Profile; busy:
       )}
 
       <Panel className="text-base text-ink-300">
-        <p>Meydan okuyunca arkadaşının bekleyen maçına karşı oynarsın: aynı sorular, onun hızı ve atışları.</p>
-        <p className="mt-1.5">Bekleyen maçı yoksa sen oynarsın; maçın ona meydan okuma olarak gider, o da açınca sana karşı oynar.</p>
+        <p>
+          <b className="text-cream">Canlı oyna:</b> {"arkadaşına davet gider; o da uygulamada Katıl'a dokununca ikiniz aynı anda, aynı soruları oynarsınız."}
+        </p>
+        <p className="mt-1.5">
+          <b className="text-cream">Meydan oku:</b> arkadaşın şu an oynamıyorsa onun bekleyen maçına karşı oynarsın; yoksa maçın ona gider, o da sonra sana karşı oynar.
+        </p>
       </Panel>
     </div>
   );
