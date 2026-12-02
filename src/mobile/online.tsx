@@ -19,6 +19,7 @@ import {
   type FriendRow,
 } from "@/online/api";
 import { onlineConfigured } from "@/online/config";
+import { watchPresence, type Presence } from "@/online/live";
 import { rankName, tierOf } from "./league";
 import { GameButton, Panel, Toggle } from "./parts";
 import { updateProfile, type Profile } from "./profile";
@@ -220,6 +221,20 @@ export function FriendsTab({
   }, [live]);
   useEffect(load, [load]);
 
+  // Arkadaşların çevrimiçi durumu: liste açıkken canlı izlenir.
+  const [presence, setPresence] = useState<Record<string, Presence | null>>({});
+  const ids = friends.state === "ok" ? friends.rows.map((f) => f.friend_id).join(",") : "";
+  useEffect(() => {
+    if (!live || ids === "") return;
+    let stop = () => {};
+    let on = true;
+    watchPresence(ids.split(","), (states) => on && setPresence(states)).then((s) => (on ? (stop = s) : s()));
+    return () => {
+      on = false;
+      stop();
+    };
+  }, [live, ids]);
+
   if (!onlineConfigured()) return <p className="text-base text-ink-300">Bu sürümde çevrimiçi oyun yok.</p>;
   if (!p.online)
     return (
@@ -266,7 +281,9 @@ export function FriendsTab({
     }
   };
 
-  const rows = friends.state === "ok" ? friends.rows : [];
+  // Çevrimiçi arkadaşlar üstte.
+  const order = (id: string) => (presence[id] === "lobi" ? 0 : presence[id] === "mac" ? 1 : 2);
+  const rows = friends.state === "ok" ? [...friends.rows].sort((a, b) => order(a.friend_id) - order(b.friend_id)) : [];
   return (
     <div className="flex flex-col gap-4 yatay:block yatay:columns-2 yatay:gap-6 yatay:[&>*]:mb-3 yatay:[&>*]:w-full yatay:[&>*]:break-inside-avoid yatay:[&>h1]:[column-span:all]">
       <h1 className="text-3xl font-bold">Arkadaşlar</h1>
@@ -334,7 +351,10 @@ export function FriendsTab({
           {rows.map((f) => (
             <li key={f.friend_id} className="flex flex-col gap-2 rounded-2xl bg-ink-850 px-3 py-2.5">
               <div className="flex items-center gap-3">
-                <TeamEmblem color={f.color} className="size-10 shrink-0" />
+                <span className="relative shrink-0">
+                  <TeamEmblem color={f.color} className="size-10" />
+                  {presence[f.friend_id] && <span className={`absolute -right-0.5 -bottom-0.5 size-3.5 rounded-full outline-3 outline-ink-850 ${presence[f.friend_id] === "mac" ? "bg-kehribar" : "bg-zumrut"}`} aria-hidden />}
+                </span>
                 <div className="min-w-0 flex-1 leading-tight">
                   <p className="truncate text-lg font-bold" style={{ color: TEAM_STYLES[f.color].base }}>
                     {f.nickname}
@@ -343,9 +363,12 @@ export function FriendsTab({
                     {f.grade}. sınıf · {rankName(f.step)}
                   </p>
                 </div>
+                <p className={`shrink-0 text-sm font-bold ${presence[f.friend_id] === "lobi" ? "text-zumrut" : presence[f.friend_id] === "mac" ? "text-kehribar" : "text-ink-400"}`}>
+                  {presence[f.friend_id] === "lobi" ? "Çevrimiçi" : presence[f.friend_id] === "mac" ? "Maçta" : "Çevrimdışı"}
+                </p>
               </div>
-              <GameButton onPress={() => onLive(f)} disabled={busy} className="w-full">
-                <Radio className="size-5" /> Canlı oyna
+              <GameButton onPress={() => onLive(f)} disabled={busy} tone={presence[f.friend_id] === "lobi" ? "gold" : "ghost"} className="w-full">
+                <Radio className="size-5" /> {presence[f.friend_id] === "lobi" ? "Canlı oyna" : presence[f.friend_id] === "mac" ? "Maçı bitince davet et" : "Yine de davet et"}
               </GameButton>
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold text-ink-300">
                 <span className="tabular whitespace-nowrap">

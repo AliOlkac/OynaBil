@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
+import { Pointer } from "lucide-react";
 import { MOVE_TEXT, REGIONS, type Move, type MoveKind, type RegionState } from "./logic";
 import { MAP_VIEW, REGION_PATHS } from "./map";
 
@@ -37,7 +38,10 @@ export function MapScene({
   onPick,
   reducedMotion,
   className = "",
+  coachRegion = null,
 }: {
+  /** Öğretici: elin gösterdiği bölge (ilk hamlelerde). */
+  coachRegion?: number | null;
   /** Haritanın sahne içindeki yeri (üst skor çubuğu ve alt şerit için boşluk). */
   className?: string;
   state: Pick<RegionState, "owner" | "fort" | "walls" | "homes" | "moves" | "phase" | "winner" | "endReason" | "teams">;
@@ -149,6 +153,13 @@ export function MapScene({
             </g>
           );
         })}
+
+        {/* Öğretici: dokunulacak bölgeyi gösteren el */}
+        {coachRegion !== null && (
+          <motion.g pointerEvents="none" animate={reducedMotion ? {} : { y: [0, -12, 0], scale: [1, 0.9, 1] }} transition={{ duration: 1.1, repeat: Infinity, ease: "easeInOut" }} style={{ transformOrigin: `${ANCHOR[REGIONS[coachRegion].id][0]}px ${ANCHOR[REGIONS[coachRegion].id][1]}px` }}>
+            <Pointer x={ANCHOR[REGIONS[coachRegion].id][0] - 10} y={ANCHOR[REGIONS[coachRegion].id][1] + 34} width={58} height={58} fill="var(--color-cream)" color="var(--color-ink-950)" strokeWidth={1.6} />
+          </motion.g>
+        )}
 
         {/* Hamle: ordunun yürüdüğü ok ve hedefte açılan halka */}
         <AnimatePresence>

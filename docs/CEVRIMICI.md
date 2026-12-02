@@ -27,6 +27,12 @@ Sonraki adım canlı maçtır: aynı hamle biçimi Supabase Realtime kanalından
 - Yedi Bölge'de harita iki telefonda aynı olmalıdır: kuran batıda (Ege), katılan doğuda (Doğu Anadolu) başlar (`swap` ayarı); hamleler bölge numarasıyla gider.
 - Canlı maçta duraklatma yoktur. Kaybolan mesaj iki saniyede bir gelen nabızla yeniden gelir. 12 saniye ses gelmezse ya da rakip maçtan çıkarsa maç bilgisayarla sürer ve ekranda yazar.
 
+### Çevrimiçi işareti ve rövanş
+
+- Uygulama açıkken her oyuncu kendi `varlik:<oyuncu>` kanalında durumunu yayınlar (Realtime Presence): lobide ya da maçta. Arkadaş listesi açıkken arkadaşların kanalları izlenir; yeşil nokta "Çevrimiçi", sarı "Maçta", işaret yoksa çevrimdışı. Çevrimiçi arkadaşlar listenin üstündedir.
+- Canlı maç bitince maç sonu ekranında **Rövanş** düğmesi vardır: aynı arkadaşa aynı oyunla davet hemen gider. Davet kartı maç dışındaki her ekranda (maç sonu dahil) görünür.
+- İki taraf aynı anda rövanş isterse davetler çakışmaz: kimliği büyük olan kendiliğinden ötekinin davetine katılır.
+
 ## Arkadaşlar ve meydan okuma
 
 - Her oyuncunun 6 harflik bir **arkadaş kodu** vardır (`friend_codes`; yalnızca sahibi görür). Kodu bilen oyuncuyu **Arkadaş** sekmesinden ekler; arkadaşlık iki yönlüdür ve iki taraf da çıkarabilir. Kod tahmini saatte 20 denemeyle sınırlıdır.

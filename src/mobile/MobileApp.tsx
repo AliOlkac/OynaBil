@@ -26,9 +26,11 @@ import { ease, spring } from "@/lib/motion";
 import { newSessionId } from "@/lib/session";
 import { isSoundOn, setSoundOn, sfx } from "@/lib/sound";
 import { findRival, recordedConfig, reportDuel, syncPlayer, uploadRecording, type FriendRow, type OnlineRival } from "@/online/api";
-import { declineLive, joinLive, liveSession, listenInvites, myPlayerId, type Invite, type LiveGameId, type LivePlayer, type LiveSession, type LiveStart } from "@/online/live";
+import { announcePresence, declineLive, isLiveGame, joinLive, liveSession, listenInvites, myPlayerId, type Invite, type LiveGameId, type LivePlayer, type LiveSession, type LiveStart } from "@/online/live";
 import { APP_VERSION, cleanName, NAME_MAX, onlineConfigured } from "@/online/config";
+import { Avatar, ChestCard, ChestOpen, Collection } from "./chest";
 import { InviteCard, LiveHost } from "./live";
+import { CHEST_WINS, getItem, playedToday, shownStreak } from "./rewards";
 import { FriendsTab, OnlineBoard, OnlineSettings } from "./online";
 import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, stepMmr, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
 import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap, Toggle } from "./parts";
@@ -95,9 +97,11 @@ type Flow =
   | { kind: "tabs" }
   | { kind: "search" }
   | { kind: "match" }
-  | { kind: "result"; outcome: MatchOutcome; before: Rank; result: SoloResult; gameId: string; rival: TeamColor }
+  | { kind: "result"; outcome: MatchOutcome; before: Rank; result: SoloResult; gameId: string; rival: TeamColor; /** Canlı maçın rakibi (rövanş için). */ friend?: LiveFriend }
   | { kind: "practice"; unit: string }
-  | { kind: "live-host"; friend: Pick<FriendRow, "friend_id" | "nickname" | "color"> };
+  | { kind: "live-host"; friend: LiveFriend; /** Rövanş: bu oyunla davet hemen gider. */ auto?: LiveGameId };
+
+type LiveFriend = Pick<FriendRow, "friend_id" | "nickname" | "color">;
 
 const subjectsFor = (grade: Grade) => SUBJECTS.filter((s) => s.grades.includes(grade) && unitsFor(s, grade).length > 0);
 const isChoice = (q: Question) => q.type === "multiple-choice";
@@ -171,7 +175,7 @@ async function matchFromLive(p: Profile, start: LiveStart, room: string): Promis
     deckIds: start.config.deckIds,
     sessionId: newSessionId(),
   };
-  return { config, opponent: start.host.name, skill: botSkill(stepMmr(start.host.step)), live: { room, host: false, step: start.host.step } };
+  return { config, opponent: start.host.name, skill: botSkill(stepMmr(start.host.step)), live: { room, host: false, step: start.host.step, friend: { friend_id: start.host.id, nickname: start.host.name, color: start.host.color } } };
 }
 
 /** Bilgisayar rakibe karşı maç: oyun, ders, deste ve rakip. Yeterli sorusu olan ilk ders seçilir. */
@@ -208,7 +212,8 @@ async function createBotMatch(p: Profile): Promise<ActiveMatch | null> {
       deckIds,
       sessionId: newSessionId(),
     };
-    return { config, opponent, skill: botSkill(p.rank.mmr) };
+    // İlk maçta rakip bilerek zayıftır: yeni oyuncu oyunu kazanarak öğrenir.
+    return { config, opponent, skill: p.history.length === 0 ? -0.4 : botSkill(p.rank.mmr) };
   }
   return null;
 }
@@ -249,12 +254,23 @@ export function MobileApp() {
   // Canlı maç davetleri: uygulama açıkken arkadaşların davetleri gelir.
   const [invite, setInvite] = useState<Invite | null>(null);
   const [joining, setJoining] = useState<"idle" | "busy" | "failed">("idle");
+  const mutual = useRef<(inv: Invite) => void>(() => {});
+  // Olay dinleyicileri (geri tuşu, gelen davet) en güncel ekranı buradan okur.
+  const nav = useRef({ flow, tab, invite });
+  useEffect(() => {
+    nav.current = { flow, tab, invite };
+  });
   useEffect(() => {
     if (!p.ready || !p.online || !onlineConfigured()) return;
     let stop = () => {};
     let live = true;
     listenInvites(
-      (inv) => setInvite((cur) => (cur?.room === inv.room ? cur : inv)),
+      (inv) => {
+        // Davet ettiğim arkadaş aynı anda beni davet ettiyse kart gösterilmez (karşılıklı rövanş).
+        const f = nav.current.flow;
+        if (f.kind === "live-host" && f.friend.friend_id === inv.from.id) mutual.current(inv);
+        else setInvite((cur) => (cur?.room === inv.room ? cur : inv));
+      },
       (room) => setInvite((cur) => (cur?.room === room ? null : cur)),
     ).then((s) => (live ? (stop = s) : s()));
     return () => {
@@ -268,16 +284,37 @@ export function MobileApp() {
     const id = window.setTimeout(() => setInvite((cur) => (cur?.room === invite.room ? null : cur)), 90_000);
     return () => window.clearTimeout(id);
   }, [invite]);
+  // Çevrimiçi işareti: arkadaşlar bu oyuncunun lobide mi maçta mı olduğunu görür.
+  const presence = useRef<{ set: (state: "lobi" | "mac") => void } | null>(null);
+  useEffect(() => {
+    if (!p.ready || !p.online || !onlineConfigured()) return;
+    let stop = () => {};
+    let live = true;
+    announcePresence("lobi").then((h) => {
+      if (!live) return h.stop();
+      presence.current = h;
+      stop = h.stop;
+    });
+    return () => {
+      live = false;
+      presence.current = null;
+      stop();
+    };
+  }, [p.ready, p.online]);
+  const busyInMatch = flow.kind === "match" || flow.kind === "search";
+  useEffect(() => {
+    presence.current?.set(busyInMatch ? "mac" : "lobi");
+  }, [busyInMatch]);
   const me = (id: string): LivePlayer => ({ id, name: p.name || "Oyuncu", color: p.color, step: p.rank.step });
   const [myId, setMyId] = useState<string | null>(null);
   useEffect(() => {
     if (p.ready && p.online && onlineConfigured()) void myPlayerId().then(setMyId);
   }, [p.ready, p.online]);
-  const acceptInvite = async () => {
-    if (!invite || !myId) return;
+  const acceptInvite = async (inv: Invite | null = invite) => {
+    if (!inv || !myId) return;
     setJoining("busy");
-    const joined = await joinLive(invite, me(myId));
-    const active = joined && (await matchFromLive(getProfile(), joined.start, invite.room));
+    const joined = await joinLive(inv, me(myId));
+    const active = joined && (await matchFromLive(getProfile(), joined.start, inv.room));
     if (!joined || !active) {
       joined?.session.end(true);
       setJoining("failed");
@@ -288,6 +325,13 @@ export function MobileApp() {
     updateProfile({ active });
     setFlow({ kind: "search" });
   };
+  // Karşılıklı rövanş: iki taraf aynı anda davet ederse, kimliği büyük olan kendiliğinden ötekinin
+  // davetine katılır; öteki davet eden olarak kalır. Böylece iki davet çakışmaz.
+  useEffect(() => {
+    mutual.current = (inv) => {
+      if (myId && myId > inv.from.id) void acceptInvite(inv);
+    };
+  });
   const prepareLive = async (game: LiveGameId) => {
     const active = await createBotMatch({ ...getProfile(), game });
     if (!active || !myId) return null;
@@ -297,10 +341,6 @@ export function MobileApp() {
 
   // Android geri tuşu: açık ekrana göre bir adım geri gider; ana ekrandaysa uygulama arka plana alınır.
   const matchBack = useRef<(() => void) | null>(null);
-  const nav = useRef({ flow, tab, invite });
-  useEffect(() => {
-    nav.current = { flow, tab, invite };
-  });
   useEffect(() => {
     const onBack = (e: Event) => {
       const { flow: f, tab: t, invite: inv } = nav.current;
@@ -352,16 +392,64 @@ export function MobileApp() {
           if (!done) return setFlow({ kind: "tabs" });
           profileStore.set(done.profile);
           if (before.online) void publishMatch(before, done.profile, active, result, done.outcome.record.outcome);
-          setFlow({ kind: "result", outcome: done.outcome, before: before.rank, result, gameId: config.gameId, rival: config.teams[1].color });
+          setFlow({ kind: "result", outcome: done.outcome, before: before.rank, result, gameId: config.gameId, rival: config.teams[1].color, friend: active.live?.friend });
         }}
       />
     );
-  if (flow.kind === "result")
-    return <MatchEnd flow={flow} me={p} busy={busy} onAgain={() => void play()} onLobby={() => setFlow({ kind: "tabs" })} onStudy={(unit) => setFlow({ kind: "practice", unit })} />;
-  if (flow.kind === "practice") return <Practice unit={flow.unit} grade={p.grade} onClose={() => setFlow({ kind: "tabs" })} />;
+  // Davet kartı maç dışındaki her ekranda görünür (maç sonu ve davet bekleme ekranı dahil).
+  const inviteCard =
+    invite && flow.kind !== "match" && flow.kind !== "search" ? (
+      <InviteCard
+        invite={invite}
+        busy={joining === "busy"}
+        failed={joining === "failed"}
+        onAccept={() => void acceptInvite()}
+        onDecline={() => {
+          void declineLive(invite);
+          setInvite(null);
+          setJoining("idle");
+        }}
+      />
+    ) : null;
+  if (flow.kind === "result") {
+    const { friend, gameId } = flow;
+    return (
+      <>
+        {inviteCard}
+        <MatchEnd
+          flow={flow}
+          me={p}
+          busy={busy}
+          onAgain={() => void play()}
+          onRematch={
+            friend && isLiveGame(gameId)
+              ? () => {
+                  // Arkadaş rövanşı önce istediyse onun davetine katılınır.
+                  if (invite && invite.from.id === friend.friend_id) void acceptInvite();
+                  else setFlow({ kind: "live-host", friend, auto: gameId });
+                }
+              : undefined
+          }
+          onLobby={() => setFlow({ kind: "tabs" })}
+          onStudy={(unit) => setFlow({ kind: "practice", unit })}
+        />
+      </>
+    );
+  }
+  if (flow.kind === "practice")
+    return (
+      <>
+        {inviteCard}
+        <Practice unit={flow.unit} grade={p.grade} onClose={() => setFlow({ kind: "tabs" })} />
+      </>
+    );
   if (flow.kind === "live-host")
     return (
+      <>
+      {inviteCard}
       <LiveHost
+        key={`${flow.friend.friend_id}-${flow.auto ?? ""}`}
+        auto={flow.auto}
         p={p}
         me={myId ? me(myId) : null}
         friend={flow.friend}
@@ -371,28 +459,17 @@ export function MobileApp() {
           const color = session.opponent.color === p.color ? rivalColor(p.color) : session.opponent.color;
           const teams: GameConfig["teams"] = [active.config.teams[0], { id: "rakip", name: session.opponent.name, color }];
           updateProfile({
-            active: { ...active, config: { ...active.config, teams }, opponent: session.opponent.name, skill: botSkill(stepMmr(session.opponent.step)), live: { room, host: true, step: session.opponent.step } },
+            active: { ...active, config: { ...active.config, teams }, opponent: session.opponent.name, skill: botSkill(stepMmr(session.opponent.step)), live: { room, host: true, step: session.opponent.step, friend: flow.friend } },
           });
           setFlow({ kind: "search" });
         }}
       />
+      </>
     );
 
   return (
     <Frame className="yatay:flex-row">
-      {invite && (
-        <InviteCard
-          invite={invite}
-          busy={joining === "busy"}
-          failed={joining === "failed"}
-          onAccept={() => void acceptInvite()}
-          onDecline={() => {
-            void declineLive(invite);
-            setInvite(null);
-            setJoining("idle");
-          }}
-        />
-      )}
+      {inviteCard}
       <div className="min-h-0 flex-1 overflow-y-auto px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-4 yatay:pt-3 yatay:pr-[max(1.25rem,env(safe-area-inset-right))] yatay:pb-3 yatay:pl-5">
         <motion.div key={tab} className="min-h-full" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, ease }}>
           {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={() => void play()} />}
@@ -563,7 +640,9 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
     return () => window.removeEventListener(BACK_EVENT, onBack);
   }, [picking]);
   const today = matchesToday(p, openedAt);
-  const streak = winStreak(p);
+  const days = shownStreak(p.streak, openedAt);
+  const safe = playedToday(p.streak, openedAt);
+  const [chestOpen, setChestOpen] = useState(false);
   const subjects = subjectsFor(p.grade);
   const subject = subjects.find((s) => s.id === p.subject);
   const nextGame = p.game === "sirayla" ? MOBILE_GAMES[p.history.length % MOBILE_GAMES.length] : p.game;
@@ -572,16 +651,20 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
       {/* Yatay telefonda sol sütun: oyuncu, lig ve günlük görev; sağ sütun: oyun, ders ve OYNA. */}
       <div className="contents yatay:col-start-1 yatay:row-start-1 yatay:flex yatay:flex-col yatay:gap-2.5">
       <header className="flex items-center gap-3">
-        <TeamEmblem color={p.color} className="size-11" />
+        <Avatar color={p.color} frame={p.frame} className="size-11" />
         <div className="min-w-0 flex-1 leading-tight">
           <p className="truncate text-xl font-bold">{p.name}</p>
-          <p className="text-sm font-semibold text-ink-300">{p.grade}. sınıf</p>
-        </div>
-        {streak >= 2 && (
-          <p className="flex items-center gap-1 rounded-full bg-ink-950/70 px-3 py-1.5 text-base font-bold text-ates" aria-label={`${streak} maçlık galibiyet serisi`}>
-            <Flame className="size-5 fill-current" /> {streak}
+          <p className="truncate text-sm font-semibold text-ink-300">
+            {p.grade}. sınıf{getItem(p.title) && <span className="text-kehribar"> · {getItem(p.title)!.name}</span>}
           </p>
-        )}
+        </div>
+        {/* Günlük seri: bugün oynandıysa alev yanar; oynanmadıysa soluktur ve seri tehlikededir. */}
+        <p
+          className={`flex items-center gap-1 rounded-full bg-ink-950/70 px-3 py-1.5 text-base font-bold ${safe ? "text-ates" : "text-ink-400"}`}
+          aria-label={days > 0 ? `${days} günlük seri${safe ? "" : "; bugün oynamazsan seri biter"}` : "Seri yok; bugün bir maç oyna"}
+        >
+          <Flame className={`size-5 ${safe ? "fill-current" : ""}`} /> {days}
+        </p>
         <p className="flex items-center gap-1.5 rounded-full bg-ink-950/70 px-3 py-1.5 text-base font-bold" aria-label={`${p.shields} kalkan`}>
           <Shield className="size-5 fill-firuze text-firuze" /> {p.shields}
         </p>
@@ -640,7 +723,10 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
       </div>
 
       <div className="contents yatay:col-start-1 yatay:row-start-2 yatay:flex yatay:flex-col yatay:justify-end yatay:gap-2">
-      <div className="mt-auto flex items-center gap-3 rounded-2xl bg-ink-950/45 px-4 py-3 yatay:mt-0">
+      <div className="mt-auto yatay:mt-0" />
+      {!safe && days > 0 && <p className="-mb-1 text-center text-sm font-bold text-ates">{days} günlük serin bugün maç oynamazsan biter!</p>}
+      <ChestCard p={p} onOpen={() => setChestOpen(true)} />
+      <div className="flex items-center gap-3 rounded-2xl bg-ink-950/45 px-4 py-3">
         <Shield className={`size-7 shrink-0 ${today >= QUEST_MATCHES ? "fill-firuze text-firuze" : "text-ink-400"}`} />
         <div className="min-w-0 flex-1">
           <p className="text-base font-bold">{today >= QUEST_MATCHES ? "Günlük görev tamam!" : "Günlük görev: 3 maç oyna, kalkan kazan"}</p>
@@ -655,6 +741,8 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
       </p>
 
       </div>
+
+      <AnimatePresence>{chestOpen && <ChestOpen key="sandik" onClose={() => setChestOpen(false)} />}</AnimatePresence>
 
       <Sheet open={picking !== null} title={picking === "ders" ? "Hangi dersten?" : "Hangi konudan?"} onClose={() => setPicking(null)}>
         {picking === "ders" ? (
@@ -743,7 +831,7 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
       <p className="-mt-5 text-center text-lg font-semibold text-ink-300">{subject?.name}</p>
       <div className="flex w-full items-center justify-between gap-3 yatay:max-w-2xl">
         <motion.div className="flex min-w-0 flex-1 flex-col items-center gap-2" initial={{ x: -80, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={spring.enter}>
-          <TeamEmblem color={me.color} className="size-20" />
+          <Avatar color={me.color} frame={me.frame} className="size-20" />
           <p className="max-w-full truncate text-xl font-bold" style={{ color: TEAM_STYLES[me.color].base }}>
             {me.name}
           </p>
@@ -927,6 +1015,7 @@ function MatchEnd({
   me,
   busy,
   onAgain,
+  onRematch,
   onLobby,
   onStudy,
 }: {
@@ -934,6 +1023,8 @@ function MatchEnd({
   me: Profile;
   busy: boolean;
   onAgain: () => void;
+  /** Canlı maçtan sonra: aynı arkadaşla aynı oyunu yeniden oyna. */
+  onRematch?: () => void;
   onLobby: () => void;
   onStudy: (unit: string) => void;
 }) {
@@ -987,7 +1078,7 @@ function MatchEnd({
           {title}
         </motion.h1>
         <div className="flex items-center justify-center gap-4">
-          <TeamEmblem color={me.color} className="size-10" />
+          <Avatar color={me.color} frame={me.frame} className="size-10" />
           <p className={`tabular font-bold whitespace-nowrap ${String(result.score[0]).length + String(result.score[1]).length > 4 ? "text-4xl" : "text-5xl"}`}>
             {result.score[0]} <span className="text-ink-400">–</span> {result.score[1]}
           </p>
@@ -1003,6 +1094,18 @@ function MatchEnd({
             <span className="flex items-center gap-1.5 rounded-full bg-ink-950/60 px-3 py-1 text-ates">
               <Flame className="size-4 fill-current" /> {streak} maçlık seri
             </span>
+          )}
+          {outcome.streakGrew && (
+            <motion.span className="flex items-center gap-1.5 rounded-full bg-ates px-3 py-1 text-ink-950" initial={{ scale: 0.5, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ ...spring.celebrate, delay: 0.5 }}>
+              <Flame className="size-4 fill-current" /> {outcome.streakDays} günlük seri!
+            </motion.span>
+          )}
+          {outcome.chestsEarned > 0 ? (
+            <motion.span className="rounded-full bg-kehribar px-3 py-1 text-ink-950" initial={{ scale: 0.5, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ ...spring.celebrate, delay: 0.7 }}>
+              Sandık kazandın! Lobide aç
+            </motion.span>
+          ) : (
+            kind === "win" && <span className="rounded-full bg-ink-950/60 px-3 py-1 text-ink-300">Sandığa {CHEST_WINS - me.chestProgress} galibiyet</span>
           )}
         </div>
 
@@ -1094,9 +1197,15 @@ function MatchEnd({
         <GameButton tone="ghost" onPress={onLobby}>
           Lobi
         </GameButton>
-        <GameButton onPress={onAgain} disabled={busy}>
-          <RotateCcw className="size-5" strokeWidth={3} /> Tekrar oyna
-        </GameButton>
+        {onRematch ? (
+          <GameButton tone="green" onPress={onRematch}>
+            <RotateCcw className="size-5" strokeWidth={3} /> Rövanş{flow.friend ? `: ${flow.friend.nickname}` : ""}
+          </GameButton>
+        ) : (
+          <GameButton onPress={onAgain} disabled={busy}>
+            <RotateCcw className="size-5" strokeWidth={3} /> Tekrar oyna
+          </GameButton>
+        )}
       </div>
     </Frame>
   );
@@ -1342,7 +1451,7 @@ function ProfileTab({ p }: { p: Profile }) {
     <div className="flex flex-col gap-4 yatay:block yatay:columns-2 yatay:gap-6 yatay:[&>*]:mb-3 yatay:[&>*]:w-full yatay:[&>*]:break-inside-avoid yatay:[&>h1]:[column-span:all]">
       <h1 className="text-3xl font-bold">Profil</h1>
       <div className="flex items-center gap-4 rounded-3xl bg-ink-950/45 p-4">
-        <TeamEmblem color={p.color} className="size-16 shrink-0" />
+        <Avatar color={p.color} frame={p.frame} className="size-16" />
         <div className="min-w-0 flex-1">
           <label className="text-sm font-bold text-ink-300" htmlFor="profil-ad">
             Takma ad
@@ -1371,6 +1480,7 @@ function ProfileTab({ p }: { p: Profile }) {
       </div>
       <p className="text-base font-bold text-ink-300">Sınıf</p>
       <GradePicker grade={p.grade} onPick={(grade) => updateProfile({ grade, subject: "karisik", unit: "hepsi" })} />
+      <Collection p={p} />
       <div className="grid grid-cols-3 gap-2">
         {[
           [p.history.length, "maç"],

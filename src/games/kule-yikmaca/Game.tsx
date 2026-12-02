@@ -1,5 +1,6 @@
 "use client";
 
+import { Coach, useCoach } from "../shared/coach";
 import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botShot } from "./bot";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
@@ -141,6 +142,8 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   });
   // Dev sapan çekilir: `pull` çekiş sürerken açı ve gücü taşır; sahne yolun başını çizer.
   const [pull, setPull] = useState<Launch | null>(null);
+  // Öğretici: telefonda ilk atışlarda el, sapanı geri ve aşağı çekmeyi gösterir.
+  const coach = useCoach("kule-atis", Boolean(solo) && pulling);
   const drag = useRef<{ id: number; x: number; y: number } | null>(null);
   // Parmağın çekiş çizgisi (sahne kutusuna göre): sapanın lastiği gibi, dokunulan yerden parmağa uzanır.
   const [band, setBand] = useState<{ x0: number; y0: number; x1: number; y1: number } | null>(null);
@@ -167,10 +170,11 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
       if (!pulling || s.aimStart === null) return;
       // Kilit açılmadan bırakılan sapan, kilidin açıldığı anda atmış sayılır.
       const now = Math.max(clock(), s.aimStart + AIM_LOCK_MS);
+      coach.done();
       if (s.aimStart !== null) recordMove(solo, `tas:${roundOf(s)}`, now - s.aimStart, [launch.angle, launch.power]);
       dispatch({ type: "fire", launch, now });
     },
-    [pulling, dispatch, solo, s],
+    [pulling, dispatch, solo, s, coach],
   );
   /** Parmağın çekiş vektöründen açı ve güç: geri ve aşağı çekilen sapan ileri ve yukarı atar. */
   const pullFrom = (e: React.PointerEvent<HTMLDivElement>): Launch | null => {
@@ -331,6 +335,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
         }}
       >
         <SiegeStage input={sceneInput} teams={sceneTeams} ruler={ruler} reducedMotion={reducedMotion} onImpact={onImpact} onFinale={onFinale} />
+        {coach.show && pull === null && <Coach mode="drag" from={[26, 58]} to={[15, 80]} label="Geri ve aşağı çek, sonra bırak" />}
         {band && pull && (
           // Lastikler sahnenin içinde gerilir; burada yalnızca parmağın tuttuğu yer ve çekiş yönü soluk gösterilir.
           <svg className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden>

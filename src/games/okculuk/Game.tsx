@@ -18,6 +18,7 @@ import { dur, ease, spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
 import { okculuk } from "../registry";
 import { optionOrder } from "../shared/duel";
+import { Coach, useCoach } from "../shared/coach";
 import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botShot } from "./bot";
 import { archeryAudio } from "./audio";
@@ -91,6 +92,8 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
   // Yay parmakla gerilir: basılı tutunca gerilir ve nişangâh gezinir, bırakınca ok çıkar.
   const draw = useRef<{ id: number | null; drawAt: number } | null>(null);
   const [drawAt, setDrawAt] = useState<number | null>(null);
+  // Öğretici: telefonda ilk atışlarda el, basılı tutup bırakmayı gösterir.
+  const coach = useCoach("okculuk-atis", Boolean(solo) && canShoot);
   const drawSource = useCallback(() => draw.current?.drawAt ?? null, []);
   const startDraw = (id: number | null) => {
     const at = clock();
@@ -102,6 +105,7 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
     draw.current = null;
     setDrawAt(null);
     if (!d || !canShoot) return;
+    coach.done();
     if (s.aimStart !== null) recordMove(solo, `ok:${s.asked}`, d.drawAt - s.aimStart, [now - d.drawAt]);
     dispatch({ type: "shoot", drawAt: d.drawAt, now });
   };
@@ -287,6 +291,7 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
         }}
       >
         <ArcheryStage input={sceneInput} teams={sceneTeams} reducedMotion={reducedMotion} onContact={onContact} onShotDone={onShotDone} onFinale={onFinale} />
+        {coach.show && drawAt === null && <Coach mode="hold" to={[45, 58]} label="Basılı tut, nişangâh ortadayken bırak" />}
         <Scoreboard teams={teams} score={shownScore} shots={s.shots.slice(0, contacted)} label={s.overtime ? "UZATMA" : `Soru ${s.asked}/${settings.questions}`} compact={!expanded} />
         {(s.phase === "aim" || (s.phase === "result" && lastShot && contacted >= s.shots.length)) && (s.shooter !== null || lastShot) && (
           <div className={`pointer-events-none absolute bottom-3 aspect-[5/6] h-[58%] max-h-[30rem] min-h-[10rem] sm:bottom-5 ${scene3d ? "left-3 sm:left-5" : "right-3 sm:right-5"}`}>

@@ -20,6 +20,7 @@ import { dur, ease, spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
 import { yediBolge } from "../registry";
 import { optionOrder } from "../shared/duel";
+import { useCoach } from "../shared/coach";
 import { BOT_SIDE, botRng, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { TEAM_STYLES } from "../teams";
 import type { GameProps, Team } from "../types";
@@ -114,16 +115,19 @@ export default function YediBolge({ config, deck, onRestart, solo }: GameProps) 
 
   // Oyuncunun hamlesi: haritada bir bölgeye dokunur (tahtada hamle sırası kimdeyse o takım).
   const armed = moving && !botTurn && now - s.moveStart! >= MOVE_LOCK_MS;
+  // Öğretici: telefonda ilk hamlelerde el, dokunulacak bölgeyi gösterir.
+  const coach = useCoach("yedi-bolge-hamle", Boolean(solo) && armed);
   const pick = useCallback(
     (region: number) => {
       if (s.phase !== "move" || s.mover === null || s.moveStart === null || (solo && s.mover === BOT_SIDE)) return;
       const at = clock();
       if (at - s.moveStart < MOVE_LOCK_MS || !targets(s, s.mover).some((t) => t.region === region)) return;
+      coach.done();
       recordMove(solo, `hamle:${s.asked}`, at - s.moveStart, [region]);
       sfx.tap();
       dispatch({ type: "move", side: s.mover, region, now: at });
     },
-    [s, solo, dispatch],
+    [s, solo, dispatch, coach],
   );
   // Süre dolunca en iyi hamle kendiliğinden yapılır (rakibin süresini rakibin telefonu izler).
   useEffect(() => {
@@ -241,7 +245,7 @@ export default function YediBolge({ config, deck, onRestart, solo }: GameProps) 
         className={`stage-scene relative mx-3 min-h-[12rem] shrink-0 overflow-hidden rounded-xl bg-ink-950 shadow-[var(--surface-light)] sm:mx-6 ${expanded ? "h-[calc(100%-15rem)] sm:h-[calc(100%-9rem)]" : "h-[34%] sm:h-[46%]"}`}
         style={{ transition: `height var(--dur-scene) var(--ease-out)` }}
       >
-        <MapScene state={s} teams={mapTeams} pickable={armed && s.mover !== null ? targets(s, s.mover) : []} onPick={pick} reducedMotion={reducedMotion} className="pt-12 pb-1 sm:pt-16 yatay:pt-9 yatay:pb-14" />
+        <MapScene state={s} teams={mapTeams} pickable={armed && s.mover !== null ? targets(s, s.mover) : []} onPick={pick} coachRegion={coach.show && s.mover !== null ? autoMove(s, s.mover).region : null} reducedMotion={reducedMotion} className="pt-12 pb-1 sm:pt-16 yatay:pt-9 yatay:pb-14" />
         <ScoreBar teams={teams} state={s} label={`Soru ${s.asked}/${settings.questions}`} />
         <AnimatePresence>
           {s.phase === "finished" && finaleDone && (

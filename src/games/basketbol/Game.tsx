@@ -19,6 +19,7 @@ import { sfx } from "@/lib/sound";
 import { basketbol } from "../registry";
 import { difficultyOf } from "../shared/difficulty";
 import { optionOrder } from "../shared/duel";
+import { Coach, useCoach } from "../shared/coach";
 import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botRange, botShot } from "./bot";
 import { basketAudio } from "./audio";
@@ -158,6 +159,8 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
     }
   }, [s.phase, s.overtime, s.shooter, s.shots, showResults]);
 
+  // Öğretici: telefonda ilk atışlarda el, basılı tutup bırakmayı gösterir.
+  const coach = useCoach("basketbol-atis", Boolean(solo) && canShoot);
   const pick = useCallback(
     (range: Range) => {
       const now = clock();
@@ -175,9 +178,10 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
     setPressAt(null);
     if (!canShoot) return;
     const now = clock();
+    coach.done();
     if (s.meterStart !== null) recordMove(solo, `atis:${s.asked}`, pressAt - s.meterStart, [now - pressAt]);
     dispatch({ type: "shoot", pressAt, now });
-  }, [canShoot, pressAt, dispatch, solo, s.meterStart, s.asked]);
+  }, [canShoot, pressAt, dispatch, solo, s.meterStart, s.asked, coach]);
   const next = useCallback(() => dispatch({ type: "next", now: clock() }), [dispatch]);
   const onContact = useCallback((index: number) => setContacted((n) => Math.max(n, index + 1)), []);
   const onShotDone = useCallback((index: number) => {
@@ -298,6 +302,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
         }}
       >
         <BasketStage input={sceneInput} teams={sceneTeams} reducedMotion={reducedMotion} onContact={onContact} onShotDone={onShotDone} onFinale={onFinale} />
+        {coach.show && pressAt === null && <Coach mode="hold" to={[50, 60]} label="Basılı tut, iğne yeşildeyken bırak" />}
         <Scoreboard teams={teams} score={shownScore} shots={s.shots.slice(0, contacted)} label={s.overtime ? "UZATMA" : `Soru ${s.asked}/${settings.questions}`} compact={!expanded} />
         <AnimatePresence>
           {s.phase === "finished" && finaleDone && (

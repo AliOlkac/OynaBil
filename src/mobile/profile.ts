@@ -6,6 +6,7 @@ import type { AnswerLog } from "@/games/types";
 import type { Trace } from "@/games/shared/solo";
 import { createLocalStore } from "@/lib/store";
 import { applyMatch, startRank, type MatchChange, type Outcome, type Rank } from "./league";
+import { chestsAfter, openChest, streakAfter, type Reward, type Streak } from "./rewards";
 
 /**
  * Mobil prototipin oyuncu kaydı: telefonda saklanır (sunucu yok). Lig basamağı, kalkanlar, maç geçmişi
@@ -50,6 +51,15 @@ export type Profile = {
   stats: Record<string, { right: number; total: number }>;
   /** Günlük görevin ödülünün verildiği gün (YYYY-AA-GG). */
   questDay: string | null;
+  /** Günlük seri: üst üste maç oynanan gün sayısı. */
+  streak: Streak;
+  /** Açılmayı bekleyen sandıklar ve sıradaki sandığa doğru galibiyetler. */
+  chests: number;
+  chestProgress: number;
+  /** Sandıklardan çıkan koleksiyon parçaları; seçili unvan ve amblem çerçevesi. */
+  items: string[];
+  title: string | null;
+  frame: string | null;
   /** Gerçek rakiplerle eşleş (çevrimiçi); kapalıysa ya da ağ yoksa rakip bilgisayardır. */
   online: boolean;
   /** Yarıda kalan maç: sayfa yenilense de sürer. */
@@ -66,10 +76,10 @@ export type ActiveMatch = {
   /** Arkadaşın bekleyen maçı yoktu: bu maçın kaydı ona meydan okuma olarak gider. */
   forFriend?: { id: string; name: string };
   /** Canlı maç: rakip aynı anda oynuyor (oda kodu, maçı kuran mı, rakibin lig basamağı). */
-  live?: { room: string; host: boolean; step: number };
+  live?: { room: string; host: boolean; step: number; /** Rövanş için: rakip arkadaş. */ friend?: { friend_id: string; nickname: string; color: TeamColor } };
 };
 
-const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", unit: "hepsi", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, online: true, active: null };
+const FRESH: Profile = { ready: false, name: "", grade: 7, color: "kobalt", subject: "karisik", unit: "hepsi", game: "sirayla", rank: startRank(), shields: 0, history: [], stats: {}, questDay: null, streak: { days: 0, last: null }, chests: 0, chestProgress: 0, items: [], title: null, frame: null, online: true, active: null };
 
 export const profileStore = createLocalStore<Profile>("oynabil.mobil.v1", FRESH);
 export const useProfile = () => ({ ...FRESH, ...profileStore.use() });
@@ -103,7 +113,7 @@ export function weakUnits(stats: Profile["stats"], limit = 3): { unit: string; r
     .slice(0, limit);
 }
 
-export type MatchOutcome = MatchChange & { record: MatchRecord; questDone: boolean };
+export type MatchOutcome = MatchChange & { record: MatchRecord; questDone: boolean; /** Maçtan sonraki seri; `streakGrew` bugün ilk maçsa doğrudur. */ streakDays: number; streakGrew: boolean; chestsEarned: number };
 
 /** Biten maçı kayda işler. Aynı maç (sessionId) ikinci kez işlenmez. */
 export function recordMatch(
@@ -121,16 +131,21 @@ export function recordMatch(
   const today = dayKey(now);
   const questDone = p.questDay !== today && history.filter((h) => dayKey(h.at) === today).length >= QUEST_MATCHES;
   if (questDone) shields = Math.min(MAX_SHIELDS, shields + 1);
+  const streak = streakAfter(p.streak, now);
+  const chest = chestsAfter(p, outcome === "win", p.streak, streak);
   const profile: Profile = {
     ...p,
     rank: change.rank,
     shields,
+    streak,
+    chests: chest.chests,
+    chestProgress: chest.chestProgress,
     history,
     stats: addStats(p.stats, m.log.filter((l) => l.teamId === PLAYER_ID)),
     questDay: questDone ? today : p.questDay,
     active: null,
   };
-  return { profile, outcome: { ...change, record, questDone } };
+  return { profile, outcome: { ...change, record, questDone, streakDays: streak.days, streakGrew: streak !== p.streak, chestsEarned: chest.earned } };
 }
 
 export const BOT_NAMES = ["Deniz_K", "MaviRoket", "Zeynep34", "Poyraz", "AtaTürkmen", "Elif.06", "Kaptan35", "Ada_Su", "Rüzgâr", "Yıldız07", "Efe_Can", "Bilge"];
@@ -143,4 +158,22 @@ export function winStreak(p: Pick<Profile, "history">): number {
   let n = 0;
   for (let i = p.history.length - 1; i >= 0 && p.history[i].outcome === "win"; i--) n++;
   return n;
+}
+
+/** Bekleyen bir sandığı açar: parça koleksiyona girer (ilk unvan ve çerçeve kendiliğinden takılır), kalkan eklenir. */
+export function unlockChest(p: Profile, roll: number, pick: number): { profile: Profile; reward: Reward } | null {
+  if (p.chests <= 0) return null;
+  const reward = openChest(p.items, roll, pick);
+  const base = { ...p, chests: p.chests - 1 };
+  if (reward.kind === "kalkan") return { profile: { ...base, shields: Math.min(MAX_SHIELDS, p.shields + 1) }, reward };
+  const { item } = reward;
+  return {
+    profile: {
+      ...base,
+      items: [...p.items, item.id],
+      title: item.kind === "unvan" && p.title === null ? item.id : p.title,
+      frame: item.kind === "cerceve" && p.frame === null ? item.id : p.frame,
+    },
+    reward,
+  };
 }

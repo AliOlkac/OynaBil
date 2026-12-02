@@ -20,6 +20,7 @@ import { penalti } from "../registry";
 import { optionOrder } from "../shared/duel";
 import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
 import { botKick } from "./bot";
+import { Coach, useCoach } from "../shared/coach";
 import { penaltyAudio } from "./audio";
 import { TEAM_STYLES } from "../teams";
 import type { GameProps, Team } from "../types";
@@ -169,6 +170,8 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
     }
   }, [s.phase, s.suddenDeath, s.kicks.length, showResults]);
 
+  // Öğretici: telefonda ilk şutlarda el, toptan kaleye doğru çizgiyi gösterir.
+  const coach = useCoach("penalti-sut", Boolean(solo) && armed && !botTurn);
   // Kaydırmalı şut: sahnede kaleye doğru çizilen çizgi hedefi, gücü ve falsoyu verir (sayı tuşları da vurur).
   const shoot = useCallback(
     (sw: Swipe) => {
@@ -176,10 +179,11 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
       const now = clock();
       // Canlı maçta süre dolduktan sonra çizilen şut sayılmaz (iki telefon aynı sonucu görsün).
       if (liveKick && s.kickDeadline != null && now > s.kickDeadline) return;
+      coach.done();
       if (s.kickStart !== null) recordMove(solo, `sut:${s.asked}`, now - s.kickStart, [sw.x, sw.y, sw.power, sw.curve]);
       dispatch({ type: "kick", ...sw, now });
     },
-    [dispatch, botTurn, solo, s.kickStart, s.asked, liveKick, s.kickDeadline],
+    [dispatch, botTurn, solo, s.kickStart, s.asked, liveKick, s.kickDeadline, coach],
   );
   // Gerçek rakipte şutun yönü, gücü, falsosu ve zamanı onun kaydından gelir.
   const kickMove = rivalMove(solo, `sut:${s.asked}`);
@@ -334,6 +338,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
         }}
       >
         <PenaltyStage input={sceneInput} teams={sceneTeams} reducedMotion={reducedMotion} onKick={shoot} onContact={onContact} onKickDone={onKickDone} onFinale={onFinale} />
+        {coach.show && trail === null && <Coach mode="swipe" from={[50, 74]} to={[39, 34]} label="Toptan kaleye doğru hızlıca çiz" />}
         <AnimatePresence>
           {trail && trail.points.length > 1 && shooter && (
             <motion.svg

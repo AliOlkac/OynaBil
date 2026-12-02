@@ -210,3 +210,10 @@ Kapalı beta en önemli adımdır. Okullarda gerçek çocuklarla oynatıp eşle�
 3. **Okul bağlantısı:** Öğrenciler okul ve sınıf koduyla mı girer, serbest kayıtla mı? Okul koduyla girmek güvenlik ve sınıf ligi için kolaylık sağlar.
 4. **Videoların kaynağı:** Kendi çekimleriniz, öğretmenlerin yüklemesi ya da lisanslı içerik.
 5. **Uygulamanın adı ve marka:** Tahta sürümüyle aynı (OynaBil) mı kalacak?
+
+## Öğretici, günlük seri ve sandık (0.9.0)
+
+- **Öğretici** (`src/games/shared/coach.tsx`): bir oyunun hamlesi ilk kez geldiğinde sahnede hareket eden bir el ne yapılacağını gösterir (penaltıda çizgi, basket ve okta basılı tutma, sapanda çekme, haritada bölgeye dokunma). Hamle iki kez yapılınca bir daha görünmez. Yeni oyuncunun ilk maçında rakip bilerek zayıftır.
+- **Günlük seri** (`src/mobile/rewards.ts`): üst üste maç oynanan gün sayısı. Lobide alevle görünür; bugün oynanmadıysa alev soluktur ve uyarı çıkar.
+- **Sandık:** her üç galibiyet ve serinin 3., 7., 14. ve 30. günü bir sandık kazandırır. Sandıktan koleksiyon parçası çıkar: 12 unvan ve 6 amblem çerçevesi (sıradan, nadir, efsane). Parçalar yalnızca görünüştür. Koleksiyon tamamlanınca sandıktan kalkan çıkar. Seçim Profil'deki Koleksiyon bölümünden yapılır.
+

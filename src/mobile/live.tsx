@@ -24,7 +24,10 @@ export function LiveHost({
   prepare,
   onStart,
   onClose,
+  auto,
 }: {
+  /** Rövanş: bu oyunla davet hemen gönderilir. */
+  auto?: LiveGameId;
   p: Profile;
   me: LivePlayer | null;
   friend: Pick<FriendRow, "friend_id" | "nickname" | "color">;
@@ -33,7 +36,7 @@ export function LiveHost({
   onStart: (active: ActiveMatch, session: LiveSession, room: string) => void;
   onClose: () => void;
 }) {
-  const [game, setGame] = useState<LiveGameId>(isLiveGame(p.game) ? p.game : "penalti");
+  const [game, setGame] = useState<LiveGameId>(auto ?? (isLiveGame(p.game) ? p.game : "penalti"));
   const [state, setState] = useState<"secim" | "hazirlaniyor" | "bekliyor" | "ret" | "sure" | "hata">("secim");
   const hosting = useRef<Hosting | null>(null);
   useEffect(() => () => hosting.current?.cancel(), []);
@@ -58,6 +61,16 @@ export function LiveHost({
     hosting.current = h;
     setState("bekliyor");
   };
+
+  // Rövanşta oyuncu kimliği hazır olur olmaz davet kendiliğinden gider.
+  const started = useRef(false);
+  useEffect(() => {
+    if (!auto || !me || started.current) return;
+    started.current = true;
+    void invite();
+    // Yalnızca kimlik hazır olduğunda bir kez çalışır.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [auto, me]);
 
   return (
     <div className="board flex h-dvh flex-col bg-ink-950">
@@ -150,7 +163,7 @@ export function LiveHost({
 export function InviteCard({ invite, busy, failed, onAccept, onDecline }: { invite: Invite; busy: boolean; failed: boolean; onAccept: () => void; onDecline: () => void }) {
   const style = TEAM_STYLES[invite.from.color] ?? TEAM_STYLES.mercan;
   return (
-    <div className="absolute inset-x-0 top-0 z-40 px-3 pt-[max(0.75rem,env(safe-area-inset-top))]" role="alertdialog" aria-label="Canlı maç daveti">
+    <div className="fixed inset-x-0 top-0 z-40 px-3 pt-[max(0.75rem,env(safe-area-inset-top))]" role="alertdialog" aria-label="Canlı maç daveti">
       <motion.div className="mx-auto flex max-w-md flex-col gap-3 rounded-3xl bg-ink-800 p-4 shadow-[0_1rem_2rem_rgb(0_0_0/0.45)] outline-3 outline-kehribar" initial={{ y: -40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={spring.enter}>
         <div className="flex items-center gap-3">
           <TeamEmblem color={invite.from.color} className="size-12 shrink-0" />

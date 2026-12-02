@@ -290,3 +290,52 @@ export async function declineLive(invite: Invite) {
   say(ch, "ret", {});
   window.setTimeout(() => void c.removeChannel(ch), 1500);
 }
+
+// ---- Çevrimiçi işareti ----
+
+/** Oyuncunun durumu: uygulama açık ve lobide, ya da maçta. Uygulama kapalıysa durum yoktur. */
+export type Presence = "lobi" | "mac";
+
+/**
+ * Oyuncunun çevrimiçi olduğunu arkadaşlarına duyurur: kendi `varlik:<kimlik>` kanalında durumunu
+ * yayınlar (Supabase Realtime Presence). Uygulama kapanınca ya da bağlantı kopunca durum kendiliğinden düşer.
+ */
+export async function announcePresence(initial: Presence): Promise<{ set: (state: Presence) => void; stop: () => void }> {
+  const c = await online();
+  const me = await myPlayerId();
+  if (!c || !me) return { set: () => {}, stop: () => {} };
+  let state = initial;
+  let joined = false;
+  const ch = c.channel(`varlik:${me}`, { config: { presence: { key: me } } });
+  ch.subscribe((status) => {
+    joined = status === "SUBSCRIBED";
+    if (joined) void ch.track({ s: state });
+  });
+  return {
+    set: (next) => {
+      if (next === state) return;
+      state = next;
+      if (joined) void ch.track({ s: state });
+    },
+    stop: () => void c.removeChannel(ch),
+  };
+}
+
+/** Arkadaşların çevrimiçi durumunu izler; durum değiştikçe `onChange` bütün arkadaşların durumuyla çağrılır. */
+export async function watchPresence(friendIds: readonly string[], onChange: (states: Record<string, Presence | null>) => void): Promise<() => void> {
+  const c = await online();
+  if (!c || friendIds.length === 0) return () => {};
+  const states: Record<string, Presence | null> = {};
+  const channels = friendIds.map((id) => {
+    const ch = c.channel(`varlik:${id}`);
+    ch.on("presence", { event: "sync" }, () => {
+      const here = Object.values(ch.presenceState()).flat() as { s?: string }[];
+      states[id] = here.length === 0 ? null : here.some((h) => h.s === "mac") ? "mac" : "lobi";
+      onChange({ ...states });
+    });
+    ch.subscribe();
+    return ch;
+  });
+  return () => channels.forEach((ch) => void c.removeChannel(ch));
+}
+
