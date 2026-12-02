@@ -851,7 +851,7 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
               {active.live ? (
                 <p className="-mt-1.5 rounded-full bg-mercan px-2.5 py-0.5 text-xs font-bold text-ink-950">● CANLI</p>
               ) : (
-                active.online && <p className="-mt-1.5 rounded-full bg-zumrut/20 px-2.5 py-0.5 text-xs font-bold text-zumrut">{active.online.friend ? "Arkadaşın" : "Gerçek oyuncu"}</p>
+                active.online && <p className="-mt-1.5 rounded-full bg-ink-700 px-2.5 py-0.5 text-xs font-bold text-ink-300">Kayıt</p>
               )}
             </motion.div>
           ) : (
