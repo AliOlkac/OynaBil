@@ -46,15 +46,15 @@ export function DuelQuestion({
   pending?: number | null;
 }) {
   return (
-    <section className="flex min-h-0 flex-1 flex-col px-3 pt-3 pb-3 sm:px-8">
+    <section className="flex min-h-0 flex-1 flex-col px-3 pt-3 pb-3 sm:px-8 yatay:mx-auto yatay:w-full yatay:max-w-[62rem] yatay:px-2 yatay:pt-2 yatay:pb-1">
       <div className="flex items-start gap-4 sm:gap-6">
         <div className="min-w-0 flex-1">
           {meta}
-          <h2 className={`mt-1.5 leading-tight font-bold text-balance ${question.prompt.length > 90 ? "text-xl sm:text-3xl" : "text-2xl sm:text-4xl"}`}>{question.prompt}</h2>
+          <h2 className={`mt-1.5 leading-tight font-bold text-balance yatay:mt-0.5 yatay:text-pretty ${question.prompt.length > 90 ? "text-xl sm:text-3xl yatay:text-xl" : "text-2xl sm:text-4xl yatay:text-2xl"}`}>{question.prompt}</h2>
         </div>
         {timer}
       </div>
-      <div className={`mt-3 grid grid-cols-1 gap-3 sm:min-h-0 sm:flex-1 sm:gap-6 ${only === undefined ? "sm:grid-cols-2" : "min-h-0 flex-1"}`}>
+      <div className={`mt-3 grid grid-cols-1 gap-3 sm:min-h-0 sm:flex-1 sm:gap-6 yatay:mt-2 ${only === undefined ? "sm:grid-cols-2" : "min-h-0 flex-1"}`}>
         {([0, 1] as const).filter((side) => only === undefined || side === only).map((side) => (
           <DuelSidePanel
             key={side}
@@ -117,8 +117,9 @@ function DuelSidePanel({
   const closed = disabled || decided || locked || pending !== null;
 
   return (
-    <div data-side={side} className="relative flex min-h-0 flex-col rounded-xl p-2 sm:p-3" style={{ background: style.soft, boxShadow: won ? `inset 0 0 0 0.25rem ${style.base}` : undefined }}>
-      <div className={`flex items-center gap-2 px-1 ${side === 1 ? "flex-row-reverse" : ""}`}>
+    <div data-side={side} className="relative flex min-h-0 flex-col rounded-xl p-2 sm:p-3 yatay:p-2" style={{ background: style.soft, boxShadow: won ? `inset 0 0 0 0.25rem ${style.base}` : undefined }}>
+      {/* Yatay telefonda tek taraf vardır: takım adı satırı yer kaplamasın, yalnız sonuç rozeti kalır. */}
+      <div className={`flex items-center gap-2 px-1 ${side === 1 ? "flex-row-reverse" : ""} ${solo ? "yatay:absolute yatay:top-1 yatay:right-2 yatay:z-10 yatay:[&>span:first-of-type]:hidden yatay:[&>svg]:hidden" : ""}`}>
         <TeamEmblem color={team.color} className="size-6 shrink-0" />
         <span className="truncate text-lg font-bold" style={{ color: style.base }}>
           {team.name}
@@ -148,7 +149,7 @@ function DuelSidePanel({
           )}
         </AnimatePresence>
       </div>
-      <div className={`relative mt-2 grid min-h-0 flex-1 auto-rows-[minmax(3.25rem,1fr)] gap-2 sm:gap-3 ${solo ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-2"}`}>
+      <div className={`relative mt-2 grid min-h-0 flex-1 auto-rows-[minmax(3.25rem,1fr)] gap-2 sm:gap-3 ${solo ? "grid-cols-1 sm:grid-cols-2 yatay:mt-0" : "grid-cols-2"}`}>
         {order.map((original, shown) => {
           const correct = original === question.correctIndex;
           const picked = duel.picked[side] === original;

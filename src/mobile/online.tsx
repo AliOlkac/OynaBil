@@ -223,7 +223,7 @@ export function FriendsTab({
   if (!onlineConfigured()) return <p className="text-base text-ink-300">Bu sürümde çevrimiçi oyun yok.</p>;
   if (!p.online)
     return (
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-4 yatay:block yatay:columns-2 yatay:gap-6 yatay:[&>*]:mb-3 yatay:[&>*]:w-full yatay:[&>*]:break-inside-avoid yatay:[&>h1]:[column-span:all]">
         <h1 className="text-3xl font-bold">Arkadaşlar</h1>
         <Panel className="flex flex-col gap-3">
           <p className="text-lg font-bold">Arkadaşlarınla oynamak için çevrimiçi oyunu aç.</p>
@@ -268,7 +268,7 @@ export function FriendsTab({
 
   const rows = friends.state === "ok" ? friends.rows : [];
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 yatay:block yatay:columns-2 yatay:gap-6 yatay:[&>*]:mb-3 yatay:[&>*]:w-full yatay:[&>*]:break-inside-avoid yatay:[&>h1]:[column-span:all]">
       <h1 className="text-3xl font-bold">Arkadaşlar</h1>
 
       <Panel className="flex flex-col gap-2 text-center">

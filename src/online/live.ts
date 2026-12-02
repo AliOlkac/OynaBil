@@ -20,7 +20,7 @@ import type { RecordedConfig } from "./api";
  */
 
 /** Canlı oynanabilen oyunlar: ortak soru, bilen atar. */
-export const LIVE_GAMES = ["penalti", "basketbol", "okculuk", "kule-yikmaca"] as const;
+export const LIVE_GAMES = ["yedi-bolge", "penalti", "basketbol", "okculuk", "kule-yikmaca"] as const;
 export type LiveGameId = (typeof LIVE_GAMES)[number];
 export const isLiveGame = (id: string): id is LiveGameId => (LIVE_GAMES as readonly string[]).includes(id);
 

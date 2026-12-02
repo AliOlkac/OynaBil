@@ -62,6 +62,10 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
   const ticking = (s.phase === "question" && s.deadline !== null) || aiming;
   const now = useNow(ticking, aiming ? 100 : 200);
   const paused = s.phase === "question" && s.deadline === null && s.remaining !== null;
+  // Telefonda (tek oyunculu) süre duraklatılamaz; yeniden açılan maçta süre kendiliğinden sürer.
+  useEffect(() => {
+    if (solo && paused) dispatch({ type: "resume", now: clock() });
+  }, [solo, paused, dispatch]);
   // Tek oyunculu modda sağdaki takımı bilgisayar oynar.
   const botTurn = Boolean(solo) && s.shooter === BOT_SIDE;
   const duel = useSolo(solo, {
@@ -198,7 +202,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
       } else if ((key === " " || key === "enter") && ((s.phase === "result" && shotDone >= s.shots.length) || s.phase === "reveal")) {
         e.preventDefault();
         next();
-      } else if (key === "p" && s.phase === "question" && !isLive(solo)) dispatch({ type: paused ? "resume" : "pause", now: clock() });
+      } else if (key === "p" && s.phase === "question" && !solo) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     const onKeyUp = (e: KeyboardEvent) => {
       const key = e.key.toLowerCase();
@@ -271,7 +275,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
   return (
     <div className="relative flex min-h-0 flex-1 flex-col">
       <div
-        className={`relative mx-3 min-h-[12rem] shrink-0 overflow-hidden rounded-xl bg-ink-950 shadow-[var(--surface-light)] sm:mx-6 ${
+        className={`stage-scene relative mx-3 min-h-[12rem] shrink-0 overflow-hidden rounded-xl bg-ink-950 shadow-[var(--surface-light)] sm:mx-6 ${
           expanded ? "h-[calc(100%-17.5rem)] sm:h-[calc(100%-9rem)]" : "h-[34%] sm:h-[42%]"
         } ${canShoot ? "cursor-pointer touch-none" : ""}`}
         style={{ transition: `height var(--dur-scene) var(--ease-out)` }}
@@ -316,12 +320,12 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
         </AnimatePresence>
       </div>
 
-      <div className="relative min-h-0 flex-1 overflow-y-auto">
+      <div className="stage-panel relative min-h-0 flex-1 overflow-y-auto">
         <AnimatePresence mode="wait" initial={false}>
           {(s.phase === "question" || s.phase === "reveal") && q && (
             <motion.div
               key={`q-${s.asked}`}
-              className="flex min-h-full flex-col sm:h-full"
+              className="stage-question flex min-h-full flex-col sm:h-full"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 24 }}
@@ -353,12 +357,12 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
                   s.phase === "question" && (
                     <button
                       type="button"
-                      onClick={() => !isLive(solo) && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
+                      onClick={() => !solo && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
                       className="group relative shrink-0 rounded-full"
                       aria-label={paused ? "Süreyi devam ettir" : "Süreyi duraklat"}
                     >
                       <TimerRing remainingMs={remaining} totalMs={settings.seconds * 1000} paused={paused} className="size-20 text-base sm:size-24" />
-                      <span className="absolute -bottom-2 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-ink-800 px-2.5 py-0.5 text-xs font-semibold text-ink-300">
+                      <span className={`absolute -bottom-2 left-1/2 -translate-x-1/2 items-center gap-1 rounded-full bg-ink-800 px-2.5 py-0.5 text-xs font-semibold text-ink-300 ${solo ? "hidden" : "flex"}`}>
                         {paused ? <Play className="size-3 fill-current" /> : <Pause className="size-3 fill-current" />}
                         {paused ? "Devam" : "Duraklat"}
                       </span>
@@ -382,7 +386,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
           {s.phase === "aim" && shooter && (
             <motion.section
               key={`aim-${s.asked}`}
-              className="flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
+              className="stage-strip flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 24 }}
@@ -448,7 +452,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
           {(s.phase === "result" || (s.phase === "finished" && lastShot)) && (
             <motion.section
               key={`result-${s.shots.length}`}
-              className="flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
+              className="stage-strip flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 24 }}
@@ -482,7 +486,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
           {s.phase === "finished" && !lastShot && (
             <motion.section
               key="end"
-              className="flex min-h-full flex-wrap items-center justify-center gap-4 px-4 py-3 sm:gap-6 sm:px-8"
+              className="stage-strip flex min-h-full flex-wrap items-center justify-center gap-4 px-4 py-3 sm:gap-6 sm:px-8"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: dur.base, ease }}

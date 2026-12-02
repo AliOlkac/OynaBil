@@ -251,7 +251,46 @@ export const okculuk: GameDefinition = {
   questionsNeeded: (s) => Number(s.questions) + 6,
 };
 
-export const GAMES: GameDefinition[] = [bilgiYarismasi, halatCekme, kuleYikmaca, penalti, basketbol, okculuk];
+export const yediBolge: GameDefinition = {
+  id: "yedi-bolge",
+  name: "Yedi Bölge",
+  tagline: "Türkiye haritasında bölge bölge ilerle: soruyu ilk bilen hamle yapar, bölge alır, rakip kaleyi kuşatır.",
+  howTo: [
+    "Harita yedi coğrafi bölgeye ayrılır. Soldaki takımın kalesi Ege'de, sağdakinin Doğu Anadolu'dadır; öteki bölgeler başta sahipsizdir.",
+    "İki takıma aynı soru sorulur. İlk doğru cevaplayan takım hamle yapar ve haritada parlayan bölgelerden birine dokunur.",
+    "Kendi topraklarına komşu sahipsiz bölgeyi alır, rakip bölgeyi fetheder ya da kendi bölgesine burç diker. Burç bir saldırıyı karşılar.",
+    "Rakip kaleye komşu olan takım kaleyi kuşatır: her hamle bir sur yıkar, üç suru yıkılan kale düşer. Sorular bitince çok bölgesi olan kazanır.",
+  ],
+  teamCount: { min: 2, max: 2, default: 2 },
+  questionTypes: ["multiple-choice"],
+  settings: [
+    {
+      key: "questions",
+      label: "Soru sayısı",
+      kind: "choice",
+      options: [
+        { value: 8, label: "8" },
+        { value: 12, label: "12" },
+        { value: 16, label: "16" },
+      ],
+    },
+    {
+      key: "seconds",
+      label: "Soru süresi",
+      kind: "choice",
+      options: [
+        { value: 20, label: "20 sn" },
+        { value: 30, label: "30 sn" },
+        { value: 45, label: "45 sn" },
+        { value: 0, label: "Süresiz" },
+      ],
+    },
+  ],
+  defaultSettings: { questions: 12, seconds: 30 },
+  questionsNeeded: (s) => Number(s.questions),
+};
+
+export const GAMES: GameDefinition[] = [bilgiYarismasi, halatCekme, kuleYikmaca, penalti, basketbol, okculuk, yediBolge];
 
 export function getGame(id: string): GameDefinition | undefined {
   return GAMES.find((g) => g.id === id);

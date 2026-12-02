@@ -36,6 +36,7 @@ Yeni oyun icat etmeye gerek yoktur: tahta sürümündeki altı oyunun hepsi iki 
 | **Kule Yıkmaca** | Bilen dev sapanı geri çekip rakibin kulesine taş atar; kulesi önce yıkılan kaybeder | Dik ekranda çapraz kamerayla oynanır |
 | **Halat Çekme** | İki oyuncu aynı anda kendi hızında soru çözer; her doğru ipi çeker | Canlı maça en uygun mod; dik ekranda çapraz kamera |
 | **Bilgi Yarışması** | Sırayla soru, bilemeyenin sorusu çalınır | Beceri gerektirmez |
+| **Yedi Bölge** | Türkiye haritası yedi coğrafi bölgedir; iki oyuncunun birer kalesi vardır (Ege ve Doğu Anadolu). Soruyu ilk bilen haritada hamle yapar: komşu sahipsiz bölgeyi alır, rakip bölgeyi fetheder, kendi bölgesine burç diker ya da rakip kalenin bir surunu yıkar. Üç suru yıkılan kale düşer; sorular bitince çok bölgesi olan kazanır | Yeni oyun (özgün kurallar). Canlı oynanır |
 
 ### 3.3 Beceri kısmı kolay değildir
 

@@ -14,6 +14,8 @@ const config: CapacitorConfig = {
   ios: { contentInset: "never", scrollEnabled: false },
   plugins: {
     SplashScreen: { launchAutoHide: false, backgroundColor: "#0c1b3a", showSpinner: false },
+    // Oyun yatay ve tam ekran oynanır: sistem çubukları gizlenir (kenardan kaydırınca kısa süre görünür).
+    SystemBars: { hidden: true, insetsHandling: "css" },
     StatusBar: { style: "DARK", backgroundColor: "#0c1b3a", overlaysWebView: false },
   },
 };

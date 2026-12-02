@@ -16,6 +16,8 @@ export function NativeBoot() {
     void (async () => {
       const [{ SplashScreen }, { StatusBar, Style }, { App }] = await Promise.all([import("@capacitor/splash-screen"), import("@capacitor/status-bar"), import("@capacitor/app")]);
       StatusBar.setStyle({ style: Style.Dark }).catch(() => undefined);
+      // Yatay oyunda durum çubuğu yer kaplamasın.
+      StatusBar.hide().catch(() => undefined);
       SplashScreen.hide({ fadeOutDuration: 250 }).catch(() => undefined);
       const handle = await App.addListener("backButton", ({ canGoBack }) => {
         // Önce uygulama kendisi geri gider (maçtan çıkma sorusu, ana ekrana dönüş); karşılayan olmazsa

@@ -87,7 +87,7 @@ export function Sheet({ open, title, onClose, children }: { open: boolean; title
       {open && (
         <motion.div className="absolute inset-0 z-40 flex flex-col justify-end bg-ink-950/70" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose} role="dialog" aria-modal aria-label={title}>
           <motion.div
-            className="max-h-[80%] overflow-y-auto rounded-t-3xl bg-ink-800 px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]"
+            className="max-h-[80%] overflow-y-auto rounded-t-3xl bg-ink-800 px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))] yatay:mx-auto yatay:max-h-[92%] yatay:w-full yatay:max-w-2xl"
             initial={{ y: "100%" }}
             animate={{ y: 0 }}
             exit={{ y: "100%" }}

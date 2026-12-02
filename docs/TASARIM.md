@@ -234,3 +234,14 @@ Kök boyut ekrana göre ölçeklenir: 1920x1080 tahtada 20 px, 1366x768 tahtada 
 Mobil ekranlar (`/mobil`) aynı belirteçleri kullanır; oyun hissi için kurallar şunlardır: ekran başına tek ana eylem ve altın rengi yalnızca onun (`GameButton`, kalın kenarlı, basınca çöker); dokunulan her şey ekranın alt yarısında; altta dört sekme; her dokunuşta tık sesi ve kısa titreşim. Lig rozetleri kalkan biçimindedir ve `--color-lig-*` belirteçleriyle boyanır (bronz, gümüş, altın, platin, elmas, usta).
 
 Lobide oyunlar yatay kayan görsel kartlardır; her kartın zemini o oyunun sahne renklerinden bir geçiştir (Basketbol ateş ve ahşap, Okçuluk çimen, Kule Yıkmaca ufuk ve taş, Halat Çekme çamur). Seçimler (ders) alttan açılan panelde yapılır. Basamak atlama tam ekran kutlanır: rozet dönerek gelir, konfeti yağar. `prefers-reduced-motion` açıkken geçişler ve nabız durur, bilgi aynı kalır.
+
+## Yatay telefon
+
+Mobil uygulama yatay oynanır (Android ve iOS'ta yataya kilitlidir). Yatay tutulan telefon için `yatay:` Tailwind varyantı vardır (`@media (orientation: landscape) and (max-height: 540px)`, `src/app/globals.css`); dik telefon ve tahta düzenleri bundan etkilenmez.
+
+- **Kök yazı boyutu** ekran yüksekliğine göre küçülür (`clamp(11.5px, 3.3vh, 15px)`); tahta için yazılmış düzenler telefona orantılı sığar.
+- **Oyun ekranı:** sahne bütün ekranı kaplar ve arkada durur. Soru, sahnenin üstüne koyu bir örtüyle öne gelir (soru üstte, şıklar ikiye iki); cevaplanınca kaybolur ve oyun ortaya çıkar. Atış ve sonuç bilgisi alttaki ince şeritte durur; şerit dokunuşu geçirir. Sınıflar: `stage-scene`, `stage-panel`, `stage-question`, `stage-strip`.
+- **Maç üst çubuğu** yer kaplamaz: çıkış, 3D ve ses düğmeleri sahnenin köşelerinde yüzer.
+- **Uygulama ekranları:** sekmeler solda dikey bir çubuktur; ana ekran iki sütundur (oyuncu, lig ve görev solda; oyun, ders ve OYNA sağda); liste ekranları iki sütuna akar.
+- Halat Çekme ve Bilgi Yarışması'nda soru oyunun kendisidir; sahne üstte şerit, soru altta kalır.
+

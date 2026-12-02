@@ -70,6 +70,8 @@ const QUIZ_SETTINGS = { rounds: 3, seconds: 20, lgs: 0, jokers: true, steal: tru
 const PENALTY_SETTINGS = { ...MATCH_SETTINGS, keeperChoice: true };
 /** Kule Yıkmaca'da sorular bir kule yıkılana kadar sürer. */
 const SIEGE_SETTINGS = { ...MATCH_SETTINGS, untilCollapse: true };
+/** Yedi Bölge'de harita ancak on soruda şekillenir. */
+const REGION_SETTINGS = { questions: 10, seconds: 20 };
 const settingsFor = (gameId: string) =>
   gameId === "halat-cekme"
     ? TUG_SETTINGS
@@ -79,7 +81,9 @@ const settingsFor = (gameId: string) =>
         ? PENALTY_SETTINGS
         : gameId === "kule-yikmaca"
           ? SIEGE_SETTINGS
-          : MATCH_SETTINGS;
+          : gameId === "yedi-bolge"
+            ? REGION_SETTINGS
+            : MATCH_SETTINGS;
 /** Mobil maçların sorulanlar hafızası tahtadakinden ayrıdır. */
 const SECTION = "mobil";
 const PRACTICE_SIZE = 8;
@@ -133,7 +137,8 @@ async function matchFromRival(p: Profile, rival: OnlineRival, friend = false): P
       { id: "rakip", name: rival.nickname, color },
     ],
     // Kayıt eski sürümden gelse de bu sürümün kuralı geçerlidir (penaltıda kaleci seçimi).
-    settings: { ...rival.config.settings, ...(rival.gameId === "penalti" ? { keeperChoice: true } : {}) },
+    // Yedi Bölge'de rakip, kendi maçında başladığı kalede başlar (kayıttaki hamleleri o haritaya göredir).
+    settings: { ...rival.config.settings, ...(rival.gameId === "penalti" ? { keeperChoice: true } : {}), ...(rival.gameId === "yedi-bolge" ? { swap: !rival.config.settings.swap } : {}) },
     seed: rival.config.seed,
     deckIds: rival.config.deckIds,
     sessionId: newSessionId(),
@@ -160,7 +165,8 @@ async function matchFromLive(p: Profile, start: LiveStart, room: string): Promis
       { id: PLAYER_ID, name: p.name || "Sen", color: p.color },
       { id: "rakip", name: start.host.name, color },
     ],
-    settings: start.config.settings,
+    // Yedi Bölge'de harita iki telefonda aynı olmalı: kuran batıda, katılan doğuda başlar.
+    settings: start.gameId === "yedi-bolge" ? { ...start.config.settings, swap: true } : start.config.settings,
     seed: start.config.seed,
     deckIds: start.config.deckIds,
     sessionId: newSessionId(),
@@ -256,6 +262,12 @@ export function MobileApp() {
       stop();
     };
   }, [p.ready, p.online]);
+  // Cevaplanmayan davet süresi dolunca kendiliğinden kapanır.
+  useEffect(() => {
+    if (!invite) return;
+    const id = window.setTimeout(() => setInvite((cur) => (cur?.room === invite.room ? null : cur)), 90_000);
+    return () => window.clearTimeout(id);
+  }, [invite]);
   const me = (id: string): LivePlayer => ({ id, name: p.name || "Oyuncu", color: p.color, step: p.rank.step });
   const [myId, setMyId] = useState<string | null>(null);
   useEffect(() => {
@@ -367,7 +379,7 @@ export function MobileApp() {
     );
 
   return (
-    <Frame>
+    <Frame className="yatay:flex-row">
       {invite && (
         <InviteCard
           invite={invite}
@@ -381,7 +393,7 @@ export function MobileApp() {
           }}
         />
       )}
-      <div className="min-h-0 flex-1 overflow-y-auto px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-4">
+      <div className="min-h-0 flex-1 overflow-y-auto px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-4 yatay:pt-3 yatay:pr-[max(1.25rem,env(safe-area-inset-right))] yatay:pb-3 yatay:pl-5">
         <motion.div key={tab} className="min-h-full" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, ease }}>
           {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={() => void play()} />}
           {tab === "lig" && <LeagueTab p={p} />}
@@ -390,7 +402,10 @@ export function MobileApp() {
           {tab === "arkadas" && <FriendsTab p={p} busy={busy} notice={notice} onLive={(friend) => setFlow({ kind: "live-host", friend })} />}
         </motion.div>
       </div>
-      <nav className="grid shrink-0 grid-cols-5 bg-ink-950 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]" aria-label="Bölümler">
+      <nav
+        className="grid shrink-0 grid-cols-5 bg-ink-950 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] yatay:order-first yatay:w-[calc(5rem+env(safe-area-inset-left))] yatay:grid-cols-1 yatay:content-center yatay:gap-1 yatay:py-2 yatay:pr-1.5 yatay:pl-[max(0.375rem,env(safe-area-inset-left))]"
+        aria-label="Bölümler"
+      >
         {(
           [
             ["ana", "Ana", Home],
@@ -423,7 +438,7 @@ export function MobileApp() {
 function Frame({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return (
     <div className="board h-dvh bg-ink-950">
-      <div className={`relative mx-auto flex h-full max-w-md flex-col overflow-hidden bg-[radial-gradient(120%_70%_at_50%_0%,var(--color-ink-700),var(--color-ink-900)_70%)] ${className}`}>{children}</div>
+      <div className={`relative mx-auto flex h-full max-w-md flex-col overflow-hidden bg-[radial-gradient(120%_70%_at_50%_0%,var(--color-ink-700),var(--color-ink-900)_70%)] yatay:max-w-none ${className}`}>{children}</div>
     </div>
   );
 }
@@ -432,12 +447,15 @@ function Welcome() {
   const [name, setName] = useState("");
   const [grade, setGrade] = useState<Grade>(7);
   return (
-    <Frame className="justify-center gap-5 px-6">
+    <Frame className="justify-center gap-5 px-6 yatay:flex-row yatay:items-center yatay:gap-10 yatay:px-12">
+      <div className="contents yatay:flex yatay:w-[36%] yatay:flex-col yatay:gap-3">
       <LeagueShield step={0} className="mx-auto size-28" />
       <h1 className="text-center text-4xl font-bold">
         OynaBil <span className="text-kehribar">Mobil</span>
       </h1>
       <p className="text-center text-lg text-ink-300">Soruyu bil, atışı yap, ligde yüksel.</p>
+      </div>
+      <div className="contents yatay:flex yatay:flex-1 yatay:flex-col yatay:gap-4">
       <label className="text-base font-bold text-ink-300" htmlFor="mobil-ad">
         Takma adın
       </label>
@@ -456,6 +474,7 @@ function Welcome() {
       <GameButton onPress={() => updateProfile({ ready: true, name: name.trim() || "Oyuncu", grade })} className="mt-2 !text-2xl">
         Başla
       </GameButton>
+      </div>
     </Frame>
   );
 }
@@ -491,6 +510,7 @@ const GAME_ART: Record<MobileGameId | "sirayla", { tip: string; from: string; to
   "kule-yikmaca": { tip: "Soruyu bil, sapanı geri çek, pencereye nişan al ve bırak!", from: "var(--color-ufuk)", to: "var(--color-tas-koyu)" },
   "halat-cekme": { tip: "Hızlı ve doğru cevapla, ipi kendine çek.", from: "var(--color-camur-parlak)", to: "var(--color-camur-koyu)" },
   "bilgi-yarismasi": { tip: "Sırayla soru. Rakip bilemezse soruyu çal.", from: "var(--color-kobalt)", to: "var(--color-kobalt-deep)" },
+  "yedi-bolge": { tip: "Soruyu bil, haritada bölge al, rakip kaleyi kuşat!", from: "var(--color-firuze-deep)", to: "var(--color-ink-800)" },
 };
 
 function GameCard({ id, on, onPick }: { id: MobileGameId | "sirayla"; on: boolean; onPick: () => void }) {
@@ -503,7 +523,7 @@ function GameCard({ id, on, onPick }: { id: MobileGameId | "sirayla"; on: boolea
         tap();
         onPick();
       }}
-      className={`relative flex h-36 w-28 shrink-0 snap-center flex-col items-center justify-end overflow-hidden rounded-3xl pb-2.5 transition-transform ${on ? "scale-100 outline-4 outline-kehribar" : "scale-[0.94] opacity-80"}`}
+      className={`relative flex h-36 w-28 shrink-0 snap-center yatay:h-32 yatay:w-[6.5rem] flex-col items-center justify-end overflow-hidden rounded-3xl pb-2.5 transition-transform ${on ? "scale-100 outline-4 outline-kehribar" : "scale-[0.94] opacity-80"}`}
       style={{ background: `linear-gradient(165deg, ${art.from}, ${art.to})`, transitionDuration: "var(--dur-base)" }}
     >
       <span className="absolute inset-x-0 top-3 grid place-items-center">
@@ -548,7 +568,9 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
   const subject = subjects.find((s) => s.id === p.subject);
   const nextGame = p.game === "sirayla" ? MOBILE_GAMES[p.history.length % MOBILE_GAMES.length] : p.game;
   return (
-    <div className="flex min-h-full flex-col gap-3.5">
+    <div className="flex min-h-full flex-col gap-3.5 yatay:grid yatay:min-h-[calc(100dvh-1.5rem)] yatay:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] yatay:grid-rows-[auto_1fr] yatay:gap-x-5 yatay:gap-y-2.5">
+      {/* Yatay telefonda sol sütun: oyuncu, lig ve günlük görev; sağ sütun: oyun, ders ve OYNA. */}
+      <div className="contents yatay:col-start-1 yatay:row-start-1 yatay:flex yatay:flex-col yatay:gap-2.5">
       <header className="flex items-center gap-3">
         <TeamEmblem color={p.color} className="size-11" />
         <div className="min-w-0 flex-1 leading-tight">
@@ -566,7 +588,7 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
       </header>
 
       <motion.div className="flex items-center gap-4 rounded-3xl bg-ink-950/45 p-3.5" initial={{ scale: 0.94, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={spring.enter}>
-        <LeagueShield step={p.rank.step} className="size-24 shrink-0 drop-shadow-[0_0.4rem_0_rgb(0_0_0/0.35)]" />
+        <LeagueShield step={p.rank.step} className="size-24 shrink-0 drop-shadow-[0_0.4rem_0_rgb(0_0_0/0.35)] yatay:size-20" />
         <div className="min-w-0 flex-1">
           <p className="text-3xl leading-tight font-bold" style={{ color: tier.color }}>
             {rankName(p.rank.step)}
@@ -577,14 +599,16 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
           </p>
         </div>
       </motion.div>
+      </div>
 
-      <div className="-mx-4 flex snap-x snap-mandatory gap-2 overflow-x-auto px-4 py-1.5 [scrollbar-width:none]" role="group" aria-label="Oyun">
+      <div className="contents yatay:col-start-2 yatay:row-span-2 yatay:row-start-1 yatay:flex yatay:min-w-0 yatay:flex-col yatay:justify-center yatay:gap-2.5">
+      <div className="-mx-4 flex snap-x snap-mandatory gap-2 overflow-x-auto px-4 py-1.5 [scrollbar-width:none] yatay:mx-0 yatay:px-1" role="group" aria-label="Oyun">
         <GameCard id="sirayla" on={p.game === "sirayla"} onPick={() => updateProfile({ game: "sirayla" })} />
         {MOBILE_GAMES.map((g) => (
           <GameCard key={g} id={g} on={p.game === g} onPick={() => updateProfile({ game: g })} />
         ))}
       </div>
-      <p className="-mt-1.5 min-h-10 text-center text-base leading-tight text-ink-300">{GAME_ART[p.game].tip}</p>
+      <p className="-mt-1.5 min-h-10 text-center text-base leading-tight text-ink-300 yatay:mt-0 yatay:min-h-0 yatay:truncate">{GAME_ART[p.game].tip}</p>
 
       <button
         type="button"
@@ -613,7 +637,10 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
       </motion.div>
       {notice && <p className="text-center text-base font-semibold text-mercan">{notice}</p>}
 
-      <div className="mt-auto flex items-center gap-3 rounded-2xl bg-ink-950/45 px-4 py-3">
+      </div>
+
+      <div className="contents yatay:col-start-1 yatay:row-start-2 yatay:flex yatay:flex-col yatay:justify-end yatay:gap-2">
+      <div className="mt-auto flex items-center gap-3 rounded-2xl bg-ink-950/45 px-4 py-3 yatay:mt-0">
         <Shield className={`size-7 shrink-0 ${today >= QUEST_MATCHES ? "fill-firuze text-firuze" : "text-ink-400"}`} />
         <div className="min-w-0 flex-1">
           <p className="text-base font-bold">{today >= QUEST_MATCHES ? "Günlük görev tamam!" : "Günlük görev: 3 maç oyna, kalkan kazan"}</p>
@@ -626,6 +653,8 @@ function Lobby({ p, busy, notice, onPlay }: { p: Profile; busy: boolean; notice:
       <p className="text-center text-xs text-ink-400">
         {p.online && onlineConfigured() ? "Rakiplerin gerçek oyunculardır; bulunamazsa bilgisayar oynar." : "Rakipler bilgisayardır. Gerçek rakipler için Profil'den çevrimiçi oyunu aç."}
       </p>
+
+      </div>
 
       <Sheet open={picking !== null} title={picking === "ders" ? "Hangi dersten?" : "Hangi konudan?"} onClose={() => setPicking(null)}>
         {picking === "ders" ? (
@@ -706,13 +735,13 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
   const art = GAME_ART[active.config.gameId as MobileGameId];
   const rival = active.config.teams[1].color;
   return (
-    <Frame className="items-center justify-center gap-6 px-6">
+    <Frame className="items-center justify-center gap-6 px-6 yatay:gap-2.5 yatay:[&>span:first-child]:hidden">
       <span className="scale-150 rounded-xl" style={{ background: `linear-gradient(165deg, ${art.from}, ${art.to})` }}>
         <GameGlyph id={game.id} selected />
       </span>
       <p className="mt-2 text-center text-3xl font-bold">{game.name}</p>
       <p className="-mt-5 text-center text-lg font-semibold text-ink-300">{subject?.name}</p>
-      <div className="flex w-full items-center justify-between gap-3">
+      <div className="flex w-full items-center justify-between gap-3 yatay:max-w-2xl">
         <motion.div className="flex min-w-0 flex-1 flex-col items-center gap-2" initial={{ x: -80, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={spring.enter}>
           <TeamEmblem color={me.color} className="size-20" />
           <p className="max-w-full truncate text-xl font-bold" style={{ color: TEAM_STYLES[me.color].base }}>
@@ -751,7 +780,7 @@ function Matchmaking({ active, me, onReady }: { active: NonNullable<Profile["act
           {active.forFriend.name} henüz maç oynamadı. Sen oyna; maçın ona meydan okuma olarak gidecek.
         </p>
       )}
-      <Panel className="w-full text-center">
+      <Panel className="w-full text-center yatay:max-w-2xl yatay:!py-2">
         <p className="text-sm font-bold tracking-wide text-ink-400 uppercase">Nasıl oynanır</p>
         <p className="mt-1 text-lg leading-snug font-semibold">{art.tip}</p>
       </Panel>
@@ -824,18 +853,21 @@ function Match({
     onQuit();
   };
   const Screen = GAME_SCREENS[config.gameId];
+  // 3D düğmesi yalnızca üç boyutlu sahnesi olan oyunlarda görünür.
+  const has3d = stage3d.available && Boolean(getGame(config.gameId)?.scene3d);
   return (
     // Alttaki düğmeler (Sonuçlar, Devam, kaleci seçimi) telefonun gezinme çubuğunun altında kalmasın.
     <div className="board relative flex h-dvh flex-col overflow-hidden bg-ink-900 pb-[env(safe-area-inset-bottom)]">
-      <header className="relative z-20 flex h-12 shrink-0 items-center gap-2 px-3 pt-[env(safe-area-inset-top)]">
+      {/* Yatay telefonda üst çubuk yer kaplamaz: düğmeler sahnenin köşelerinde yüzer. */}
+      <header className="relative z-20 flex h-12 shrink-0 items-center gap-2 px-3 pt-[env(safe-area-inset-top)] yatay:pointer-events-none yatay:absolute yatay:inset-x-0 yatay:top-0 yatay:z-30 yatay:px-[max(0.5rem,env(safe-area-inset-left))] yatay:*:pointer-events-auto yatay:[&>p]:invisible">
         <button type="button" aria-label="Maçtan çık" onClick={() => setConfirming(true)} className="grid size-10 place-items-center rounded-xl text-ink-300">
           <X className="size-6" />
         </button>
-        {stage3d.available && <span className="size-10" aria-hidden />}
+        {has3d && <span className="size-10" aria-hidden />}
         <p className="flex-1 truncate text-center text-base font-bold text-ink-300">
           {getGame(config.gameId)!.name} · {getSubject(config.subjectId)?.shortName}
         </p>
-        {stage3d.available && (
+        {has3d && (
           <button
             type="button"
             aria-label={stage3d.enabled ? "3D sahneyi kapat" : "3D sahneyi aç"}
@@ -1073,7 +1105,7 @@ function MatchEnd({
 function LeagueTab({ p }: { p: Profile }) {
   const current = Math.min(TIERS.length - 1, Math.floor(p.rank.step / 3));
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 yatay:block yatay:columns-2 yatay:gap-6 yatay:[&>*]:mb-3 yatay:[&>*]:w-full yatay:[&>*]:break-inside-avoid yatay:[&>h1]:[column-span:all]">
       <h1 className="text-3xl font-bold">Lig</h1>
       <div className="flex flex-col gap-2">
         {[...TIERS.keys()].reverse().map((i) => {
@@ -1141,7 +1173,7 @@ function StudyTab({ p, onStudy }: { p: Profile; onStudy: (unit: string) => void 
   const subject = getSubject(p.subject) ?? subjectsFor(p.grade)[0];
   const units = subject ? unitsFor(subject, p.grade) : [];
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 yatay:block yatay:columns-2 yatay:gap-6 yatay:[&>*]:mb-3 yatay:[&>*]:w-full yatay:[&>*]:break-inside-avoid yatay:[&>h1]:[column-span:all]">
       <h1 className="text-3xl font-bold">Çalış</h1>
       <Panel className="flex items-center gap-3">
         <Shield className="size-9 shrink-0 fill-firuze text-firuze" />
@@ -1307,7 +1339,7 @@ function ProfileTab({ p }: { p: Profile }) {
   const wins = p.history.filter((m) => m.outcome === "win").length;
   const totals = Object.values(p.stats).reduce((a, s) => ({ right: a.right + s.right, total: a.total + s.total }), { right: 0, total: 0 });
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 yatay:block yatay:columns-2 yatay:gap-6 yatay:[&>*]:mb-3 yatay:[&>*]:w-full yatay:[&>*]:break-inside-avoid yatay:[&>h1]:[column-span:all]">
       <h1 className="text-3xl font-bold">Profil</h1>
       <div className="flex items-center gap-4 rounded-3xl bg-ink-950/45 p-4">
         <TeamEmblem color={p.color} className="size-16 shrink-0" />

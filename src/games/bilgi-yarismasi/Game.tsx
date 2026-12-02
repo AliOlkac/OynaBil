@@ -62,9 +62,10 @@ function contextSize(text: string) {
 }
 
 function promptSize(text: string) {
-  if (text.length <= 70) return "text-2xl sm:text-5xl";
-  if (text.length <= 125) return "text-xl sm:text-4xl";
-  return "text-xl sm:text-3xl";
+  // Yatay telefonda soru, şıklar ve alt çubuk tek ekrana sığmalıdır.
+  if (text.length <= 70) return "text-2xl sm:text-5xl yatay:text-3xl";
+  if (text.length <= 125) return "text-xl sm:text-4xl yatay:text-2xl";
+  return "text-xl sm:text-3xl yatay:text-xl";
 }
 
 /** Yeniden yüklenen bir oyunda süre kendiliğinden akmasın: öğretmen "Devam" diyene kadar duraklatılır. */
@@ -88,6 +89,10 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
   const now = useNow(timed, 100);
   const remaining = s.deadline !== null ? s.deadline - now : (s.remaining ?? 0);
   const paused = s.phase === "question" && s.deadline === null && s.remaining !== null;
+  // Telefonda (tek oyunculu) süre duraklatılamaz; yeniden açılan maçta süre kendiliğinden sürer.
+  useEffect(() => {
+    if (solo && paused) dispatch({ type: "resume", now: clock() });
+  }, [solo, paused, dispatch]);
 
   // Tek oyunculu mod: ikinci takımı bilgisayar oynar. Kendi sırasında cevaplar, oyuncu bilemezse soruyu çalmayı dener.
   const botId = solo ? s.teams[BOT_SIDE].id : null;
@@ -201,12 +206,12 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
     settings.seconds > 0 && s.phase === "question" ? (
       <button
         type="button"
-        onClick={() => dispatch({ type: paused ? "resume" : "pause", now: clock() })}
+        onClick={() => !solo && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
         className="group relative shrink-0 rounded-full"
         aria-label={paused ? "Süreyi devam ettir" : "Süreyi duraklat"}
       >
         <TimerRing remainingMs={remaining} totalMs={questionTimeMs(s, q)} paused={paused} className="size-20 text-base sm:size-28" />
-        <span className="absolute -bottom-2 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-ink-800 px-2.5 py-0.5 text-xs font-semibold text-ink-300">
+        <span className={`absolute -bottom-2 left-1/2 -translate-x-1/2 items-center gap-1 rounded-full bg-ink-800 px-2.5 py-0.5 text-xs font-semibold text-ink-300 ${solo ? "hidden" : "flex"}`}>
           {paused ? <Play className="size-3 fill-current" /> : <Pause className="size-3 fill-current" />}
           {paused ? "Devam" : "Duraklat"}
         </span>
@@ -250,7 +255,7 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
       } else if ((key === "enter" || key === " ") && s.phase === "reveal") {
         e.preventDefault();
         dispatch({ type: "next", now: Date.now() });
-      } else if (key === "p" && s.phase === "question") {
+      } else if (key === "p" && s.phase === "question" && !solo) {
         dispatch({ type: paused ? "resume" : "pause", now: Date.now() });
       }
     };
@@ -342,7 +347,7 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
         <PointsFlight key={f.id} flight={f} onDone={() => setFlights((list) => list.filter((x) => x.id !== f.id))} />
       ))}
 
-      <div className="relative flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pt-5 sm:px-8 lg:overflow-visible">
+      <div className="relative flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pt-5 sm:px-8 lg:overflow-visible yatay:px-[max(1rem,env(safe-area-inset-left))] yatay:pt-1.5">
         <AnimatePresence>
           {revealing && s.outcome === "stolen" && stealer && (
             <motion.div
@@ -403,7 +408,7 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
                 <AnimatePresence mode="wait">
                   <motion.h2
                     key={q.id}
-                    className={`mt-3 leading-[1.15] font-bold text-balance ${promptSize(q.prompt)}`}
+                    className={`mt-3 leading-[1.15] font-bold text-balance yatay:mt-1 ${promptSize(q.prompt)}`}
                     initial={{ opacity: 0, y: 14 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -8 }}
@@ -417,7 +422,7 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
             </div>
 
             <div
-              className={`mt-3 grid flex-1 auto-rows-[minmax(3.5rem,auto)] grid-cols-1 content-start gap-2.5 pb-3 sm:mt-6 sm:min-h-0 sm:auto-rows-[minmax(4.5rem,auto)] sm:content-normal sm:gap-3 sm:pb-5 sm:grid-cols-2 sm:gap-4 ${
+              className={`mt-3 grid flex-1 auto-rows-[minmax(3.5rem,auto)] grid-cols-1 content-start gap-2.5 pb-3 sm:mt-6 sm:min-h-0 sm:auto-rows-[minmax(4.5rem,auto)] sm:content-normal sm:gap-3 sm:pb-5 sm:grid-cols-2 sm:gap-4 yatay:mt-2 yatay:min-h-fit yatay:flex-none yatay:auto-rows-[minmax(3.4rem,auto)] yatay:grid-rows-none yatay:gap-2 yatay:pb-2 ${
                 q.options.length > 2 ? "sm:grid-rows-2" : "sm:grid-rows-[minmax(0,15rem)] sm:content-center"
               }`}
             >
@@ -427,12 +432,12 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
         )}
       </div>
 
-      <div className="relative min-h-[6.5rem] shrink-0">
+      <div className="relative min-h-[6.5rem] shrink-0 yatay:min-h-[4.25rem]">
         <AnimatePresence mode="wait" initial={false}>
           {s.phase === "question" && (
             <motion.div
               key="jokers"
-              className="flex h-full flex-wrap items-center gap-3 px-4 pb-5 sm:gap-4 sm:px-8"
+              className="flex h-full flex-wrap items-center gap-3 px-4 pb-5 sm:gap-4 sm:px-8 yatay:pb-1.5"
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 12 }}
@@ -452,7 +457,7 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
           {s.phase === "steal" && (
             <motion.div
               key="steal"
-              className="flex h-full flex-wrap items-center gap-3 px-4 pb-5 sm:gap-4 sm:px-8"
+              className="flex h-full flex-wrap items-center gap-3 px-4 pb-5 sm:gap-4 sm:px-8 yatay:pb-1.5"
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 12 }}
@@ -502,7 +507,7 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
           {revealing && (
             <motion.div
               key="reveal"
-              className="flex h-full flex-wrap items-center gap-4 px-4 pb-5 sm:flex-nowrap sm:gap-6 sm:px-8"
+              className="flex h-full flex-wrap items-center gap-4 px-4 pb-5 sm:flex-nowrap sm:gap-6 sm:px-8 yatay:pb-1.5"
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 12 }}
@@ -548,7 +553,7 @@ function Scoreboard({ state }: { state: QuizState }) {
   const top = Math.max(...state.teams.map((t) => state.scores[t.id]));
   const leaders = state.teams.filter((t) => state.scores[t.id] === top);
   return (
-    <div className="grid shrink-0 gap-2 px-4 sm:gap-3 sm:px-8" style={{ gridTemplateColumns: `repeat(${state.teams.length}, minmax(0, 1fr))` }}>
+    <div className="grid shrink-0 gap-2 px-4 sm:gap-3 sm:px-8 yatay:px-12 yatay:pt-1" style={{ gridTemplateColumns: `repeat(${state.teams.length}, minmax(0, 1fr))` }}>
       {state.teams.map((t) => {
         const style = TEAM_STYLES[t.color];
         const isActive = t.id === active && state.phase !== "reveal";
@@ -558,7 +563,7 @@ function Scoreboard({ state }: { state: QuizState }) {
           <motion.div
             key={t.id}
             data-team-pill={t.id}
-            className="relative flex items-center gap-2 rounded-lg px-3 py-2 sm:gap-3 sm:px-5 sm:py-3"
+            className="relative flex items-center gap-2 rounded-lg px-3 py-2 sm:gap-3 sm:px-5 sm:py-3 yatay:py-1"
             animate={{
               backgroundColor: isActive ? style.soft : "rgb(16 35 74 / 1)",
               boxShadow: isActive ? `inset 0 0 0 3px ${style.base}` : "inset 0 0 0 0px transparent",
@@ -662,8 +667,8 @@ type TileState = "idle" | "blocked" | "correct" | "wrong" | "dim";
 type TileSize = "normal" | "long" | "compact";
 
 const TILE_TEXT: Record<TileSize, string> = {
-  normal: "text-xl sm:text-3xl",
-  long: "text-xl sm:text-2xl",
+  normal: "text-xl sm:text-3xl yatay:text-xl",
+  long: "text-xl sm:text-2xl yatay:text-lg",
   compact: "text-lg leading-snug sm:text-xl",
 };
 

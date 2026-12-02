@@ -57,6 +57,20 @@ export function GameGlyph({ id, selected = false }: { id: string; selected?: boo
       </span>
     );
   }
+  if (id === "yedi-bolge") {
+    return (
+      <span className={`grid size-14 shrink-0 place-items-center rounded-lg ${ring}`} aria-hidden>
+        <svg viewBox="0 0 48 48" className="size-11">
+          {/* Yan yana üç bölge ve ortada bir kale */}
+          <path d="M3 30 L8 18 L19 14 L22 26 L16 36 L6 37 Z" fill="var(--color-kobalt)" />
+          <path d="M19 14 L33 11 L36 24 L29 34 L16 36 L22 26 Z" fill="var(--color-cream-dim)" />
+          <path d="M33 11 L44 15 L45 30 L38 35 L29 34 L36 24 Z" fill="var(--color-mercan)" />
+          <path d="M20 30 v-9 h3 v3 h2 v-3 h3 v3 h2 v-3 h3 v9 Z" fill="var(--color-ink-950)" />
+          <path d="M26.5 21 v-9 l7 3 l-7 3" fill="var(--color-kehribar)" stroke="var(--color-ink-950)" strokeWidth={1.2} strokeLinejoin="round" />
+        </svg>
+      </span>
+    );
+  }
   if (id === "kule-yikmaca") {
     return (
       <span className={`grid size-14 shrink-0 place-items-center rounded-lg ${ring}`} aria-hidden>

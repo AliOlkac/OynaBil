@@ -14,7 +14,7 @@ import { APP_VERSION, cleanName } from "./config";
  * güvenilmezdir; şemadan geçmeyen kayıt kullanılmaz.
  */
 
-const GAMES = ["basketbol", "okculuk", "penalti", "kule-yikmaca", "halat-cekme", "bilgi-yarismasi"] as const;
+const GAMES = ["basketbol", "okculuk", "penalti", "kule-yikmaca", "halat-cekme", "bilgi-yarismasi", "yedi-bolge"] as const;
 const COLORS = ["kobalt", "mercan", "zumrut", "kehribar"] as const;
 
 const moveSchema = z.object({ t: z.number().finite().min(0).max(180_000), v: z.array(z.number().finite()).max(6) });

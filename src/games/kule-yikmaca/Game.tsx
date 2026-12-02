@@ -84,6 +84,10 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   const ticking = (s.phase === "question" && s.deadline !== null) || aiming;
   const now = useNow(ticking, aiming ? 100 : 200);
   const paused = s.phase === "question" && s.deadline === null && s.remaining !== null;
+  // Telefonda (tek oyunculu) süre duraklatılamaz; yeniden açılan maçta süre kendiliğinden sürer.
+  useEffect(() => {
+    if (solo && paused) dispatch({ type: "resume", now: clock() });
+  }, [solo, paused, dispatch]);
   const remaining = s.deadline !== null ? Math.max(0, s.deadline - now) : (s.remaining ?? settings.seconds * 1000);
   // Tek oyunculu modda sağdaki takımı bilgisayar oynar.
   const botTurn = Boolean(solo) && s.shooter === BOT_SIDE;
@@ -208,7 +212,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
         const base = pull ?? { angle: Math.PI / 4, power: 0.55 };
         const step = { arrowup: [0.03, 0], arrowdown: [-0.03, 0], arrowright: [0, 0.02], arrowleft: [0, -0.02] }[key] ?? [0, 0];
         setPull(clampLaunch({ angle: base.angle + step[0], power: base.power + step[1] }));
-      } else if (key === "p" && s.phase === "question" && !isLive(solo)) dispatch({ type: paused ? "resume" : "pause", now: clock() });
+      } else if (key === "p" && s.phase === "question" && !solo) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -290,7 +294,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   return (
     <div className="relative flex min-h-0 flex-1 flex-col">
       <div
-        className={`relative mx-3 min-h-[12rem] shrink-0 overflow-hidden rounded-xl bg-ink-950 shadow-[var(--surface-light)] sm:mx-6 ${
+        className={`stage-scene relative mx-3 min-h-[12rem] shrink-0 overflow-hidden rounded-xl bg-ink-950 shadow-[var(--surface-light)] sm:mx-6 ${
           expanded ? "h-[calc(100%-15rem)] sm:h-[calc(100%-9rem)]" : "h-[34%] sm:h-[44%]"
         } ${pulling ? "cursor-grab touch-none" : ""}`}
         style={{ transition: `height var(--dur-scene) var(--ease-out)` }}
@@ -334,7 +338,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
             <circle cx={band.x0} cy={band.y0} r={8} fill="none" stroke="var(--color-cream)" strokeWidth={3} opacity={0.6} />
           </svg>
         )}
-        <div className="pointer-events-none absolute inset-x-3 top-3 flex items-start justify-between gap-3 sm:inset-x-4">
+        <div className="pointer-events-none absolute inset-x-3 top-3 flex items-start justify-between gap-3 sm:inset-x-4 yatay:inset-x-14 yatay:top-2">
           <TowerBar team={teams[0]} hp={shownHp[0]} align="left" compact={!expanded} />
           <WindBadge wind={wind} compact={!expanded} />
           <TowerBar team={teams[1]} hp={shownHp[1]} align="right" compact={!expanded} />
@@ -360,12 +364,12 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
         </AnimatePresence>
       </div>
 
-      <div className="relative min-h-0 flex-1 overflow-y-auto">
+      <div className="stage-panel relative min-h-0 flex-1 overflow-y-auto">
         <AnimatePresence mode="wait" initial={false}>
           {(s.phase === "question" || s.phase === "reveal") && q && (
             <motion.div
               key={`q-${s.asked}`}
-              className="flex min-h-full flex-col sm:h-full"
+              className="stage-question flex min-h-full flex-col sm:h-full"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 24 }}
@@ -404,12 +408,12 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                   s.phase === "question" && (
                     <button
                       type="button"
-                      onClick={() => !isLive(solo) && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
+                      onClick={() => !solo && dispatch({ type: paused ? "resume" : "pause", now: clock() })}
                       className="group relative shrink-0 rounded-full"
                       aria-label={paused ? "Süreyi devam ettir" : "Süreyi duraklat"}
                     >
                       <TimerRing remainingMs={remaining} totalMs={settings.seconds * 1000} paused={paused} className="size-20 text-base sm:size-24" />
-                      <span className="absolute -bottom-2 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-ink-800 px-2.5 py-0.5 text-xs font-semibold text-ink-300">
+                      <span className={`absolute -bottom-2 left-1/2 -translate-x-1/2 items-center gap-1 rounded-full bg-ink-800 px-2.5 py-0.5 text-xs font-semibold text-ink-300 ${solo ? "hidden" : "flex"}`}>
                         {paused ? <Play className="size-3 fill-current" /> : <Pause className="size-3 fill-current" />}
                         {paused ? "Devam" : "Duraklat"}
                       </span>
@@ -435,7 +439,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
           {s.phase === "aim" && (
             <motion.section
               key={`aim-${s.asked}`}
-              className="flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
+              className="stage-strip flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 24 }}
@@ -447,7 +451,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                   {pulling && <Hand className="size-7 shrink-0 text-kehribar" />}
                   {botTurn ? "Rakip sapanını geriyor…" : pulling ? "Parmağını sahneye koy, geri ve aşağı çek, bırak!" : "Taş sapana yükleniyor…"}
                 </p>
-                <p className="mt-0.5 hidden text-base text-ink-300 sm:block sm:text-lg">
+                <p className="yatay:hidden mt-0.5 hidden text-base text-ink-300 sm:block sm:text-lg">
                   {windHint(wind, shooter)}
                   {ammo === "ates" && <span className="ml-2 font-semibold text-ates">Ateşli gülle: hasar 1,5 kat.</span>}
                 </p>
@@ -466,7 +470,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
           {(s.phase === "shot" || (s.phase === "finished" && lastShot && s.endReason === "collapse")) && lastShot && (
             <motion.section
               key={`shot-${s.shots.length}`}
-              className="flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
+              className="stage-strip flex min-h-full flex-wrap items-center gap-3 px-4 py-3 sm:flex-nowrap sm:gap-6 sm:px-8"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 24 }}
@@ -510,7 +514,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
           {s.phase === "finished" && s.endReason !== "collapse" && (
             <motion.section
               key="end"
-              className="flex min-h-full flex-wrap items-center justify-center gap-4 px-4 py-3 sm:gap-6 sm:px-8"
+              className="stage-strip flex min-h-full flex-wrap items-center justify-center gap-4 px-4 py-3 sm:gap-6 sm:px-8"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: dur.base, ease }}

@@ -8,7 +8,7 @@ export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? ""
 export const onlineConfigured = () => SUPABASE_URL !== "" && SUPABASE_ANON_KEY !== "";
 
 /** Kaydın hangi uygulama sürümünden geldiği: soru havuzu değişirse eski kayıtlar ayıklanabilir. */
-export const APP_VERSION = "0.7.0";
+export const APP_VERSION = "0.8.0";
 
 /** Takma adda izin verilen karakterler; veritabanındaki denetimle aynıdır. */
 const NAME_CHARS = /[^0-9A-Za-zÇĞİÖŞÜÂÎÛçğıöşüâîû._ -]/g;

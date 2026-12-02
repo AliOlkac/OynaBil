@@ -18,12 +18,13 @@ Sonraki adım canlı maçtır: aynı hamle biçimi Supabase Realtime kanalından
 
 ## Canlı maç
 
-İki arkadaş aynı anda, aynı maçı oynar (Penaltı, Basketbol, Okçuluk, Kule Yıkmaca). Arkadaş sekmesinde **Canlı oyna** → oyun seçilir → arkadaşa davet gider; arkadaşın ekranında "… seni canlı maça çağırıyor" kartı çıkar, **Katıl**'a dokununca maç iki telefonda başlar.
+İki arkadaş aynı anda, aynı maçı oynar (Yedi Bölge, Penaltı, Basketbol, Okçuluk, Kule Yıkmaca). Arkadaş sekmesinde **Canlı oyna** → oyun seçilir → arkadaşa davet gider; arkadaşın ekranında "… seni canlı maça çağırıyor" kartı çıkar, **Katıl**'a dokununca maç iki telefonda başlar.
 
 - Bağlantı Supabase Realtime yayın kanallarıyladır, veritabanına yazılmaz (`src/online/live.ts`). `davet:<oyuncu>` kanalı davet kutusudur; `oda:<kod>` maçın kanalıdır (`katil`, `basla`, `hamle`, `nabiz`, `cik`).
 - Maçı kuran tarafın oyunu, dersi, sınıfı, tohumu ve destesi kullanılır; iki telefon aynı soruları aynı sırayla görür. Her telefonda oyuncu soldadır.
 - Hamlelerin biçimi kayıtlı düelloyla aynıdır. İki telefonun aynı sonucu görmesi için her cevap, sorunun açılışından cevap süresi artı 1,2 saniye sonra uygulanır (`LIVE_GRACE_MS`): rakibin daha erken verdiği cevap bu sürede yetişir ve iki telefonda da önce o işlenir. Oyuncu bu sürede seçtiği şıkkı "gönderildi" olarak görür. Soru süresi de bu kadar uzar.
 - Penaltıda şutçu ve kaleci 5 saniyede gizlice seçer; süre dolunca seçmeyen taraf "seçmedim" bildirir, penaltı iki tarafın da durumu bilinince çekilir.
+- Yedi Bölge'de harita iki telefonda aynı olmalıdır: kuran batıda (Ege), katılan doğuda (Doğu Anadolu) başlar (`swap` ayarı); hamleler bölge numarasıyla gider.
 - Canlı maçta duraklatma yoktur. Kaybolan mesaj iki saniyede bir gelen nabızla yeniden gelir. 12 saniye ses gelmezse ya da rakip maçtan çıkarsa maç bilgisayarla sürer ve ekranda yazar.
 
 ## Arkadaşlar ve meydan okuma
@@ -33,7 +34,7 @@ Sonraki adım canlı maçtır: aynı hamle biçimi Supabase Realtime kanalından
 - Arkadaşa gönderilen kayıt rastgele eşleşmede başkasına çıkmaz. Bir kayda karşı oynanmış maçın kaydı (`rematch_of`) aynı soruları içerdiği için ilk kaydın sahibine rakip olarak gelmez.
 - Arkadaşların sınıfı farklı olabilir: maç kaydın sınıfının sorularıyla oynanır.
 - Arkadaş listesinde aradaki galibiyet ve yenilgiler görünür (`my_friends`). Sohbet yoktur.
-- Şema: `supabase/migrations/20261201000000_arkadaslar.sql` (ilk göçten sonra SQL Editor'da çalıştırılır).
+- Şema: `supabase/migrations/20261201000000_arkadaslar.sql` (ilk göçten sonra SQL Editor'da çalıştırılır). `20261202000000_yedi_bolge.sql`, Yedi Bölge maç kayıtlarının saklanmasına izin verir.
 
 ## Veri ve çocuk güvenliği
 

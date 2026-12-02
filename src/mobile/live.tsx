@@ -89,7 +89,7 @@ export function LiveHost({
         {state === "secim" || state === "hazirlaniyor" || state === "hata" ? (
           <>
             <p className="text-base font-bold text-ink-300">Hangi oyun?</p>
-            <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Oyun">
+            <div className="grid grid-cols-2 gap-2 yatay:grid-cols-5" role="radiogroup" aria-label="Oyun">
               {LIVE_GAMES.map((g) => (
                 <button
                   key={g}

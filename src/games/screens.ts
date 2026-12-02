@@ -9,4 +9,5 @@ export const GAME_SCREENS: Record<string, LazyExoticComponent<ComponentType<Game
   penalti: lazy(() => import("./penalti/Game")),
   basketbol: lazy(() => import("./basketbol/Game")),
   okculuk: lazy(() => import("./okculuk/Game")),
+  "yedi-bolge": lazy(() => import("./yedi-bolge/Game")),
 };
