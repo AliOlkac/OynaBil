@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "mat-3-1-e01",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Sekiz yüz altı\" diye okunan sayı hangisidir?",
+    "choices": [
+      "860",
+      "8006",
+      "806",
+      "608"
+    ],
+    "answer": 2,
+    "explanation": "Sekiz yüz 8 yüzlük, altı 6 birliktir. Onluk olmadığı için onlar basamağına 0 yazılır: 806."
+  },
+  {
+    "id": "mat-3-1-e02",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sayının onlar basamağında 0 vardır?",
+    "choices": [
+      "740",
+      "470",
+      "704",
+      "447"
+    ],
+    "answer": 2,
+    "explanation": "704 sayısında 7 yüzlük, 0 onluk ve 4 birlik vardır."
+  },
+  {
+    "id": "mat-3-1-e03",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "593'ten 10 fazla olan sayı kaçtır?",
+    "choices": [
+      "603",
+      "594",
+      "693",
+      "513"
+    ],
+    "answer": 0,
+    "explanation": "593 + 10 = 603'tür. 9 onluğa 1 onluk eklenince yeni bir yüzlük oluşur."
+  },
+  {
+    "id": "mat-3-1-e04",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Küçükten büyüğe doğru sıralama hangisidir?",
+    "choices": [
+      "398, 389, 839, 893",
+      "389, 398, 893, 839",
+      "389, 398, 839, 893",
+      "893, 839, 398, 389"
+    ],
+    "answer": 2,
+    "explanation": "Önce yüzler, sonra onlar basamağı karşılaştırılır: 389 < 398 < 839 < 893."
+  },
+  {
+    "id": "mat-3-1-e05",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Rakamları birbirinden farklı üç basamaklı en küçük sayı hangisidir?",
+    "choices": [
+      "100",
+      "123",
+      "111",
+      "102"
+    ],
+    "answer": 3,
+    "explanation": "Yüzler basamağına en küçük 1, onlara 0, birlere kalan en küçük rakam 2 yazılır: 102. 100 ve 111'de rakam tekrar eder."
+  },
+  {
+    "id": "mat-3-1-e06",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yüzer sayıyoruz: 250, 350, 450, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "460",
+      "550",
+      "500",
+      "650"
+    ],
+    "answer": 1,
+    "explanation": "Her adımda 100 eklenir: 450 + 100 = 550."
+  },
+  {
+    "id": "mat-3-1-e07",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "628 sayısı en yakın yüzlüğe yuvarlanırsa hangi sayı elde edilir?",
+    "choices": [
+      "700",
+      "630",
+      "620",
+      "600"
+    ],
+    "answer": 3,
+    "explanation": "628'in onlar basamağı 2'dir; 5'ten küçük olduğu için 600'e yuvarlanır."
+  },
+  {
+    "id": "mat-3-1-e08",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "En yakın onluğa yuvarlandığında 250 olan sayı hangisidir?",
+    "choices": [
+      "247",
+      "244",
+      "256",
+      "239"
+    ],
+    "answer": 0,
+    "explanation": "247'nin birler basamağı 7 olduğu için 250'ye yuvarlanır. 244 ve 239 240'a, 256 ise 260'a yuvarlanır."
+  },
+  {
+    "id": "mat-3-1-e09",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi tek sayıdır?",
+    "choices": [
+      "350",
+      "534",
+      "503",
+      "498"
+    ],
+    "answer": 2,
+    "explanation": "Birler basamağı 3 olan 503 tek sayıdır. Diğerlerinin birler basamağı 0, 4 ve 8'dir."
+  },
+  {
+    "id": "mat-3-1-e10",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "7 yüzlük ve 15 birlik hangi sayıdır?",
+    "choices": [
+      "7015",
+      "751",
+      "722",
+      "715"
+    ],
+    "answer": 3,
+    "explanation": "7 yüzlük 700'dür. 700 + 15 = 715."
+  },
+  {
+    "id": "mat-3-1-e11",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Beşer geriye sayıyoruz: 215, 210, 205, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "195",
+      "204",
+      "210",
+      "200"
+    ],
+    "answer": 3,
+    "explanation": "Her adımda 5 çıkarılır: 205 − 5 = 200."
+  },
+  {
+    "id": "mat-3-1-e12",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir sayının yüzler basamağı 4, onlar basamağı yüzler basamağından 3 fazla, birler basamağı 0'dır. Bu sayı kaçtır?",
+    "choices": [
+      "407",
+      "740",
+      "430",
+      "470"
+    ],
+    "answer": 3,
+    "explanation": "Onlar basamağı 4 + 3 = 7'dir. Sayı 4 yüzlük, 7 onluk, 0 birlik: 470."
+  },
+  {
+    "id": "mat-3-1-e13",
+    "unit": "mat-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "999'dan sonra gelen sayı kaçtır?",
+    "choices": [
+      "998",
+      "9910",
+      "1999",
+      "1000"
+    ],
+    "answer": 3,
+    "explanation": "999 + 1 = 1000'dir. 1000 dört basamaklı en küçük sayıdır."
+  },
+  {
+    "id": "mat-3-2-e01",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Payı 2, paydası 7 olan kesir hangisidir?",
+    "choices": [
+      "7/2",
+      "2/9",
+      "5/7",
+      "2/7"
+    ],
+    "answer": 3,
+    "explanation": "Kesir çizgisinin üstündeki sayı pay, altındaki sayı paydadır: 2/7."
+  },
+  {
+    "id": "mat-3-2-e02",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir pizzanın 8 eş diliminden 3'ü yendi. Yenen kısım hangi kesirle gösterilir?",
+    "choices": [
+      "5/8",
+      "3/8",
+      "8/3",
+      "3/5"
+    ],
+    "answer": 1,
+    "explanation": "Bütün 8 eş parçaya bölündü, bunlardan 3'ü yendi: 3/8."
+  },
+  {
+    "id": "mat-3-2-e03",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir pizzanın 8 eş diliminden 3'ü yendi. Kalan kısım hangi kesirle gösterilir?",
+    "choices": [
+      "3/8",
+      "5/8",
+      "8/5",
+      "5/3"
+    ],
+    "answer": 1,
+    "explanation": "8 − 3 = 5 dilim kaldı. Kalan kısım 5/8'dir."
+  },
+  {
+    "id": "mat-3-2-e04",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi birim kesir en büyüktür?",
+    "choices": [
+      "1/5",
+      "1/8",
+      "1/10",
+      "1/3"
+    ],
+    "answer": 3,
+    "explanation": "Birim kesirlerde payda küçüldükçe parçalar büyür. En küçük payda 3 olduğu için 1/3 en büyüktür."
+  },
+  {
+    "id": "mat-3-2-e05",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi birim kesir en küçüktür?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "1/9",
+      "1/6"
+    ],
+    "answer": 2,
+    "explanation": "Bütün daha çok parçaya bölündükçe her parça küçülür. 1/9 en küçüktür."
+  },
+  {
+    "id": "mat-3-2-e06",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "30 öğrencinin 1/5'i gözlüklüdür. Kaç öğrenci gözlüklüdür?",
+    "choices": [
+      "6",
+      "5",
+      "25",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "30'u 5 eş gruba ayırırız: 30 ÷ 5 = 6 öğrenci."
+  },
+  {
+    "id": "mat-3-2-e07",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "24 bilyenin 1/6'sı kırmızıdır. Kırmızı olmayan kaç bilye vardır?",
+    "choices": [
+      "4",
+      "18",
+      "6",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "24 ÷ 6 = 4 bilye kırmızıdır. Kırmızı olmayan 24 − 4 = 20 bilyedir."
+  },
+  {
+    "id": "mat-3-2-e08",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir bütün kaç tane 1/3'ten oluşur?",
+    "choices": [
+      "1",
+      "6",
+      "9",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Bütün 3 eş parçaya bölündüğünde her parça 1/3'tür. 3 tane 1/3 bir bütündür."
+  },
+  {
+    "id": "mat-3-2-e09",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "3 metre kaç santimetredir?",
+    "choices": [
+      "300",
+      "30",
+      "3000",
+      "103"
+    ],
+    "answer": 0,
+    "explanation": "1 metre 100 santimetredir. 3 metre 3 × 100 = 300 santimetredir."
+  },
+  {
+    "id": "mat-3-2-e10",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2 kilometre kaç metredir?",
+    "choices": [
+      "200",
+      "20",
+      "20000",
+      "2000"
+    ],
+    "answer": 3,
+    "explanation": "1 kilometre 1000 metredir. 2 kilometre 2000 metredir."
+  },
+  {
+    "id": "mat-3-2-e11",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Koşu yolu 1 kilometredir. Ece bu yolun 400 metresini koştu. Kaç metre yolu kaldı?",
+    "choices": [
+      "600",
+      "1400",
+      "400",
+      "500"
+    ],
+    "answer": 0,
+    "explanation": "1 kilometre 1000 metredir. 1000 − 400 = 600 metre kaldı."
+  },
+  {
+    "id": "mat-3-2-e12",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir paket un 1 kilogram, bir paket şeker 750 gramdır. Un şekerden kaç gram ağırdır?",
+    "choices": [
+      "250",
+      "350",
+      "1750",
+      "750"
+    ],
+    "answer": 0,
+    "explanation": "1 kilogram 1000 gramdır. 1000 − 750 = 250 gram."
+  },
+  {
+    "id": "mat-3-2-e13",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yarım kilogram peynir ile 300 gram zeytin toplam kaç gramdır?",
+    "choices": [
+      "350",
+      "1300",
+      "800",
+      "530"
+    ],
+    "answer": 2,
+    "explanation": "Yarım kilogram 500 gramdır. 500 + 300 = 800 gram."
+  },
+  {
+    "id": "mat-3-2-e14",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çeyrek litrelik kaç bardak 1 litre eder?",
+    "choices": [
+      "2",
+      "25",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Bir bütün 4 çeyrektir. 4 tane çeyrek litre 1 litre eder."
+  },
+  {
+    "id": "mat-3-2-e15",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2 saat kaç dakikadır?",
+    "choices": [
+      "100",
+      "60",
+      "120",
+      "200"
+    ],
+    "answer": 2,
+    "explanation": "1 saat 60 dakikadır. 2 saat 60 + 60 = 120 dakikadır."
+  },
+  {
+    "id": "mat-3-2-e16",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3 dakika kaç saniyedir?",
+    "choices": [
+      "60",
+      "300",
+      "120",
+      "180"
+    ],
+    "answer": 3,
+    "explanation": "1 dakika 60 saniyedir. 3 dakika 3 × 60 = 180 saniyedir."
+  },
+  {
+    "id": "mat-3-2-e17",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir yarışmacı parkuru 2 dakika 15 saniyede bitirdi. Bu süre kaç saniyedir?",
+    "choices": [
+      "215",
+      "75",
+      "125",
+      "135"
+    ],
+    "answer": 3,
+    "explanation": "2 dakika 120 saniyedir. 120 + 15 = 135 saniye."
+  },
+  {
+    "id": "mat-3-2-e18",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tren 10.45'te kalktı ve 12.15'te vardı. Yolculuk kaç dakika sürdü?",
+    "choices": [
+      "90",
+      "70",
+      "130",
+      "60"
+    ],
+    "answer": 0,
+    "explanation": "10.45'ten 11.45'e 60 dakika, 11.45'ten 12.15'e 30 dakika vardır: 90 dakika."
+  },
+  {
+    "id": "mat-3-2-e19",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şubat ayının 28 gün çektiği bir yıl kaç gündür?",
+    "choices": [
+      "365",
+      "366",
+      "360",
+      "52"
+    ],
+    "answer": 0,
+    "explanation": "Şubatın 28 gün çektiği yıllar 365 gündür. Şubat 29 gün çekerse yıl 366 gün olur."
+  },
+  {
+    "id": "mat-3-2-e20",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yıl yaklaşık kaç haftadır?",
+    "choices": [
+      "52",
+      "12",
+      "48",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "Bir yıl 365 gündür. 7 günlük haftalardan 52 tane ve 1 gün eder."
+  },
+  {
+    "id": "mat-3-2-e21",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kitap 35 lira 50 kuruş, bir defter 14 lira 50 kuruştur. İkisi birlikte ne kadar eder?",
+    "choices": [
+      "49 lira",
+      "50 lira",
+      "49 lira 50 kuruş",
+      "51 lira"
+    ],
+    "answer": 1,
+    "explanation": "Liralar: 35 + 14 = 49. Kuruşlar: 50 + 50 = 100 kuruş = 1 lira. Toplam 50 lira eder."
+  },
+  {
+    "id": "mat-3-2-e22",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "350 kuruş kaç lira kaç kuruştur?",
+    "choices": [
+      "35 lira",
+      "3 lira 50 kuruş",
+      "3 lira 5 kuruş",
+      "350 lira"
+    ],
+    "answer": 1,
+    "explanation": "100 kuruş 1 liradır. 350 kuruşta 3 lira ve 50 kuruş vardır."
+  },
+  {
+    "id": "mat-3-2-e23",
+    "unit": "mat-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ipin 1/4'ü 6 metredir. İpin tamamı kaç metredir?",
+    "choices": [
+      "10",
+      "24",
+      "6",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "İpin tamamı 4 çeyrektir. 4 × 6 = 24 metre."
+  },
+  {
+    "id": "mat-3-4-e01",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kare prizmanın kaç yüzü vardır?",
+    "choices": [
+      "4",
+      "6",
+      "5",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Kare prizmanın 2 kare ve 4 dikdörtgen olmak üzere 6 yüzü vardır."
+  },
+  {
+    "id": "mat-3-4-e02",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dikdörtgen prizmanın kaç ayrıtı vardır?",
+    "choices": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgen prizmanın üstte 4, altta 4 ve yanlarda 4 ayrıtı vardır: 12."
+  },
+  {
+    "id": "mat-3-4-e03",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Üçgen prizmanın kaç ayrıtı vardır?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Alttaki üçgende 3, üstteki üçgende 3 ve yanlarda 3 ayrıt vardır: 9."
+  },
+  {
+    "id": "mat-3-4-e04",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kare piramidin kaç yüzü vardır?",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Kare piramidin 1 kare tabanı ve tepede birleşen 4 üçgen yüzü vardır: 5 yüz."
+  },
+  {
+    "id": "mat-3-4-e05",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "6 yüzü, 8 köşesi ve 12 ayrıtı olan, bütün yüzleri eş kare olan cisim hangisidir?",
+    "choices": [
+      "Dikdörtgen prizma",
+      "Üçgen prizma",
+      "Kare piramit",
+      "Küp"
+    ],
+    "answer": 3,
+    "explanation": "Yüzlerinin hepsi eş kare olan cisim küptür."
+  },
+  {
+    "id": "mat-3-4-e06",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2 üçgen ve 3 dikdörtgen yüzü olan cisim hangisidir?",
+    "choices": [
+      "Kare piramit",
+      "Küp",
+      "Dikdörtgen prizma",
+      "Üçgen prizma"
+    ],
+    "answer": 3,
+    "explanation": "Üçgen prizmanın alt ve üst yüzü üçgen, yan yüzleri dikdörtgendir."
+  },
+  {
+    "id": "mat-3-4-e07",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir düz yüzü ve bir eğri yüzeyi olan cisim hangisidir?",
+    "choices": [
+      "Koni",
+      "Silindir",
+      "Küre",
+      "Küp"
+    ],
+    "answer": 0,
+    "explanation": "Koninin tabanı düz, yan yüzeyi eğridir. Silindirin 2 düz yüzü vardır."
+  },
+  {
+    "id": "mat-3-4-e08",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İki düz yüzü ve bir eğri yüzeyi olan cisim hangisidir?",
+    "choices": [
+      "Koni",
+      "Küre",
+      "Kare prizma",
+      "Silindir"
+    ],
+    "answer": 3,
+    "explanation": "Silindirin altta ve üstte iki düz yüzü, yanda bir eğri yüzeyi vardır."
+  },
+  {
+    "id": "mat-3-4-e09",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi doğru parçasına örnektir?",
+    "choices": [
+      "El fenerinden çıkan ışık",
+      "İki yönde sınırsız uzayan çizgi",
+      "Bir çember",
+      "Cetvelin bir kenarı"
+    ],
+    "answer": 3,
+    "explanation": "Cetvelin kenarının iki ucu da bellidir; bu yüzden doğru parçasına örnektir."
+  },
+  {
+    "id": "mat-3-4-e10",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Işına örnek hangisidir?",
+    "choices": [
+      "Güneşten çıkan ışık",
+      "Masanın bir kenarı",
+      "Kalemin boyu",
+      "Defterin bir kenarı"
+    ],
+    "answer": 0,
+    "explanation": "Güneşten çıkan ışığın başlangıç noktası vardır, bir yönde sınırsız gider. Bu yüzden ışına örnektir."
+  },
+  {
+    "id": "mat-3-4-e11",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir doğru parçasının kaç uç noktası vardır?",
+    "choices": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Doğru parçası iki ucu da sınırlı bir çizgidir; 2 uç noktası vardır."
+  },
+  {
+    "id": "mat-3-4-e12",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ışının kaç başlangıç noktası vardır?",
+    "choices": [
+      "2",
+      "0",
+      "3",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "Işın bir noktadan başlar ve tek yönde sınırsız uzar."
+  },
+  {
+    "id": "mat-3-4-e13",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Beşgenin kaç kenarı vardır?",
+    "choices": [
+      "5",
+      "6",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Beşgen adını 5 kenarından alır; 5 köşesi de vardır."
+  },
+  {
+    "id": "mat-3-4-e14",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Altıgenin kaç köşesi vardır?",
+    "choices": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Altıgenin 6 kenarı ve 6 köşesi vardır."
+  },
+  {
+    "id": "mat-3-4-e15",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir beşgen ile bir altıgenin toplam kenar sayısı kaçtır?",
+    "choices": [
+      "10",
+      "11",
+      "12",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Beşgenin 5, altıgenin 6 kenarı vardır: 5 + 6 = 11."
+  },
+  {
+    "id": "mat-3-4-e16",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Arı peteğindeki gözler hangi şekle benzer?",
+    "choices": [
+      "Beşgen",
+      "Kare",
+      "Altıgen",
+      "Üçgen"
+    ],
+    "answer": 2,
+    "explanation": "Petek gözlerinin 6 kenarı vardır; altıgene benzer."
+  },
+  {
+    "id": "mat-3-4-e17",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Üçgenin kenar sayısı ile beşgenin köşe sayısının toplamı kaçtır?",
+    "choices": [
+      "7",
+      "9",
+      "8",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Üçgenin 3 kenarı, beşgenin 5 köşesi vardır: 3 + 5 = 8."
+  },
+  {
+    "id": "mat-3-4-e18",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Küpün yüz, köşe ve ayrıt sayılarının toplamı kaçtır?",
+    "choices": [
+      "24",
+      "20",
+      "26",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "Küpün 6 yüzü, 8 köşesi ve 12 ayrıtı vardır: 6 + 8 + 12 = 26."
+  },
+  {
+    "id": "mat-3-4-e19",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dikdörtgen prizmanın köşe sayısı ile yüz sayısı arasındaki fark kaçtır?",
+    "choices": [
+      "14",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Dikdörtgen prizmanın 8 köşesi ve 6 yüzü vardır: 8 − 6 = 2."
+  },
+  {
+    "id": "mat-3-4-e20",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Küre ile silindirin ortak özelliği hangisidir?",
+    "choices": [
+      "İkisinin de eğri yüzeyi vardır",
+      "İkisinin de köşesi vardır",
+      "İkisinin de düz yüzü vardır",
+      "İkisi de yalnızca kayar"
+    ],
+    "answer": 0,
+    "explanation": "Küre tamamen eğri yüzeylidir; silindirin de yan yüzeyi eğridir. İkisi de yuvarlanabilir."
+  },
+  {
+    "id": "mat-3-4-e21",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dikdörtgen prizmada karşılıklı duran eş yüzler kaç çift oluşturur?",
+    "choices": [
+      "2",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Alt-üst, ön-arka ve sağ-sol yüzler birbirine eştir: 3 çift."
+  },
+  {
+    "id": "mat-3-4-e22",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Köşegen, bir şeklin hangi iki noktasını birleştirir?",
+    "choices": [
+      "Komşu iki köşesini",
+      "Bir kenarın iki ucunu",
+      "Bir kenarın orta noktası ile bir köşesini",
+      "Komşu olmayan iki köşesini"
+    ],
+    "answer": 3,
+    "explanation": "Köşegen, yan yana olmayan iki köşeyi birleştiren doğru parçasıdır. Komşu köşeleri birleştiren çizgi kenardır."
+  },
+  {
+    "id": "mat-3-4-e23",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir beşgenin bir köşesinden kaç köşegen çizilebilir?",
+    "choices": [
+      "3",
+      "5",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Bir köşe kendisiyle ve iki komşu köşesiyle köşegen oluşturmaz. 5 − 3 = 2 köşegen çizilir."
+  },
+  {
+    "id": "mat-3-4-e24",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kibrit çöpleriyle her kenarı 1 çöp olan bir altıgen yapmak için kaç çöp gerekir?",
+    "choices": [
+      "5",
+      "12",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Altıgenin 6 kenarı vardır; 6 çöp gerekir."
+  },
+  {
+    "id": "mat-3-4-e25",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kibrit çöpleriyle, bir kenarı ortak olan yan yana 2 kare yapılıyor. Her kenar 1 çöp ise kaç çöp gerekir?",
+    "choices": [
+      "8",
+      "6",
+      "7",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Ayrı ayrı 2 kare için 8 çöp gerekirdi. Ortak kenar bir kez sayılır: 8 − 1 = 7 çöp."
+  },
+  {
+    "id": "mat-3-4-e26",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kibrit çöpleriyle ayrı ayrı 2 üçgen ve 1 kare yapılıyor. Her kenar 1 çöp ise kaç çöp gerekir?",
+    "choices": [
+      "10",
+      "9",
+      "7",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "2 üçgen için 3 + 3 = 6, kare için 4 çöp gerekir: 6 + 4 = 10."
+  },
+  {
+    "id": "mat-3-4-e27",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Küpün bir köşesinde kaç ayrıt birleşir?",
+    "choices": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Küpün her köşesinde 3 ayrıt birleşir: biri yukarı-aşağı, ikisi yanlara doğru."
+  },
+  {
+    "id": "mat-3-4-e28",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Küpün bir yüzünü kaç ayrıt çevreler?",
+    "choices": [
+      "3",
+      "4",
+      "6",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Küpün her yüzü bir karedir ve 4 ayrıtla çevrilidir."
+  },
+  {
+    "id": "mat-3-4-e29",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kutunun üstünde bir kitap, kitabın üstünde bir kalem var. Kalem kutuya göre nerededir?",
+    "choices": [
+      "Altında",
+      "Yukarısında",
+      "İçinde",
+      "Yanında"
+    ],
+    "answer": 1,
+    "explanation": "Kalem kitabın, kitap da kutunun üstündedir. Bu yüzden kalem kutunun yukarısındadır."
+  },
+  {
+    "id": "mat-3-4-e30",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Küp olmayan bir kare prizmanın kaç yüzü dikdörtgen biçimindedir?",
+    "choices": [
+      "2",
+      "6",
+      "8",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Kare prizmanın alt ve üst yüzleri kare, 4 yan yüzü dikdörtgendir."
+  },
+  {
+    "id": "mat-3-4-e31",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yalnızca düz yüzlerden oluşan cisim hangisidir?",
+    "choices": [
+      "Silindir",
+      "Küp",
+      "Koni",
+      "Küre"
+    ],
+    "answer": 1,
+    "explanation": "Küpün 6 yüzü de düzdür. Silindir, koni ve kürenin eğri yüzeyi vardır."
+  },
+  {
+    "id": "mat-3-4-e32",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir cismin 5 yüzünden 1'i kare, 4'ü üçgendir. Bu cisim hangisidir?",
+    "choices": [
+      "Üçgen prizma",
+      "Küp",
+      "Kare piramit",
+      "Kare prizma"
+    ],
+    "answer": 2,
+    "explanation": "Kare piramidin tabanı kare, yan yüzleri tepede birleşen 4 üçgendir."
+  },
+  {
+    "id": "mat-3-4-e33",
+    "unit": "mat-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "5 köşesi olan şekil hangisidir?",
+    "choices": [
+      "Beşgen",
+      "Altıgen",
+      "Dikdörtgen",
+      "Üçgen"
+    ],
+    "answer": 0,
+    "explanation": "Beşgenin 5 köşesi ve 5 kenarı vardır."
+  },
+  {
+    "id": "mat-3-5-e01",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir kenarı 7 cm olan karenin çevresi kaç santimetredir?",
+    "choices": [
+      "14",
+      "28",
+      "21",
+      "49"
+    ],
+    "answer": 1,
+    "explanation": "Karenin 4 kenarı eşittir: 7 + 7 + 7 + 7 = 28 cm."
+  },
+  {
+    "id": "mat-3-5-e02",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenarları 9 cm ve 4 cm olan dikdörtgenin çevresi kaç santimetredir?",
+    "choices": [
+      "13",
+      "36",
+      "22",
+      "26"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgenin karşılıklı kenarları eşittir: 9 + 4 + 9 + 4 = 26 cm."
+  },
+  {
+    "id": "mat-3-5-e03",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bütün kenarları 6 cm olan bir üçgenin çevresi kaç santimetredir?",
+    "choices": [
+      "12",
+      "18",
+      "36",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Üç kenar toplanır: 6 + 6 + 6 = 18 cm."
+  },
+  {
+    "id": "mat-3-5-e04",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çevresi 30 cm olan bir dikdörtgenin kısa kenarı 5 cm'dir. Uzun kenarı kaç santimetredir?",
+    "choices": [
+      "25",
+      "10",
+      "20",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "İki kısa kenar 5 + 5 = 10 cm eder. Kalan 30 − 10 = 20 cm iki uzun kenara eşit bölünür: 10 cm."
+  },
+  {
+    "id": "mat-3-5-e05",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çevresi 28 cm olan karenin bir kenarı kaç santimetredir?",
+    "choices": [
+      "14",
+      "4",
+      "7",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Karenin 4 kenarı eşittir: 28 ÷ 4 = 7 cm."
+  },
+  {
+    "id": "mat-3-5-e06",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenarları 12 m ve 8 m olan dikdörtgen bahçenin çevresine bir sıra çit yapılacak. Kaç metre çit gerekir?",
+    "choices": [
+      "20",
+      "40",
+      "96",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "Çevre: 12 + 8 + 12 + 8 = 40 m."
+  },
+  {
+    "id": "mat-3-5-e07",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kenarları 3 cm, 4 cm ve 5 cm olan üçgenin çevresi, bir karenin çevresine eşittir. Karenin bir kenarı kaç santimetredir?",
+    "choices": [
+      "4",
+      "12",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Üçgenin çevresi 3 + 4 + 5 = 12 cm'dir. Karenin kenarı 12 ÷ 4 = 3 cm olur."
+  },
+  {
+    "id": "mat-3-5-e08",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kenarı 6 cm olan iki eş kare yan yana birleştirilerek bir dikdörtgen oluşturuldu. Dikdörtgenin çevresi kaç santimetredir?",
+    "choices": [
+      "48",
+      "36",
+      "24",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "Dikdörtgenin kenarları 12 cm ve 6 cm olur: 12 + 6 + 12 + 6 = 36 cm."
+  },
+  {
+    "id": "mat-3-5-e09",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kareli kâğıtta 4 sıra ve her sırada 6 birim kareden oluşan dikdörtgenin alanı kaç birim karedir?",
+    "choices": [
+      "24",
+      "20",
+      "10",
+      "28"
+    ],
+    "answer": 0,
+    "explanation": "Birim kareler sayılır: 4 sıra × 6 = 24 birim kare. 20 ise bu dikdörtgenin çevresidir."
+  },
+  {
+    "id": "mat-3-5-e10",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kenarı 3 birim olan karenin alanı kaç birim karedir?",
+    "choices": [
+      "12",
+      "6",
+      "9",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Kare 3 sıra ve her sırada 3 birim kareden oluşur: 3 × 3 = 9 birim kare."
+  },
+  {
+    "id": "mat-3-5-e11",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Alanı 16 birim kare olan bir karenin bir kenarı kaç birimdir?",
+    "choices": [
+      "8",
+      "16",
+      "2",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "4 sıra ve her sırada 4 birim kare 16 birim kare eder. Kenar 4 birimdir."
+  },
+  {
+    "id": "mat-3-5-e12",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alan için hangisi doğrudur?",
+    "choices": [
+      "Kenar uzunluklarının toplamıdır",
+      "Yalnızca metreyle ölçülür",
+      "Bir yüzeyin kapladığı yer miktarıdır",
+      "Bir şeklin köşe sayısıdır"
+    ],
+    "answer": 2,
+    "explanation": "Alan, bir yüzeyin ne kadar yer kapladığını gösterir. Kenar uzunluklarının toplamı ise çevredir."
+  },
+  {
+    "id": "mat-3-5-e13",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisini bulmak için çevre hesaplanır?",
+    "choices": [
+      "Odaya serilecek halının büyüklüğü",
+      "Duvara sürülecek boya miktarı",
+      "Masaya serilecek örtünün büyüklüğü",
+      "Bahçenin etrafına çekilecek tel uzunluğu"
+    ],
+    "answer": 3,
+    "explanation": "Bir şeklin etrafının uzunluğu çevredir. Tel bahçenin etrafına çekilir."
+  },
+  {
+    "id": "mat-3-5-e14",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisini bulmak için alan hesaplanır?",
+    "choices": [
+      "Resmin etrafına yapıştırılacak şerit uzunluğu",
+      "Tarlanın etrafına çekilecek çit uzunluğu",
+      "Yere döşenecek fayans miktarı",
+      "Masanın kenarına geçirilecek bant uzunluğu"
+    ],
+    "answer": 2,
+    "explanation": "Fayans bir yüzeyi kaplar; kapladığı yer alandır. Diğerleri kenar uzunluklarıyla, yani çevreyle ilgilidir."
+  },
+  {
+    "id": "mat-3-5-e15",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Alanları eşit iki şeklin çevreleri için hangisi doğrudur?",
+    "choices": [
+      "Her zaman eşittir",
+      "Eşit olmayabilir",
+      "Hiçbir zaman eşit olamaz",
+      "Her zaman alanlarına eşittir"
+    ],
+    "answer": 1,
+    "explanation": "Örneğin 1 × 4 ve 2 × 2'lik şekillerin alanı 4 birim karedir, çevreleri ise 10 ve 8 birimdir."
+  },
+  {
+    "id": "mat-3-5-e16",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "12 birim kareden oluşan bir dikdörtgenin bir kenarı 3 birimdir. Diğer kenarı kaç birimdir?",
+    "choices": [
+      "9",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "3 sıranın her birinde eşit sayıda birim kare olmalıdır: 12 ÷ 3 = 4 birim."
+  },
+  {
+    "id": "mat-3-5-e17",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi harfin yatay simetri doğrusu vardır?",
+    "choices": [
+      "A",
+      "E",
+      "T",
+      "V"
+    ],
+    "answer": 1,
+    "explanation": "E harfi yatay olarak katlanınca üst ve alt yarısı çakışır. A, T ve V'nin simetri doğrusu dikeydir."
+  },
+  {
+    "id": "mat-3-5-e18",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kare olmayan bir dikdörtgenin kaç simetri doğrusu vardır?",
+    "choices": [
+      "4",
+      "1",
+      "0",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgen yalnızca uzun ve kısa kenarlarının ortasından katlanınca çakışır: 2 simetri doğrusu."
+  },
+  {
+    "id": "mat-3-5-e19",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi şeklin sayılamayacak kadar çok simetri doğrusu vardır?",
+    "choices": [
+      "Kare",
+      "Dikdörtgen",
+      "Üçgen",
+      "Daire"
+    ],
+    "answer": 3,
+    "explanation": "Daire, merkezinden geçen her doğru boyunca katlanınca çakışır; simetri doğrusu sayılamayacak kadar çoktur."
+  },
+  {
+    "id": "mat-3-5-e20",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi rakam dikey bir simetri doğrusuna göre simetriktir?",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "8 rakamının sağ ve sol yarıları birbirinin aynısıdır. 2, 4 ve 7'nin yarıları farklıdır."
+  },
+  {
+    "id": "mat-3-5-e21",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir şekil simetri doğrusuna göre tamamlanıyor. Simetri doğrusunun 2 birim solundaki noktanın eşi nereye gelir?",
+    "choices": [
+      "2 birim sağına",
+      "2 birim soluna",
+      "4 birim sağına",
+      "Simetri doğrusunun üstüne"
+    ],
+    "answer": 0,
+    "explanation": "Simetrik noktalar simetri doğrusuna eşit uzaklıktadır ama ters taraftadır."
+  },
+  {
+    "id": "mat-3-5-e22",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "5 m eninde, 6 m boyunda bir odanın duvar diplerine süpürgelik takılacak. 1 m'lik kapı boşluğuna takılmayacaksa kaç metre süpürgelik gerekir?",
+    "choices": [
+      "22",
+      "30",
+      "21",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "Odanın çevresi 5 + 6 + 5 + 6 = 22 m'dir. Kapı çıkarılınca 22 − 1 = 21 m gerekir."
+  },
+  {
+    "id": "mat-3-5-e23",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çevre hangi birimlerle ölçülür?",
+    "choices": [
+      "Kütle birimleriyle",
+      "Sıvı ölçü birimleriyle",
+      "Uzunluk birimleriyle",
+      "Zaman birimleriyle"
+    ],
+    "answer": 2,
+    "explanation": "Çevre bir uzunluktur; santimetre, metre gibi uzunluk birimleriyle ölçülür."
+  },
+  {
+    "id": "mat-3-5-e24",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenarları 2 birim ve 5 birim olan dikdörtgenin alanı kaç birim karedir?",
+    "choices": [
+      "14",
+      "10",
+      "7",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "2 sıra ve her sırada 5 birim kare vardır: 2 × 5 = 10 birim kare. 14 ise çevredir."
+  },
+  {
+    "id": "mat-3-5-e25",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Alanı 18 birim kare olan bir dikdörtgenin bir kenarı 6 birimdir. Bu dikdörtgenin çevresi kaç birimdir?",
+    "choices": [
+      "24",
+      "12",
+      "9",
+      "18"
+    ],
+    "answer": 3,
+    "explanation": "Diğer kenar 18 ÷ 6 = 3 birimdir. Çevre 6 + 3 + 6 + 3 = 18 birimdir."
+  },
+  {
+    "id": "mat-3-5-e26",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kenarı 2 cm olan 3 eş kare yan yana dizilerek bir dikdörtgen yapıldı. Dikdörtgenin çevresi kaç santimetredir?",
+    "choices": [
+      "24",
+      "12",
+      "16",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "Dikdörtgenin kenarları 6 cm ve 2 cm olur: 6 + 2 + 6 + 2 = 16 cm."
+  },
+  {
+    "id": "mat-3-5-e27",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir karenin kenar uzunluğu 2 katına çıkarılırsa çevresi nasıl değişir?",
+    "choices": [
+      "2 katına çıkar",
+      "Değişmez",
+      "4 katına çıkar",
+      "Yarıya iner"
+    ],
+    "answer": 0,
+    "explanation": "Çevre 4 kenarın toplamıdır. Her kenar 2 katına çıkınca toplam da 2 katına çıkar."
+  },
+  {
+    "id": "mat-3-5-e28",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenarları 15 m ve 10 m olan dikdörtgen bahçenin çevresinde bir tur yürüyen Ali kaç metre yürür?",
+    "choices": [
+      "25",
+      "50",
+      "150",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "Bir tur, bahçenin çevresi kadardır: 15 + 10 + 15 + 10 = 50 m."
+  },
+  {
+    "id": "mat-3-5-e29",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kenarı 8 cm olan karenin çevresi, uzun kenarı 10 cm olan bir dikdörtgenin çevresine eşittir. Dikdörtgenin kısa kenarı kaç santimetredir?",
+    "choices": [
+      "6",
+      "8",
+      "22",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Karenin çevresi 32 cm'dir. Dikdörtgende 32 − 10 − 10 = 12 cm iki kısa kenara kalır: 6 cm."
+  },
+  {
+    "id": "mat-3-5-e30",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir üçgenin çevresi 20 cm'dir. İki kenarı 6 cm ve 8 cm ise üçüncü kenarı kaç santimetredir?",
+    "choices": [
+      "14",
+      "34",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Bilinen kenarlar 6 + 8 = 14 cm'dir. Üçüncü kenar 20 − 14 = 6 cm'dir."
+  },
+  {
+    "id": "mat-3-5-e31",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kareli kâğıtta bir şekil 5 tam birim kareyi ve 4 yarım birim kareyi kaplıyor. Şeklin alanı kaç birim karedir?",
+    "choices": [
+      "7",
+      "9",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "İki yarım birim kare bir tam birim kare eder. 4 yarım 2 tam eder: 5 + 2 = 7 birim kare."
+  },
+  {
+    "id": "mat-3-5-e32",
+    "unit": "mat-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kenarı 4 birim olan karenin alanı, bir kenarı 2 birim olan dikdörtgenin alanına eşittir. Dikdörtgenin diğer kenarı kaç birimdir?",
+    "choices": [
+      "4",
+      "6",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Karenin alanı 4 × 4 = 16 birim karedir. 2 × 8 = 16 olduğu için diğer kenar 8 birimdir."
+  },
+  {
+    "id": "mat-3-6-e01",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simge 3 öğrenciyi gösteriyor. Futbol satırında 5 simge var. Futbolu kaç öğrenci seçmiştir?",
+    "choices": [
+      "8",
+      "15",
+      "5",
+      "53"
+    ],
+    "answer": 1,
+    "explanation": "Her simge 3 öğrencidir: 5 × 3 = 15 öğrenci."
+  },
+  {
+    "id": "mat-3-6-e02",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şekil grafiğinde her simge 4 kitabı gösteriyor. 28 kitabı göstermek için kaç simge çizilir?",
+    "choices": [
+      "28",
+      "24",
+      "7",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Kaç tane 4'ün 28 ettiği bulunur: 28 ÷ 4 = 7 simge."
+  },
+  {
+    "id": "mat-3-6-e03",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şekil grafiğinde her simge 2 öğrenciyi gösteriyor. Bir satırda 4 tam simge ve 1 yarım simge var. Bu satır kaç öğrenciyi gösterir?",
+    "choices": [
+      "9",
+      "5",
+      "10",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "4 tam simge 4 × 2 = 8 öğrencidir. Yarım simge 1 öğrencidir: 8 + 1 = 9."
+  },
+  {
+    "id": "mat-3-6-e04",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simge 10 kişiyi gösteriyor. Elma 6, armut 4 simgeyle gösterilmiş. Elmayı seçenler armudu seçenlerden kaç kişi fazladır?",
+    "choices": [
+      "2",
+      "100",
+      "20",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Elma 60, armut 40 kişidir: 60 − 40 = 20 kişi."
+  },
+  {
+    "id": "mat-3-6-e05",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Renk seçimi: mavi 15, kırmızı 22, yeşil 9, sarı 14 kişi. En az seçilen renk hangisidir?",
+    "choices": [
+      "Sarı",
+      "Mavi",
+      "Yeşil",
+      "Kırmızı"
+    ],
+    "answer": 2,
+    "explanation": "En küçük sayı 9'dur; yeşili 9 kişi seçmiştir."
+  },
+  {
+    "id": "mat-3-6-e06",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Renk seçimi: mavi 15, kırmızı 22, yeşil 9, sarı 14 kişi. Toplam kaç kişi seçim yaptı?",
+    "choices": [
+      "51",
+      "60",
+      "46",
+      "70"
+    ],
+    "answer": 1,
+    "explanation": "15 + 22 + 9 + 14 = 60 kişi."
+  },
+  {
+    "id": "mat-3-6-e07",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Renk seçimi: mavi 15, kırmızı 22, yeşil 9, sarı 14 kişi. Kırmızıyı seçenler yeşili seçenlerden kaç kişi fazladır?",
+    "choices": [
+      "31",
+      "7",
+      "13",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "22 − 9 = 13 kişi fazladır."
+  },
+  {
+    "id": "mat-3-6-e08",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir dondurmacıda 3 çeşit dondurma ve 2 çeşit külah var. Bir dondurma ve bir külah kaç farklı şekilde seçilebilir?",
+    "choices": [
+      "5",
+      "3",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Her dondurma için 2 külah seçeneği vardır. Ağaç şemasında 3 × 2 = 6 dal oluşur."
+  },
+  {
+    "id": "mat-3-6-e09",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tost satışları: pazartesi 45, salı 38, çarşamba 52. En çok tost hangi gün satıldı?",
+    "choices": [
+      "Pazartesi",
+      "Salı",
+      "Perşembe",
+      "Çarşamba"
+    ],
+    "answer": 3,
+    "explanation": "52, diğer sayılardan büyüktür; en çok tost çarşamba satılmıştır."
+  },
+  {
+    "id": "mat-3-6-e10",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tost satışları: pazartesi 45, salı 38, çarşamba 52. Üç günde toplam kaç tost satıldı?",
+    "choices": [
+      "125",
+      "97",
+      "135",
+      "145"
+    ],
+    "answer": 2,
+    "explanation": "45 + 38 = 83, 83 + 52 = 135 tost."
+  },
+  {
+    "id": "mat-3-6-e11",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çetele tablosunda 6 beşli demet ve 3 çizgi kaç eder?",
+    "choices": [
+      "33",
+      "9",
+      "63",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "6 demet 6 × 5 = 30'dur. 30 + 3 = 33."
+  },
+  {
+    "id": "mat-3-6-e12",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sınıftaki 28 öğrenciden 13'ü kediyi, geri kalanı köpeği seçti. Köpeği kaç öğrenci seçti?",
+    "choices": [
+      "41",
+      "13",
+      "15",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "28 − 13 = 15 öğrenci köpeği seçmiştir."
+  },
+  {
+    "id": "mat-3-6-e13",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simge 2 kişiyi gösteriyor. Kedi 7, köpek 5 simgeyle gösterilmiş. Toplam kaç kişi seçim yapmıştır?",
+    "choices": [
+      "12",
+      "14",
+      "24",
+      "35"
+    ],
+    "answer": 2,
+    "explanation": "Toplam 7 + 5 = 12 simge vardır. 12 × 2 = 24 kişi."
+  },
+  {
+    "id": "mat-3-6-e14",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Spor seçimi: yüzme 18, futbol 25, voleybol 18, basketbol 21 kişi. Hangi iki sporu seçenlerin sayısı eşittir?",
+    "choices": [
+      "Futbol ve basketbol",
+      "Yüzme ve voleybol",
+      "Yüzme ve futbol",
+      "Voleybol ve basketbol"
+    ],
+    "answer": 1,
+    "explanation": "Yüzmeyi de voleybolu da 18 kişi seçmiştir."
+  },
+  {
+    "id": "mat-3-6-e15",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Spor seçimi: yüzme 18, futbol 25, voleybol 18, basketbol 21 kişi. Futbolu seçenler yüzmeyi seçenlerden kaç kişi fazladır?",
+    "choices": [
+      "4",
+      "3",
+      "43",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "25 − 18 = 7 kişi fazladır."
+  },
+  {
+    "id": "mat-3-6-e16",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simgenin kaç nesneyi gösterdiği nerede belirtilir?",
+    "choices": [
+      "Grafiğin başlığında",
+      "Grafiğin açıklamasında (anahtarında)",
+      "Yalnızca ilk satırda",
+      "Hiçbir yerde belirtilmez"
+    ],
+    "answer": 1,
+    "explanation": "Şekil grafiğinin altına ya da yanına yazılan açıklama, bir simgenin kaç nesneyi gösterdiğini söyler."
+  },
+  {
+    "id": "mat-3-6-e17",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir araştırmada veri toplamak için hangi yol kullanılabilir?",
+    "choices": [
+      "Grafiği boyamak",
+      "Sonucu tahmin etmek",
+      "Anket yapmak",
+      "Başlığı değiştirmek"
+    ],
+    "answer": 2,
+    "explanation": "Anket, kişilere sorular sorarak veri toplama yoludur."
+  },
+  {
+    "id": "mat-3-6-e18",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıklık tablosunda sıklıkların toplamı neyi verir?",
+    "choices": [
+      "Veri toplanan toplam kişi sayısını",
+      "En çok seçilen seçeneği",
+      "En az seçilen seçeneği",
+      "Seçenek sayısını"
+    ],
+    "answer": 0,
+    "explanation": "Her sıklık bir seçeneği kaç kişinin seçtiğini gösterir. Toplamları, cevap veren herkesi verir."
+  },
+  {
+    "id": "mat-3-6-e19",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "4 seçenekli bir ankete 50 kişi katıldı. Üç seçenek 12, 15 ve 9 oy aldı. Dördüncü seçenek kaç oy aldı?",
+    "choices": [
+      "36",
+      "14",
+      "16",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Üç seçeneğin oyu 12 + 15 + 9 = 36'dır. 50 − 36 = 14 oy."
+  },
+  {
+    "id": "mat-3-6-e20",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simge 3 kişiyi gösteriyor. 18 kişiyi göstermek için kaç simge gerekir?",
+    "choices": [
+      "18",
+      "15",
+      "9",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "18 ÷ 3 = 6 simge gerekir."
+  },
+  {
+    "id": "mat-3-6-e21",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kütüphanede 125 hikâye ve 98 masal kitabı var. Hikâye kitapları masallardan kaç fazladır?",
+    "choices": [
+      "27",
+      "223",
+      "33",
+      "37"
+    ],
+    "answer": 0,
+    "explanation": "125 − 98 = 27 kitap fazladır."
+  },
+  {
+    "id": "mat-3-6-e22",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Seçimde Ada 132, Efe 118, Can 97 oy aldı. Ada ile Efe arasındaki oy farkı kaçtır?",
+    "choices": [
+      "14",
+      "24",
+      "250",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "132 − 118 = 14 oy."
+  },
+  {
+    "id": "mat-3-6-e23",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Seçimde Ada 132, Efe 118, Can 97 oy aldı. Toplam kaç oy kullanıldı?",
+    "choices": [
+      "337",
+      "250",
+      "357",
+      "347"
+    ],
+    "answer": 3,
+    "explanation": "132 + 118 = 250, 250 + 97 = 347 oy."
+  },
+  {
+    "id": "mat-3-6-e24",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir araştırma sorusu olarak en uygundur?",
+    "choices": [
+      "Futbol güzel bir spordur.",
+      "Bugün beden eğitimi dersi var.",
+      "Top nerede?",
+      "Okulumuzdaki öğrenciler en çok hangi sporu yapıyor?"
+    ],
+    "answer": 3,
+    "explanation": "Araştırma sorusu, cevabı veri toplanarak bulunabilecek bir sorudur."
+  },
+  {
+    "id": "mat-3-6-e25",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simge 10 litre sütü gösteriyor. Pazartesi 4, salı 7 simge var. İki günde kaç litre süt satıldı?",
+    "choices": [
+      "110",
+      "11",
+      "70",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "Toplam 4 + 7 = 11 simge vardır: 11 × 10 = 110 litre."
+  },
+  {
+    "id": "mat-3-6-e26",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simge 4 kişiyi gösteriyor. Elma satırında 5, muz satırında 3 simge var. Elmayı seçenler muzu seçenlerden kaç kişi fazladır?",
+    "choices": [
+      "2",
+      "32",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Aradaki fark 5 − 3 = 2 simgedir: 2 × 4 = 8 kişi."
+  },
+  {
+    "id": "mat-3-6-e27",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yağmurlu gün sayısı: ekim 6, kasım 11, aralık 14. Kasımda ekimden kaç gün fazla yağmur yağmıştır?",
+    "choices": [
+      "5",
+      "8",
+      "3",
+      "17"
+    ],
+    "answer": 0,
+    "explanation": "11 − 6 = 5 gün fazladır."
+  },
+  {
+    "id": "mat-3-6-e28",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yağmurlu gün sayısı: ekim 6, kasım 11, aralık 14. Bu üç ayda toplam kaç gün yağmur yağmıştır?",
+    "choices": [
+      "25",
+      "31",
+      "20",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "6 + 11 + 14 = 31 gün."
+  },
+  {
+    "id": "mat-3-6-e29",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şekil grafiğinde her simge 2 kişiyi gösteriyor. 7 kişiyi göstermek için ne çizilir?",
+    "choices": [
+      "3 tam simge ve 1 yarım simge",
+      "7 tam simge",
+      "3 tam simge",
+      "4 tam simge"
+    ],
+    "answer": 0,
+    "explanation": "3 tam simge 6 kişidir. Kalan 1 kişi için yarım simge çizilir."
+  },
+  {
+    "id": "mat-3-6-e30",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıf başkanlığı seçiminde 30 öğrenci oy kullandı. Zeynep 14 oy aldı. Diğer adaylar toplam kaç oy aldı?",
+    "choices": [
+      "44",
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "30 − 14 = 16 oy."
+  },
+  {
+    "id": "mat-3-6-e31",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekil grafiğinde her simge 5 kitabı gösteriyor. Ece 45 kitap okuduysa Ece'nin satırında kaç simge vardır?",
+    "choices": [
+      "9",
+      "45",
+      "40",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "45 ÷ 5 = 9 simge."
+  },
+  {
+    "id": "mat-3-6-e32",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Meyve seçimi: elma 24, muz 18, çilek 30, kiraz 18 kişi. En çok ve en az seçilen meyveler arasındaki fark kaçtır?",
+    "choices": [
+      "6",
+      "48",
+      "14",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "En çok çilek 30, en az muz ve kiraz 18'dir: 30 − 18 = 12."
+  },
+  {
+    "id": "mat-3-6-e33",
+    "unit": "mat-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 12 kırmızı, 8 mavi ve 15 yeşil bilye var. Bilyelerden kaç tanesi mavi değildir?",
+    "choices": [
+      "8",
+      "35",
+      "27",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "Mavi olmayanlar kırmızı ve yeşildir: 12 + 15 = 27."
+  }
+]

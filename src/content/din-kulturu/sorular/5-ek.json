@@ -1,0 +1,437 @@
+[
+  {
+    "id": "dkab-5-1-e01",
+    "unit": "dkab-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Allah'ın ezelî olması ne anlama gelir?",
+    "choices": [
+      "Varlığının sonu olmaması",
+      "Her şeyi işitmesi",
+      "Varlığının başlangıcı olmaması",
+      "Her şeyi görmesi"
+    ],
+    "answer": 2,
+    "explanation": "Ezelî, varlığının başlangıcı olmayan demektir. Allah her zaman vardı."
+  },
+  {
+    "id": "dkab-5-1-e02",
+    "unit": "dkab-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Allah'ın ebedî olması ne anlama gelir?",
+    "choices": [
+      "Varlığının başlangıcı olmaması",
+      "Varlığının sonu olmaması",
+      "Her şeyi yoktan yaratması",
+      "Bütün canlılara rızık vermesi"
+    ],
+    "answer": 1,
+    "explanation": "Ebedî, varlığının sonu olmayan demektir. Allah'ın varlığı sona ermez."
+  },
+  {
+    "id": "dkab-5-1-e03",
+    "unit": "dkab-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Üzerine düşeni yaptıktan sonra sonucu Allah'a bırakmaya ne denir?",
+    "choices": [
+      "Şirk",
+      "Tevekkül",
+      "Kibir",
+      "İsraf"
+    ],
+    "answer": 1,
+    "explanation": "Tevekkül, gerekli çabayı gösterdikten sonra Allah'a güvenip dayanmaktır."
+  },
+  {
+    "id": "dkab-5-1-e04",
+    "unit": "dkab-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an-ı Kerim'de Allah'ın insana şah damarından daha yakın olduğunun bildirilmesi neyi anlatır?",
+    "choices": [
+      "Allah'ın bir mekânda bulunduğunu",
+      "Allah'ın insana muhtaç olduğunu",
+      "Allah'ın insanı her an bilip gözettiğini",
+      "Allah'ın yalnızca bazı insanları bildiğini"
+    ],
+    "answer": 2,
+    "explanation": "Kâf Suresi'ndeki bu ifade, Allah'ın insanı her an bildiğini ve ona çok yakın olduğunu anlatır."
+  },
+  {
+    "id": "dkab-5-1-e05",
+    "unit": "dkab-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Allah'ın sıfatlarını ve büyüklüğünü anlatan Ayetü'l-Kürsi hangi surede yer alır?",
+    "choices": [
+      "Fâtiha",
+      "İhlas",
+      "Yasin",
+      "Bakara"
+    ],
+    "answer": 3,
+    "explanation": "Ayetü'l-Kürsi, Bakara Suresi'nin 255. ayetidir."
+  },
+  {
+    "id": "dkab-5-2-e01",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sabah namazının farzı kaç rekâttır?",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Sabah namazının farzı iki rekâttır."
+  },
+  {
+    "id": "dkab-5-2-e02",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Beş vakit namaz Hz. Muhammed'e (sav) hangi olayda farz kılınmıştır?",
+    "choices": [
+      "Hicret",
+      "Bedir Savaşı",
+      "Miraç",
+      "Veda Haccı"
+    ],
+    "answer": 2,
+    "explanation": "Beş vakit namaz, Miraç olayında farz kılınmıştır."
+  },
+  {
+    "id": "dkab-5-2-e03",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ezanı okuyan görevliye ne ad verilir?",
+    "choices": [
+      "İmam",
+      "Müezzin",
+      "Hatip",
+      "Vaiz"
+    ],
+    "answer": 1,
+    "explanation": "Müezzin, ezan okuyarak Müslümanları namaza çağıran görevlidir."
+  },
+  {
+    "id": "dkab-5-2-e04",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Farz namaza başlamadan hemen önce okunan ve ezana benzeyen çağrıya ne ad verilir?",
+    "choices": [
+      "Kamet",
+      "Hutbe",
+      "Tesbih",
+      "Kıraat"
+    ],
+    "answer": 0,
+    "explanation": "Kamet, farz namaza durulacağını haber veren çağrıdır."
+  },
+  {
+    "id": "dkab-5-2-e05",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Cuma namazında farzdan önce imamın minberde yaptığı konuşmaya ne denir?",
+    "choices": [
+      "Kamet",
+      "Ezan",
+      "Hutbe",
+      "Tekbir"
+    ],
+    "answer": 2,
+    "explanation": "Cuma namazında hutbe okunur. Hutbede Müslümanlara öğüt verilir."
+  },
+  {
+    "id": "dkab-5-2-e06",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Cuma namazı hangi namazın vaktinde kılınır?",
+    "choices": [
+      "Öğle",
+      "Sabah",
+      "Akşam",
+      "Yatsı"
+    ],
+    "answer": 0,
+    "explanation": "Cuma namazı, cuma günü öğle namazı vaktinde cemaatle kılınır."
+  },
+  {
+    "id": "dkab-5-2-e07",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rükû ve secdesi olmayan, ayakta kılınan namaz hangisidir?",
+    "choices": [
+      "Sabah namazı",
+      "Cuma namazı",
+      "Cenaze namazı",
+      "Bayram namazı"
+    ],
+    "answer": 2,
+    "explanation": "Cenaze namazı ayakta kılınır; rükû ve secde yoktur. Vefat eden için dua niteliğindedir."
+  },
+  {
+    "id": "dkab-5-2-e08",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ramazan ayında yatsı namazından sonra kılınan namaza ne denir?",
+    "choices": [
+      "Kuşluk",
+      "Teheccüd",
+      "Cenaze",
+      "Teravih"
+    ],
+    "answer": 3,
+    "explanation": "Teravih namazı Ramazan ayına özgüdür ve yatsı namazından sonra kılınır."
+  },
+  {
+    "id": "dkab-5-2-e09",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Namazı birlikte kılan topluluğa ne denir?",
+    "choices": [
+      "Cemaat",
+      "Müezzin",
+      "Hatip",
+      "Kıble"
+    ],
+    "answer": 0,
+    "explanation": "Namazı bir imama uyarak birlikte kılan topluluğa cemaat denir."
+  },
+  {
+    "id": "dkab-5-2-e10",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Namazdaki oturuşlarda okunan dua hangisidir?",
+    "choices": [
+      "Sübhaneke",
+      "Kunut",
+      "Kamet",
+      "Tahiyyat"
+    ],
+    "answer": 3,
+    "explanation": "Namazın oturuşlarında Tahiyyat (Ettehiyyâtü) duası okunur."
+  },
+  {
+    "id": "dkab-5-2-e11",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Namaz vakitleri neye göre belirlenir?",
+    "choices": [
+      "Ay'ın şekline",
+      "Hava sıcaklığına",
+      "Güneş'in konumuna",
+      "Rüzgârın yönüne"
+    ],
+    "answer": 2,
+    "explanation": "Namaz vakitleri Güneş'in gökyüzündeki konumuna göre belirlenir."
+  },
+  {
+    "id": "dkab-5-2-e12",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Akşam namazının vakti ne zaman girer?",
+    "choices": [
+      "Güneş doğarken",
+      "Öğle vakti",
+      "Gece yarısı",
+      "Güneş battıktan sonra"
+    ],
+    "answer": 3,
+    "explanation": "Akşam namazının vakti Güneş'in batmasıyla girer."
+  },
+  {
+    "id": "dkab-5-2-e13",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an-ı Kerim'de \"Namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.\" buyrulur. Bu ayet namazın hangi yönünü anlatır?",
+    "choices": [
+      "Ahlaka etkisini",
+      "Vakitlerini",
+      "Rekât sayısını",
+      "Kılınış biçimini"
+    ],
+    "answer": 0,
+    "explanation": "Ankebût Suresi'ndeki bu ayet, namazın insanı kötülüklerden uzak tuttuğunu bildirir."
+  },
+  {
+    "id": "dkab-5-2-e14",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Namaz kılan kişi hangi yöne yönelir?",
+    "choices": [
+      "Kâbe'ye",
+      "Kudüs'e",
+      "Doğuya",
+      "Batıya"
+    ],
+    "answer": 0,
+    "explanation": "Müslümanlar dünyanın neresinde olursa olsun namazda Kâbe'ye yönelir."
+  },
+  {
+    "id": "dkab-5-2-e15",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Namazdan sonra 33'er kez \"Sübhanallah, Elhamdülillah, Allahu ekber\" demeye ne ad verilir?",
+    "choices": [
+      "Kamet",
+      "Hutbe",
+      "Kıraat",
+      "Tesbihat"
+    ],
+    "answer": 3,
+    "explanation": "Namazdan sonra yapılan tesbihat Allah'ı anma ve yüceltmedir."
+  },
+  {
+    "id": "dkab-5-2-e16",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Cemaatle namaz kılmanın faydalarından biri hangisidir?",
+    "choices": [
+      "İnsanları birbirinden uzaklaştırır",
+      "Müslümanlar arasında birlik ve kardeşliği artırır",
+      "Namazı daha kısa yapar",
+      "Abdesti gereksiz kılar"
+    ],
+    "answer": 1,
+    "explanation": "Cemaatle namaz, Müslümanları bir araya getirir ve kardeşlik bağlarını güçlendirir."
+  },
+  {
+    "id": "dkab-5-2-e17",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed (sav) beş vakit namazı neye benzetmiştir?",
+    "choices": [
+      "Yüksek bir dağa",
+      "Evin önünden akan ve günde beş kez yıkanılan bir nehre",
+      "Uzun bir yolculuğa",
+      "Kilitli bir kapıya"
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz, günde beş kez yıkanan kişide kir kalmayacağı gibi beş vakit namazın da insanı arındırdığını anlatmıştır."
+  },
+  {
+    "id": "dkab-5-2-e18",
+    "unit": "dkab-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bayram namazı ne zaman kılınır?",
+    "choices": [
+      "Bayram sabahı, güneş doğduktan bir süre sonra",
+      "Bayramdan önceki gece",
+      "Bayram günü akşam namazından sonra",
+      "Bayram günü yatsıdan sonra"
+    ],
+    "answer": 0,
+    "explanation": "Ramazan ve Kurban bayramlarında, bayram sabahı güneş doğup bir süre geçtikten sonra bayram namazı kılınır."
+  },
+  {
+    "id": "dkab-5-4-e01",
+    "unit": "dkab-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. İsa'nın annesi kimdir?",
+    "choices": [
+      "Hz. Hacer",
+      "Hz. Sare",
+      "Hz. Asiye",
+      "Hz. Meryem"
+    ],
+    "answer": 3,
+    "explanation": "Hz. Meryem, Kur'an'da adı geçen ve iffetiyle övülen Hz. İsa'nın annesidir."
+  },
+  {
+    "id": "dkab-5-4-e02",
+    "unit": "dkab-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Âd kavmine gönderilen peygamber kimdir?",
+    "choices": [
+      "Hz. Salih",
+      "Hz. Hud",
+      "Hz. Şuayb",
+      "Hz. Lut"
+    ],
+    "answer": 1,
+    "explanation": "Hz. Hud, Âd kavmine gönderilmiş ve onları Allah'a inanmaya çağırmıştır."
+  },
+  {
+    "id": "dkab-5-4-e03",
+    "unit": "dkab-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Meryem'in bakımını üstlenen peygamber kimdir?",
+    "choices": [
+      "Hz. Zekeriya",
+      "Hz. Yahya",
+      "Hz. Musa",
+      "Hz. Davud"
+    ],
+    "answer": 0,
+    "explanation": "Hz. Zekeriya, Hz. Meryem'in bakımını üstlenmiştir."
+  },
+  {
+    "id": "dkab-5-4-e04",
+    "unit": "dkab-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Yunus hangi şehrin halkına gönderilmiştir?",
+    "choices": [
+      "Mısır",
+      "Ninova",
+      "Medyen",
+      "Mekke"
+    ],
+    "answer": 1,
+    "explanation": "Hz. Yunus, Ninova halkına peygamber olarak gönderilmiştir."
+  },
+  {
+    "id": "dkab-5-4-e05",
+    "unit": "dkab-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. İbrahim'in oğlu ve Hz. Yakub'un babası olan peygamber kimdir?",
+    "choices": [
+      "Hz. İsmail",
+      "Hz. Yusuf",
+      "Hz. İshak",
+      "Hz. Harun"
+    ],
+    "answer": 2,
+    "explanation": "Hz. İshak, Hz. İbrahim'in oğlu, Hz. Yakub'un babasıdır."
+  },
+  {
+    "id": "dkab-5-4-e06",
+    "unit": "dkab-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. İsmail'in annesi kimdir?",
+    "choices": [
+      "Hz. Meryem",
+      "Hz. Hacer",
+      "Hz. Asiye",
+      "Hz. Hatice"
+    ],
+    "answer": 1,
+    "explanation": "Hz. Hacer, Hz. İbrahim'in eşi ve Hz. İsmail'in annesidir."
+  }
+]

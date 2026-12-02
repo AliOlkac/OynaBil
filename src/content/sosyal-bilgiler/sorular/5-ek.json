@@ -1,0 +1,2687 @@
+[
+  {
+    "id": "sos-5-1-e01",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kişinin içinde bulunduğu ilk ve en küçük sosyal grup hangisidir?",
+    "choices": [
+      "Okul",
+      "Spor kulübü",
+      "Mahalle",
+      "Aile"
+    ],
+    "answer": 3,
+    "explanation": "İnsan doğduğu andan itibaren ailesinin bir üyesidir. Aile, toplumun en küçük ve ilk grubudur."
+  },
+  {
+    "id": "sos-5-1-e02",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir kişinin bir grupta üstlendiği göreve ne ad verilir?",
+    "choices": [
+      "Bütçe",
+      "Kültür",
+      "Rol",
+      "Miras"
+    ],
+    "answer": 2,
+    "explanation": "Rol, kişinin dâhil olduğu grupta üstlendiği görev ve davranışlardır. Örneğin okulda öğrenci rolümüz vardır."
+  },
+  {
+    "id": "sos-5-1-e03",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Futbol takımının kaptanı olan Emre, takım arkadaşlarına karşı hangi sorumluluğu taşır?",
+    "choices": [
+      "Takımı birlik içinde tutmak",
+      "Antrenmanlara gelmemek",
+      "Kuralları görmezden gelmek",
+      "Yalnızca kendi başarısını düşünmek"
+    ],
+    "answer": 0,
+    "explanation": "Kaptanlık rolü, takımı yönlendirme ve birlik içinde tutma sorumluluğunu da beraberinde getirir."
+  },
+  {
+    "id": "sos-5-1-e04",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir kişinin ailesindeki rollerinden biridir?",
+    "choices": [
+      "Öğrenci",
+      "Takım kaptanı",
+      "Sınıf başkanı",
+      "Kardeş"
+    ],
+    "answer": 3,
+    "explanation": "Kardeş, torun ve evlat ailedeki rollerdir. Öğrenci ve sınıf başkanı okuldaki rollerdir."
+  },
+  {
+    "id": "sos-5-1-e05",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kişinin rolleri arasında denge kuramaması hangi sonuca yol açabilir?",
+    "choices": [
+      "Daha çok grup kurmasına",
+      "Sorumluluklarını aksatmasına",
+      "Haklarının artmasına",
+      "Rollerinin ortadan kalkmasına"
+    ],
+    "answer": 1,
+    "explanation": "Rollerimiz arasında denge kurmazsak bazı görevlerimizi yerine getiremeyiz ve sorumluluklarımız aksar."
+  },
+  {
+    "id": "sos-5-1-e06",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Köylülerin tarla, yol ya da ev yapımı gibi işleri karşılıksız ve birlikte yapmasına ne ad verilir?",
+    "choices": [
+      "Ticaret",
+      "Vergi",
+      "İmece",
+      "Kira"
+    ],
+    "answer": 2,
+    "explanation": "İmece, köylerde ortak işlerin herkesin katılımıyla ve karşılıksız yardımlaşarak yapılmasıdır."
+  },
+  {
+    "id": "sos-5-1-e07",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı Dönemi'nde, yardım eden ile yardım alanın birbirini görmediği taşlara ne ad verilirdi?",
+    "choices": [
+      "Kilometre taşı",
+      "Mezar taşı",
+      "Değirmen taşı",
+      "Sadaka taşı"
+    ],
+    "answer": 3,
+    "explanation": "Sadaka taşlarına yardım etmek isteyenler para bırakır, ihtiyacı olan da kimseye görünmeden ihtiyacı kadarını alırdı."
+  },
+  {
+    "id": "sos-5-1-e08",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir fırında önceden parası ödenmiş ekmeğin ihtiyacı olana verilmesi uygulamasına ne denir?",
+    "choices": [
+      "İmece",
+      "Kermes",
+      "Vakıf",
+      "Askıda ekmek"
+    ],
+    "answer": 3,
+    "explanation": "Askıda ekmek uygulamasında parası önceden ödenen ekmek, ihtiyacı olan kişiye ücretsiz verilir."
+  },
+  {
+    "id": "sos-5-1-e09",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kişinin malını toplum yararına sürekli olarak bağışlamasıyla kurulan kuruma ne denir?",
+    "choices": [
+      "Belediye",
+      "Vakıf",
+      "Muhtarlık",
+      "Fabrika"
+    ],
+    "answer": 1,
+    "explanation": "Vakıflar; çeşme, okul, aşevi ve hastane gibi hizmetler için malların bağışlanmasıyla kurulur."
+  },
+  {
+    "id": "sos-5-1-e10",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Esnaf ve zanaatkârları dürüstlük ve yardımlaşma ilkeleriyle bir araya getiren tarihî teşkilat hangisidir?",
+    "choices": [
+      "Tımar",
+      "Divan",
+      "Devşirme",
+      "Ahilik"
+    ],
+    "answer": 3,
+    "explanation": "Ahilik, Ahi Evran'ın öncülüğünde kurulan; esnafı dürüst ticarete ve yardımlaşmaya yönlendiren bir teşkilattır."
+  },
+  {
+    "id": "sos-5-1-e11",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yeşilay hangi yıl kurulmuştur?",
+    "choices": [
+      "1868",
+      "1920",
+      "1992",
+      "1950"
+    ],
+    "answer": 1,
+    "explanation": "Yeşilay, 1920 yılında bağımlılıklarla mücadele amacıyla Hilal-i Ahdar adıyla kurulmuştur."
+  },
+  {
+    "id": "sos-5-1-e12",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Halk oyunu horon en çok hangi bölgemizle özdeşleşmiştir?",
+    "choices": [
+      "Karadeniz",
+      "Ege",
+      "Güneydoğu Anadolu",
+      "İç Anadolu"
+    ],
+    "answer": 0,
+    "explanation": "Horon, kemençe eşliğinde oynanan ve Karadeniz Bölgesi ile özdeşleşmiş bir halk oyunudur."
+  },
+  {
+    "id": "sos-5-1-e13",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zeybek oyunu en çok hangi bölgemizde oynanır?",
+    "choices": [
+      "Karadeniz",
+      "Ege",
+      "Doğu Anadolu",
+      "Marmara"
+    ],
+    "answer": 1,
+    "explanation": "Zeybek, Ege Bölgesi'nin ağır ve vakur hareketlerle oynanan geleneksel halk oyunudur."
+  },
+  {
+    "id": "sos-5-1-e14",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bar oyunları en çok hangi ilimizle tanınır?",
+    "choices": [
+      "Muğla",
+      "Trabzon",
+      "Erzurum",
+      "Aydın"
+    ],
+    "answer": 2,
+    "explanation": "Bar, toplu hâlde omuz omuza oynanan bir halk oyunudur ve en çok Erzurum ile tanınır."
+  },
+  {
+    "id": "sos-5-1-e15",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi il İskender kebabıyla tanınır?",
+    "choices": [
+      "Erzurum",
+      "Bursa",
+      "Konya",
+      "Mersin"
+    ],
+    "answer": 1,
+    "explanation": "İskender kebap, Bursa'nın meşhur yemeğidir ve adını onu ilk yapan ustadan alır."
+  },
+  {
+    "id": "sos-5-1-e16",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Cağ kebabı hangi ilimizin yöresel yemeğidir?",
+    "choices": [
+      "Bursa",
+      "Erzurum",
+      "Adana",
+      "Hatay"
+    ],
+    "answer": 1,
+    "explanation": "Cağ kebabı, yatay şişte pişirilen ve Erzurum ile özdeşleşen bir yemektir."
+  },
+  {
+    "id": "sos-5-1-e17",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Etli ekmek en çok hangi ilimizle bilinir?",
+    "choices": [
+      "Rize",
+      "İzmir",
+      "Edirne",
+      "Konya"
+    ],
+    "answer": 3,
+    "explanation": "Etli ekmek, Konya mutfağının en bilinen yemeklerinden biridir."
+  },
+  {
+    "id": "sos-5-1-e18",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tantuni hangi ilimizin yöresel lezzetidir?",
+    "choices": [
+      "Kayseri",
+      "Trabzon",
+      "Mersin",
+      "Sivas"
+    ],
+    "answer": 2,
+    "explanation": "Tantuni, Mersin ile özdeşleşmiş bir sokak lezzetidir."
+  },
+  {
+    "id": "sos-5-1-e19",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir kişi ya da grup hakkında onu tanımadan olumsuz düşünceye varmaya ne denir?",
+    "choices": [
+      "Empati",
+      "Dayanışma",
+      "Hoşgörü",
+      "Ön yargı"
+    ],
+    "answer": 3,
+    "explanation": "Ön yargı, yeterli bilgiye sahip olmadan bir kişi ya da grup hakkında yargıya varmaktır ve birlikte yaşamayı zorlaştırır."
+  },
+  {
+    "id": "sos-5-1-e20",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Farklı kültürel özelliklere saygı duymak toplum hayatını nasıl etkiler?",
+    "choices": [
+      "Anlaşmazlıkları artırır.",
+      "Barış içinde birlikte yaşamayı kolaylaştırır.",
+      "Kültürlerin yok olmasına yol açar.",
+      "İnsanları birbirinden uzaklaştırır."
+    ],
+    "answer": 1,
+    "explanation": "Farklılıklara saygı, insanların bir arada huzur ve barış içinde yaşamasını sağlar."
+  },
+  {
+    "id": "sos-5-1-e21",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Afet bölgesindeki insanlara yardım için okulda kumanya toplanması neyin örneğidir?",
+    "choices": [
+      "Ön yargının",
+      "Bencilliğin",
+      "Yardımlaşma ve dayanışmanın",
+      "İsrafın"
+    ],
+    "answer": 2,
+    "explanation": "İhtiyaç sahiplerine destek olmak için bir araya gelmek yardımlaşma ve dayanışmadır."
+  },
+  {
+    "id": "sos-5-1-e22",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yağmur damlası gibi küçük katkıların bir araya gelerek büyük sonuçlar doğurması hangi atasözüyle anlatılır?",
+    "choices": [
+      "Sakla samanı, gelir zamanı.",
+      "Damlaya damlaya göl olur.",
+      "Ayağını yorganına göre uzat.",
+      "Bugünün işini yarına bırakma."
+    ],
+    "answer": 1,
+    "explanation": "\"Damlaya damlaya göl olur.\" atasözü, küçük katkıların birikerek büyük sonuçlar doğurduğunu anlatır."
+  },
+  {
+    "id": "sos-5-1-e23",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yardımlaşma ile ilgili \"Bir elin nesi var, iki elin sesi var.\" atasözü neyi vurgular?",
+    "choices": [
+      "Birlikte çalışmanın gücünü",
+      "Tasarruf yapmanın önemini",
+      "Sabırlı olmanın gereğini",
+      "Zamanı iyi kullanmayı"
+    ],
+    "answer": 0,
+    "explanation": "Bu atasözü, insanların birlikte çalıştığında tek başına başaramayacakları işleri başarabileceğini anlatır."
+  },
+  {
+    "id": "sos-5-1-e24",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gönüllü kuruluşlar için hangisi doğrudur?",
+    "choices": [
+      "Kâr amacı gütmeden topluma hizmet ederler.",
+      "Devletin bakanlıklarıdır.",
+      "Yalnızca ticaret yaparlar.",
+      "Üyeleri maaşla zorunlu çalıştırılır."
+    ],
+    "answer": 0,
+    "explanation": "Gönüllü kuruluşlar (sivil toplum kuruluşları) kâr amacı gütmez ve gönüllülerin katkısıyla topluma hizmet eder."
+  },
+  {
+    "id": "sos-5-1-e25",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türk Kızılay'ı ilk kez hangi amaçla kurulmuştur?",
+    "choices": [
+      "Yaralı ve hasta askerlere yardım etmek",
+      "Ağaçlandırma yapmak",
+      "Bağımlılıkla mücadele etmek",
+      "Lösemili çocuklara destek olmak"
+    ],
+    "answer": 0,
+    "explanation": "Kızılay, 1868'de yaralı ve hasta askerlere yardım etmek amacıyla kurulmuştur; bugün afetlerde de yardım ulaştırır."
+  },
+  {
+    "id": "sos-5-1-e26",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sınıf kurallarını birlikte belirleyen öğrencilerin amacı nedir?",
+    "choices": [
+      "Birbirlerini cezalandırmak",
+      "Öğretmeni dışarıda bırakmak",
+      "Sınıfta düzeni ve huzuru sağlamak",
+      "Yalnızca bazı öğrencilere hak tanımak"
+    ],
+    "answer": 2,
+    "explanation": "Ortak kurallar grup üyelerinin haklarını korur ve sınıfta düzeni sağlar."
+  },
+  {
+    "id": "sos-5-1-e27",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ramazan ve Kurban bayramlarında komşulara yemek ikram edilmesi hangi değeri güçlendirir?",
+    "choices": [
+      "Rekabet",
+      "Paylaşma ve komşuluk",
+      "Ön yargı",
+      "Bencillik"
+    ],
+    "answer": 1,
+    "explanation": "Bayramlarda yapılan ikramlar ve ziyaretler paylaşmayı ve komşuluk ilişkilerini güçlendirir."
+  },
+  {
+    "id": "sos-5-1-e28",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir mahallede yaşlı komşuların alışverişini gençlerin yapması hangi toplumsal sorunun çözümüne katkı sağlar?",
+    "choices": [
+      "Yaşlıların yalnızlığı ve bakım ihtiyacı",
+      "Trafik sıkışıklığı",
+      "Hava kirliliği",
+      "Su kıtlığı"
+    ],
+    "answer": 0,
+    "explanation": "Komşuluk dayanışması yaşlıların ihtiyaçlarını karşılar ve yalnız kalmalarının önüne geçer."
+  },
+  {
+    "id": "sos-5-1-e29",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi kültürel bir özelliktir?",
+    "choices": [
+      "Dağların yüksekliği",
+      "Yağış miktarı",
+      "Toprağın rengi",
+      "Yöresel kıyafetler"
+    ],
+    "answer": 3,
+    "explanation": "Kıyafet, yemek, müzik, dil ve gelenekler kültürel özelliklerdir. Dağ, yağış ve toprak ise doğal özelliklerdir."
+  },
+  {
+    "id": "sos-5-1-e30",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Farklı yörelerden gelen öğrencilerin sınıfta yöresel yemeklerini tanıtması neye katkı sağlar?",
+    "choices": [
+      "Ön yargıların artmasına",
+      "Kültürel farklılıkların yok olmasına",
+      "Öğrencilerin ayrışmasına",
+      "Kültürel zenginliğin tanınmasına"
+    ],
+    "answer": 3,
+    "explanation": "Farklı kültürleri tanımak, kültürel zenginliğimizi fark etmemizi ve birbirimizi daha iyi anlamamızı sağlar."
+  },
+  {
+    "id": "sos-5-1-e31",
+    "unit": "sos-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir gruba yeni katılan bir üyenin uyum sağlamasını kolaylaştıran davranış hangisidir?",
+    "choices": [
+      "Onu etkinliklerden uzak tutmak",
+      "Grubun kurallarını ona anlatmak",
+      "Görüşlerini dinlememek",
+      "Ona hiçbir görev vermemek"
+    ],
+    "answer": 1,
+    "explanation": "Grubun kurallarını ve işleyişini öğrenen yeni üye kendini gruba ait hisseder ve kolayca uyum sağlar."
+  },
+  {
+    "id": "sos-5-2-e01",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'nin en yüksek dağı hangisidir?",
+    "choices": [
+      "Erciyes Dağı",
+      "Ağrı Dağı",
+      "Uludağ",
+      "Palandöken Dağı"
+    ],
+    "answer": 1,
+    "explanation": "Ağrı Dağı yaklaşık 5137 metre yüksekliğiyle Türkiye'nin en yüksek dağıdır."
+  },
+  {
+    "id": "sos-5-2-e02",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'nin en büyük gölü hangisidir?",
+    "choices": [
+      "Tuz Gölü",
+      "Van Gölü",
+      "Beyşehir Gölü",
+      "Eğirdir Gölü"
+    ],
+    "answer": 1,
+    "explanation": "Van Gölü, Doğu Anadolu Bölgesi'nde yer alır ve Türkiye'nin en büyük gölüdür."
+  },
+  {
+    "id": "sos-5-2-e03",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kaynağını ve döküldüğü yeri Türkiye'de bulunduran en uzun akarsuyumuz hangisidir?",
+    "choices": [
+      "Fırat",
+      "Dicle",
+      "Kızılırmak",
+      "Sakarya"
+    ],
+    "answer": 2,
+    "explanation": "Kızılırmak, Sivas'tan doğup Karadeniz'e dökülür ve tamamı ülkemizde olan en uzun akarsudur."
+  },
+  {
+    "id": "sos-5-2-e04",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye kaç coğrafi bölgeye ayrılır?",
+    "choices": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Türkiye; Marmara, Ege, Akdeniz, Karadeniz, İç Anadolu, Doğu Anadolu ve Güneydoğu Anadolu olmak üzere 7 bölgeye ayrılır."
+  },
+  {
+    "id": "sos-5-2-e05",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yerde uzun yıllar boyunca görülen hava koşullarının ortalamasına ne ad verilir?",
+    "choices": [
+      "Hava durumu",
+      "Yükselti",
+      "İklim",
+      "Rüzgâr"
+    ],
+    "answer": 2,
+    "explanation": "Hava durumu kısa süreli, iklim ise uzun yıllar boyunca görülen ortalama hava koşullarıdır."
+  },
+  {
+    "id": "sos-5-2-e06",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Her mevsimi yağışlı geçen ve bu yüzden ormanların geniş yer kapladığı iklim hangisidir?",
+    "choices": [
+      "Akdeniz iklimi",
+      "Karasal iklim",
+      "Karadeniz iklimi",
+      "Çöl iklimi"
+    ],
+    "answer": 2,
+    "explanation": "Karadeniz ikliminde her mevsim yağış görülür; bu yüzden bölgede gür ormanlar bulunur."
+  },
+  {
+    "id": "sos-5-2-e07",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim hangisidir?",
+    "choices": [
+      "Karadeniz iklimi",
+      "Karasal iklim",
+      "Kutup iklimi",
+      "Akdeniz iklimi"
+    ],
+    "answer": 3,
+    "explanation": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer."
+  },
+  {
+    "id": "sos-5-2-e08",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kışları soğuk ve kar yağışlı, yazları sıcak ve kurak geçen iklim hangisidir?",
+    "choices": [
+      "Karasal iklim",
+      "Akdeniz iklimi",
+      "Karadeniz iklimi",
+      "Ilıman okyanus iklimi"
+    ],
+    "answer": 0,
+    "explanation": "İç kesimlerde görülen karasal iklimde kışlar soğuk ve karlı, yazlar sıcak ve kurak geçer."
+  },
+  {
+    "id": "sos-5-2-e09",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Üç tarafı denizlerle çevrili kara parçasına ne ad verilir?",
+    "choices": [
+      "Ada",
+      "Körfez",
+      "Yarımada",
+      "Boğaz"
+    ],
+    "answer": 2,
+    "explanation": "Yarımada üç tarafı denizle çevrili kara parçasıdır. Türkiye de bir yarımada görünümündedir."
+  },
+  {
+    "id": "sos-5-2-e10",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dört tarafı sularla çevrili kara parçasına ne ad verilir?",
+    "choices": [
+      "Ada",
+      "Yarımada",
+      "Burun",
+      "Delta"
+    ],
+    "answer": 0,
+    "explanation": "Ada, dört bir yanı denizle ya da gölle çevrili kara parçasıdır."
+  },
+  {
+    "id": "sos-5-2-e11",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İki denizi birbirine bağlayan dar su yoluna ne denir?",
+    "choices": [
+      "Körfez",
+      "Koy",
+      "Göl",
+      "Boğaz"
+    ],
+    "answer": 3,
+    "explanation": "İstanbul Boğazı Karadeniz'i Marmara'ya, Çanakkale Boğazı da Marmara'yı Ege Denizi'ne bağlar."
+  },
+  {
+    "id": "sos-5-2-e12",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Akarsuyun denize döküldüğü yerde taşıdığı malzemeleri biriktirmesiyle oluşan düzlüğe ne ad verilir?",
+    "choices": [
+      "Plato",
+      "Vadi",
+      "Delta",
+      "Yayla"
+    ],
+    "answer": 2,
+    "explanation": "Delta, akarsuların denize döküldüğü yerde biriktirdiği alüvyonlarla oluşur. Çarşamba ve Bafra ovaları deltadır."
+  },
+  {
+    "id": "sos-5-2-e13",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Akarsuların aşındırmasıyla oluşan uzun ve dar çukur alanlara ne ad verilir?",
+    "choices": [
+      "Ova",
+      "Vadi",
+      "Delta",
+      "Yarımada"
+    ],
+    "answer": 1,
+    "explanation": "Vadi, akarsuların yatağını aşındırarak oluşturduğu uzun çukurluklardır."
+  },
+  {
+    "id": "sos-5-2-e14",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1:100.000 ölçekli bir haritada 1 cm'lik uzunluk gerçekte kaç kilometredir?",
+    "choices": [
+      "10 km",
+      "100 km",
+      "1 km",
+      "0,1 km"
+    ],
+    "answer": 2,
+    "explanation": "100.000 cm = 1.000 m = 1 km eder. Bu haritada 1 cm, gerçekte 1 km'yi gösterir."
+  },
+  {
+    "id": "sos-5-2-e15",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fiziki haritalarda mavi rengin koyulaşması neyi gösterir?",
+    "choices": [
+      "Su derinliğinin arttığını",
+      "Yükseltinin arttığını",
+      "Sıcaklığın düştüğünü",
+      "Nüfusun arttığını"
+    ],
+    "answer": 0,
+    "explanation": "Fiziki haritalarda denizler mavi gösterilir; renk koyulaştıkça derinlik artar."
+  },
+  {
+    "id": "sos-5-2-e16",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Afet ve Acil Durum Yönetimi Başkanlığının kısaltması hangisidir?",
+    "choices": [
+      "AKUT",
+      "TEMA",
+      "TSE",
+      "AFAD"
+    ],
+    "answer": 3,
+    "explanation": "AFAD, afetlere hazırlık, müdahale ve iyileştirme çalışmalarını yürüten devlet kurumudur."
+  },
+  {
+    "id": "sos-5-2-e17",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye'de depremlerin sık yaşanmasının temel nedeni nedir?",
+    "choices": [
+      "Fay hatlarının üzerinde bulunması",
+      "Denizlerle çevrili olması",
+      "Ormanlarının çok olması",
+      "Göllerinin büyük olması"
+    ],
+    "answer": 0,
+    "explanation": "Türkiye, aktif fay hatlarının bulunduğu bir deprem kuşağındadır; bu yüzden sık deprem yaşanır."
+  },
+  {
+    "id": "sos-5-2-e18",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Deniz tabanında meydana gelen depremler sonucunda oluşan dev dalgalara ne ad verilir?",
+    "choices": [
+      "Tsunami",
+      "Çığ",
+      "Heyelan",
+      "Kasırga"
+    ],
+    "answer": 0,
+    "explanation": "Tsunami, deniz tabanındaki depremler ya da volkanik patlamalar sonucu oluşan büyük dalgalardır."
+  },
+  {
+    "id": "sos-5-2-e19",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Erozyonu önlemenin en etkili yolu hangisidir?",
+    "choices": [
+      "Ormanları kesmek",
+      "Ağaçlandırma yapmak",
+      "Eğimli arazileri sürmek",
+      "Bitki örtüsünü yok etmek"
+    ],
+    "answer": 1,
+    "explanation": "Ağaçların kökleri toprağı tutar. Ağaçlandırma toprağın su ve rüzgârla taşınmasını önler."
+  },
+  {
+    "id": "sos-5-2-e20",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir yerin deniz seviyesine göre yüksekliğine ne ad verilir?",
+    "choices": [
+      "Eğim",
+      "Derinlik",
+      "Ölçek",
+      "Yükselti"
+    ],
+    "answer": 3,
+    "explanation": "Yükselti, bir yerin deniz seviyesinden olan yüksekliğidir ve metre ile ölçülür."
+  },
+  {
+    "id": "sos-5-2-e21",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çevresine göre yüksekte kalan, yaz aylarında hayvanların otlatıldığı geniş düzlüklere ne denir?",
+    "choices": [
+      "Yayla",
+      "Delta",
+      "Körfez",
+      "Vadi"
+    ],
+    "answer": 0,
+    "explanation": "Yaylalar yüksek ve serin düzlüklerdir; yazın hayvan otlatmak için kullanılır."
+  },
+  {
+    "id": "sos-5-2-e22",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Denizin karanın içine doğru sokulduğu geniş girintilere ne ad verilir?",
+    "choices": [
+      "Yarımada",
+      "Ada",
+      "Burun",
+      "Körfez"
+    ],
+    "answer": 3,
+    "explanation": "Körfez, denizin karaya doğru sokulduğu geniş girintilerdir. İzmir ve İzmit körfezleri bunlara örnektir."
+  },
+  {
+    "id": "sos-5-2-e23",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi denizimiz tamamen Türkiye topraklarıyla çevrilidir?",
+    "choices": [
+      "Karadeniz",
+      "Ege Denizi",
+      "Marmara Denizi",
+      "Akdeniz"
+    ],
+    "answer": 2,
+    "explanation": "Marmara Denizi tamamen ülkemiz toprakları içinde kalan bir iç denizdir."
+  },
+  {
+    "id": "sos-5-2-e24",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yeryüzü şekillerinin yükseklik ve derinliklerini renklerle gösteren harita türü hangisidir?",
+    "choices": [
+      "Siyasi harita",
+      "Fiziki harita",
+      "Nüfus haritası",
+      "Turizm haritası"
+    ],
+    "answer": 1,
+    "explanation": "Fiziki haritalar dağ, ova, plato ve deniz derinliği gibi yeryüzü şekillerini renklerle gösterir."
+  },
+  {
+    "id": "sos-5-2-e25",
+    "unit": "sos-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ülkelerin ve illerin sınırlarını farklı renklerle gösteren harita türü hangisidir?",
+    "choices": [
+      "Fiziki harita",
+      "Siyasi harita",
+      "İklim haritası",
+      "Bitki örtüsü haritası"
+    ],
+    "answer": 1,
+    "explanation": "Siyasi (idari) haritalar ülke ve il sınırlarını, şehirleri ve başkentleri gösterir."
+  },
+  {
+    "id": "sos-5-3-e01",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Şanlıurfa'da bulunan ve bilinen en eski tapınak alanlarından biri olan ören yeri hangisidir?",
+    "choices": [
+      "Göbeklitepe",
+      "Çatalhöyük",
+      "Efes",
+      "Truva"
+    ],
+    "answer": 0,
+    "explanation": "Göbeklitepe yaklaşık 12 bin yıllıktır ve bilinen en eski tapınak alanlarından biri olarak kabul edilir."
+  },
+  {
+    "id": "sos-5-3-e02",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evlere damlardan girildiği ve sokakların bulunmadığı Neolitik yerleşim yeri hangisidir?",
+    "choices": [
+      "Hattuşa",
+      "Gordion",
+      "Sardes",
+      "Çatalhöyük"
+    ],
+    "answer": 3,
+    "explanation": "Konya'daki Çatalhöyük'te evler bitişik yapılmış, evlere damlardaki açıklıklardan girilmiştir."
+  },
+  {
+    "id": "sos-5-3-e03",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çatalhöyük hangi ilimizdedir?",
+    "choices": [
+      "Çorum",
+      "Konya",
+      "İzmir",
+      "Van"
+    ],
+    "answer": 1,
+    "explanation": "Çatalhöyük, Konya'nın Çumra ilçesinde yer alan ve UNESCO Dünya Mirası Listesi'nde bulunan bir yerleşim yeridir."
+  },
+  {
+    "id": "sos-5-3-e04",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sümerlerin yaptığı, çok katlı tapınaklara ne ad verilir?",
+    "choices": [
+      "Ziggurat",
+      "Piramit",
+      "Tümülüs",
+      "Kervansaray"
+    ],
+    "answer": 0,
+    "explanation": "Ziggurat, Sümerlerin hem tapınak hem gözlem yeri hem de ambar olarak kullandığı çok katlı yapılardır."
+  },
+  {
+    "id": "sos-5-3-e05",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tarihte bilinen ilk destan olan Gılgamış Destanı hangi bölgede ortaya çıkmıştır?",
+    "choices": [
+      "Anadolu",
+      "Yunanistan",
+      "Mezopotamya",
+      "Orta Asya"
+    ],
+    "answer": 2,
+    "explanation": "Gılgamış Destanı, Mezopotamya'da yaşayan Sümerlerin kahramanlık hikâyelerine dayanır."
+  },
+  {
+    "id": "sos-5-3-e06",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Asurlu tüccarların Anadolu'daki en önemli ticaret merkezi olan Kültepe (Kaniş) hangi ilimizdedir?",
+    "choices": [
+      "Çorum",
+      "Konya",
+      "Manisa",
+      "Kayseri"
+    ],
+    "answer": 3,
+    "explanation": "Kültepe, Kayseri yakınlarındadır. Burada bulunan tabletler Anadolu'daki ilk yazılı belgelerdir."
+  },
+  {
+    "id": "sos-5-3-e07",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hititlerde kralların yaptığı işleri anlattığı yıllıklara ne ad verilir?",
+    "choices": [
+      "Anal",
+      "Pankuş",
+      "Ziggurat",
+      "Tapates"
+    ],
+    "answer": 0,
+    "explanation": "Hitit kralları yaptıkları savaşları ve işleri anal adı verilen yıllıklara yazdırmıştır."
+  },
+  {
+    "id": "sos-5-3-e08",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hititlerde soylulardan oluşan ve kralın yetkilerini sınırlayan meclisin adı nedir?",
+    "choices": [
+      "Senato",
+      "Divan",
+      "Pankuş",
+      "Kurultay"
+    ],
+    "answer": 2,
+    "explanation": "Pankuş, Hitit soylularından oluşan bir meclisti ve kralın yetkilerini denetlerdi."
+  },
+  {
+    "id": "sos-5-3-e09",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hititlere \"bin tanrılı halk\" denmesinin nedeni nedir?",
+    "choices": [
+      "Tek tanrıya inanmaları",
+      "Hiçbir tanrıya inanmamaları",
+      "Başka toplumların tanrılarını da benimsemeleri",
+      "Yalnızca Güneş'e tapmaları"
+    ],
+    "answer": 2,
+    "explanation": "Hititler, egemenlikleri altındaki toplumların tanrılarını da kabul ettikleri için \"bin tanrılı halk\" olarak anılır."
+  },
+  {
+    "id": "sos-5-3-e10",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dokunduğu her şeyin altına dönüştüğü efsanesiyle tanınan Frig kralı kimdir?",
+    "choices": [
+      "Hammurabi",
+      "Midas",
+      "Krezüs",
+      "Gılgamış"
+    ],
+    "answer": 1,
+    "explanation": "Frig kralı Midas, efsanelerde dokunduğu her şeyi altına çeviren kral olarak anlatılır."
+  },
+  {
+    "id": "sos-5-3-e11",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Urartuların Van Gölü çevresinde yaptığı ve bugün hâlâ kullanılan su kanalının adı nedir?",
+    "choices": [
+      "Süveyş Kanalı",
+      "Panama Kanalı",
+      "Kral Yolu",
+      "Şamran Kanalı"
+    ],
+    "answer": 3,
+    "explanation": "Şamran (Menua) Kanalı Urartular döneminde yapılmıştır ve bugün de tarımsal sulamada kullanılmaktadır."
+  },
+  {
+    "id": "sos-5-3-e12",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İyon şehri Milet'te yaşayan ve ilk filozoflardan sayılan bilgin kimdir?",
+    "choices": [
+      "Hammurabi",
+      "Midas",
+      "Gılgamış",
+      "Thales"
+    ],
+    "answer": 3,
+    "explanation": "Miletli Thales, doğa olaylarını akılla açıklamaya çalışan ilk filozoflardan biridir."
+  },
+  {
+    "id": "sos-5-3-e13",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Artemis Tapınağı'nın da bulunduğu antik kent Efes hangi ilimizdedir?",
+    "choices": [
+      "Aydın",
+      "İzmir",
+      "Muğla",
+      "Denizli"
+    ],
+    "answer": 1,
+    "explanation": "Efes Antik Kenti, İzmir'in Selçuk ilçesindedir ve UNESCO Dünya Mirası Listesi'ndedir."
+  },
+  {
+    "id": "sos-5-3-e14",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dev heykelleriyle tanınan Nemrut Dağı hangi ilimizdedir?",
+    "choices": [
+      "Ağrı",
+      "Kayseri",
+      "Adıyaman",
+      "Nevşehir"
+    ],
+    "answer": 2,
+    "explanation": "Nemrut Dağı, Adıyaman'dadır. Zirvesindeki dev heykeller Kommagene Krallığı döneminden kalmıştır."
+  },
+  {
+    "id": "sos-5-3-e15",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Truva Antik Kenti hangi ilimizdedir?",
+    "choices": [
+      "İzmir",
+      "Çanakkale",
+      "Antalya",
+      "Balıkesir"
+    ],
+    "answer": 1,
+    "explanation": "Truva (Troya) Antik Kenti, Çanakkale'dedir ve UNESCO Dünya Mirası Listesi'nde yer alır."
+  },
+  {
+    "id": "sos-5-3-e16",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ankara'da bulunan ve Anadolu'daki uygarlıklara ait eserlerin sergilendiği ünlü müze hangisidir?",
+    "choices": [
+      "Topkapı Sarayı Müzesi",
+      "Anadolu Medeniyetleri Müzesi",
+      "Zeugma Mozaik Müzesi",
+      "Efes Müzesi"
+    ],
+    "answer": 1,
+    "explanation": "Anadolu Medeniyetleri Müzesi, Anadolu'daki uygarlıkların eserlerini sergileyen ve Ankara'da bulunan bir müzedir."
+  },
+  {
+    "id": "sos-5-3-e17",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ünlü \"Çingene Kızı\" mozaiğinin sergilendiği Zeugma Mozaik Müzesi hangi ildedir?",
+    "choices": [
+      "Hatay",
+      "Gaziantep",
+      "Mardin",
+      "Şanlıurfa"
+    ],
+    "answer": 1,
+    "explanation": "Zeugma Mozaik Müzesi Gaziantep'tedir ve dünyanın en büyük mozaik müzelerinden biridir."
+  },
+  {
+    "id": "sos-5-3-e18",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Geçmişten kalan eserlerin korunması neden önemlidir?",
+    "choices": [
+      "Yeni bina yapılmasını engeller.",
+      "Geçmişi öğrenmemizi ve gelecek kuşaklara aktarmamızı sağlar.",
+      "Turistlerin gelmesini azaltır.",
+      "Şehirlerin büyümesini durdurur."
+    ],
+    "answer": 1,
+    "explanation": "Tarihî eserler ortak mirasımızdır; onları korumak geçmişimizi tanımamızı ve gelecek kuşaklara aktarmamızı sağlar."
+  },
+  {
+    "id": "sos-5-3-e19",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi somut kültürel miras ögesidir?",
+    "choices": [
+      "Bir ninni",
+      "Bir masal",
+      "Bir halk oyunu",
+      "Tarihî bir köprü"
+    ],
+    "answer": 3,
+    "explanation": "Somut kültürel miras dokunulabilen eserlerdir. Ninni, masal ve halk oyunu ise somut olmayan miras ögeleridir."
+  },
+  {
+    "id": "sos-5-3-e20",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi somut olmayan kültürel miras ögesidir?",
+    "choices": [
+      "Selimiye Camii",
+      "Galata Kulesi",
+      "Âşıklık geleneği",
+      "Aspendos Tiyatrosu"
+    ],
+    "answer": 2,
+    "explanation": "Âşıklık geleneği gibi sözlü gelenekler, bilgi ve uygulamalar somut olmayan kültürel mirastır."
+  },
+  {
+    "id": "sos-5-3-e21",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sümerlerin bulduğu ve taşımacılığı büyük ölçüde kolaylaştıran buluş hangisidir?",
+    "choices": [
+      "Pusula",
+      "Tekerlek",
+      "Matbaa",
+      "Barut"
+    ],
+    "answer": 1,
+    "explanation": "Tekerleği ilk kez Mezopotamya'da yaşayan Sümerler kullanmıştır. Tekerlek taşımacılığı ve tarımı kolaylaştırmıştır."
+  },
+  {
+    "id": "sos-5-3-e22",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Asur kralı Asurbanipal'in kurdurduğu, binlerce tabletin bulunduğu ünlü kütüphane hangi şehirdedir?",
+    "choices": [
+      "Ninova",
+      "Babil",
+      "Hattuşa",
+      "Sardes"
+    ],
+    "answer": 0,
+    "explanation": "Asurbanipal'in Ninova'da kurdurduğu kütüphanede on binlerce kil tablet bulunmuştur."
+  },
+  {
+    "id": "sos-5-3-e23",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mezopotamya'nın verimli topraklarını sulayan iki akarsu hangileridir?",
+    "choices": [
+      "Kızılırmak ve Sakarya",
+      "Fırat ve Dicle",
+      "Nil ve Fırat",
+      "Dicle ve Seyhan"
+    ],
+    "answer": 1,
+    "explanation": "Mezopotamya \"iki nehir arası\" demektir. Fırat ve Dicle bu bölgeyi sular ve verimli kılar."
+  },
+  {
+    "id": "sos-5-3-e24",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Diyarbakır'ın Ergani ilçesinde bulunan ve Anadolu'nun ilk köy yerleşmelerinden biri olan ören yeri hangisidir?",
+    "choices": [
+      "Çatalhöyük",
+      "Kültepe",
+      "Alacahöyük",
+      "Çayönü"
+    ],
+    "answer": 3,
+    "explanation": "Çayönü, Diyarbakır'ın Ergani ilçesindedir ve tarıma geçiş dönemine ait önemli bir yerleşim yeridir."
+  },
+  {
+    "id": "sos-5-3-e25",
+    "unit": "sos-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kazı yaparak geçmişte yaşamış toplumların kalıntılarını ortaya çıkaran bilim insanlarına ne ad verilir?",
+    "choices": [
+      "Meteorolog",
+      "Jeolog",
+      "Arkeolog",
+      "Ekonomist"
+    ],
+    "answer": 2,
+    "explanation": "Arkeologlar kazılarla eski yerleşim yerlerini ve eşyaları ortaya çıkararak geçmişi aydınlatır."
+  },
+  {
+    "id": "sos-5-4-e01",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mahalle ya da köy halkının seçtiği yönetici kimdir?",
+    "choices": [
+      "Vali",
+      "Kaymakam",
+      "Muhtar",
+      "Bakan"
+    ],
+    "answer": 2,
+    "explanation": "Muhtar, mahalle ya da köy halkı tarafından seçilir. Vali ve kaymakam ise atanarak göreve gelir."
+  },
+  {
+    "id": "sos-5-4-e02",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ilçenin en üst yöneticisi kimdir?",
+    "choices": [
+      "Vali",
+      "Muhtar",
+      "Kaymakam",
+      "Milletvekili"
+    ],
+    "answer": 2,
+    "explanation": "İlçeyi devlet adına kaymakam yönetir. Kaymakam, seçimle değil atamayla göreve gelir."
+  },
+  {
+    "id": "sos-5-4-e03",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Belediye başkanı göreve nasıl gelir?",
+    "choices": [
+      "Valinin atamasıyla",
+      "Kura çekilerek",
+      "Halkın seçimiyle",
+      "Muhtarların seçimiyle"
+    ],
+    "answer": 2,
+    "explanation": "Belediye başkanları yerel seçimlerde halkın oyuyla seçilir."
+  },
+  {
+    "id": "sos-5-4-e04",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çöplerin toplanması, parkların yapılması ve şehir içi ulaşım hangi kurumun görevidir?",
+    "choices": [
+      "Belediye",
+      "Muhtarlık",
+      "Nüfus müdürlüğü",
+      "Vergi dairesi"
+    ],
+    "answer": 0,
+    "explanation": "Belediyeler; temizlik, park, yol, su ve toplu taşıma gibi yerel hizmetleri yürütür."
+  },
+  {
+    "id": "sos-5-4-e05",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doğum, evlilik ve ölüm kayıtları hangi kurumda tutulur?",
+    "choices": [
+      "Belediye",
+      "Vergi dairesi",
+      "Adliye",
+      "Nüfus müdürlüğü"
+    ],
+    "answer": 3,
+    "explanation": "Nüfus müdürlükleri vatandaşların doğum, evlilik, ölüm gibi kayıtlarını tutar ve kimlik kartı düzenler."
+  },
+  {
+    "id": "sos-5-4-e06",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye Büyük Millet Meclisinde kaç milletvekili görev yapar?",
+    "choices": [
+      "450",
+      "600",
+      "550",
+      "400"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye Büyük Millet Meclisi 600 milletvekilinden oluşur."
+  },
+  {
+    "id": "sos-5-4-e07",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Devletin temel kanunu olan ve diğer kanunların ona aykırı olamayacağı belge hangisidir?",
+    "choices": [
+      "Yönetmelik",
+      "Genelge",
+      "Anayasa",
+      "Dilekçe"
+    ],
+    "answer": 2,
+    "explanation": "Anayasa devletin yönetim biçimini, temel hak ve özgürlükleri belirler. Hiçbir kanun anayasaya aykırı olamaz."
+  },
+  {
+    "id": "sos-5-4-e08",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'de seçimlerin düzenli yapılmasını yöneten ve denetleyen kurum hangisidir?",
+    "choices": [
+      "Anayasa Mahkemesi",
+      "Sayıştay",
+      "Danıştay",
+      "Yüksek Seçim Kurulu"
+    ],
+    "answer": 3,
+    "explanation": "Yüksek Seçim Kurulu (YSK) seçimlerin düzenli ve dürüst yapılmasını yönetir ve denetler."
+  },
+  {
+    "id": "sos-5-4-e09",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ülkemizde kanun yapma yetkisi kime aittir?",
+    "choices": [
+      "Türkiye Büyük Millet Meclisi",
+      "Cumhurbaşkanı",
+      "Mahkemeler",
+      "Valiler"
+    ],
+    "answer": 0,
+    "explanation": "Yasama yetkisi Türk milleti adına Türkiye Büyük Millet Meclisine aittir."
+  },
+  {
+    "id": "sos-5-4-e10",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ülkemizde yargı yetkisini kim kullanır?",
+    "choices": [
+      "Türkiye Büyük Millet Meclisi",
+      "Belediyeler",
+      "Muhtarlar",
+      "Bağımsız mahkemeler"
+    ],
+    "answer": 3,
+    "explanation": "Yargı yetkisi Türk milleti adına bağımsız ve tarafsız mahkemelerce kullanılır."
+  },
+  {
+    "id": "sos-5-4-e11",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Resmî kurumlara bir istek ya da şikâyeti yazılı olarak bildirmek için hangisi kullanılır?",
+    "choices": [
+      "Kimlik kartı",
+      "Fatura",
+      "Karne",
+      "Dilekçe"
+    ],
+    "answer": 3,
+    "explanation": "Dilekçe, vatandaşların resmî kurumlara istek ve şikâyetlerini yazılı olarak ilettiği belgedir."
+  },
+  {
+    "id": "sos-5-4-e12",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Seçimlerde oylar sayılırken herkesin izleyebilmesine ne ad verilir?",
+    "choices": [
+      "Gizli oy",
+      "Açık sayım ve döküm",
+      "Genel oy",
+      "Eşit oy"
+    ],
+    "answer": 1,
+    "explanation": "Oylar seçmenlerin ve parti temsilcilerinin gözü önünde sayılır. Bu, seçimin güvenilirliğini sağlar."
+  },
+  {
+    "id": "sos-5-4-e13",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Her seçmenin yalnızca bir oy kullanması ve oyların değerinin aynı olması hangi seçim ilkesidir?",
+    "choices": [
+      "Eşit oy",
+      "Gizli oy",
+      "Açık sayım",
+      "Tek dereceli seçim"
+    ],
+    "answer": 0,
+    "explanation": "Eşit oy ilkesine göre her seçmenin bir oyu vardır ve her oy aynı değerdedir."
+  },
+  {
+    "id": "sos-5-4-e14",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türk kadını belediye seçimlerinde oy kullanma hakkını hangi yıl elde etmiştir?",
+    "choices": [
+      "1934",
+      "1923",
+      "1930",
+      "1946"
+    ],
+    "answer": 2,
+    "explanation": "Türk kadını 1930'da belediye seçimlerinde, 1933'te muhtarlık, 1934'te milletvekili seçimlerinde seçme ve seçilme hakkı kazanmıştır."
+  },
+  {
+    "id": "sos-5-4-e15",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Demokrasilerde farklı düşüncelerin özgürce dile getirilebilmesi hangi özgürlükle ilgilidir?",
+    "choices": [
+      "Seyahat özgürlüğü",
+      "Mülkiyet hakkı",
+      "Konut dokunulmazlığı",
+      "Düşünce ve ifade özgürlüğü"
+    ],
+    "answer": 3,
+    "explanation": "Düşünce ve ifade özgürlüğü, herkesin görüşlerini başkalarına zarar vermeden açıklayabilmesini güvence altına alır."
+  },
+  {
+    "id": "sos-5-4-e16",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hiç kimsenin konutuna sahibinin izni ya da hâkim kararı olmadan girilememesi hangi hakla ilgilidir?",
+    "choices": [
+      "Konut dokunulmazlığı",
+      "Eğitim hakkı",
+      "Seçme hakkı",
+      "Sağlık hakkı"
+    ],
+    "answer": 0,
+    "explanation": "Konut dokunulmazlığı, kişinin evine izinsiz girilmesini yasaklar."
+  },
+  {
+    "id": "sos-5-4-e17",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kişinin evini, arabasını ve eşyalarını kullanma ve satma hakkına ne denir?",
+    "choices": [
+      "Seçme hakkı",
+      "Mülkiyet hakkı",
+      "Eğitim hakkı",
+      "Dilekçe hakkı"
+    ],
+    "answer": 1,
+    "explanation": "Mülkiyet hakkı, kişinin sahip olduğu malları kullanma, satma ve bağışlama hakkıdır."
+  },
+  {
+    "id": "sos-5-4-e18",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Vatandaşların ülke içinde istediği yere gidebilmesi hangi özgürlükle ilgilidir?",
+    "choices": [
+      "Seyahat özgürlüğü",
+      "Din ve vicdan özgürlüğü",
+      "Basın özgürlüğü",
+      "Mülkiyet hakkı"
+    ],
+    "answer": 0,
+    "explanation": "Seyahat özgürlüğü, kişinin ülke içinde istediği yere gidip yerleşebilmesini sağlar."
+  },
+  {
+    "id": "sos-5-4-e19",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi temel hak ve özgürlüklerden biri değildir?",
+    "choices": [
+      "Başkasının malını izinsiz kullanmak",
+      "Yaşama hakkı",
+      "Eğitim hakkı",
+      "Düşünce özgürlüğü"
+    ],
+    "answer": 0,
+    "explanation": "Başkasının malını izinsiz kullanmak bir hak değil, başkasının mülkiyet hakkını çiğnemektir."
+  },
+  {
+    "id": "sos-5-4-e20",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Demokrasinin temel ilkelerinden biri olan \"hukukun üstünlüğü\" ne anlama gelir?",
+    "choices": [
+      "Yöneticilerin kanunlara uymaması",
+      "Kanunların sık sık değişmesi",
+      "Herkesin kanunlara uymak zorunda olması",
+      "Yalnızca halkın kanunlara uyması"
+    ],
+    "answer": 2,
+    "explanation": "Hukukun üstünlüğünde yöneticiler de dâhil olmak üzere herkes kanunlara uymak zorundadır."
+  },
+  {
+    "id": "sos-5-4-e21",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Cumhuriyet yönetimini krallıktan ayıran en önemli özellik hangisidir?",
+    "choices": [
+      "Ülkenin bir başkentinin olması",
+      "Devlet başkanının seçimle belirlenmesi",
+      "Ordunun bulunması",
+      "Vergi toplanması"
+    ],
+    "answer": 1,
+    "explanation": "Krallıkta yönetim babadan oğula geçer. Cumhuriyette ise devlet başkanı belirli süreler için seçilir."
+  },
+  {
+    "id": "sos-5-4-e22",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulların bağlı olduğu bakanlık hangisidir?",
+    "choices": [
+      "Sağlık Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Ticaret Bakanlığı",
+      "Millî Eğitim Bakanlığı"
+    ],
+    "answer": 3,
+    "explanation": "Okullar Millî Eğitim Bakanlığına bağlıdır. Bakanlık eğitim ve öğretim hizmetlerini yürütür."
+  },
+  {
+    "id": "sos-5-4-e23",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Vatandaşların istek ve şikâyetlerini Cumhurbaşkanlığına çevrim içi iletebildiği sistemin adı nedir?",
+    "choices": [
+      "CİMER",
+      "e-Nabız",
+      "EBA",
+      "MERNİS"
+    ],
+    "answer": 0,
+    "explanation": "CİMER, Cumhurbaşkanlığı İletişim Merkezidir. Vatandaşlar istek, öneri ve şikâyetlerini buradan iletebilir."
+  },
+  {
+    "id": "sos-5-4-e24",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hastanelerde tedavi olabilmemizi güvence altına alan hak hangisidir?",
+    "choices": [
+      "Mülkiyet hakkı",
+      "Sağlık hakkı",
+      "Seyahat özgürlüğü",
+      "Seçilme hakkı"
+    ],
+    "answer": 1,
+    "explanation": "Sağlık hakkı, herkesin sağlık hizmetlerinden yararlanabilmesini güvence altına alır."
+  },
+  {
+    "id": "sos-5-4-e25",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi etkin vatandaşlık örneğidir?",
+    "choices": [
+      "Kurallara uymamak",
+      "Toplum sorunlarına ilgisiz kalmak",
+      "Seçimlerde oy kullanmak",
+      "Kamu malına zarar vermek"
+    ],
+    "answer": 2,
+    "explanation": "Etkin vatandaş seçimlere katılır, haklarını bilir ve toplumun sorunlarının çözümüne katkı sağlar."
+  },
+  {
+    "id": "sos-5-4-e26",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Muhtarlıktan alınabilen belgelerden biri hangisidir?",
+    "choices": [
+      "Pasaport",
+      "Yerleşim yeri belgesi",
+      "Sürücü belgesi",
+      "Diploma"
+    ],
+    "answer": 1,
+    "explanation": "Muhtarlar, mahalle sakinlerinin nerede oturduğunu gösteren yerleşim yeri belgesi gibi belgeleri düzenleyebilir."
+  },
+  {
+    "id": "sos-5-4-e27",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ülkemizde milletvekili seçimleri kaç yılda bir yapılır?",
+    "choices": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye'de milletvekili ve cumhurbaşkanı seçimleri beş yılda bir aynı gün yapılır."
+  },
+  {
+    "id": "sos-5-4-e28",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ilde devleti temsil eden ve Cumhurbaşkanı tarafından atanan yönetici kimdir?",
+    "choices": [
+      "Belediye başkanı",
+      "Muhtar",
+      "İl genel meclisi üyesi",
+      "Vali"
+    ],
+    "answer": 3,
+    "explanation": "Vali, ilde devleti ve hükûmeti temsil eder; seçimle değil atamayla göreve gelir."
+  },
+  {
+    "id": "sos-5-4-e29",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Seçmenlerin milletvekillerini doğrudan seçmesi hangi seçim ilkesidir?",
+    "choices": [
+      "Açık sayım",
+      "Gizli oy",
+      "Tek dereceli seçim",
+      "Serbest seçim"
+    ],
+    "answer": 2,
+    "explanation": "Tek dereceli seçimde halk, temsilcilerini aracı olmadan doğrudan kendisi seçer."
+  },
+  {
+    "id": "sos-5-4-e30",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Demokrasiyle yönetilen bir ülkede yönetme yetkisi kime aittir?",
+    "choices": [
+      "Halka",
+      "Tek bir kişiye",
+      "Bir aileye",
+      "Yabancı bir devlete"
+    ],
+    "answer": 0,
+    "explanation": "Demokraside egemenlik halka aittir; halk bu yetkiyi seçtiği temsilciler aracılığıyla kullanır."
+  },
+  {
+    "id": "sos-5-4-e31",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir öğrencinin okul meclisinde sınıfının önerilerini dile getirmesi hangi demokratik değeri yansıtır?",
+    "choices": [
+      "Ön yargı",
+      "Katılım",
+      "Bencillik",
+      "Kayıtsızlık"
+    ],
+    "answer": 1,
+    "explanation": "Okul meclisi, öğrencilerin okul yönetimine katılmasını sağlayan demokratik bir uygulamadır."
+  },
+  {
+    "id": "sos-5-4-e32",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Anayasa'ya göre Türkiye Cumhuriyeti'nin başkenti neresidir?",
+    "choices": [
+      "İstanbul",
+      "İzmir",
+      "Ankara",
+      "Bursa"
+    ],
+    "answer": 2,
+    "explanation": "Anayasa'nın 3. maddesine göre Türkiye Cumhuriyeti'nin başkenti Ankara'dır."
+  },
+  {
+    "id": "sos-5-4-e33",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi vatandaşlık sorumluluğudur?",
+    "choices": [
+      "Eğitim almak",
+      "Seyahat etmek",
+      "Düşünce açıklamak",
+      "Vergi vermek"
+    ],
+    "answer": 3,
+    "explanation": "Vergi vermek vatandaşların devlete karşı sorumluluğudur. Toplanan vergilerle okul, yol ve hastane yapılır."
+  },
+  {
+    "id": "sos-5-4-e34",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çocuk hakları ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Yalnızca okula gidenler bu haklara sahiptir.",
+      "Haklar yalnızca belli ülkelerde geçerlidir.",
+      "Bütün çocuklar ayrım yapılmadan bu haklara sahiptir.",
+      "Çocuk hakları yetişkinlere aittir."
+    ],
+    "answer": 2,
+    "explanation": "Çocuk Haklarına Dair Sözleşme'ye göre her çocuk dil, din, ırk ve cinsiyet ayrımı yapılmadan bu haklara sahiptir."
+  },
+  {
+    "id": "sos-5-4-e35",
+    "unit": "sos-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kamu kurumlarının vatandaşın başvurusu üzerine bilgi vermek zorunda olmasını sağlayan hak hangisidir?",
+    "choices": [
+      "Mülkiyet hakkı",
+      "Seyahat hakkı",
+      "Bilgi edinme hakkı",
+      "Konut dokunulmazlığı"
+    ],
+    "answer": 2,
+    "explanation": "Bilgi edinme hakkı, vatandaşların kamu kurumlarından bilgi ve belge isteyebilmesini sağlar."
+  },
+  {
+    "id": "sos-5-5-e01",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güneş, rüzgâr ve su gibi tükenmeyen enerji kaynaklarına ne ad verilir?",
+    "choices": [
+      "Yenilenebilir enerji kaynakları",
+      "Fosil yakıtlar",
+      "Yenilenemez enerji kaynakları",
+      "Maden kaynakları"
+    ],
+    "answer": 0,
+    "explanation": "Güneş, rüzgâr, su ve jeotermal enerji tükenmez; bu yüzden yenilenebilir enerji kaynağıdır."
+  },
+  {
+    "id": "sos-5-5-e02",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi yenilenemez bir enerji kaynağıdır?",
+    "choices": [
+      "Kömür",
+      "Güneş",
+      "Rüzgâr",
+      "Su"
+    ],
+    "answer": 0,
+    "explanation": "Kömür, petrol ve doğal gaz yer altından çıkarılır, oluşmaları milyonlarca yıl sürer ve tükenebilir."
+  },
+  {
+    "id": "sos-5-5-e03",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yer altındaki sıcak sulardan elde edilen enerjiye ne ad verilir?",
+    "choices": [
+      "Rüzgâr enerjisi",
+      "Jeotermal enerji",
+      "Güneş enerjisi",
+      "Nükleer enerji"
+    ],
+    "answer": 1,
+    "explanation": "Jeotermal enerji, yer altındaki sıcak su ve buhardan elde edilir. Denizli ve Aydın'da bu enerjiden yararlanılır."
+  },
+  {
+    "id": "sos-5-5-e04",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya bor rezervlerinin büyük bölümüne sahip olan ülke hangisidir?",
+    "choices": [
+      "Japonya",
+      "Türkiye",
+      "Mısır",
+      "İtalya"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye, dünyadaki bor rezervlerinin yaklaşık yüzde 70'inden fazlasına sahiptir."
+  },
+  {
+    "id": "sos-5-5-e05",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fırat Nehri üzerinde kurulan ve Türkiye'nin en büyük barajı olan baraj hangisidir?",
+    "choices": [
+      "Atatürk Barajı",
+      "Keban Barajı",
+      "Hirfanlı Barajı",
+      "Sarıyar Barajı"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk Barajı Fırat Nehri üzerindedir; elektrik üretimi ve sulama için önemlidir."
+  },
+  {
+    "id": "sos-5-5-e06",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Antalya'da en çok gelişmiş olan ekonomik faaliyet hangisidir?",
+    "choices": [
+      "Turizm",
+      "Madencilik",
+      "Balıkçılık",
+      "Ormancılık"
+    ],
+    "answer": 0,
+    "explanation": "Antalya, deniz, güneş ve tarihî eserleri sayesinde ülkemizin en çok turist ağırlayan illerindendir."
+  },
+  {
+    "id": "sos-5-5-e07",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çukurova'da en çok yetiştirilen sanayi bitkisi hangisidir?",
+    "choices": [
+      "Çay",
+      "Fındık",
+      "Pamuk",
+      "Kayısı"
+    ],
+    "answer": 2,
+    "explanation": "Çukurova'nın verimli toprakları ve sıcak iklimi pamuk yetiştirmeye çok elverişlidir."
+  },
+  {
+    "id": "sos-5-5-e08",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İç Anadolu Bölgesi'nde en çok yetiştirilen tarım ürünü hangisidir?",
+    "choices": [
+      "Çay",
+      "Muz",
+      "Zeytin",
+      "Buğday"
+    ],
+    "answer": 3,
+    "explanation": "İç Anadolu'nun geniş düzlükleri ve karasal iklimi buğday gibi tahılların yetişmesine uygundur."
+  },
+  {
+    "id": "sos-5-5-e09",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Büyükbaş hayvancılığın yaygın olduğu, gür çayırlarıyla tanınan bölgemiz hangisidir?",
+    "choices": [
+      "Doğu Anadolu",
+      "Ege",
+      "Marmara",
+      "Akdeniz"
+    ],
+    "answer": 0,
+    "explanation": "Doğu Anadolu'nun yaylaları ve gür çayırları büyükbaş hayvancılığa çok uygundur."
+  },
+  {
+    "id": "sos-5-5-e10",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zeytin ve zeytinyağı üretiminin en yaygın olduğu bölgemiz hangisidir?",
+    "choices": [
+      "Doğu Anadolu",
+      "Ege",
+      "İç Anadolu",
+      "Karadeniz"
+    ],
+    "answer": 1,
+    "explanation": "Zeytin, Akdeniz ikliminin görüldüğü Ege kıyılarında yaygın olarak yetiştirilir."
+  },
+  {
+    "id": "sos-5-5-e11",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Muz yetiştiriciliğinin yapıldığı Anamur ilçesi hangi ilimizdedir?",
+    "choices": [
+      "Mersin",
+      "Rize",
+      "Konya",
+      "Erzurum"
+    ],
+    "answer": 0,
+    "explanation": "Mersin'in Anamur ilçesi sıcak iklimi sayesinde muz yetiştiriciliğiyle tanınır."
+  },
+  {
+    "id": "sos-5-5-e12",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yeni bir iş kurmak için fikir geliştiren ve risk alan kişiye ne ad verilir?",
+    "choices": [
+      "Tüketici",
+      "Seçmen",
+      "Girişimci",
+      "Memur"
+    ],
+    "answer": 2,
+    "explanation": "Girişimci, bir fikri ürüne ya da hizmete dönüştürmek için iş kuran ve risk alan kişidir."
+  },
+  {
+    "id": "sos-5-5-e13",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Üreticilerin ortak çıkarları için bir araya gelerek kurdukları ekonomik kuruluşa ne denir?",
+    "choices": [
+      "Belediye",
+      "Muhtarlık",
+      "Vakıf",
+      "Kooperatif"
+    ],
+    "answer": 3,
+    "explanation": "Kooperatiflerde üreticiler güçlerini birleştirerek ürünlerini daha kolay üretir ve satar."
+  },
+  {
+    "id": "sos-5-5-e14",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Geliri giderinden fazla olan bir ailenin bütçesi için ne söylenir?",
+    "choices": [
+      "Bütçe açık vermiştir.",
+      "Bütçe fazla vermiştir.",
+      "Bütçe dengesizdir ve borç gerekir.",
+      "Bütçe hiç yoktur."
+    ],
+    "answer": 1,
+    "explanation": "Gelir giderden fazlaysa bütçe fazla verir; artan para birikim için kullanılabilir."
+  },
+  {
+    "id": "sos-5-5-e15",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kaynakları dikkatli ve ölçülü kullanmaya ne ad verilir?",
+    "choices": [
+      "İsraf",
+      "Borç",
+      "Tasarruf",
+      "Vergi"
+    ],
+    "answer": 2,
+    "explanation": "Tasarruf, kaynakları gereksiz harcamadan ve ölçülü kullanmaktır."
+  },
+  {
+    "id": "sos-5-5-e16",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi su tasarrufu sağlayan bir davranıştır?",
+    "choices": [
+      "Bulaşık makinesini tam dolunca çalıştırmak",
+      "Duşta uzun süre kalmak",
+      "Bahçeyi öğle sıcağında sulamak",
+      "Damlayan musluğu tamir ettirmemek"
+    ],
+    "answer": 0,
+    "explanation": "Makineleri tam dolu çalıştırmak aynı işi daha az suyla yapmayı sağlar."
+  },
+  {
+    "id": "sos-5-5-e17",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kaynakların sınırlı, ihtiyaçların ise sınırsız olması bizi neye yöneltir?",
+    "choices": [
+      "Her istediğimizi almaya",
+      "Çalışmayı bırakmaya",
+      "Seçim yapıp öncelik belirlemeye",
+      "Kaynakları tüketmeye"
+    ],
+    "answer": 2,
+    "explanation": "Kaynaklar sınırlı olduğu için ihtiyaçlarımızı önem sırasına göre karşılamamız gerekir."
+  },
+  {
+    "id": "sos-5-5-e18",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Karadeniz kıyısındaki illerde balıkçılığın gelişmesinin en önemli nedeni hangisidir?",
+    "choices": [
+      "Yağışın az olması",
+      "Denize kıyısının olması",
+      "Kışların çok soğuk geçmesi",
+      "Yer altı kaynaklarının fazla olması"
+    ],
+    "answer": 1,
+    "explanation": "Denize kıyısı olan illerde balıkçılık önemli bir geçim kaynağıdır. Karadeniz'de en çok hamsi avlanır."
+  },
+  {
+    "id": "sos-5-5-e19",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi doğal bir kaynaktır?",
+    "choices": [
+      "Orman",
+      "Fabrika",
+      "Otoyol",
+      "Baraj"
+    ],
+    "answer": 0,
+    "explanation": "Ormanlar doğada kendiliğinden bulunan doğal kaynaklardır. Fabrika, otoyol ve baraj insan yapımıdır."
+  },
+  {
+    "id": "sos-5-5-e20",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye'de sanayi ve ticaretin en çok geliştiği il hangisidir?",
+    "choices": [
+      "İstanbul",
+      "Ağrı",
+      "Bayburt",
+      "Kilis"
+    ],
+    "answer": 0,
+    "explanation": "İstanbul, ulaşım olanakları ve kalabalık nüfusuyla sanayi ve ticaretin en çok geliştiği ilimizdir."
+  },
+  {
+    "id": "sos-5-5-e21",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ilde yapılan ekonomik faaliyetleri belirleyen etkenlerden biri hangisidir?",
+    "choices": [
+      "İlin plaka numarası",
+      "İldeki okulların adı",
+      "İlin kuruluş tarihi",
+      "İklim ve yeryüzü şekilleri"
+    ],
+    "answer": 3,
+    "explanation": "İklim, toprak, yer şekilleri ve kaynaklar bir yerde hangi ekonomik faaliyetlerin yapılacağını belirler."
+  },
+  {
+    "id": "sos-5-5-e22",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ürünün üretiminden tüketimine kadar emek veren herkes neyi hak eder?",
+    "choices": [
+      "Cezalandırılmayı",
+      "Görmezden gelinmeyi",
+      "Emeğinin karşılığını",
+      "Ücretsiz çalışmayı"
+    ],
+    "answer": 2,
+    "explanation": "Üretim zincirindeki çiftçi, işçi ve şoför gibi herkesin emeği değerlidir ve karşılığını almalıdır."
+  },
+  {
+    "id": "sos-5-5-e23",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Para biriktirmek için bankada açılan hesaba ne ad verilir?",
+    "choices": [
+      "Fatura",
+      "Vergi borcu",
+      "Kira sözleşmesi",
+      "Mevduat hesabı"
+    ],
+    "answer": 3,
+    "explanation": "Bankadaki mevduat hesabı, paramızı güvenle biriktirmemizi sağlar."
+  },
+  {
+    "id": "sos-5-5-e24",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi hizmet sektöründe yer alan bir ekonomik faaliyettir?",
+    "choices": [
+      "Madencilik",
+      "Tarım",
+      "Balıkçılık",
+      "Bankacılık"
+    ],
+    "answer": 3,
+    "explanation": "Bankacılık, eğitim, sağlık ve turizm hizmet sektöründe yer alır."
+  },
+  {
+    "id": "sos-5-5-e25",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ilde çay fabrikalarının bulunmasının en önemli nedeni nedir?",
+    "choices": [
+      "Ham maddenin o ilde yetişmesi",
+      "Nüfusun az olması",
+      "Denize kıyısının olmaması",
+      "Havasının kurak olması"
+    ],
+    "answer": 0,
+    "explanation": "Fabrikalar genellikle ham maddenin yakınına kurulur. Çay fabrikaları da çayın yetiştiği Rize'de yoğunlaşmıştır."
+  },
+  {
+    "id": "sos-5-5-e26",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kâğıt atıkları geri dönüştürmek en çok hangi doğal kaynağın korunmasına katkı sağlar?",
+    "choices": [
+      "Petrolün",
+      "Kömürün",
+      "Ormanların",
+      "Tuzun"
+    ],
+    "answer": 2,
+    "explanation": "Kâğıt ağaçtan üretilir. Kâğıdı geri dönüştürmek daha az ağaç kesilmesini sağlar."
+  },
+  {
+    "id": "sos-5-5-e27",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sanayi ürünü olan kumaşın ham maddesini hangi ekonomik faaliyet sağlar?",
+    "choices": [
+      "Turizm",
+      "Bankacılık",
+      "Ulaştırma",
+      "Tarım"
+    ],
+    "answer": 3,
+    "explanation": "Kumaşın ham maddesi olan pamuk tarımla üretilir. Tarım sanayiye ham madde sağlar."
+  },
+  {
+    "id": "sos-5-5-e28",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi yenilenebilir enerji kullanımına örnektir?",
+    "choices": [
+      "Kömür sobasıyla ısınmak",
+      "Benzinli araç kullanmak",
+      "Evin çatısına güneş paneli kurmak",
+      "Doğal gazla yemek pişirmek"
+    ],
+    "answer": 2,
+    "explanation": "Güneş panelleri Güneş'in enerjisini elektriğe çevirir; bu enerji tükenmez ve çevreyi kirletmez."
+  },
+  {
+    "id": "sos-5-5-e29",
+    "unit": "sos-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ürünü satın almadan önce hangisini sormalıyız?",
+    "choices": [
+      "Arkadaşım bunu aldı mı?",
+      "Bu ürünün reklamı var mı?",
+      "Bu ürüne gerçekten ihtiyacım var mı?",
+      "Bu ürün en pahalısı mı?"
+    ],
+    "answer": 2,
+    "explanation": "Bilinçli tüketici gereksiz harcamadan kaçınır ve önce ürüne ihtiyacı olup olmadığını düşünür."
+  },
+  {
+    "id": "sos-5-6-e01",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Geçmişteki olayları yer ve zaman göstererek, neden-sonuç ilişkisi içinde inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Coğrafya",
+      "Ekonomi",
+      "Psikoloji",
+      "Tarih"
+    ],
+    "answer": 3,
+    "explanation": "Tarih, geçmişteki olayları yer ve zaman belirterek, neden ve sonuçlarıyla inceler."
+  },
+  {
+    "id": "sos-5-6-e02",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yeryüzünü ve insanla doğa arasındaki ilişkiyi inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Tarih",
+      "Sosyoloji",
+      "Arkeoloji",
+      "Coğrafya"
+    ],
+    "answer": 3,
+    "explanation": "Coğrafya; yer şekillerini, iklimi ve insanın doğal çevreyle etkileşimini inceler."
+  },
+  {
+    "id": "sos-5-6-e03",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Toplumu ve toplumsal ilişkileri inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Jeoloji",
+      "Astronomi",
+      "Biyoloji",
+      "Sosyoloji"
+    ],
+    "answer": 3,
+    "explanation": "Sosyoloji, insanların bir arada yaşamasını, toplumsal grupları ve ilişkileri inceler."
+  },
+  {
+    "id": "sos-5-6-e04",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnsan davranışlarını ve zihinsel süreçleri inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Ekonomi",
+      "Psikoloji",
+      "Coğrafya",
+      "Tarih"
+    ],
+    "answer": 1,
+    "explanation": "Psikoloji, insanların düşünce, duygu ve davranışlarını inceleyen bir sosyal bilimdir."
+  },
+  {
+    "id": "sos-5-6-e05",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Üretim, dağıtım ve tüketim konularını inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Ekonomi",
+      "Arkeoloji",
+      "Psikoloji",
+      "Antropoloji"
+    ],
+    "answer": 0,
+    "explanation": "Ekonomi, sınırlı kaynakların insan ihtiyaçlarını karşılamak için nasıl kullanıldığını inceler."
+  },
+  {
+    "id": "sos-5-6-e06",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İnsanı biyolojik ve kültürel yönleriyle inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Ekonomi",
+      "Astronomi",
+      "Jeoloji",
+      "Antropoloji"
+    ],
+    "answer": 3,
+    "explanation": "Antropoloji, insanın kökenini, gelişimini ve farklı toplumların kültürlerini inceler."
+  },
+  {
+    "id": "sos-5-6-e07",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sanayi İnkılabı'nın başlamasında en etkili olan buluş hangisidir?",
+    "choices": [
+      "Telefon",
+      "Buhar makinesi",
+      "Bilgisayar",
+      "Uçak"
+    ],
+    "answer": 1,
+    "explanation": "Buhar makinesinin fabrikalarda kullanılmasıyla makineli üretim başlamış ve Sanayi İnkılabı gerçekleşmiştir."
+  },
+  {
+    "id": "sos-5-6-e08",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti'nde ilk Türk matbaasını kuran kişi kimdir?",
+    "choices": [
+      "Piri Reis",
+      "Evliya Çelebi",
+      "İbrahim Müteferrika",
+      "Katip Çelebi"
+    ],
+    "answer": 2,
+    "explanation": "İbrahim Müteferrika, 1727'de İstanbul'da ilk Türk matbaasını kurmuştur."
+  },
+  {
+    "id": "sos-5-6-e09",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İnternette paylaştığımız her şeyin geride bıraktığı izlere ne ad verilir?",
+    "choices": [
+      "Coğrafi işaret",
+      "Patent",
+      "Dijital ayak izi",
+      "Bütçe"
+    ],
+    "answer": 2,
+    "explanation": "İnternette yaptığımız paylaşımlar, yorumlar ve aramalar dijital ayak izimizi oluşturur ve uzun süre silinmeyebilir."
+  },
+  {
+    "id": "sos-5-6-e10",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnternet ortamında birinin sürekli olarak alay edilmesi, tehdit edilmesi ya da dışlanmasına ne denir?",
+    "choices": [
+      "Dijital okuryazarlık",
+      "Uzaktan eğitim",
+      "E-ticaret",
+      "Siber zorbalık"
+    ],
+    "answer": 3,
+    "explanation": "Siber zorbalık, dijital ortamda bir kişiye bilerek ve tekrar tekrar zarar vermektir. Böyle bir durumda bir yetişkine haber verilmelidir."
+  },
+  {
+    "id": "sos-5-6-e11",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi güçlü bir şifreye örnektir?",
+    "choices": [
+      "123456",
+      "Adım ve doğum yılım",
+      "Ka7!mR2@zT",
+      "aaaaaa"
+    ],
+    "answer": 2,
+    "explanation": "Güçlü şifre; büyük ve küçük harf, rakam ve sembollerin karışımından oluşur ve kişisel bilgi içermez."
+  },
+  {
+    "id": "sos-5-6-e12",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sahte e-posta ya da mesajlarla kişisel bilgileri ve şifreleri ele geçirme yöntemine ne denir?",
+    "choices": [
+      "Geri dönüşüm",
+      "Yedekleme",
+      "Oltalama",
+      "Güncelleme"
+    ],
+    "answer": 2,
+    "explanation": "Oltalamada güvenilir bir kurum gibi görünen sahte mesajlarla kişilerin bilgileri çalınmaya çalışılır."
+  },
+  {
+    "id": "sos-5-6-e13",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kamu hizmetlerine internet üzerinden ulaşmamızı sağlayan sistemin adı nedir?",
+    "choices": [
+      "e-Devlet",
+      "e-Posta",
+      "e-Kitap",
+      "e-Spor"
+    ],
+    "answer": 0,
+    "explanation": "e-Devlet sayesinde birçok resmî işlem kuruma gitmeden internetten yapılabilir."
+  },
+  {
+    "id": "sos-5-6-e14",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir eserin sahibine o eserle ilgili tanınan haklara ne ad verilir?",
+    "choices": [
+      "Seçme hakkı",
+      "Mülkiyet vergisi",
+      "Kira hakkı",
+      "Telif hakkı"
+    ],
+    "answer": 3,
+    "explanation": "Telif hakkı, kitap, müzik ve film gibi eserlerin sahiplerinin emeğini korur."
+  },
+  {
+    "id": "sos-5-6-e15",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sosyal medyada bir arkadaşımızın fotoğrafını paylaşmadan önce ne yapmalıyız?",
+    "choices": [
+      "Fotoğrafı değiştirmeliyiz",
+      "Herkese göndermeliyiz",
+      "Ondan izin almalıyız",
+      "Kimseye söylememeliyiz"
+    ],
+    "answer": 2,
+    "explanation": "Başkasının fotoğrafını izinsiz paylaşmak onun özel hayatına saygısızlıktır."
+  },
+  {
+    "id": "sos-5-6-e16",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Teknolojik gelişmelerin sağlık alanına etkisine örnek hangisidir?",
+    "choices": [
+      "Mektupla haberleşme",
+      "Hastalıkların daha erken teşhis edilmesi",
+      "At arabasıyla yolculuk",
+      "Gaz lambasıyla aydınlanma"
+    ],
+    "answer": 1,
+    "explanation": "Tıbbi cihazlar ve görüntüleme teknolojileri hastalıkların erken teşhis ve tedavisini kolaylaştırmıştır."
+  },
+  {
+    "id": "sos-5-6-e17",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnternetteki bir bilginin güvenilir olup olmadığını anlamak için ne yapmalıyız?",
+    "choices": [
+      "Farklı ve güvenilir kaynaklarla karşılaştırmalıyız",
+      "Paylaşılma sayısına bakmalıyız",
+      "İlk bulduğumuza inanmalıyız",
+      "Başlığı ilginç olana güvenmeliyiz"
+    ],
+    "answer": 0,
+    "explanation": "Bilgiyi resmî kurumların sayfaları gibi güvenilir kaynaklarla karşılaştırmak yanlış bilgiden korur."
+  },
+  {
+    "id": "sos-5-6-e18",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektronik atıkların ayrı toplanmasının nedeni nedir?",
+    "choices": [
+      "Çok hafif olmaları",
+      "Doğaya zararlı maddeler içermeleri",
+      "Hiç geri dönüştürülememeleri",
+      "Kolay çürümeleri"
+    ],
+    "answer": 1,
+    "explanation": "Elektronik atıklar kurşun ve cıva gibi zararlı maddeler içerir; ayrı toplanıp geri dönüştürülmeleri gerekir."
+  },
+  {
+    "id": "sos-5-6-e19",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Teknoloji bağımlılığından korunmak için hangisi yapılmalıdır?",
+    "choices": [
+      "Yatmadan önce saatlerce oyun oynamak",
+      "Yemek yerken sürekli ekrana bakmak",
+      "Arkadaşlarla yalnızca çevrim içi görüşmek",
+      "Ekran süresini sınırlayıp açık havada vakit geçirmek"
+    ],
+    "answer": 3,
+    "explanation": "Ekran süresini sınırlamak ve fiziksel etkinliklere zaman ayırmak bağımlılığı önler."
+  },
+  {
+    "id": "sos-5-6-e20",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Teknolojik gelişmeler ulaşım alanında hangi sonucu doğurmuştur?",
+    "choices": [
+      "İnsanlar daha az yolculuk etmeye başlamıştır.",
+      "Şehirler arası yollar kapanmıştır.",
+      "Uzak yerler arasındaki yolculuk süresi kısalmıştır.",
+      "Ulaşım daha yavaş hâle gelmiştir."
+    ],
+    "answer": 2,
+    "explanation": "Uçak ve hızlı tren gibi ulaşım araçları sayesinde uzak yerlere çok daha kısa sürede ulaşılmaktadır."
+  },
+  {
+    "id": "sos-5-6-e21",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulların kapalı olduğu dönemlerde derslerin internetten ve televizyondan izlenmesine ne ad verilir?",
+    "choices": [
+      "Yüz yüze eğitim",
+      "Mesleki eğitim",
+      "Halk eğitimi",
+      "Uzaktan eğitim"
+    ],
+    "answer": 3,
+    "explanation": "Uzaktan eğitimde öğrenciler derslere internet ya da televizyon aracılığıyla katılır."
+  },
+  {
+    "id": "sos-5-6-e22",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bilimsel bir araştırmada ilk adım hangisidir?",
+    "choices": [
+      "Sonucu açıklamak",
+      "Raporu yayımlamak",
+      "Verileri yorumlamak",
+      "Bir problemi belirlemek"
+    ],
+    "answer": 3,
+    "explanation": "Bilimsel araştırma bir problemin belirlenmesiyle başlar; ardından bilgi toplanır, incelenir ve sonuca ulaşılır."
+  },
+  {
+    "id": "sos-5-6-e23",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi kişisel veridir?",
+    "choices": [
+      "T.C. kimlik numarası",
+      "Hava durumu",
+      "Bir ülkenin başkenti",
+      "Bir dağın yüksekliği"
+    ],
+    "answer": 0,
+    "explanation": "T.C. kimlik numarası, adres ve telefon numarası gibi bilgiler kişisel veridir ve korunmalıdır."
+  },
+  {
+    "id": "sos-5-6-e24",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Telgrafın icadı toplum hayatını en çok hangi yönden değiştirmiştir?",
+    "choices": [
+      "Evlerin ısınmasını kolaylaştırmıştır.",
+      "Haberlerin uzak yerlere hızla ulaşmasını sağlamıştır.",
+      "Tarımda verimi artırmıştır.",
+      "Yeni ilaçların bulunmasını sağlamıştır."
+    ],
+    "answer": 1,
+    "explanation": "Telgrafla birlikte haberler günler yerine dakikalar içinde uzak yerlere ulaşmaya başlamıştır."
+  },
+  {
+    "id": "sos-5-6-e25",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi iletişim araçlarının eskiden yeniye doğru sıralanışıdır?",
+    "choices": [
+      "İnternet, telefon, telgraf, mektup",
+      "Telefon, mektup, internet, telgraf",
+      "Telgraf, internet, mektup, telefon",
+      "Mektup, telgraf, telefon, internet"
+    ],
+    "answer": 3,
+    "explanation": "İnsanlar önce mektupla, sonra telgraf ve telefonla, günümüzde ise internetle haberleşmektedir."
+  },
+  {
+    "id": "sos-5-6-e26",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Teknolojinin toplum hayatına olumlu etkilerinden biri hangisidir?",
+    "choices": [
+      "Hareketsizliğin artması",
+      "Bilgiye hızla ulaşılması",
+      "Uyku düzeninin bozulması",
+      "Siber zorbalığın yaygınlaşması"
+    ],
+    "answer": 1,
+    "explanation": "Teknoloji sayesinde bilgiye kısa sürede ve kolayca ulaşabiliyoruz."
+  },
+  {
+    "id": "sos-5-6-e27",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Arkeologların bir kazıda bulduğu eserlerin yaşını belirlemesi, sosyal bilimlerin hangi özelliğini gösterir?",
+    "choices": [
+      "Hiç değişmediğini",
+      "Yalnızca tahmine dayandığını",
+      "Teknolojiden ve diğer bilimlerden yararlandığını",
+      "Diğer bilimlerden bağımsız olduğunu"
+    ],
+    "answer": 2,
+    "explanation": "Sosyal bilimciler çalışmalarında fen bilimlerinin yöntemlerinden ve teknolojiden de yararlanır."
+  },
+  {
+    "id": "sos-5-6-e28",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Öğrencilere dijital ders içerikleri sunan Millî Eğitim Bakanlığı platformunun adı nedir?",
+    "choices": [
+      "CİMER",
+      "AFAD",
+      "EBA",
+      "TSE"
+    ],
+    "answer": 2,
+    "explanation": "EBA (Eğitim Bilişim Ağı), öğrencilere ve öğretmenlere dijital eğitim içerikleri sunar."
+  },
+  {
+    "id": "sos-5-6-e29",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İnternette tanımadığımız biri bizimle buluşmak isterse ne yapmalıyız?",
+    "choices": [
+      "Kimseye söylemeden buluşmalıyız",
+      "Durumu hemen ailemize bildirmeliyiz",
+      "Adresimizi vermeliyiz",
+      "Fotoğrafımızı göndermeliyiz"
+    ],
+    "answer": 1,
+    "explanation": "İnternette tanımadığımız kişilerle bilgi paylaşmamalı ve böyle bir durumu ailemize bildirmeliyiz."
+  },
+  {
+    "id": "sos-5-6-e30",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Başkasının yazısını kaynak göstermeden kendi yazmış gibi kullanmaya ne ad verilir?",
+    "choices": [
+      "Alıntı",
+      "Özetleme",
+      "İntihal",
+      "Yorumlama"
+    ],
+    "answer": 2,
+    "explanation": "İntihal, başkasının emeğini kendine mal etmektir. Alıntı yaparken mutlaka kaynak gösterilmelidir."
+  },
+  {
+    "id": "sos-5-6-e31",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Toplumdaki kuralları, kanunları, hak ve sorumlulukları inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Hukuk",
+      "Psikoloji",
+      "Coğrafya",
+      "Arkeoloji"
+    ],
+    "answer": 0,
+    "explanation": "Hukuk, toplum hayatını düzenleyen kuralları ve kişilerin hak ve sorumluluklarını inceler."
+  },
+  {
+    "id": "sos-5-6-e32",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bilgisayar ve internet kullanımının yaygınlaşmasıyla ortaya çıkan mesleklerden biri hangisidir?",
+    "choices": [
+      "Demirci",
+      "Nalbant",
+      "Kalaycı",
+      "Yazılım geliştirici"
+    ],
+    "answer": 3,
+    "explanation": "Teknoloji yeni meslekler doğurmuştur. Yazılım geliştiricilik bilgisayar ve internetle ortaya çıkmıştır."
+  },
+  {
+    "id": "sos-5-6-e33",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi teknolojiyi bilinçli kullanan bir öğrencinin davranışıdır?",
+    "choices": [
+      "Ödevi için güvenilir sitelerden yararlanmak",
+      "Gece geç saate kadar oyun oynamak",
+      "Şifresini arkadaşlarıyla paylaşmak",
+      "Her bağlantıya tıklamak"
+    ],
+    "answer": 0,
+    "explanation": "Bilinçli kullanıcı teknolojiyi öğrenmek ve üretmek için kullanır, güvenliğine dikkat eder."
+  },
+  {
+    "id": "sos-5-6-e34",
+    "unit": "sos-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mesajlaşırken nezaket kurallarına uymaya ne ad verilir?",
+    "choices": [
+      "Dijital görgü",
+      "Siber zorbalık",
+      "Oltalama",
+      "Dijital bağımlılık"
+    ],
+    "answer": 0,
+    "explanation": "Dijital görgü, çevrim içi ortamda saygılı, kibar ve sorumlu davranmaktır."
+  }
+]

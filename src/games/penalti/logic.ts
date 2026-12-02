@@ -28,8 +28,8 @@ import type { AnswerLog, Team } from "../types";
 export const KICK_LOCK_MS = 1_100;
 /** Kaleci seçiminde iki tarafın seçim süresi (şut hakkı kazanıldığı andan). */
 export const KICK_WINDOW_MS = 5_000;
-/** Süresinde vurulmayan şut: ortaya, yavaş. */
-export const IDLE_SHOT = { x: 0, y: 0.2, power: 0.25, curve: 0 } as const;
+/** Süresinde vurulmayan şut: yavaş bir top, kalecinin durduğu yere gider ve kaleci tutar. */
+export const IDLE_SHOT = { x: 0, y: 0.15, power: 0.25, curve: 0 } as const;
 /** Seri penaltıda en fazla bu kadar soru sorulur; yine eşitse berabere biter. */
 export const SUDDEN_DEATH_MAX = 6;
 /**
@@ -120,6 +120,8 @@ export type Kick = {
   /** Falso (-1..1; eksi sola, artı sağa kavis). */
   curve?: number;
   third: Third;
+  /** Süresinde şut çekilmedi: top yavaşça kaleciye gitti. */
+  idle?: true;
   keeper: Third;
   result: KickResult;
   /** Top direğe (ya da üst direğe) değip içeri girdi. */
@@ -415,7 +417,9 @@ export function penaltyReducer(deck: PlayableQuestion[]) {
 
       case "settle":
         if (!s.settings.keeperChoice || s.phase !== "kick" || s.shooter === null || s.kickDeadline == null || a.now < s.kickDeadline) return s;
-        return takeKick(s, deck, s.pending ?? IDLE_SHOT, a.now);
+        if (s.pending) return takeKick(s, deck, s.pending, a.now);
+        // Şut çekilmedi: penaltı kaçar. Top kalecinin bulunduğu yere yavaşça gider, kaleci tutar.
+        return takeKick(s, deck, { ...IDLE_SHOT, x: KEEPER_SPOT[s.dive ?? "orta"] }, a.now, true);
 
       case "next":
         if (s.phase !== "result" && s.phase !== "reveal") return s;
@@ -433,19 +437,21 @@ export function penaltyReducer(deck: PlayableQuestion[]) {
 }
 
 /** Penaltıyı çeker: şutun yeri, kalecinin seçimi ya da bilgisayar kalecinin tahmini, sonuç ve skor. */
-function takeKick(s: PenaltyState, deck: PlayableQuestion[], shot: { x: number; y: number; power: number; curve: number }, now: number): PenaltyState {
+const KEEPER_SPOT: Record<Third, number> = { sol: -0.62, orta: 0, sag: 0.62 };
+
+function takeKick(s: PenaltyState, deck: PlayableQuestion[], shot: { x: number; y: number; power: number; curve: number }, now: number, idle = false): PenaltyState {
   if (s.shooter === null) return s;
   const q = deck[s.current];
   const power = Math.min(1, Math.max(0, shot.power));
   const curve = Math.min(1, Math.max(-1, shot.curve));
   const aim = { x: Math.min(2.4, Math.max(-2.4, shot.x)), y: Math.min(2.4, Math.max(0, shot.y)) };
-  let { x, y } = shotFrom(aim, power);
+  let { x, y } = idle ? aim : shotFrom(aim, power);
   let keeper: Third;
   let result: KickResult;
   if (s.settings.keeperChoice) {
     // Kaleyi rakip oyuncu korur; atlamadıysa ortada kalır.
     keeper = s.dive ?? "orta";
-    result = choiceResult(x, y, keeper);
+    result = idle ? "kurtardi" : choiceResult(x, y, keeper);
   } else {
     // Kaleci bilgisayardır ve bu takımın önceki şutlarını hatırlar.
     const habits = s.kicks.filter((k) => k.side === s.shooter).map((k) => k.third);
@@ -467,7 +473,7 @@ function takeKick(s: PenaltyState, deck: PlayableQuestion[], shot: { x: number; 
       y = Math.min(y, 0.92);
     }
   }
-  const kick: Kick = { side: s.shooter, x, y, aimX: aim.x, aimY: aim.y, power, ...(curve ? { curve } : {}), third: thirdOf(x), keeper, result, ...(post ? { post } : {}), at: now, questionId: q?.id ?? "" };
+  const kick: Kick = { side: s.shooter, x, y, aimX: aim.x, aimY: aim.y, power, ...(curve ? { curve } : {}), third: thirdOf(x), keeper, result, ...(post ? { post } : {}), ...(idle ? { idle: true as const } : {}), at: now, questionId: q?.id ?? "" };
   const goals = [...s.goals] as [number, number];
   if (result === "gol") goals[s.shooter] += 1;
   const next: PenaltyState = { ...s, phase: "result", goals, kicks: [...s.kicks, kick], kickStart: null, dive: null, pending: null, kickDeadline: null, aim: null };

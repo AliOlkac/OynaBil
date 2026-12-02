@@ -31,6 +31,7 @@ import { ArcheryStage, preloadArcheryStage } from "./scene3d/ArcheryStage";
 import { difficultyOf } from "../shared/difficulty";
 import { useStage3d } from "../shared/stage3d/support";
 import { RESULT_TEXT } from "./timeline";
+import { TURN_WINDOW_MS, TurnCountdown, useStageGuard } from "@/games/shared/guard";
 
 /** Atış bittikten sonra sıradaki soruya kendiliğinden geçiş; açıklama okunur. */
 const AFTER_SHOT_MS = 5_000;
@@ -109,6 +110,13 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
     if (s.aimStart !== null) recordMove(solo, `ok:${s.asked}`, d.drawAt - s.aimStart, [now - d.drawAt]);
     dispatch({ type: "shoot", drawAt: d.drawAt, now });
   };
+  // Telefonda süresinde yayı germeyen oyuncunun oku kendiliğinden, gerilmeden çıkar (kısa düşer).
+  const myAim = Boolean(solo) && !botTurn && aiming;
+  useStageGuard(myAim && drawAt === null, `ok:${s.asked}`, () => {
+    if (draw.current) return;
+    draw.current = { id: null, drawAt: clock() - 80 };
+    release();
+  }, TURN_WINDOW_MS);
   // Gerçek rakipte yayın gerildiği ve okun çıktığı an onun kaydından gelir.
   const shotMove = rivalMove(solo, `ok:${s.asked}`);
   const botPlan =
@@ -183,6 +191,10 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
     setShotDone((n) => Math.max(n, index + 1));
   }, []);
   const onFinale = useCallback(() => setFinaleDone(true), []);
+  // Sahne olayı gelmezse oyun takılı kalmaz: atış gösterisi, final ve (telefonda) sonuç ekranı kendiliğinden gelir.
+  useStageGuard(shotDone < s.shots.length, s.shots.length, () => onShotDone(s.shots.length - 1), 9000);
+  useStageGuard(s.phase === "finished" && !finaleDone, "final", onFinale, 6000);
+  useStageGuard(Boolean(solo) && s.phase === "finished" && finaleDone && !showResults, "sonuc", () => setShowResults(true), 3500);
 
   // Klavye: boşluk/Enter oku bırakır ya da hemen sonraki soruya geçer, P duraklatır.
   useEffect(() => {
@@ -292,6 +304,7 @@ export default function Okculuk({ config, deck, onRestart, solo }: GameProps) {
       >
         <ArcheryStage input={sceneInput} teams={sceneTeams} reducedMotion={reducedMotion} onContact={onContact} onShotDone={onShotDone} onFinale={onFinale} />
         {coach.show && drawAt === null && <Coach mode="hold" to={[45, 58]} label="Basılı tut, nişangâh ortadayken bırak" />}
+        {myAim && drawAt === null && <TurnCountdown startAt={s.aimStart} now={now} />}
         <Scoreboard teams={teams} score={shownScore} shots={s.shots.slice(0, contacted)} label={s.overtime ? "UZATMA" : `Soru ${s.asked}/${settings.questions}`} compact={!expanded} />
         {(s.phase === "aim" || (s.phase === "result" && lastShot && contacted >= s.shots.length)) && (s.shooter !== null || lastShot) && (
           <div className={`pointer-events-none absolute bottom-3 aspect-[5/6] h-[58%] max-h-[30rem] min-h-[10rem] sm:bottom-5 ${scene3d ? "left-3 sm:left-5" : "right-3 sm:right-5"}`}>

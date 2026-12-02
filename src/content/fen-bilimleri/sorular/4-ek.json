@@ -1,0 +1,2880 @@
+[
+  {
+    "id": "fen-4-1-e01",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'nın üzerinde yaşadığımız katı en dış katmanına ne ad verilir?",
+    "choices": [
+      "Çekirdek",
+      "Magma",
+      "Manto",
+      "Yer kabuğu"
+    ],
+    "answer": 3,
+    "explanation": "Yer kabuğu, Dünya'nın en dıştaki katı katmanıdır. Karalar, dağlar ve okyanus tabanları yer kabuğunun üzerindedir."
+  },
+  {
+    "id": "fen-4-1-e02",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yer kabuğu için hangisi doğrudur?",
+    "choices": [
+      "Hava ve bulutlardan oluşur",
+      "Yalnızca okyanuslardan oluşur",
+      "Karaları ve okyanus tabanlarını oluşturur",
+      "Yalnızca dağlardan oluşur"
+    ],
+    "answer": 2,
+    "explanation": "Yer kabuğu yalnızca karalarda değil, okyanus ve denizlerin altında da bulunur. Kayaçlardan oluşan katı bir katmandır."
+  },
+  {
+    "id": "fen-4-1-e03",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektrik kablolarının yapımında en çok kullanılan maden hangisidir?",
+    "choices": [
+      "Kömür",
+      "Bakır",
+      "Bor",
+      "Altın"
+    ],
+    "answer": 1,
+    "explanation": "Bakır elektriği çok iyi iletir ve kolayca tel hâline getirilebilir. Bu yüzden elektrik kablolarında en çok bakır kullanılır."
+  },
+  {
+    "id": "fen-4-1-e04",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Takı yapımında kullanılan değerli maden hangisidir?",
+    "choices": [
+      "Altın",
+      "Demir",
+      "Bor",
+      "Kömür"
+    ],
+    "answer": 0,
+    "explanation": "Altın parlak, paslanmayan ve değerli bir madendir. Yüzük, kolye gibi takıların yapımında kullanılır."
+  },
+  {
+    "id": "fen-4-1-e05",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi maden ısınmada ve elektrik üretiminde yakıt olarak kullanılır?",
+    "choices": [
+      "Kömür",
+      "Bakır",
+      "Altın",
+      "Bor"
+    ],
+    "answer": 0,
+    "explanation": "Kömür yakıldığında ısı verir. Evlerde ısınmada ve termik santrallerde elektrik üretiminde kullanılır."
+  },
+  {
+    "id": "fen-4-1-e06",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünyadaki rezervlerinin büyük bölümü ülkemizde bulunan maden hangisidir?",
+    "choices": [
+      "Altın",
+      "Bor",
+      "Gümüş",
+      "Bakır"
+    ],
+    "answer": 1,
+    "explanation": "Dünyadaki bor rezervlerinin yarısından fazlası Türkiye'dedir. Bor; cam, deterjan ve temizlik ürünleri gibi pek çok alanda kullanılır."
+  },
+  {
+    "id": "fen-4-1-e07",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Köprü, bina ve araç yapımında kullanılan, mıknatısla çekilen maden hangisidir?",
+    "choices": [
+      "Altın",
+      "Gümüş",
+      "Demir",
+      "Bakır"
+    ],
+    "answer": 2,
+    "explanation": "Demir sağlam bir madendir; çelik yapımında kullanılır. Mıknatısın çektiği maddelerdendir; altın, bakır ve gümüş ise mıknatısla çekilmez."
+  },
+  {
+    "id": "fen-4-1-e08",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kayaçlar için hangisi doğrudur?",
+    "choices": [
+      "Hepsinin sertliği birbirine eşittir",
+      "Hepsi aynı renk ve görünüştedir",
+      "Hepsi suda yüzecek kadar hafiftir",
+      "Renkleri, sertlikleri ve yapıları farklı olabilir"
+    ],
+    "answer": 3,
+    "explanation": "Kayaçlar farklı minerallerden oluştuğu için renkleri, sertlikleri ve görünüşleri birbirinden farklıdır."
+  },
+  {
+    "id": "fen-4-1-e09",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İki kayaçtan hangisinin daha sert olduğunu anlamak için ne yapılabilir?",
+    "choices": [
+      "Renklerini karşılaştırmak",
+      "Kokularını karşılaştırmak",
+      "Birbirlerini çizip çizmediklerine bakmak",
+      "Hangisinin daha büyük olduğuna bakmak"
+    ],
+    "answer": 2,
+    "explanation": "Sert kayaç yumuşak olanı çizer, ama yumuşak olan sert olanı çizemez. Bu yüzden çizme testi sertliği karşılaştırmak için kullanılır."
+  },
+  {
+    "id": "fen-4-1-e10",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fosiller nasıl oluşur?",
+    "choices": [
+      "Canlıların bir günde taşa dönüşmesiyle",
+      "Bitkilerin köklerinin taşlara yapışmasıyla",
+      "Kayaçların eriyip donmasıyla",
+      "Kalıntıların tortularla örtülüp uzun sürede taşlaşmasıyla"
+    ],
+    "answer": 3,
+    "explanation": "Ölen canlıların kalıntıları çamur ve kumla örtülür. Milyonlarca yıl içinde bu kalıntılar taşlaşarak fosile dönüşür."
+  },
+  {
+    "id": "fen-4-1-e11",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fosiller incelenerek hangisi hakkında bilgi edinilemez?",
+    "choices": [
+      "Geçmişte yaşamış canlıların yapısı",
+      "Gelecekteki hava durumu",
+      "Bir yerin eskiden deniz olup olmadığı",
+      "Bir bölgenin geçmişteki iklimi"
+    ],
+    "answer": 1,
+    "explanation": "Fosiller geçmişe ait bilgi verir: eski canlılar, eski iklim ve ortamlar. Gelecekteki hava durumunu fosillerden öğrenemeyiz."
+  },
+  {
+    "id": "fen-4-1-e12",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Madenlerin yer kabuğundan çıkarıldığı yerlere ne ad verilir?",
+    "choices": [
+      "Maden ocağı",
+      "Fabrika",
+      "Santral",
+      "Sera"
+    ],
+    "answer": 0,
+    "explanation": "Madenlerin yer altından ya da yüzeyden çıkarıldığı yerlere maden ocağı denir."
+  },
+  {
+    "id": "fen-4-1-e13",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Madenler için hangisi doğrudur?",
+    "choices": [
+      "Tükenebilir oldukları için bilinçli kullanılmalıdır",
+      "Sınırsız miktarda bulunurlar",
+      "Kısa sürede yeniden oluşurlar",
+      "Yalnızca denizlerin içinde bulunurlar"
+    ],
+    "answer": 0,
+    "explanation": "Madenler çok uzun sürede oluşur ve miktarları sınırlıdır. Bu yüzden israf edilmemeli, geri dönüştürülerek bilinçli kullanılmalıdır."
+  },
+  {
+    "id": "fen-4-1-e14",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya'nın kendi çevresinde döndüğü, kuzey ve güney kutuplarından geçtiği düşünülen hayali çizgiye ne denir?",
+    "choices": [
+      "Ufuk çizgisi",
+      "Yörünge",
+      "Dönme ekseni",
+      "Ekvator"
+    ],
+    "answer": 2,
+    "explanation": "Dünya, kutuplardan geçen hayali bir eksen çevresinde döner. Bu çizgiye dönme ekseni denir."
+  },
+  {
+    "id": "fen-4-1-e15",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'nın Güneş ışığı almayan tarafında hangisi yaşanır?",
+    "choices": [
+      "Öğle vakti",
+      "Gün ortası",
+      "Gündüz",
+      "Gece"
+    ],
+    "answer": 3,
+    "explanation": "Dünya'nın Güneş'e dönük tarafı aydınlıktır ve orada gündüz yaşanır. Güneş ışığı almayan tarafta ise gece yaşanır."
+  },
+  {
+    "id": "fen-4-1-e16",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gece ve gündüzün oluşumunu gösteren modellemede el feneri neyi temsil eder?",
+    "choices": [
+      "Dünya'yı",
+      "Güneş'i",
+      "Gezegenleri",
+      "Ay'ı"
+    ],
+    "answer": 1,
+    "explanation": "Modellemede ışık kaynağı olan el feneri Güneş'i, fenerin önünde döndürülen top ya da küre Dünya'yı temsil eder."
+  },
+  {
+    "id": "fen-4-1-e17",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gün içinde gölgemizin yönü ve boyu değişir. Bunun nedeni nedir?",
+    "choices": [
+      "Güneş'in gökyüzündeki yerinin değişiyor görünmesi",
+      "Bulutların gökyüzünde hareket etmesi",
+      "Boyumuzun gün içinde uzayıp kısalması",
+      "Ay'ın Dünya etrafında dolanması"
+    ],
+    "answer": 0,
+    "explanation": "Dünya döndükçe Güneş gökyüzünde yer değiştiriyormuş gibi görünür. Işığın geliş yönü değiştiği için gölgemizin yönü ve boyu da değişir."
+  },
+  {
+    "id": "fen-4-1-e18",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneş, Van'da İstanbul'dan daha erken doğar. Bunun nedeni nedir?",
+    "choices": [
+      "Van'ın denize uzak olması",
+      "Güneş'in Van'a daha yakın olması",
+      "Dünya'nın batıdan doğuya dönmesi",
+      "İstanbul'un daha kalabalık olması"
+    ],
+    "answer": 2,
+    "explanation": "Dünya batıdan doğuya döndüğü için doğudaki yerler Güneş'i daha önce görür. Van, İstanbul'un doğusunda kalır."
+  },
+  {
+    "id": "fen-4-1-e19",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'nın Güneş etrafındaki hareketine ne ad verilir?",
+    "choices": [
+      "Kayma",
+      "Dolanma",
+      "Sallanma",
+      "Dönme"
+    ],
+    "answer": 1,
+    "explanation": "Dünya'nın kendi ekseni etrafındaki hareketi dönme, Güneş etrafındaki hareketi dolanmadır."
+  },
+  {
+    "id": "fen-4-1-e20",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya'nın Güneş etrafında dolanırken izlediği yola ne denir?",
+    "choices": [
+      "Kutup",
+      "Eksen",
+      "Ekvator",
+      "Yörünge"
+    ],
+    "answer": 3,
+    "explanation": "Bir gök cisminin başka bir gök cismi etrafında dolanırken izlediği yola yörünge denir."
+  },
+  {
+    "id": "fen-4-1-e21",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Volkanik bir kayaç olan ve gözenekli yapısı nedeniyle suda yüzebilen taş hangisidir?",
+    "choices": [
+      "Bazalt",
+      "Ponza taşı",
+      "Mermer",
+      "Granit"
+    ],
+    "answer": 1,
+    "explanation": "Ponza taşı, lavın gazlarla köpürüp hızla soğumasıyla oluşur. İçinde çok sayıda hava boşluğu olduğu için suda yüzebilir."
+  },
+  {
+    "id": "fen-4-1-e22",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Madenlerin bilinçsizce çıkarılmasının çevreye etkilerinden biri hangisidir?",
+    "choices": [
+      "Toprağın daha verimli olması",
+      "Hava kirliliğinin azalması",
+      "Ormanların genişlemesi",
+      "Doğal yaşam alanlarının bozulması"
+    ],
+    "answer": 3,
+    "explanation": "Plansız maden çıkarmak ormanları, toprağı ve suları bozar; burada yaşayan canlılar yaşam alanlarını kaybeder."
+  },
+  {
+    "id": "fen-4-1-e23",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hafif olduğu için uçak gövdesi ve içecek kutusu yapımında kullanılan metal hangisidir?",
+    "choices": [
+      "Kurşun",
+      "Demir",
+      "Alüminyum",
+      "Altın"
+    ],
+    "answer": 2,
+    "explanation": "Alüminyum hafif ve paslanmaya dayanıklı bir metaldir. Uçak parçaları, içecek kutuları ve folyo yapımında kullanılır."
+  },
+  {
+    "id": "fen-4-1-e24",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Üst üste birikmiş kayaç katmanlarında alttaki katmanlar daha önce oluşmuştur. Buna göre en alttaki katmanda bulunan fosil için ne söylenebilir?",
+    "choices": [
+      "Daha eski bir canlıya aittir",
+      "Hiç canlıya ait değildir",
+      "Üstteki fosillerle aynı yaştadır",
+      "Daha yeni bir canlıya aittir"
+    ],
+    "answer": 0,
+    "explanation": "Katmanlar zamanla üst üste birikir; alttaki katman daha önce oluşmuştur. Bu yüzden alt katmandaki fosiller daha eski canlılara aittir."
+  },
+  {
+    "id": "fen-4-1-e25",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Madenlerin aranması ve çıkarılması işinde çalışan meslek grubu hangisidir?",
+    "choices": [
+      "Eczacı",
+      "Maden mühendisi",
+      "Veteriner",
+      "Pilot"
+    ],
+    "answer": 1,
+    "explanation": "Maden mühendisleri madenlerin bulunması, güvenli şekilde çıkarılması ve işlenmesi için çalışır."
+  },
+  {
+    "id": "fen-4-1-e26",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Altın, gümüş, bakır ve demirin ortak özelliği nedir?",
+    "choices": [
+      "Canlılardan elde edilmeleri",
+      "Fosil olmaları",
+      "Gaz hâlinde bulunmaları",
+      "Yer kabuğundan çıkarılan madenler olmaları"
+    ],
+    "answer": 3,
+    "explanation": "Altın, gümüş, bakır ve demir yer kabuğundan çıkarılan, ekonomik değeri olan madenlerdir."
+  },
+  {
+    "id": "fen-4-1-e27",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya küre şeklinde olduğu için Güneş ışığı aynı anda Dünya'nın yaklaşık ne kadarını aydınlatabilir?",
+    "choices": [
+      "Yarısını",
+      "Hiçbir yerini",
+      "Dörtte birini",
+      "Tamamını"
+    ],
+    "answer": 0,
+    "explanation": "Küre şeklindeki Dünya'nın her an yalnızca Güneş'e dönük yarısı aydınlanır. Bu yüzden Dünya'nın bir yarısında gündüz, öbür yarısında gece yaşanır."
+  },
+  {
+    "id": "fen-4-1-e28",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Güneş saatinde zamanı ne gösterir?",
+    "choices": [
+      "Yıldızların konumu",
+      "Ay ışığının parlaklığı",
+      "Çubuğun gölgesinin konumu",
+      "Rüzgârın yönü"
+    ],
+    "answer": 2,
+    "explanation": "Güneş gökyüzünde yer değiştiriyormuş gibi göründükçe çubuğun gölgesi de yer değiştirir. Gölgenin düştüğü yer günün saatini gösterir."
+  },
+  {
+    "id": "fen-4-1-e29",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'nın kendi ekseni etrafında bir tam dönüşü sırasında bir yerde neler yaşanır?",
+    "choices": [
+      "Üç gece ve üç gündüz",
+      "Bir gece ve bir gündüz",
+      "İki gece ve iki gündüz",
+      "Yalnızca bir gündüz"
+    ],
+    "answer": 1,
+    "explanation": "Dünya bir tam dönüşünü yaklaşık 24 saatte tamamlar. Bu sürede bir yerde bir gündüz ve bir gece yaşanır."
+  },
+  {
+    "id": "fen-4-1-e30",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gece-gündüz modellemesinde fenerin önündeki top döndürülmeyi bırakırsa topun fenere bakan yüzü nasıl olur?",
+    "choices": [
+      "Hep aydınlık kalır",
+      "Sırayla kararıp aydınlanır",
+      "Yarısı aydınlanıp yarısı kararır",
+      "Hemen kararır"
+    ],
+    "answer": 0,
+    "explanation": "Top dönmezse fenere bakan yüzü sürekli ışık alır ve hep aydınlık kalır. Gece ile gündüzün birbirini izlemesi dönme hareketi sayesindedir."
+  },
+  {
+    "id": "fen-4-1-e31",
+    "unit": "fen-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Maden ocaklarında çalışan işçilerin baret takmasının amacı nedir?",
+    "choices": [
+      "Daha iyi duymak",
+      "Madenleri daha iyi görmek",
+      "Başı düşen cisimlere karşı korumak",
+      "Daha hızlı kazı yapmak"
+    ],
+    "answer": 2,
+    "explanation": "Baret, maden ocaklarında ve inşaatlarda yukarıdan düşebilecek taş ve cisimlere karşı başı korur."
+  },
+  {
+    "id": "fen-4-2-e01",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Vücudumuzun yaklaşık ne kadarı sudan oluşur?",
+    "choices": [
+      "Onda biri",
+      "Dörtte biri",
+      "Üçte ikisi",
+      "Tamamı"
+    ],
+    "answer": 2,
+    "explanation": "Vücudumuzun yaklaşık üçte ikisi sudur. Kanın ve hücrelerin büyük kısmı sudan oluşur; bu yüzden her gün yeterince su içmeliyiz."
+  },
+  {
+    "id": "fen-4-2-e02",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kemik ve dişlerin sağlıklı gelişmesi için en çok hangi minerale ihtiyaç vardır?",
+    "choices": [
+      "Kalsiyum",
+      "Demir",
+      "Sodyum",
+      "İyot"
+    ],
+    "answer": 0,
+    "explanation": "Kalsiyum kemik ve dişlerin yapısında bulunur. Süt, yoğurt ve peynir kalsiyum bakımından zengindir."
+  },
+  {
+    "id": "fen-4-2-e03",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi kalsiyum bakımından zengin bir besindir?",
+    "choices": [
+      "Şeker",
+      "Peynir",
+      "Zeytinyağı",
+      "Pirinç"
+    ],
+    "answer": 1,
+    "explanation": "Süt ve süt ürünleri (peynir, yoğurt) kalsiyum bakımından zengindir."
+  },
+  {
+    "id": "fen-4-2-e04",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Vücutta demir minerali eksik olduğunda hangi sağlık sorunu görülür?",
+    "choices": [
+      "Grip",
+      "Diş çürüğü",
+      "Guatr",
+      "Kansızlık"
+    ],
+    "answer": 3,
+    "explanation": "Demir, kanın oksijen taşımasında görev alır. Eksikliğinde kansızlık (anemi) görülür; kişi halsiz ve yorgun olur."
+  },
+  {
+    "id": "fen-4-2-e05",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Guatr hastalığından korunmak için yemeklerde hangisi kullanılmalıdır?",
+    "choices": [
+      "Karbonat",
+      "Sirke",
+      "İyotlu tuz",
+      "Şeker"
+    ],
+    "answer": 2,
+    "explanation": "İyot eksikliği boyundaki tiroit bezinin büyümesine (guatr) yol açar. İyotlu tuz kullanmak bu hastalığı önlemeye yardım eder."
+  },
+  {
+    "id": "fen-4-2-e06",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi suyun vücudumuzdaki görevlerinden biridir?",
+    "choices": [
+      "Vücut sıcaklığını dengelemek",
+      "Kemikleri sertleştirmek",
+      "Yedek enerji olarak depolanmak",
+      "Vücuda enerji vermek"
+    ],
+    "answer": 0,
+    "explanation": "Su enerji vermez ama vücut sıcaklığını dengeler, besinlerin taşınmasına ve atıkların atılmasına yardım eder."
+  },
+  {
+    "id": "fen-4-2-e07",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bozulmuş bir besini nasıl anlayabiliriz?",
+    "choices": [
+      "Daha lezzetli olur",
+      "Fiyatı artar",
+      "Ambalajı parlaklaşır",
+      "Kokusu ve rengi değişir"
+    ],
+    "answer": 3,
+    "explanation": "Bozulan besinlerin kokusu, rengi, görünüşü ve tadı değişir; bazılarında küf oluşur. Bozulmuş besinler yenmemelidir."
+  },
+  {
+    "id": "fen-4-2-e08",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Besinlerin daha uzun süre bozulmadan kalması ya da renk ve tat kazanması için eklenen maddelere ne denir?",
+    "choices": [
+      "Mineral",
+      "Katkı maddesi",
+      "Protein",
+      "Vitamin"
+    ],
+    "answer": 1,
+    "explanation": "Besinlere sonradan eklenen koruyucu, renklendirici ve tatlandırıcı maddelere katkı maddesi denir. Fazla tüketilmesi sağlığa zararlı olabilir."
+  },
+  {
+    "id": "fen-4-2-e09",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Açıkta satılan besinleri almak neden sağlıklı değildir?",
+    "choices": [
+      "Daha taze oldukları için",
+      "Daha besleyici oldukları için",
+      "Toz ve mikroplarla kirlenebilirler",
+      "Ambalaj atığı oluşturdukları için"
+    ],
+    "answer": 2,
+    "explanation": "Açıkta bekleyen besinlere toz, sinek ve mikroplar bulaşabilir. Bu da hastalıklara yol açabilir."
+  },
+  {
+    "id": "fen-4-2-e10",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi ambalajlı ürün satın alınmamalıdır?",
+    "choices": [
+      "Son kullanma tarihi geçmemiş süt",
+      "Ambalajı sağlam bisküvi",
+      "Kapağı kapalı meyve suyu",
+      "Kapağı şişmiş konserve"
+    ],
+    "answer": 3,
+    "explanation": "Kapağı şişmiş konservede besin bozulmuş olabilir ve zehirlenmeye yol açabilir. Böyle ürünler alınmamalıdır."
+  },
+  {
+    "id": "fen-4-2-e11",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi doğal bir besindir?",
+    "choices": [
+      "Taze meyve",
+      "Gazlı içecek",
+      "Hazır cips",
+      "Paketli kek"
+    ],
+    "answer": 0,
+    "explanation": "Taze meyveler işlem görmeden, doğal hâliyle tüketilir. Cips, gazlı içecek ve paketli kek ise fabrikada işlenmiş ve katkı maddesi içeren ürünlerdir."
+  },
+  {
+    "id": "fen-4-2-e12",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gazlı içecekler ve şekerlemeler çok tüketilirse hangi sorun ortaya çıkabilir?",
+    "choices": [
+      "Kasların gelişmesi",
+      "Diş çürükleri ve fazla kilo",
+      "Görme yeteneğinin artması",
+      "Kemiklerin güçlenmesi"
+    ],
+    "answer": 1,
+    "explanation": "Şekeri bol olan yiyecek ve içecekler dişleri çürütür ve fazla kilo almaya yol açar."
+  },
+  {
+    "id": "fen-4-2-e13",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Vücudun ihtiyacından fazla besin alıp az hareket etmesiyle vücutta aşırı yağ birikmesine ne denir?",
+    "choices": [
+      "Guatr",
+      "Grip",
+      "Kansızlık",
+      "Obezite"
+    ],
+    "answer": 3,
+    "explanation": "Aşırı ve dengesiz beslenip az hareket eden kişilerde vücutta fazla yağ birikir. Buna obezite denir; birçok hastalığa yol açabilir."
+  },
+  {
+    "id": "fen-4-2-e14",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kahvaltı neden önemlidir?",
+    "choices": [
+      "Uykumuzu artırır",
+      "Güne enerjik başlamamızı sağlar",
+      "Öğle yemeğini gereksiz kılar",
+      "Gün boyu su içmemizi engeller"
+    ],
+    "answer": 1,
+    "explanation": "Uzun bir gece boyunca aç kalan vücut sabah enerjiye ihtiyaç duyar. Kahvaltı güne enerjik başlamamızı ve derslere odaklanmamızı sağlar."
+  },
+  {
+    "id": "fen-4-2-e15",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sigara ve alkollü içecekler için hangisi doğrudur?",
+    "choices": [
+      "Vücuda gerekli vitaminleri sağlar",
+      "Büyümeyi ve gelişmeyi hızlandırır",
+      "Bağımlılık yapar ve sağlığa zarar verir",
+      "Akciğerleri güçlendirip korur"
+    ],
+    "answer": 2,
+    "explanation": "Sigara ve alkol bağımlılık yapar; akciğer, kalp, karaciğer gibi organlara zarar verir."
+  },
+  {
+    "id": "fen-4-2-e16",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sigara dumanının en çok zarar verdiği organlardan biri hangisidir?",
+    "choices": [
+      "Akciğerler",
+      "Saçlar",
+      "Kulak memesi",
+      "Tırnaklar"
+    ],
+    "answer": 0,
+    "explanation": "Sigara dumanı solunum yoluyla doğrudan akciğerlere gider ve onlara ciddi zarar verir."
+  },
+  {
+    "id": "fen-4-2-e17",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi öğün dengeli bir öğündür?",
+    "choices": [
+      "Makarna, pilav ve ekmek",
+      "Patates kızartması ve gazlı içecek",
+      "Mercimek çorbası, salata, ekmek ve yoğurt",
+      "Pasta, kurabiye ve meyve suyu"
+    ],
+    "answer": 2,
+    "explanation": "Bu öğünde mercimek ve yoğurttan protein, ekmekten karbonhidrat, salatadan vitamin ve mineral alınır. Öteki öğünlerde bazı besin içerikleri eksiktir."
+  },
+  {
+    "id": "fen-4-2-e18",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sebzelerdeki vitaminlerin çoğunu kaybetmemek için sebzeler nasıl pişirilmelidir?",
+    "choices": [
+      "Bol suda ve uzun süre",
+      "Az suda ve kısa sürede",
+      "Haşlanıp suyu dökülerek",
+      "Yağda iyice kızartılarak"
+    ],
+    "answer": 1,
+    "explanation": "Vitaminlerin bir kısmı uzun süre ısıtılınca bozulur ya da pişirme suyuna geçer. Sebzeler az suda ve kısa sürede pişirilmelidir."
+  },
+  {
+    "id": "fen-4-2-e19",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Su, vitamin ve minerallerin ortak özelliği nedir?",
+    "choices": [
+      "Vücuda enerji vermezler",
+      "Vücudun temel enerji kaynağıdırlar",
+      "Yalnızca hayvansal besinlerde bulunurlar",
+      "Vücutta yağ olarak depolanırlar"
+    ],
+    "answer": 0,
+    "explanation": "Su, vitamin ve mineraller enerji vermez; vücudun düzenli çalışması için gereklidir. Enerjiyi karbonhidrat, yağ ve proteinler verir."
+  },
+  {
+    "id": "fen-4-2-e20",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Besinleri buzdolabında saklamanın amacı nedir?",
+    "choices": [
+      "Vitaminlerini artırmak",
+      "Daha çabuk bozulmalarını sağlamak",
+      "Tatlarını değiştirmek",
+      "Bozulmalarını geciktirmek"
+    ],
+    "answer": 3,
+    "explanation": "Soğukta mikroplar çok yavaş çoğalır. Bu yüzden buzdolabında saklanan besinler daha geç bozulur."
+  },
+  {
+    "id": "fen-4-2-e21",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yemekten önce ellerimizi yıkamamızın nedeni nedir?",
+    "choices": [
+      "Mikropların besinlere bulaşmasını önlemek",
+      "Besinleri daha lezzetli yapmak",
+      "Daha hızlı yemek yemek",
+      "Ellerimizi ısıtmak"
+    ],
+    "answer": 0,
+    "explanation": "Ellerimizde gözle göremediğimiz mikroplar bulunabilir. Yemekten önce elleri yıkamak bu mikropların besinlerle vücuda girmesini önler."
+  },
+  {
+    "id": "fen-4-2-e22",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi hayvansal bir protein kaynağı değildir?",
+    "choices": [
+      "Peynir",
+      "Mercimek",
+      "Yumurta",
+      "Balık"
+    ],
+    "answer": 1,
+    "explanation": "Mercimek bitkisel bir protein kaynağıdır. Balık, yumurta ve peynir hayvanlardan elde edilen protein kaynaklarıdır."
+  },
+  {
+    "id": "fen-4-2-e23",
+    "unit": "fen-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yemeklerde çok fazla tuz kullanmanın zararı hangisidir?",
+    "choices": [
+      "Kemikleri güçlendirir",
+      "Vücuda protein sağlar",
+      "Kan basıncını yükseltebilir",
+      "Görmeyi iyileştirir"
+    ],
+    "answer": 2,
+    "explanation": "Fazla tuz tüketmek kan basıncını (tansiyonu) yükseltebilir ve kalp sağlığına zarar verebilir."
+  },
+  {
+    "id": "fen-4-3-e01",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İki mıknatısın farklı kutupları (N ve S) birbirine yaklaştırılırsa ne olur?",
+    "choices": [
+      "Birbirlerini iterler",
+      "Hiç etkileşmezler",
+      "Birbirlerini çekerler",
+      "Mıknatıslıklarını kaybederler"
+    ],
+    "answer": 2,
+    "explanation": "Mıknatısların farklı kutupları birbirini çeker, aynı kutupları birbirini iter."
+  },
+  {
+    "id": "fen-4-3-e02",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pusulanın ibresi neden hep kuzeyi gösterir?",
+    "choices": [
+      "İbresi bir mıknatıs olduğu için",
+      "İbresi tahtadan yapıldığı için",
+      "Rüzgâr ibreyi ittiği için",
+      "İbre çok hafif olduğu için"
+    ],
+    "answer": 0,
+    "explanation": "Pusulanın ibresi küçük bir mıknatıstır. Dünya da büyük bir mıknatıs gibi davrandığı için ibre hep kuzey-güney yönünde durur."
+  },
+  {
+    "id": "fen-4-3-e03",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisinde mıknatıstan yararlanılır?",
+    "choices": [
+      "Tahta sandalyenin taşınması",
+      "Buzdolabı kapağının sıkıca kapanması",
+      "Plastik tarağın kullanılması",
+      "Cam pencerenin açılması"
+    ],
+    "answer": 1,
+    "explanation": "Buzdolabı kapağının kenarındaki lastiğin içinde mıknatıs bulunur. Bu mıknatıs kapağın sıkıca kapanmasını sağlar."
+  },
+  {
+    "id": "fen-4-3-e04",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hurdalıklarda demir parçalarını taşımak için ne kullanılır?",
+    "choices": [
+      "Elek",
+      "Huni",
+      "Süzgeç",
+      "Mıknatıslı vinç"
+    ],
+    "answer": 3,
+    "explanation": "Büyük mıknatıslı vinçler demir ve çelik hurdaları çekerek kolayca kaldırır ve taşır."
+  },
+  {
+    "id": "fen-4-3-e05",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir mıknatıs ile ataş arasına ince bir kâğıt konulursa ne olur?",
+    "choices": [
+      "Mıknatıs kâğıdı çeker",
+      "Mıknatıs ataşı hiç etkilemez",
+      "Mıknatıs ataşı yine çeker",
+      "Mıknatıs ataşı iter"
+    ],
+    "answer": 2,
+    "explanation": "Mıknatısın etkisi ince kâğıt, kumaş ve plastik gibi maddelerin içinden geçebilir. Bu yüzden ataş yine çekilir."
+  },
+  {
+    "id": "fen-4-3-e06",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Demir dışında mıknatısın çektiği maddeler hangileridir?",
+    "choices": [
+      "Nikel ve kobalt",
+      "Altın ve gümüş",
+      "Cam ve plastik",
+      "Bakır ve alüminyum"
+    ],
+    "answer": 0,
+    "explanation": "Mıknatıs demir, nikel ve kobalt içeren maddeleri çeker. Altın, gümüş, bakır ve alüminyum metal olsa da mıknatısla çekilmez."
+  },
+  {
+    "id": "fen-4-3-e07",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi metal olduğu hâlde mıknatısla çekilmez?",
+    "choices": [
+      "Çelik ataş",
+      "Toplu iğne",
+      "Demir çivi",
+      "Alüminyum folyo"
+    ],
+    "answer": 3,
+    "explanation": "Her metal mıknatısla çekilmez. Alüminyum bir metaldir ama mıknatısın çektiği maddelerden değildir."
+  },
+  {
+    "id": "fen-4-3-e08",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir yayı iki ucundan tutup çektiğimizde yaya ne olur?",
+    "choices": [
+      "Rengi değişir",
+      "Uzar",
+      "Kısalır",
+      "Erir"
+    ],
+    "answer": 1,
+    "explanation": "Yaya uygulanan çekme kuvveti yayın şeklini değiştirir ve yay uzar."
+  },
+  {
+    "id": "fen-4-3-e09",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisinde uygulanan kuvvet cismin şeklini kalıcı olarak değiştirir?",
+    "choices": [
+      "Boş içecek kutusunun ezilmesi",
+      "Yayın çekilip bırakılması",
+      "Süngerin sıkılıp bırakılması",
+      "Lastiğin gerilip bırakılması"
+    ],
+    "answer": 0,
+    "explanation": "Ezilen kutu kuvvet kalkınca eski hâline dönmez. Lastik, sünger ve yay ise bırakılınca eski şekillerini alır."
+  },
+  {
+    "id": "fen-4-3-e10",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir çocuk bir duvarı bütün gücüyle itiyor ama duvar hareket etmiyor. Bu durum için hangisi doğrudur?",
+    "choices": [
+      "Çocuk duvara hiç kuvvet uygulamamıştır",
+      "Kuvvet uygulanmış, ancak duvar hareket etmemiştir",
+      "Kuvvet yalnızca hareketli cisimlere uygulanır",
+      "Duvar çocuğu kendine çekmiştir"
+    ],
+    "answer": 1,
+    "explanation": "Kuvvet uygulamak her zaman cismi hareket ettirmez. Çocuk duvara kuvvet uygulamıştır, ancak bu kuvvet duvarı hareket ettirmeye yetmemiştir."
+  },
+  {
+    "id": "fen-4-3-e11",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir çubuk mıknatıs tam ortasından ikiye bölünürse ne olur?",
+    "choices": [
+      "Parçalar birbirini hiç etkilemez",
+      "Parçalardan biri yalnızca N, öteki yalnızca S kutbu olur",
+      "İki parça da mıknatıslığını kaybeder",
+      "Her parça N ve S kutuplu yeni bir mıknatıs olur"
+    ],
+    "answer": 3,
+    "explanation": "Mıknatıs ne kadar bölünürse bölünsün her parçanın yine bir N ve bir S kutbu olur. Tek kutuplu mıknatıs elde edilemez."
+  },
+  {
+    "id": "fen-4-3-e12",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mıknatısın özelliğini kaybetmemesi için hangisinden kaçınılmalıdır?",
+    "choices": [
+      "Temiz tutmaktan",
+      "Kutusunda saklamaktan",
+      "Sık sık yere düşürmekten",
+      "Kuru yerde tutmaktan"
+    ],
+    "answer": 2,
+    "explanation": "Mıknatıslar sert darbeler ve yüksek sıcaklık nedeniyle zayıflayabilir. Bu yüzden yere düşürülmemeli, ateşe yaklaştırılmamalıdır."
+  },
+  {
+    "id": "fen-4-3-e13",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "At nalı şeklindeki bir mıknatısın kutupları nerededir?",
+    "choices": [
+      "İki ucunda",
+      "Her yerinde eşit olarak",
+      "Tam ortasında",
+      "Kıvrımlı kısmında"
+    ],
+    "answer": 0,
+    "explanation": "At nalı mıknatısın N ve S kutupları iki ucundadır. Çekim etkisi en çok bu uçlarda hissedilir."
+  },
+  {
+    "id": "fen-4-3-e14",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bazı çantaların kapağında mıknatıs kullanılmasının amacı nedir?",
+    "choices": [
+      "Çantanın renginin solmaması",
+      "Kapağın kolayca kapanıp açık kalmaması",
+      "Çantanın daha hafif olması",
+      "Çantanın su geçirmemesi"
+    ],
+    "answer": 1,
+    "explanation": "Kapaktaki mıknatıs, kapağın kendiliğinden kapanmasını ve açık kalmamasını sağlar."
+  },
+  {
+    "id": "fen-4-3-e15",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Masadaki iki özdeş oyuncak arabadan birine hafifçe, ötekine güçlüce vurulursa ne olur?",
+    "choices": [
+      "İkisi aynı hızla gider",
+      "İkisi de hareket etmez",
+      "Hafif vurulan daha hızlı gider",
+      "Güçlü vurulan daha hızlı gider"
+    ],
+    "answer": 3,
+    "explanation": "Duran bir cisme uygulanan kuvvet büyüdükçe cisim daha hızlı hareket eder ve daha uzağa gider."
+  },
+  {
+    "id": "fen-4-3-e16",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hareket eden bir cisme hareket yönünün tersine kuvvet uygulanırsa ne olur?",
+    "choices": [
+      "Daha uzağa gider",
+      "Şekli değişmez, hızı artar",
+      "Yavaşlar ya da durur",
+      "Hızlanır"
+    ],
+    "answer": 2,
+    "explanation": "Hareket yönünün tersine uygulanan kuvvet cismi yavaşlatır, yeterince büyükse durdurur. Frenler bu şekilde çalışır."
+  },
+  {
+    "id": "fen-4-3-e17",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hareket eden bir cisme hareket yönünde kuvvet uygulanırsa ne olur?",
+    "choices": [
+      "Hemen durur",
+      "Hızlanır",
+      "Yavaşlar",
+      "Geri döner"
+    ],
+    "answer": 1,
+    "explanation": "Hareketle aynı yönde uygulanan kuvvet cismi hızlandırır. Salıncakta sallanan birini arkasından itmek onu hızlandırır."
+  },
+  {
+    "id": "fen-4-3-e18",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mıknatısın bir ataşa uyguladığı çekim etkisi, ataş uzaklaştıkça nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Önce artar sonra azalır"
+    ],
+    "answer": 0,
+    "explanation": "Mıknatısın etkisi yakında güçlü, uzakta zayıftır. Ataş uzaklaştıkça çekim etkisi azalır ve bir yerden sonra ataş hiç çekilmez."
+  },
+  {
+    "id": "fen-4-3-e19",
+    "unit": "fen-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kuvvet hangi iki şekilde uygulanır?",
+    "choices": [
+      "Isıtma ve soğutma",
+      "Aydınlatma ve karartma",
+      "Eritme ve dondurma",
+      "İtme ve çekme"
+    ],
+    "answer": 3,
+    "explanation": "Bir cisme kuvvet ya itme ya da çekme şeklinde uygulanır."
+  },
+  {
+    "id": "fen-4-4-e01",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir maddenin kapladığı yere ne ad verilir?",
+    "choices": [
+      "Sıcaklık",
+      "Hacim",
+      "Kütle",
+      "Renk"
+    ],
+    "answer": 1,
+    "explanation": "Maddenin uzayda kapladığı yere hacim denir. Sıvıların hacmi litre ve mililitre ile ölçülür."
+  },
+  {
+    "id": "fen-4-4-e02",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Madde için hangisi doğrudur?",
+    "choices": [
+      "Kütlesi ve hacmi olan her şey maddedir",
+      "Yalnızca gözle görülenler maddedir",
+      "Gazlar madde değildir",
+      "Yalnızca katılar maddedir"
+    ],
+    "answer": 0,
+    "explanation": "Kütlesi olan ve yer kaplayan her şey maddedir. Gözle göremediğimiz hava da madde olduğu için kütlesi ve hacmi vardır."
+  },
+  {
+    "id": "fen-4-4-e03",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1 litre kaç mililitredir?",
+    "choices": [
+      "10",
+      "100",
+      "10 000",
+      "1000"
+    ],
+    "answer": 3,
+    "explanation": "1 litre 1000 mililitreye eşittir. Örneğin 1 litrelik bir şişede 1000 mL su bulunur."
+  },
+  {
+    "id": "fen-4-4-e04",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir hacim birimidir?",
+    "choices": [
+      "Metre",
+      "Gram",
+      "Litre",
+      "Kilogram"
+    ],
+    "answer": 2,
+    "explanation": "Litre ve mililitre hacim birimidir. Kilogram ve gram kütle, metre uzunluk birimidir."
+  },
+  {
+    "id": "fen-4-4-e05",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dereceli bir kapta 300 mL su var. İçine bir taş atılınca su seviyesi 350 mL'yi gösteriyor. Taşın hacmi kaç mL'dir?",
+    "choices": [
+      "300",
+      "50",
+      "650",
+      "350"
+    ],
+    "answer": 1,
+    "explanation": "Taş suyun içinde kendi hacmi kadar yer kaplar ve su seviyesini yükseltir. Taşın hacmi: 350 - 300 = 50 mL."
+  },
+  {
+    "id": "fen-4-4-e06",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yarım kilogram kaç gramdır?",
+    "choices": [
+      "500",
+      "50",
+      "5000",
+      "250"
+    ],
+    "answer": 0,
+    "explanation": "1 kilogram 1000 gramdır. Yarım kilogram bunun yarısı, yani 500 gramdır."
+  },
+  {
+    "id": "fen-4-4-e07",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi esnek bir maddedir?",
+    "choices": [
+      "Cam",
+      "Kurabiye",
+      "Tebeşir",
+      "Lastik bant"
+    ],
+    "answer": 3,
+    "explanation": "Lastik bant çekilince uzar, bırakılınca eski hâline döner; esnektir. Cam, tebeşir ve kurabiye ise kırılgandır."
+  },
+  {
+    "id": "fen-4-4-e08",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi kırılgan bir maddedir?",
+    "choices": [
+      "Yün atkı",
+      "Pamuk",
+      "Porselen tabak",
+      "Kauçuk top"
+    ],
+    "answer": 2,
+    "explanation": "Porselen darbe alınca kolayca kırılır. Kauçuk esnek, yün ve pamuk yumuşaktır; kırılmazlar."
+  },
+  {
+    "id": "fen-4-4-e09",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elmasın en belirgin özelliği hangisidir?",
+    "choices": [
+      "Mıknatısla çekilmesi",
+      "Suda çözünmesi",
+      "Esnek olması",
+      "Çok sert olması"
+    ],
+    "answer": 3,
+    "explanation": "Elmas doğada bulunan en sert maddedir. Bu yüzden cam kesmede ve sondaj uçlarında kullanılır."
+  },
+  {
+    "id": "fen-4-4-e10",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi suda çözünür?",
+    "choices": [
+      "Kum",
+      "Şeker",
+      "Zeytinyağı",
+      "Talaş"
+    ],
+    "answer": 1,
+    "explanation": "Şeker suya atılıp karıştırılınca çözünür ve gözden kaybolur. Kum, zeytinyağı ve talaş suda çözünmez."
+  },
+  {
+    "id": "fen-4-4-e11",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şekerin suda daha hızlı çözünmesi için ne yapılabilir?",
+    "choices": [
+      "Suyu karıştırmak",
+      "Kabın ağzını kapatmak",
+      "Kabı karanlığa koymak",
+      "Suyu soğutmak"
+    ],
+    "answer": 0,
+    "explanation": "Karıştırmak, şeker ile su taneciklerinin daha çok karşılaşmasını sağlar; böylece şeker daha hızlı çözünür. Suyu ısıtmak da çözünmeyi hızlandırır."
+  },
+  {
+    "id": "fen-4-4-e12",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gazlar için hangisi doğrudur?",
+    "choices": [
+      "Belirli bir hacimleri vardır",
+      "Kütleleri yoktur",
+      "Bulundukları kabın tamamını doldururlar",
+      "Elle tutulup kesilebilirler"
+    ],
+    "answer": 2,
+    "explanation": "Gazlar yayılarak bulundukları kabın her yerini doldurur. Belirli bir şekilleri ve hacimleri yoktur ama kütleleri vardır."
+  },
+  {
+    "id": "fen-4-4-e13",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Katı maddeler için hangisi doğrudur?",
+    "choices": [
+      "Akışkandırlar",
+      "Konuldukları kabın şeklini alırlar",
+      "Belirli bir şekilleri ve hacimleri vardır",
+      "Bulundukları ortama yayılırlar"
+    ],
+    "answer": 2,
+    "explanation": "Katıların belirli bir şekli ve hacmi vardır. Başka bir kaba konduklarında şekilleri değişmez."
+  },
+  {
+    "id": "fen-4-4-e14",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doğada katı, sıvı ve gaz hâllerinin üçünde de bulunabilen madde hangisidir?",
+    "choices": [
+      "Su",
+      "Taş",
+      "Demir",
+      "Tahta"
+    ],
+    "answer": 0,
+    "explanation": "Su doğada buz ve kar olarak katı, göl ve denizlerde sıvı, havada su buharı olarak gaz hâlinde bulunur."
+  },
+  {
+    "id": "fen-4-4-e15",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Isı alan maddelerde hangi hâl değişimleri görülür?",
+    "choices": [
+      "Donma ve erime",
+      "Erime ve buharlaşma",
+      "Donma ve buharlaşma",
+      "Yalnızca donma"
+    ],
+    "answer": 1,
+    "explanation": "Katılar ısı alınca erir, sıvılar ısı alınca buharlaşır. Donma ise ısı veren maddelerde görülür."
+  },
+  {
+    "id": "fen-4-4-e16",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mum alevinden akan sıvı mum damlaları masaya düşünce bir süre sonra katılaşır. Bu hangi hâl değişimidir?",
+    "choices": [
+      "Çözünme",
+      "Erime",
+      "Buharlaşma",
+      "Donma"
+    ],
+    "answer": 3,
+    "explanation": "Sıvı mum ısı vererek soğur ve katı hâle geçer. Sıvının ısı vererek katılaşmasına donma denir."
+  },
+  {
+    "id": "fen-4-4-e17",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Suyun donması için ne olması gerekir?",
+    "choices": [
+      "Isı alması",
+      "Isı vermesi",
+      "İçine şeker eklenmesi",
+      "Karıştırılması"
+    ],
+    "answer": 1,
+    "explanation": "Sıvılar ısı vererek soğur ve katı hâle geçer. Buzluğa konan su ısı vererek donar."
+  },
+  {
+    "id": "fen-4-4-e18",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Avucumuzda tuttuğumuz çikolata neden erir?",
+    "choices": [
+      "Elimizden ısı aldığı için",
+      "Suyla karıştığı için",
+      "Havayla karıştığı için",
+      "Elimize ısı verdiği için"
+    ],
+    "answer": 0,
+    "explanation": "Elimiz çikolatadan daha sıcaktır. Çikolata elimizden ısı alır ve erir."
+  },
+  {
+    "id": "fen-4-4-e19",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Islak bir yer bezi hangi koşulda daha çabuk kurur?",
+    "choices": [
+      "Buzdolabının içinde",
+      "Soğuk ve kapalı bir odada",
+      "Katlanıp poşete konunca",
+      "Güneşli ve rüzgârlı havada"
+    ],
+    "answer": 3,
+    "explanation": "Sıcaklık ve rüzgâr buharlaşmayı hızlandırır. Bu yüzden ıslak bez güneşli ve rüzgârlı havada daha çabuk kurur."
+  },
+  {
+    "id": "fen-4-4-e20",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tek tür maddeden oluşan maddelere ne denir?",
+    "choices": [
+      "Alaşım",
+      "Karışım",
+      "Saf madde",
+      "Çözelti"
+    ],
+    "answer": 2,
+    "explanation": "Tek tür maddeden oluşan maddelere saf madde denir; saf su, altın ve bakır örnektir. Çözelti ve alaşımlar birer karışımdır."
+  },
+  {
+    "id": "fen-4-4-e21",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ayran hangi maddelerin karışımıdır?",
+    "choices": [
+      "Yağ ve sirke",
+      "Süt ve şeker",
+      "Yoğurt, su ve tuz",
+      "Su ve un"
+    ],
+    "answer": 2,
+    "explanation": "Ayran; yoğurt, su ve tuzun karıştırılmasıyla yapılır. Bu yüzden bir karışımdır."
+  },
+  {
+    "id": "fen-4-4-e22",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Karışımı oluşturan maddeler için hangisi doğrudur?",
+    "choices": [
+      "Kendi özelliklerini korurlar",
+      "Yeni bir maddeye dönüşürler",
+      "Tamamen yok olurlar",
+      "Hepsi aynı renge dönüşür"
+    ],
+    "answer": 0,
+    "explanation": "Karışımdaki maddeler kendi özelliklerini korur. Örneğin tuzlu suyun tadı tuzludur; çünkü tuz özelliğini kaybetmemiştir."
+  },
+  {
+    "id": "fen-4-4-e23",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kumlu suyu ayırmak için hangi düzenek kullanılır?",
+    "choices": [
+      "Termometre",
+      "Huni ve süzgeç kâğıdı",
+      "Mıknatıs",
+      "Elek"
+    ],
+    "answer": 1,
+    "explanation": "Kumlu su, içine süzgeç kâğıdı konmuş huniden geçirilir. Su süzülür, kum kâğıtta kalır."
+  },
+  {
+    "id": "fen-4-4-e24",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Toplu iğne ile tuz karışımını ayırmak için hangi yöntem kullanılır?",
+    "choices": [
+      "Yüzdürme",
+      "Eleme",
+      "Süzme",
+      "Mıknatısla ayırma"
+    ],
+    "answer": 3,
+    "explanation": "Mıknatıs demirden yapılmış toplu iğneleri çeker, tuzu çekmez. Böylece iğneler karışımdan ayrılır."
+  },
+  {
+    "id": "fen-4-4-e25",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çakıl ve kumu birbirinden ayırmak için hangi yöntem kullanılır?",
+    "choices": [
+      "Eleme",
+      "Buharlaştırma",
+      "Mıknatısla ayırma",
+      "Süzme"
+    ],
+    "answer": 0,
+    "explanation": "Kum taneleri küçük olduğu için elekten geçer, iri çakıllar elekte kalır."
+  },
+  {
+    "id": "fen-4-4-e26",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tuz, kum ve demir tozu karışımı suya atılıyor. Önce mıknatısla demir tozu, sonra süzme ile kum ayrılıyor. Tuz nerede kalır?",
+    "choices": [
+      "Mıknatısa yapışmış hâlde",
+      "Kabın dibinde çökmüş hâlde",
+      "Süzülen suyun içinde çözünmüş hâlde",
+      "Süzgeç kâğıdının üzerinde"
+    ],
+    "answer": 2,
+    "explanation": "Tuz suda çözündüğü için süzgeç kâğıdından suyla birlikte geçer. Tuzu geri almak için suyun buharlaştırılması gerekir."
+  },
+  {
+    "id": "fen-4-4-e27",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eşit kollu terazinin bir kefesinde bir elma, öteki kefesinde 150 g'lık bir kütle var ve terazi dengede. Elmanın kütlesi kaç gramdır?",
+    "choices": [
+      "300",
+      "150",
+      "15",
+      "75"
+    ],
+    "answer": 1,
+    "explanation": "Eşit kollu terazi dengedeyse iki kefedeki kütleler eşittir. Bu yüzden elmanın kütlesi 150 g'dır."
+  },
+  {
+    "id": "fen-4-4-e28",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi suda yüzer?",
+    "choices": [
+      "Taş",
+      "Demir anahtar",
+      "Cam bilye",
+      "Tahta kaşık"
+    ],
+    "answer": 3,
+    "explanation": "Tahta suda yüzer. Demir, cam ve taş ise suya bırakılınca batar."
+  },
+  {
+    "id": "fen-4-4-e29",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı büyüklükteki demir bilye ile tahta bilyeden hangisinin kütlesi daha büyüktür?",
+    "choices": [
+      "İkisinin kütlesi eşittir",
+      "Tahta bilye",
+      "Demir bilye"
+    ],
+    "answer": 2,
+    "explanation": "Hacimleri aynı olsa da farklı maddelerin kütleleri farklı olabilir. Demir, tahtadan daha ağır bir maddedir."
+  },
+  {
+    "id": "fen-4-4-e30",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir balonu şişirince balon büyür. Bu durum havanın hangi özelliğini gösterir?",
+    "choices": [
+      "Havanın kokulu olduğunu",
+      "Havanın yer kapladığını",
+      "Havanın katı olduğunu",
+      "Havanın renkli olduğunu"
+    ],
+    "answer": 1,
+    "explanation": "Balona üflenen hava balonun içinde yer kaplar ve balonu büyütür. Bu, havanın bir hacmi olduğunu gösterir."
+  },
+  {
+    "id": "fen-4-4-e31",
+    "unit": "fen-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi maddenin ölçülebilir bir özelliğidir?",
+    "choices": [
+      "Tat",
+      "Renk",
+      "Kütle",
+      "Koku"
+    ],
+    "answer": 2,
+    "explanation": "Kütle ve hacim ölçme araçlarıyla sayısal olarak ölçülebilir. Renk, koku ve tat ise duyularla algılanır."
+  },
+  {
+    "id": "fen-4-5-e01",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi aydınlatma aracı en az elektrik enerjisi harcar?",
+    "choices": [
+      "LED ampul",
+      "Mum",
+      "Gaz lambası",
+      "Eski tip akkor ampul"
+    ],
+    "answer": 0,
+    "explanation": "LED ampuller aynı ışığı eski tip ampullere göre çok daha az elektrikle verir ve uzun ömürlüdür."
+  },
+  {
+    "id": "fen-4-5-e02",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Eski tip (akkor) ampuller elektrik enerjisinin büyük kısmını neye dönüştürür?",
+    "choices": [
+      "Harekete",
+      "Işığa",
+      "Isıya",
+      "Sese"
+    ],
+    "answer": 2,
+    "explanation": "Eski tip ampuller elektriğin yalnızca küçük bir kısmını ışığa, büyük kısmını ısıya dönüştürür. Bu yüzden çok ısınırlar ve enerji israfına yol açarlar."
+  },
+  {
+    "id": "fen-4-5-e03",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sağ elini kullanan bir öğrenci ders çalışırken masa lambasını nereye koymalıdır?",
+    "choices": [
+      "Tam arkasına",
+      "Masanın altına",
+      "Sağ tarafına",
+      "Sol tarafına"
+    ],
+    "answer": 3,
+    "explanation": "Lamba sağda olursa yazan elin gölgesi deftere düşer. Sağ elini kullananlar için lamba sol tarafa konmalıdır."
+  },
+  {
+    "id": "fen-4-5-e04",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Uygun aydınlatma için hangisi doğrudur?",
+    "choices": [
+      "Işığı doğrudan gözümüze tutmak",
+      "İhtiyaca uygun parlaklıkta ışık kullanmak",
+      "Her zaman en parlak ışığı kullanmak",
+      "Kitap okurken loş ışığı tercih etmek"
+    ],
+    "answer": 1,
+    "explanation": "Çok parlak ya da çok loş ışık gözlerimizi yorar. Ortamın ve yapılan işin ihtiyacına uygun aydınlatma seçilmelidir."
+  },
+  {
+    "id": "fen-4-5-e05",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gereğinden fazla ve yanlış yönlendirilmiş ışığın oluşturduğu çevre sorununa ne denir?",
+    "choices": [
+      "Toprak kirliliği",
+      "Hava kirliliği",
+      "Işık kirliliği",
+      "Ses kirliliği"
+    ],
+    "answer": 2,
+    "explanation": "Yanlış yere, gereğinden fazla ve gereksiz zamanda kullanılan yapay ışık ışık kirliliğine yol açar."
+  },
+  {
+    "id": "fen-4-5-e06",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Işık kirliliği insan sağlığını nasıl etkileyebilir?",
+    "choices": [
+      "İşitmemizi güçlendirir",
+      "Kemiklerimizi güçlendirir",
+      "Boyumuzun uzamasını sağlar",
+      "Uyku düzenini bozabilir"
+    ],
+    "answer": 3,
+    "explanation": "Geceleri aşırı ışık vücudumuzun gece ile gündüzü ayırt etmesini zorlaştırır. Bu da uyku düzenini bozabilir."
+  },
+  {
+    "id": "fen-4-5-e07",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir ses kaynağıdır?",
+    "choices": [
+      "Kitap",
+      "Çalan telefon",
+      "Masa",
+      "Kapalı radyo"
+    ],
+    "answer": 1,
+    "explanation": "Ses çıkaran varlıklara ses kaynağı denir. Çalan telefon ses çıkarır; kapalı radyo ses çıkarmaz."
+  },
+  {
+    "id": "fen-4-5-e08",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ses kaynağından uzaklaştıkça duyduğumuz ses nasıl değişir?",
+    "choices": [
+      "Artar",
+      "Değişmez",
+      "Azalır"
+    ],
+    "answer": 2,
+    "explanation": "Ses kaynağından uzaklaştıkça sesin şiddeti azalır; çok uzaktaki sesleri duyamayız."
+  },
+  {
+    "id": "fen-4-5-e09",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıfın ortasında çalan zili sınıftaki herkes duyar. Bu durum neyi gösterir?",
+    "choices": [
+      "Sesin yalnızca bir yöne yayıldığını",
+      "Sesin her yöne yayıldığını",
+      "Sesin yayılmadığını",
+      "Sesin yalnızca ileri gittiğini"
+    ],
+    "answer": 1,
+    "explanation": "Ses, kaynağından her yöne doğru yayılır. Bu yüzden zilin çevresindeki herkes sesi duyar."
+  },
+  {
+    "id": "fen-4-5-e10",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İşitme kaybı olan bireylerin daha iyi duymasını sağlayan araç hangisidir?",
+    "choices": [
+      "Kulak tıkacı",
+      "Gözlük",
+      "İşitme cihazı",
+      "Ses yalıtım süngeri"
+    ],
+    "answer": 2,
+    "explanation": "İşitme cihazı sesleri güçlendirerek kulağa iletir ve işitme kaybı olan kişilerin daha iyi duymasını sağlar."
+  },
+  {
+    "id": "fen-4-5-e11",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sesi kaydedip yeniden dinlemeyi sağlayan ilk araçlardan biri olan fonograf kim tarafından geliştirilmiştir?",
+    "choices": [
+      "Thomas Edison",
+      "Graham Bell",
+      "Galileo Galilei",
+      "Isaac Newton"
+    ],
+    "answer": 0,
+    "explanation": "Thomas Edison 1877'de sesi kaydedip yeniden çalabilen fonografı geliştirmiştir."
+  },
+  {
+    "id": "fen-4-5-e12",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Telefonu icat eden bilim insanı kimdir?",
+    "choices": [
+      "Louis Pasteur",
+      "Isaac Newton",
+      "Thomas Edison",
+      "Graham Bell"
+    ],
+    "answer": 3,
+    "explanation": "Graham Bell 1876'da telefonu icat etmiştir. Telefon, sesi uzak mesafelere iletmemizi sağlar."
+  },
+  {
+    "id": "fen-4-5-e13",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi araç sesi elektrik sinyaline çevirir?",
+    "choices": [
+      "Mikrofon",
+      "Ampul",
+      "Pil",
+      "Hoparlör"
+    ],
+    "answer": 0,
+    "explanation": "Mikrofon sesi elektrik sinyaline dönüştürür. Hoparlör ise tam tersini yapar; elektrik sinyalini sese dönüştürür."
+  },
+  {
+    "id": "fen-4-5-e14",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi ses kirliliğinin insan sağlığına etkilerinden biridir?",
+    "choices": [
+      "Daha iyi uyuma",
+      "Görmenin güçlenmesi",
+      "Boyun uzaması",
+      "Baş ağrısı ve stres"
+    ],
+    "answer": 3,
+    "explanation": "Sürekli gürültü baş ağrısı, stres, dikkat dağınıklığı ve uyku bozukluğuna yol açabilir."
+  },
+  {
+    "id": "fen-4-5-e15",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi ses kirliliğine yol açar?",
+    "choices": [
+      "Televizyonu kısık sesle izlemek",
+      "Fısıltıyla konuşmak",
+      "Gereksiz yere korna çalmak",
+      "Kütüphanede sessizce okumak"
+    ],
+    "answer": 2,
+    "explanation": "Gereksiz yere korna çalmak çevrede rahatsız edici gürültü oluşturur ve ses kirliliğine yol açar."
+  },
+  {
+    "id": "fen-4-5-e16",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gürültülü ortamlarda çalışan işçiler kulaklarını korumak için ne kullanmalıdır?",
+    "choices": [
+      "Mikrofon",
+      "Kulak koruyucu",
+      "Megafon",
+      "Hoparlör"
+    ],
+    "answer": 1,
+    "explanation": "Kulak koruyucular kulağa ulaşan sesin şiddetini azaltır ve işitme kaybını önler."
+  },
+  {
+    "id": "fen-4-5-e17",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ses yalıtımı için duvarlarda hangi tür malzemeler kullanılır?",
+    "choices": [
+      "İnce ve düz kâğıt yapraklar",
+      "Parlak ve sert seramik fayanslar",
+      "İnce ve düz cam levhalar",
+      "Sünger ve mantar gibi gözenekli maddeler"
+    ],
+    "answer": 3,
+    "explanation": "Sünger, mantar ve yün gibi yumuşak ve gözenekli malzemeler sesi soğurur. Bu yüzden ses yalıtımında kullanılır."
+  },
+  {
+    "id": "fen-4-5-e18",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi yerlerde sessiz olmak özellikle önemlidir?",
+    "choices": [
+      "Hastanede",
+      "Stadyumda",
+      "Lunaparkta",
+      "Konser alanında"
+    ],
+    "answer": 0,
+    "explanation": "Hastanelerde hastaların dinlenip iyileşebilmesi için sessiz olmak çok önemlidir."
+  },
+  {
+    "id": "fen-4-5-e19",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi doğal bir ışık kaynağıdır?",
+    "choices": [
+      "Ampul",
+      "Güneş",
+      "El feneri",
+      "Mum"
+    ],
+    "answer": 1,
+    "explanation": "Güneş kendiliğinden ışık veren doğal bir ışık kaynağıdır. Ampul, mum ve el feneri insanların yaptığı yapay ışık kaynaklarıdır."
+  },
+  {
+    "id": "fen-4-5-e20",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir mağazanın tabelası bütün gece çok parlak yanıyor. Bu durum hangi sorunlara yol açar?",
+    "choices": [
+      "Ses kirliliği ve su israfı",
+      "Hava kirliliği ve kuraklık",
+      "Işık kirliliği ve enerji israfı",
+      "Toprak kirliliği ve erozyon"
+    ],
+    "answer": 2,
+    "explanation": "Gereksiz yere bütün gece yanan parlak ışıklar ışık kirliliği oluşturur ve boşa elektrik harcanmasına yol açar."
+  },
+  {
+    "id": "fen-4-5-e21",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Floresan lambalar kırıldığında neden dikkatli olunmalıdır?",
+    "choices": [
+      "Çok soğuk oldukları için",
+      "İçlerinde zararlı cıva bulunduğu için",
+      "Hemen yeniden yandıkları için",
+      "İçlerinde su bulunduğu için"
+    ],
+    "answer": 1,
+    "explanation": "Floresan lambaların içinde az miktarda zararlı cıva bulunur. Kırılınca ortam havalandırılmalı, parçalar çıplak elle toplanmamalıdır."
+  },
+  {
+    "id": "fen-4-5-e22",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ambulans ve itfaiye araçlarında siren kullanılmasının amacı nedir?",
+    "choices": [
+      "Aracın daha hızlı gitmesini sağlamak",
+      "Yolları aydınlatmak",
+      "Diğer araçları ve yayaları uyarmak",
+      "Ses kirliliğini azaltmak"
+    ],
+    "answer": 2,
+    "explanation": "Sirenin güçlü sesi her yöne yayılır ve çevredeki sürücüleri ve yayaları uyararak yol açmalarını sağlar."
+  },
+  {
+    "id": "fen-4-5-e23",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gece bisiklet sürerken görünür olmak için ne kullanılmalıdır?",
+    "choices": [
+      "Lamba ve ışık yansıtıcı yelek",
+      "Kulaklık",
+      "Güneş gözlüğü",
+      "Koyu renkli kıyafet"
+    ],
+    "answer": 0,
+    "explanation": "Bisiklet lambası ve ışığı yansıtan yelek, sürücülerin bisikletliyi karanlıkta uzaktan görmesini sağlar."
+  },
+  {
+    "id": "fen-4-5-e24",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kapalı bir ortamda ışığın yetersiz olması hangi soruna yol açar?",
+    "choices": [
+      "Diş çürümesi",
+      "Saç dökülmesi",
+      "Kulak ağrısı",
+      "Göz yorgunluğu"
+    ],
+    "answer": 3,
+    "explanation": "Yetersiz ışıkta okumak ve çalışmak gözlerin daha çok zorlanmasına ve yorulmasına yol açar."
+  },
+  {
+    "id": "fen-4-5-e25",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Işık kirliliğini azaltmak için hangisi yapılabilir?",
+    "choices": [
+      "Lambaları gökyüzüne yöneltmek",
+      "Bütün gece tüm ışıkları açık tutmak",
+      "Gereksiz dış ışıkları kapatmak",
+      "Daha çok ışıklı reklam panosu kurmak"
+    ],
+    "answer": 2,
+    "explanation": "Gereksiz dış aydınlatmaları kapatmak hem ışık kirliliğini azaltır hem de enerji tasarrufu sağlar."
+  },
+  {
+    "id": "fen-4-5-e26",
+    "unit": "fen-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ses kaynağının çıkardığı ses daha şiddetli olursa ne olur?",
+    "choices": [
+      "Ses daha uzaktan duyulabilir",
+      "Ses yalnızca bir yöne yayılır",
+      "Ses hiç yayılmaz",
+      "Ses daha yakından bile duyulmaz"
+    ],
+    "answer": 0,
+    "explanation": "Şiddetli sesler daha uzaklara ulaşır. Bu yüzden siren ve megafon gibi araçlar sesi güçlendirerek uzaktan duyulmasını sağlar."
+  },
+  {
+    "id": "fen-4-6-e01",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Geri dönüşüm işaretinde ne bulunur?",
+    "choices": [
+      "Işınlar saçan bir güneş",
+      "Birbirini izleyen üç ok",
+      "İçi dolu bir kalp",
+      "Beş köşeli bir yıldız"
+    ],
+    "answer": 1,
+    "explanation": "Geri dönüşüm işareti, bir döngü oluşturacak şekilde birbirini izleyen üç oktan oluşur. Bu işaret ürünün geri dönüştürülebileceğini gösterir."
+  },
+  {
+    "id": "fen-4-6-e02",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mavi renkli geri dönüşüm kutusuna hangi atıklar atılır?",
+    "choices": [
+      "Kâğıt ve karton",
+      "Cam şişeler",
+      "Atık piller",
+      "Yemek artıkları"
+    ],
+    "answer": 0,
+    "explanation": "Ülkemizde mavi kutu kâğıt ve karton, sarı kutu plastik, yeşil kutu cam, gri kutu metal atıklar için kullanılır."
+  },
+  {
+    "id": "fen-4-6-e03",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ürünün belirli standartlara uygun üretildiğini gösteren işaret hangisidir?",
+    "choices": [
+      "Barkod",
+      "Reklam afişi",
+      "TSE işareti",
+      "Fiyat etiketi"
+    ],
+    "answer": 2,
+    "explanation": "TSE (Türk Standartları Enstitüsü) işareti, ürünün belirli kalite ve güvenlik standartlarına uygun üretildiğini gösterir."
+  },
+  {
+    "id": "fen-4-6-e04",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Satın aldığımız ürün bozuk çıkarsa hakkımızı arayabilmek için ne gerekir?",
+    "choices": [
+      "Mağazanın tabelası",
+      "Ürünün reklam broşürü",
+      "Ürünün fotoğrafı",
+      "Fiş ya da fatura"
+    ],
+    "answer": 3,
+    "explanation": "Fiş ya da fatura ürünü nereden, ne zaman ve kaça aldığımızı gösterir. Ürünü değiştirmek ya da iade etmek için gereklidir."
+  },
+  {
+    "id": "fen-4-6-e05",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tüketici sorunlarında başvurulabilecek resmî kurum hangisidir?",
+    "choices": [
+      "Meteoroloji Müdürlüğü",
+      "Kızılay",
+      "İtfaiye",
+      "Tüketici Hakem Heyeti"
+    ],
+    "answer": 3,
+    "explanation": "Ayıplı ürün ya da hizmet gibi tüketici sorunlarında Tüketici Hakem Heyeti'ne başvurulabilir."
+  },
+  {
+    "id": "fen-4-6-e06",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi tükenebilir bir kaynaktır?",
+    "choices": [
+      "Kömür",
+      "Dalga",
+      "Rüzgâr",
+      "Güneş ışığı"
+    ],
+    "answer": 0,
+    "explanation": "Kömür milyonlarca yılda oluşur; kullandıkça tükenir. Güneş ışığı, rüzgâr ve dalga ise tükenmeyen kaynaklardır."
+  },
+  {
+    "id": "fen-4-6-e07",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kâğıdı tasarruflu kullanmak için hangisi yapılmalıdır?",
+    "choices": [
+      "Her işte yeni kâğıt kullanmak",
+      "Az yazılmış kâğıdı atmak",
+      "Kâğıdın iki yüzünü de kullanmak",
+      "Kâğıtları yere atmak"
+    ],
+    "answer": 2,
+    "explanation": "Kâğıdın iki yüzünü kullanmak daha az kâğıt harcanmasını, böylece daha az ağacın kesilmesini sağlar."
+  },
+  {
+    "id": "fen-4-6-e08",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ekmek israfını önlemek için hangisi yapılabilir?",
+    "choices": [
+      "Ekmeği açıkta bırakmak",
+      "Bayat ekmeği yemeklerde değerlendirmek",
+      "İhtiyaçtan fazla ekmek almak",
+      "Bayat ekmeği çöpe atmak"
+    ],
+    "answer": 1,
+    "explanation": "Bayatlayan ekmek kızartılarak ya da yemeklerde kullanılarak değerlendirilebilir. İhtiyaç kadar ekmek almak da israfı önler."
+  },
+  {
+    "id": "fen-4-6-e09",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çamaşır makinesini tam dolmadan çalıştırmak hangi kaynakların israfına yol açar?",
+    "choices": [
+      "Kâğıt ve karton",
+      "Cam ve plastik",
+      "Kömür ve petrol",
+      "Su ve elektrik"
+    ],
+    "answer": 3,
+    "explanation": "Makine yarı boşken de neredeyse aynı miktarda su ve elektrik harcar. Bu yüzden tam dolunca çalıştırılmalıdır."
+  },
+  {
+    "id": "fen-4-6-e10",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi doğal gazın tasarruflu kullanımına örnektir?",
+    "choices": [
+      "Odaları gereğinden fazla ısıtmak",
+      "Kalorifer yanarken pencereyi açık bırakmak",
+      "Kapı ve pencerelerdeki aralıkları kapatmak",
+      "Peteklerin üstünü kalın örtülerle kapatmak"
+    ],
+    "answer": 2,
+    "explanation": "Kapı ve pencere aralıklarından sıcak hava kaçar. Bu aralıkları kapatmak evin daha az yakıtla ısınmasını sağlar."
+  },
+  {
+    "id": "fen-4-6-e11",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atık kâğıtların geri dönüştürülmesiyle ne elde edilir?",
+    "choices": [
+      "Yeni kâğıt ve karton ürünler",
+      "Metal kutular",
+      "Cam şişeler",
+      "Plastik oyuncaklar"
+    ],
+    "answer": 0,
+    "explanation": "Atık kâğıtlar fabrikalarda işlenerek yeniden kâğıt, karton ve kâğıt havlu gibi ürünlere dönüştürülür."
+  },
+  {
+    "id": "fen-4-6-e12",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Plastik atıklar doğada neden büyük sorun oluşturur?",
+    "choices": [
+      "Suda kolayca çözünürler",
+      "Doğada çok uzun sürede bozunurlar",
+      "Bitkilere besin olurlar",
+      "Hemen çürüyüp toprağa karışırlar"
+    ],
+    "answer": 1,
+    "explanation": "Plastikler doğada yüzlerce yıl bozunmadan kalır. Toprağı ve suları kirletir, canlılara zarar verir."
+  },
+  {
+    "id": "fen-4-6-e13",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi atık miktarını azaltmaya yönelik bir davranıştır?",
+    "choices": [
+      "Tek kullanımlık bardak kullanmak",
+      "Ürünleri çok ambalajlı almak",
+      "Her gün yeni pet şişe almak",
+      "Tekrar doldurulabilen su şişesi kullanmak"
+    ],
+    "answer": 3,
+    "explanation": "Tekrar doldurulabilen su şişesi kullanmak her gün atılan pet şişe sayısını azaltır."
+  },
+  {
+    "id": "fen-4-6-e14",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kullanılmış kızartma yağları ne yapılmalıdır?",
+    "choices": [
+      "Tuvalete dökülüp sifon çekilmeli",
+      "Şişede biriktirilip toplama noktasına verilmeli",
+      "Bahçedeki toprağa dökülmeli",
+      "Mutfak lavabosundan dökülmeli"
+    ],
+    "answer": 1,
+    "explanation": "Atık yağlar suları ve toprağı kirletir. Kapalı bir şişede biriktirilip toplama noktalarına verilmelidir; bu yağlardan biyodizel yapılabilir."
+  },
+  {
+    "id": "fen-4-6-e15",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kullanılmayan ve süresi geçmiş ilaçlar nereye atılmalıdır?",
+    "choices": [
+      "Eczanelerdeki atık ilaç kutularına",
+      "Bahçede toprağa gömerek",
+      "Evdeki çöp kutusuna",
+      "Mutfak lavabosuna"
+    ],
+    "answer": 0,
+    "explanation": "Atık ilaçlar suya ve toprağa karışırsa canlılara zarar verir. Bu ilaçlar eczanelerdeki atık ilaç kutularına bırakılmalıdır."
+  },
+  {
+    "id": "fen-4-6-e16",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Eski telefon ve bilgisayar gibi elektronik atıklar neden ayrı toplanır?",
+    "choices": [
+      "Renkli ve parlak oldukları için",
+      "Çok hafif ve küçük oldukları için",
+      "Zararlı ve değerli maddeler içerdikleri için",
+      "Doğada çabucak çürüdükleri için"
+    ],
+    "answer": 2,
+    "explanation": "Elektronik atıklarda çevreye zararlı maddeler ve geri kazanılabilecek değerli metaller bulunur. Bu yüzden ayrı toplanıp işlenmelidir."
+  },
+  {
+    "id": "fen-4-6-e17",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ürünlerde az ve geri dönüştürülebilir ambalaj kullanılması neden tercih edilir?",
+    "choices": [
+      "Daha çok çöp oluşur",
+      "Ürün daha ağır olur",
+      "Daha az atık oluşur",
+      "Ürün daha çabuk bozulur"
+    ],
+    "answer": 2,
+    "explanation": "Az ve geri dönüştürülebilir ambalaj daha az çöp oluşmasını ve kaynakların korunmasını sağlar."
+  },
+  {
+    "id": "fen-4-6-e18",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir aile ihtiyacı olmadığı hâlde indirimde diye çok sayıda ürün alıyor; bunların bir kısmı kullanılmadan bozuluyor. Bu davranış için ne söylenebilir?",
+    "choices": [
+      "Geri dönüşüme örnektir",
+      "Bilinçsiz tüketimdir ve israfa yol açar",
+      "Bilinçli tüketime örnektir",
+      "Kaynakların tasarruflu kullanımıdır"
+    ],
+    "answer": 1,
+    "explanation": "Bilinçli tüketici ihtiyacı kadar alır. İhtiyaç dışı alınıp bozulan ürünler para ve kaynak israfıdır."
+  },
+  {
+    "id": "fen-4-6-e19",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yağmur suyunu biriktirip bahçe sulamada kullanmak neyi sağlar?",
+    "choices": [
+      "Su tasarrufu",
+      "Hava kirliliği",
+      "Elektrik israfı",
+      "Toprak kirliliği"
+    ],
+    "answer": 0,
+    "explanation": "Biriktirilen yağmur suyu bahçe sulamada kullanılırsa şebeke suyundan tasarruf edilir."
+  },
+  {
+    "id": "fen-4-6-e20",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okul yemekhanesinde israfı önlemek için ne yapılmalıdır?",
+    "choices": [
+      "Tabağı doldurup yarısını bırakmak",
+      "Beğenmediğimiz yemeği çöpe atmak",
+      "Ekmeği hiç yemeden bırakmak",
+      "Tabağa yiyebileceğimiz kadar yemek almak"
+    ],
+    "answer": 3,
+    "explanation": "Yiyebileceğimiz kadar yemek almak yemek artıklarını azaltır ve besin israfını önler."
+  },
+  {
+    "id": "fen-4-6-e21",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Geri dönüşüm sürecinin doğru sırası hangisidir?",
+    "choices": [
+      "İşleme, toplama, yeni ürün, ayırma",
+      "Ayırma, yeni ürün, toplama, işleme",
+      "Ayrı toplama, ayırma, işleme, yeni ürün",
+      "Yeni ürün, işleme, ayırma, toplama"
+    ],
+    "answer": 2,
+    "explanation": "Atıklar önce ayrı toplanır, tesiste türlerine göre ayrılır, fabrikada işlenir ve sonunda yeni ürünlere dönüştürülür."
+  },
+  {
+    "id": "fen-4-6-e22",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi yeniden kullanıma örnektir?",
+    "choices": [
+      "Atık kâğıdın fabrikada eritilmesi",
+      "Cam şişelerin eritilip yeni şişe yapılması",
+      "Plastiğin eritilip yeni ürün yapılması",
+      "Eski bir tişörtten bez çanta yapmak"
+    ],
+    "answer": 3,
+    "explanation": "Yeniden kullanımda bir eşya fabrikada işlenmeden başka bir amaçla kullanılır. Eritilip yeni ürün yapılması ise geri dönüşümdür."
+  },
+  {
+    "id": "fen-4-6-e23",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi enerji tasarrufu sağlayan bir ulaşım tercihidir?",
+    "choices": [
+      "Yakın yerlere yürümek ya da bisikletle gitmek",
+      "Her yolculukta ayrı araç kullanmak",
+      "Aracı çalışır hâlde bekletmek",
+      "Yakın yerlere bile özel araçla gitmek"
+    ],
+    "answer": 0,
+    "explanation": "Yakın yerlere yürümek ya da bisiklet kullanmak yakıt harcamaz, havayı kirletmez ve sağlığımıza da iyi gelir."
+  },
+  {
+    "id": "fen-4-6-e24",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Akarsulara fabrika atıklarının dökülmesi hangi kirliliğe yol açar?",
+    "choices": [
+      "Işık kirliliği",
+      "Su kirliliği",
+      "Ses kirliliği",
+      "Görüntü kirliliği"
+    ],
+    "answer": 1,
+    "explanation": "Fabrika atıkları akarsuları kirletir; sudaki canlılar ölür, su içilemez ve sulamada kullanılamaz hâle gelir."
+  },
+  {
+    "id": "fen-4-6-e25",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi doğal bir kaynaktır?",
+    "choices": [
+      "Plastik",
+      "Naylon",
+      "Su",
+      "Beton"
+    ],
+    "answer": 2,
+    "explanation": "Su doğada bulunan bir kaynaktır. Plastik, beton ve naylon insanların ürettiği maddelerdir."
+  },
+  {
+    "id": "fen-4-6-e26",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Televizyonu kumandadan kapatıp bekleme modunda bırakmak yerine tamamen kapatmak neden önemlidir?",
+    "choices": [
+      "Bekleme modunda da elektrik harcandığı için",
+      "Kumanda pili daha çabuk bittiği için",
+      "Ekran daha parlak olduğu için",
+      "Televizyon daha hızlı açıldığı için"
+    ],
+    "answer": 0,
+    "explanation": "Bekleme modundaki cihazlar kapalı görünse de elektrik harcamaya devam eder. Tamamen kapatmak gereksiz tüketimi önler."
+  },
+  {
+    "id": "fen-4-6-e27",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrikli ev aletlerinin ne kadar az enerji harcadığını nereden anlayabiliriz?",
+    "choices": [
+      "Büyüklüğünden",
+      "Üzerindeki enerji sınıfı etiketinden",
+      "Fiyatının yüksekliğinden",
+      "Renginden"
+    ],
+    "answer": 1,
+    "explanation": "Enerji etiketi, cihazın enerji verimliliğini harflerle gösterir. A sınıfı cihazlar daha az enerji harcar."
+  },
+  {
+    "id": "fen-4-6-e28",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi çöplerin uzun süre toplanmamasının neden olduğu bir sorundur?",
+    "choices": [
+      "Havanın daha temiz hâle gelmesi",
+      "Su kaynaklarının giderek artması",
+      "Toprağın daha verimli hâle gelmesi",
+      "Kötü koku ve hastalık taşıyan canlıların artması"
+    ],
+    "answer": 3,
+    "explanation": "Toplanmayan çöpler kötü kokar; sinek, fare gibi hastalık taşıyan canlıların çoğalmasına yol açar."
+  },
+  {
+    "id": "fen-4-6-e29",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Biten bir kalemi atmak yerine kartuşunu değiştirerek kullanmak hangi davranışa örnektir?",
+    "choices": [
+      "Çevre kirliliği",
+      "İsraf",
+      "Geri dönüşüm",
+      "Atık miktarını azaltma"
+    ],
+    "answer": 3,
+    "explanation": "Kalemin gövdesini yeniden kullanmak çöpe giden malzeme miktarını azaltır. Bu, atığı kaynağında azaltmaya örnektir."
+  },
+  {
+    "id": "fen-4-6-e30",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okullarda uygulanan Sıfır Atık projesinin amacı nedir?",
+    "choices": [
+      "Tüm atıkları yakarak tamamen yok etmek",
+      "Atıkları toplayıp denize dökmek",
+      "İsrafı önleyip atıkları ayrı toplayarak geri kazanmak",
+      "Daha çok ürün satın almayı özendirmek"
+    ],
+    "answer": 2,
+    "explanation": "Sıfır Atık; israfı önlemeyi, atıkları kaynağında ayrı toplamayı ve geri kazanmayı amaçlar."
+  },
+  {
+    "id": "fen-4-6-e31",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Küçülen ama sağlam olan kıyafetleri çöpe atmak yerine ne yapabiliriz?",
+    "choices": [
+      "İhtiyacı olanlara bağışlamak",
+      "Bahçede toprağa gömmek",
+      "Dereye atıp kurtulmak",
+      "Sobada yakarak yok etmek"
+    ],
+    "answer": 0,
+    "explanation": "Sağlam kıyafetleri ihtiyacı olanlara vermek hem atığı azaltır hem de başkalarına yardım etmemizi sağlar."
+  },
+  {
+    "id": "fen-4-6-e32",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi enerji kaynağının kullanılması çevreyi daha az kirletir?",
+    "choices": [
+      "Kömür",
+      "Güneş enerjisi",
+      "Petrol",
+      "Odun"
+    ],
+    "answer": 1,
+    "explanation": "Güneş enerjisi kullanılırken duman ve atık gaz oluşmaz. Kömür, petrol ve odun yakılınca havayı kirleten gazlar çıkar."
+  },
+  {
+    "id": "fen-4-6-e33",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Biten piller nereye atılmalıdır?",
+    "choices": [
+      "Toprağa",
+      "Akarsuya",
+      "Evsel çöp kutusuna",
+      "Atık pil toplama kutularına"
+    ],
+    "answer": 3,
+    "explanation": "Pillerin içindeki zararlı maddeler toprağı ve suyu kirletir. Biten piller atık pil toplama kutularına atılmalıdır."
+  },
+  {
+    "id": "fen-4-6-e34",
+    "unit": "fen-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi kompost yapımında kullanılabilir?",
+    "choices": [
+      "Cam kavanozlar",
+      "Atık piller",
+      "Meyve ve sebze kabukları",
+      "Plastik şişeler"
+    ],
+    "answer": 2,
+    "explanation": "Meyve ve sebze kabukları gibi organik atıklar çürüyerek kompost denen doğal gübreye dönüşür."
+  },
+  {
+    "id": "fen-4-7-e01",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir elektrik devresinde ampulün yanabilmesi için devre nasıl olmalıdır?",
+    "choices": [
+      "Kesintisiz bir yol oluşturmalıdır",
+      "Kabloların bir ucu boşta kalmalıdır",
+      "Ampul duyundan çıkarılmalıdır",
+      "Bir yerinden açık olmalıdır"
+    ],
+    "answer": 0,
+    "explanation": "Elektrik ancak pilden çıkıp tekrar pile dönen kesintisiz bir yolda akabilir. Devre bir yerinden açılırsa ampul yanmaz."
+  },
+  {
+    "id": "fen-4-7-e02",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir pilin kaç kutbu vardır?",
+    "choices": [
+      "Dört",
+      "Bir",
+      "Üç",
+      "İki"
+    ],
+    "answer": 3,
+    "explanation": "Pillerin artı (+) ve eksi (-) olmak üzere iki kutbu vardır."
+  },
+  {
+    "id": "fen-4-7-e03",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bağlantı kablolarının dışını saran plastik kılıfın görevi nedir?",
+    "choices": [
+      "Pilin dolmasını sağlamak",
+      "Elektrik çarpmasını önlemek",
+      "Kabloyu ağırlaştırmak",
+      "Elektriği hızlandırmak"
+    ],
+    "answer": 1,
+    "explanation": "Plastik kılıf elektriği iletmez. Bu yüzden kabloya dokunduğumuzda elektrik çarpmasını önler."
+  },
+  {
+    "id": "fen-4-7-e04",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ampulün içinde ısınarak ışık veren ince tele ne ad verilir?",
+    "choices": [
+      "Duy",
+      "Anahtar",
+      "Flaman",
+      "Pil yatağı"
+    ],
+    "answer": 2,
+    "explanation": "Eski tip ampullerin içindeki ince tel flamandır. Elektrik geçince flaman çok ısınır ve ışık verir."
+  },
+  {
+    "id": "fen-4-7-e05",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Anahtarı olmayan pil, ampul ve kablolardan oluşan bir devrede ampulü söndürmek için ne yapılabilir?",
+    "choices": [
+      "Ampulü duyuna daha sıkı takmak",
+      "Kablolardan birini pilden ayırmak",
+      "Devreye bir pil daha eklemek",
+      "Kabloları uzatmak"
+    ],
+    "answer": 1,
+    "explanation": "Kablolardan biri ayrılırsa devre açılır ve elektrik akamaz. Böylece ampul söner; anahtar da bu işi yapar."
+  },
+  {
+    "id": "fen-4-7-e06",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Evlerimizdeki lambalar hangi elektrik kaynağıyla çalışır?",
+    "choices": [
+      "Düğme pil",
+      "Otomobil aküsü",
+      "Şehir elektriği",
+      "Kalem pil"
+    ],
+    "answer": 2,
+    "explanation": "Evlerdeki lambalar ve elektrikli araçlar, prizlere ve tesisata gelen şehir elektriğiyle çalışır."
+  },
+  {
+    "id": "fen-4-7-e07",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Prize çatal, makas gibi metal cisimler sokmak neden tehlikelidir?",
+    "choices": [
+      "Metaller prizi soğuttuğu için",
+      "Metaller elektriği tamamen yok ettiği için",
+      "Priz metali kendine çektiği için",
+      "Metaller elektriği ilettiği için çarpılmaya yol açar"
+    ],
+    "answer": 3,
+    "explanation": "Metaller elektriği iletir. Prize sokulan metal cisimden geçen elektrik vücudumuza ulaşarak ölümcül çarpılmalara yol açabilir."
+  },
+  {
+    "id": "fen-4-7-e08",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evlerde aşırı yüklenme ya da arıza olduğunda elektriği otomatik olarak kesen düzenek hangisidir?",
+    "choices": [
+      "Sigorta",
+      "Ampul",
+      "Duy",
+      "Priz"
+    ],
+    "answer": 0,
+    "explanation": "Sigorta, tesisatta tehlikeli bir durum oluştuğunda elektriği keserek yangın ve çarpılmaları önler."
+  },
+  {
+    "id": "fen-4-7-e09",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evdeki elektrik tesisatında bir arıza fark edilince ne yapılmalıdır?",
+    "choices": [
+      "Sigortayı kapatıp elektrikçi çağırmak",
+      "Kabloları kendimiz onarmak",
+      "Arızalı prize su dökmek",
+      "Arızayı görmezden gelmek"
+    ],
+    "answer": 0,
+    "explanation": "Elektrik arızalarına ehliyetsiz kişiler müdahale etmemelidir. Sigorta kapatılıp uzman bir elektrikçi çağrılmalıdır."
+  },
+  {
+    "id": "fen-4-7-e10",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi elektrik açısından tehlikeli bir davranıştır?",
+    "choices": [
+      "Fişi prizden tutarak çekmek",
+      "Prizlere koruyucu takmak",
+      "Banyoda ıslak elle fiş takmak",
+      "Kuru elle düğmeye basmak"
+    ],
+    "answer": 2,
+    "explanation": "Su elektriği iletir. Islak elle fiş takmak ya da prize dokunmak elektrik çarpmasına yol açabilir."
+  },
+  {
+    "id": "fen-4-7-e11",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrik direklerine ve trafo merkezlerine neden yaklaşılmamalıdır?",
+    "choices": [
+      "Kötü koktukları için",
+      "Çarpılma tehlikesi olduğu için",
+      "Çok soğuk oldukları için",
+      "Çok gürültülü oldukları için"
+    ],
+    "answer": 1,
+    "explanation": "Elektrik direkleri ve trafolarda çok yüksek gerilim bulunur. Yaklaşmak ve dokunmak ölümcül çarpılmalara yol açabilir."
+  },
+  {
+    "id": "fen-4-7-e12",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Basit bir devrede iki kablonun ikisi de pilin aynı kutbuna bağlanırsa ampul yanar mı?",
+    "choices": [
+      "Daha parlak yanar",
+      "Önce yanar sonra söner",
+      "Yanar, çünkü pil doludur",
+      "Yanmaz, çünkü devre tamamlanmaz"
+    ],
+    "answer": 3,
+    "explanation": "Elektriğin akması için kabloların pilin farklı kutuplarına bağlanması gerekir. Aynı kutba bağlanırsa devre tamamlanmaz."
+  },
+  {
+    "id": "fen-4-7-e13",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pil, ampul ve kablolarla kurulan basit bir devrede pil ters takılırsa ampul ne olur?",
+    "choices": [
+      "Hiç yanmaz",
+      "Patlar",
+      "Pil kendini doldurur",
+      "Yine yanar"
+    ],
+    "answer": 3,
+    "explanation": "Basit flamanlı ampul, elektriğin akış yönünden etkilenmez. Pil ters takılsa da devre tamamlandığı için ampul yine yanar."
+  },
+  {
+    "id": "fen-4-7-e14",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yerinden açık olduğu için elektriğin akmadığı devreye ne denir?",
+    "choices": [
+      "Tam devre",
+      "Güvenli devre",
+      "Açık devre",
+      "Kapalı devre"
+    ],
+    "answer": 2,
+    "explanation": "Bir yerinden kopuk olan, bu yüzden ampulün yanmadığı devreye açık devre denir."
+  },
+  {
+    "id": "fen-4-7-e15",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektriğin aktığı ve ampulün yandığı devreye ne ad verilir?",
+    "choices": [
+      "Kapalı devre",
+      "Açık devre",
+      "Kopuk devre",
+      "Yarım devre"
+    ],
+    "answer": 0,
+    "explanation": "Elemanlar kesintisiz bağlandığında elektrik akar ve ampul yanar. Bu devreye kapalı devre denir."
+  },
+  {
+    "id": "fen-4-7-e16",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir devrede ampul yerine elektrikli zil bağlanırsa zil elektrik enerjisini hangi amaçla kullanır?",
+    "choices": [
+      "Işık vermek",
+      "Ses çıkarmak",
+      "Isıtmak",
+      "Soğutmak"
+    ],
+    "answer": 1,
+    "explanation": "Elektrikli zil, elektrik enerjisini ses enerjisine dönüştürerek çalar."
+  },
+  {
+    "id": "fen-4-7-e17",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Devreye pervaneli küçük bir motor bağlanırsa motor elektrik enerjisini neye dönüştürür?",
+    "choices": [
+      "Ses enerjisine",
+      "Hareket enerjisine",
+      "Işık enerjisine",
+      "Soğuğa"
+    ],
+    "answer": 1,
+    "explanation": "Elektrik motoru elektrik enerjisini hareket enerjisine dönüştürür ve pervaneyi döndürür."
+  },
+  {
+    "id": "fen-4-7-e18",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi elektrik enerjisini ısı elde etmek için kullanır?",
+    "choices": [
+      "Vantilatör",
+      "Radyo",
+      "Su ısıtıcısı",
+      "Masa lambası"
+    ],
+    "answer": 2,
+    "explanation": "Su ısıtıcısı elektrik enerjisini ısıya dönüştürerek suyu kaynatır."
+  },
+  {
+    "id": "fen-4-7-e19",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Basit bir el feneri yapmak için hangi malzemeler mutlaka gereklidir?",
+    "choices": [
+      "Pil, ampul ve iletken tel",
+      "Pil, mıknatıs ve ip",
+      "Ampul, mum ve kibrit",
+      "Pil, ayna ve plastik"
+    ],
+    "answer": 0,
+    "explanation": "Işık veren bir devre için elektrik kaynağı (pil), ışık veren ampul ve bunları birbirine bağlayan iletken tel gerekir."
+  },
+  {
+    "id": "fen-4-7-e20",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Duy kullanmadan bir ampul yakılabilir mi?",
+    "choices": [
+      "Hayır, çünkü elektriği duy üretir",
+      "Hayır, ampul duysuz hiç yanmaz",
+      "Evet, ama yalnızca pil yokken",
+      "Evet, kablolar ampulün doğru yerlerine değerse"
+    ],
+    "answer": 3,
+    "explanation": "Duy yalnızca ampulü tutar ve kablolara bağlanmasını kolaylaştırır. Kablolar ampulün uçlarına doğru şekilde değerse ampul duysuz da yanar."
+  },
+  {
+    "id": "fen-4-7-e21",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okulda elektrik devresi kurarken neden şehir elektriği yerine pil kullanılır?",
+    "choices": [
+      "Pil daha güçlü olduğu için",
+      "Şehir elektriği ampul yakamadığı için",
+      "Pil daha güvenli olduğu için",
+      "Pil daha pahalı olduğu için"
+    ],
+    "answer": 2,
+    "explanation": "Pillerin sağladığı elektrik düşüktür ve çarpılma tehlikesi oluşturmaz. Şehir elektriği ise çok güçlüdür ve tehlikelidir."
+  },
+  {
+    "id": "fen-4-7-e22",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aynı prize çok sayıda yüksek güçlü cihaz takmak hangi tehlikeyi oluşturur?",
+    "choices": [
+      "Kabloların aşırı ısınıp yangın çıkması",
+      "Cihazların daha az elektrik harcaması",
+      "Elektrik faturasının azalması",
+      "Prizin kendiliğinden kapanması"
+    ],
+    "answer": 0,
+    "explanation": "Aşırı yüklenen priz ve kablolar ısınır. Bu durum kabloların erimesine ve yangına yol açabilir."
+  },
+  {
+    "id": "fen-4-7-e23",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kullanılan bir elektrikli aracın kablosu aşırı ısınıyorsa ne yapılmalıdır?",
+    "choices": [
+      "Aracı daha uzun süre çalıştırmak",
+      "Kullanmayı bırakıp bir yetişkine haber vermek",
+      "Kablonun üzerine su dökmek",
+      "Kabloyu bantlayıp kullanmaya devam etmek"
+    ],
+    "answer": 1,
+    "explanation": "Isınan kablo arıza ve yangın belirtisi olabilir. Araç kullanılmamalı, bir yetişkin fişi güvenle çekip aracı kontrol ettirmelidir."
+  },
+  {
+    "id": "fen-4-7-e24",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir devrede bağlantı kablosu yerine tahta çubuk kullanılırsa ampul yanar mı?",
+    "choices": [
+      "Yanıp söner",
+      "Daha parlak yanar",
+      "Yanar, çünkü tahta elektriği iletir",
+      "Yanmaz, çünkü tahta elektriği iletmez"
+    ],
+    "answer": 3,
+    "explanation": "Tahta elektriği iletmeyen bir maddedir. Kablo yerine tahta kullanılırsa elektrik akamaz ve ampul yanmaz."
+  },
+  {
+    "id": "fen-4-7-e25",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Oyuncak arabadan çıkan biten pil ne yapılmalıdır?",
+    "choices": [
+      "Atık pil toplama kutusuna atılmalı",
+      "Evdeki çöp kutusuna atılmalı",
+      "Sobaya atılıp yakılmalı",
+      "Bahçede toprağa gömülmeli"
+    ],
+    "answer": 0,
+    "explanation": "Biten piller çevreye zarar verir. Yeni pil takılmalı, biten pil atık pil toplama kutusuna atılmalıdır."
+  },
+  {
+    "id": "fen-4-7-e26",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi araçta basit bir elektrik devresi bulunmaz?",
+    "choices": [
+      "Kapı zili",
+      "El feneri",
+      "Oyuncak araba",
+      "Makas"
+    ],
+    "answer": 3,
+    "explanation": "El feneri, pilli oyuncak araba ve kapı zili elektrik devresiyle çalışır. Makas ise elektrik kullanmaz."
+  },
+  {
+    "id": "fen-4-7-e27",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pili yeni, ampulü sağlam bir devrede ampul yanmıyor. Sorunun nedeni hangisi olabilir?",
+    "choices": [
+      "Pilin yeni olması",
+      "Kabloların kırmızı renkli olması",
+      "Kablolardan birinin ampule değmemesi",
+      "Ampulün cam olması"
+    ],
+    "answer": 2,
+    "explanation": "Kablolardan biri ampule ya da pile tam değmezse devre tamamlanmaz. Kablonun rengi ya da pilin yeni olması ampulü söndürmez."
+  },
+  {
+    "id": "fen-4-7-e28",
+    "unit": "fen-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrik devresinde kullanılan kabloların uçları neden soyulur?",
+    "choices": [
+      "Elektriğin yavaşlaması için",
+      "Metal kısmın elemanlara değebilmesi için",
+      "Kabloların daha güzel görünmesi için",
+      "Kabloların hafiflemesi için"
+    ],
+    "answer": 1,
+    "explanation": "Plastik kılıf elektriği iletmez. Uçlar soyulunca içteki metal tel pile, ampule ve anahtara değer; böylece elektrik akabilir."
+  }
+]

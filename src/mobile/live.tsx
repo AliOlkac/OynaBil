@@ -8,7 +8,7 @@ import { TeamEmblem } from "@/components/ui/TeamEmblem";
 import { getGame } from "@/games/registry";
 import { TEAM_STYLES } from "@/games/teams";
 import type { FriendRow } from "@/online/api";
-import { hostLive, isLiveGame, LIVE_GAMES, type Hosting, type Invite, type LiveGameId, type LivePlayer, type LiveSession } from "@/online/live";
+import { hostLive, isLiveGame, LIVE_GAMES, type Hosting, type Invite, type LiveGameId, type LivePlayer, type LiveSession, type LiveStart } from "@/online/live";
 import { spring } from "@/lib/motion";
 import { GameButton, Panel, tap } from "./parts";
 import type { ActiveMatch, Profile } from "./profile";
@@ -32,7 +32,7 @@ export function LiveHost({
   me: LivePlayer | null;
   friend: Pick<FriendRow, "friend_id" | "nickname" | "color">;
   /** Seçilen oyunla maçı hazırlar (soru destesi, tohum). */
-  prepare: (game: LiveGameId) => Promise<{ active: ActiveMatch; start: Parameters<typeof hostLive>[2] } | null>;
+  prepare: (game: LiveGameId) => Promise<{ active: ActiveMatch; start: LiveStart; adapt?: (guestSeen: string[]) => Promise<LiveStart> } | null>;
   onStart: (active: ActiveMatch, session: LiveSession, room: string) => void;
   onClose: () => void;
 }) {
@@ -48,15 +48,15 @@ export function LiveHost({
     const ready = await prepare(game);
     if (!ready) return setState("hata");
     const h = await hostLive(friend.friend_id, me, ready.start, {
-      onJoined: (session, room) => {
+      onJoined: (session, room, start) => {
         hosting.current = null;
-        onStart(ready.active, session, room);
+        onStart({ ...ready.active, config: { ...ready.active.config, deckIds: start.config.deckIds } }, session, room);
       },
       onDeclined: (why) => {
         hosting.current = null;
         setState(why);
       },
-    });
+    }, ready.adapt);
     if (!h) return setState("hata");
     hosting.current = h;
     setState("bekliyor");

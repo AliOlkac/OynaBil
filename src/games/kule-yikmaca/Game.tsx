@@ -48,6 +48,7 @@ import type { ArtTeam } from "./scene/art";
 import { yOf } from "./scene/geometry";
 import type { RulerSpec, SceneInput } from "./scene/SiegeScene";
 import { preloadSiegeStage, SiegeStage } from "./scene3d/SiegeStage";
+import { TURN_WINDOW_MS, TurnCountdown, useStageGuard } from "@/games/shared/guard";
 
 /** İsabetten sonra sıradaki soruya kendiliğinden geçiş; açıklama okunur. */
 const AFTER_SHOT_MS = 5_000;
@@ -176,6 +177,12 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
     },
     [pulling, dispatch, solo, s, coach],
   );
+  // Telefonda süresinde sapanı çekmeyen oyuncunun taşı kendiliğinden, zayıf çıkar.
+  const myAim = Boolean(solo) && pulling;
+  useStageGuard(myAim && pull === null && band === null, `tas:${roundOf(s)}`, () => {
+    if (drag.current) return;
+    fire({ angle: 0.6, power: MIN_PULL });
+  }, TURN_WINDOW_MS);
   /** Parmağın çekiş vektöründen açı ve güç: geri ve aşağı çekilen sapan ileri ve yukarı atar. */
   const pullFrom = (e: React.PointerEvent<HTMLDivElement>): Launch | null => {
     const from = drag.current;
@@ -227,6 +234,10 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
 
   const onImpact = useCallback((index: number) => setImpacted((n) => Math.max(n, index + 1)), []);
   const onFinale = useCallback(() => setFinaleDone(true), []);
+  // Sahne olayı gelmezse oyun takılı kalmaz: atış gösterisi, final ve (telefonda) sonuç ekranı kendiliğinden gelir.
+  useStageGuard(impacted < s.shots.length, s.shots.length, () => onImpact(s.shots.length - 1), 9000);
+  useStageGuard(s.phase === "finished" && !finaleDone, "final", onFinale, 6000);
+  useStageGuard(Boolean(solo) && s.phase === "finished" && finaleDone && !showResults, "sonuc", () => setShowResults(true), 3500);
 
   if (s.phase === "ready") {
     if (solo) return null;
@@ -336,6 +347,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
       >
         <SiegeStage input={sceneInput} teams={sceneTeams} ruler={ruler} reducedMotion={reducedMotion} onImpact={onImpact} onFinale={onFinale} />
         {coach.show && pull === null && <Coach mode="drag" from={[26, 58]} to={[15, 80]} label="Geri ve aşağı çek, sonra bırak" />}
+        {myAim && pull === null && <TurnCountdown startAt={s.aimStart} now={now} />}
         {band && pull && (
           // Lastikler sahnenin içinde gerilir; burada yalnızca parmağın tuttuğu yer ve çekiş yönü soluk gösterilir.
           <svg className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden>

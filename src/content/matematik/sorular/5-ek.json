@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "mat-5-1-e01",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "A ve B noktaları arasında kalan, iki ucu da sınırlı olan düz çizgiye ne ad verilir?",
+    "choices": [
+      "Işın",
+      "Doğru",
+      "Düzlem",
+      "Doğru parçası"
+    ],
+    "answer": 3,
+    "explanation": "İki ucu da belli noktalarla sınırlanan düz çizgi doğru parçasıdır. Işının bir, doğrunun hiç uç noktası yoktur."
+  },
+  {
+    "id": "mat-5-1-e02",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir başlangıç noktası olan ve tek yönde sınırsız uzayan çizgiye ne denir?",
+    "choices": [
+      "Doğru",
+      "Doğru parçası",
+      "Işın",
+      "Nokta"
+    ],
+    "answer": 2,
+    "explanation": "Işının bir başlangıç noktası vardır ve bir yönde sonsuza uzar. Doğru iki yönde, doğru parçası hiç uzamaz."
+  },
+  {
+    "id": "mat-5-1-e03",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saat tam 3'ü gösterirken akrep ile yelkovan arasındaki küçük açı hangi türdendir?",
+    "choices": [
+      "Dik açı",
+      "Dar açı",
+      "Geniş açı",
+      "Doğru açı"
+    ],
+    "answer": 0,
+    "explanation": "Saat 3'te yelkovan 12'yi, akrep 3'ü gösterir. Aralarında saat yüzünün dörtte biri, yani 90° vardır; bu bir dik açıdır."
+  },
+  {
+    "id": "mat-5-1-e04",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saat tam 6'yı gösterirken akrep ile yelkovan arasındaki açı kaç derecedir?",
+    "choices": [
+      "90°",
+      "180°",
+      "360°",
+      "120°"
+    ],
+    "answer": 1,
+    "explanation": "Saat 6'da akrep ile yelkovan zıt yönleri gösterir ve bir doğru açı oluşturur; doğru açı 180°'dir."
+  },
+  {
+    "id": "mat-5-1-e05",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir dik açı, içinden geçen bir ışınla iki açıya ayrılıyor. Açılardan biri 35° ise diğeri kaç derecedir?",
+    "choices": [
+      "65°",
+      "145°",
+      "45°",
+      "55°"
+    ],
+    "answer": 3,
+    "explanation": "Dik açı 90°'dir. Parçaların toplamı 90° olacağından diğer açı 90° − 35° = 55° olur."
+  },
+  {
+    "id": "mat-5-1-e06",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir doğru açı, bir ışınla iki açıya ayrılıyor. Açılardan biri 72° ise diğeri kaç derecedir?",
+    "choices": [
+      "18°",
+      "108°",
+      "118°",
+      "98°"
+    ],
+    "answer": 1,
+    "explanation": "Doğru açı 180°'dir. Diğer açı 180° − 72° = 108° olur."
+  },
+  {
+    "id": "mat-5-1-e07",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dört kenarı eşit uzunlukta ve dört açısı da dik olan dörtgen hangisidir?",
+    "choices": [
+      "Dikdörtgen",
+      "Eşkenar dörtgen",
+      "Kare",
+      "Yamuk"
+    ],
+    "answer": 2,
+    "explanation": "Dikdörtgenin açıları dik ama kenarları eşit olmayabilir; eşkenar dörtgenin kenarları eşit ama açıları dik olmayabilir. İkisini birden sağlayan karedir."
+  },
+  {
+    "id": "mat-5-1-e08",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yalnızca bir çift karşılıklı kenarı paralel olan dörtgene ne ad verilir?",
+    "choices": [
+      "Yamuk",
+      "Paralelkenar",
+      "Eşkenar dörtgen",
+      "Dikdörtgen"
+    ],
+    "answer": 0,
+    "explanation": "Yamukta yalnızca bir çift karşılıklı kenar paraleldir. Paralelkenar, dikdörtgen ve eşkenar dörtgende iki çift karşılıklı kenar paraleldir."
+  },
+  {
+    "id": "mat-5-1-e09",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir dikdörtgenin kaç köşegeni vardır?",
+    "choices": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Köşegen, komşu olmayan iki köşeyi birleştirir. Dikdörtgende karşılıklı köşeler iki çift oluşturur, bu yüzden 2 köşegen vardır."
+  },
+  {
+    "id": "mat-5-1-e10",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir beşgenin bir köşesinden kaç köşegen çizilebilir?",
+    "choices": [
+      "3",
+      "5",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Bir köşe kendisiyle ve iki komşu köşesiyle köşegen oluşturmaz. Beşgende 5 − 3 = 2 köşegen çizilebilir."
+  },
+  {
+    "id": "mat-5-1-e11",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Altı kenarı olan çokgene ne ad verilir?",
+    "choices": [
+      "Beşgen",
+      "Sekizgen",
+      "Yedigen",
+      "Altıgen"
+    ],
+    "answer": 3,
+    "explanation": "Çokgenler kenar sayısına göre adlandırılır: 6 kenarlı çokgen altıgendir."
+  },
+  {
+    "id": "mat-5-1-e12",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sekiz köşesi olan bir çokgenin kaç kenarı vardır?",
+    "choices": [
+      "6",
+      "8",
+      "16",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Bir çokgende köşe sayısı ile kenar sayısı her zaman eşittir. 8 köşeli çokgenin 8 kenarı vardır; bu bir sekizgendir."
+  },
+  {
+    "id": "mat-5-1-e13",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Açıları 90°, 35° ve 55° olan üçgen açılarına göre hangi türdendir?",
+    "choices": [
+      "Dar açılı üçgen",
+      "Geniş açılı üçgen",
+      "Dik açılı üçgen",
+      "Eşkenar üçgen"
+    ],
+    "answer": 2,
+    "explanation": "Üçgenin bir açısı 90° olduğu için bu bir dik açılı üçgendir."
+  },
+  {
+    "id": "mat-5-1-e14",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Açıları 100°, 40° ve 40° olan üçgen için hangisi doğrudur?",
+    "choices": [
+      "Geniş açılı ve ikizkenardır",
+      "Dar açılı ve ikizkenardır",
+      "Geniş açılı ve çeşitkenardır",
+      "Dik açılı ve ikizkenardır"
+    ],
+    "answer": 0,
+    "explanation": "100°'lik açı geniş açı olduğu için üçgen geniş açılıdır. İki açısı eşit olduğundan bu açıların karşısındaki kenarlar da eşittir; üçgen ikizkenardır."
+  },
+  {
+    "id": "mat-5-1-e15",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ikizkenar üçgenin taban açılarından biri 50°'dir. Tepe açısı kaç derecedir?",
+    "choices": [
+      "50°",
+      "130°",
+      "40°",
+      "80°"
+    ],
+    "answer": 3,
+    "explanation": "İkizkenar üçgende taban açıları eşittir: 50° + 50° = 100°. İç açılar toplamı 180° olduğundan tepe açısı 180° − 100° = 80° olur."
+  },
+  {
+    "id": "mat-5-1-e16",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir eşkenar üçgenin bir iç açısı kaç derecedir?",
+    "choices": [
+      "90°",
+      "60°",
+      "45°",
+      "120°"
+    ],
+    "answer": 1,
+    "explanation": "Eşkenar üçgenin üç açısı da eşittir. 180° ÷ 3 = 60° olur."
+  },
+  {
+    "id": "mat-5-1-e17",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenar uzunlukları 6 cm, 6 cm ve 8 cm olan üçgen kenarlarına göre hangi türdendir?",
+    "choices": [
+      "Eşkenar üçgen",
+      "Çeşitkenar üçgen",
+      "Dik açılı üçgen",
+      "İkizkenar üçgen"
+    ],
+    "answer": 3,
+    "explanation": "Üçgenin yalnızca iki kenarı eşit (6 cm ve 6 cm) olduğundan bu bir ikizkenar üçgendir."
+  },
+  {
+    "id": "mat-5-1-e18",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aynı düzlemde bulunan ve hiç kesişmeyen iki doğruya ne ad verilir?",
+    "choices": [
+      "Dik kesişen doğrular",
+      "Eğik kesişen doğrular",
+      "Paralel doğrular",
+      "Çakışık doğrular"
+    ],
+    "answer": 2,
+    "explanation": "Aynı düzlemde olup ne kadar uzatılırsa uzatılsın kesişmeyen doğrulara paralel doğrular denir."
+  },
+  {
+    "id": "mat-5-1-e19",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kesiştiklerinde aralarında 90° açı oluşan iki doğruya ne ad verilir?",
+    "choices": [
+      "Dik kesişen doğrular",
+      "Paralel doğrular",
+      "Eğik kesişen doğrular",
+      "Çakışık doğrular"
+    ],
+    "answer": 0,
+    "explanation": "Kesişme noktasında dik açı oluşturan doğrular dik kesişen doğrulardır. Dik açı oluşturmadan kesişenler eğik kesişen doğrulardır."
+  },
+  {
+    "id": "mat-5-1-e20",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çember üzerindeki herhangi iki noktayı birleştiren doğru parçasına ne ad verilir?",
+    "choices": [
+      "Yarıçap",
+      "Kiriş",
+      "Merkez",
+      "Yay"
+    ],
+    "answer": 1,
+    "explanation": "Çember üzerindeki iki noktayı birleştiren doğru parçası kiriştir. Merkezden geçen kiriş çaptır; yarıçap ise merkezi çembere birleştirir."
+  },
+  {
+    "id": "mat-5-1-e21",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir çemberin en uzun kirişi 22 cm'dir. Bu çemberin yarıçapı kaç cm'dir?",
+    "choices": [
+      "22",
+      "11",
+      "44",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Çemberin en uzun kirişi çapıdır. Çap 22 cm ise yarıçap bunun yarısı, 11 cm'dir."
+  },
+  {
+    "id": "mat-5-1-e22",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir paralelkenarın karşılıklı açıları için hangisi doğrudur?",
+    "choices": [
+      "Toplamları 90°'dir",
+      "Biri diğerinin 2 katıdır",
+      "Toplamları 360°'dir",
+      "Ölçüleri eşittir"
+    ],
+    "answer": 3,
+    "explanation": "Paralelkenarda karşılıklı açıların ölçüleri eşit, komşu açıların ölçüleri toplamı 180°'dir."
+  },
+  {
+    "id": "mat-5-1-e23",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir paralelkenarın bir açısı 65°'dir. Bu açıya komşu olan açı kaç derecedir?",
+    "choices": [
+      "115°",
+      "65°",
+      "25°",
+      "125°"
+    ],
+    "answer": 0,
+    "explanation": "Paralelkenarda komşu iki açının toplamı 180°'dir. Komşu açı 180° − 65° = 115° olur."
+  },
+  {
+    "id": "mat-5-1-e24",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir dörtgenin iç açılarının ölçüleri toplamı kaç derecedir?",
+    "choices": [
+      "180°",
+      "540°",
+      "360°",
+      "270°"
+    ],
+    "answer": 2,
+    "explanation": "Her dörtgen bir köşegenle iki üçgene ayrılabilir. 2 × 180° = 360° olur."
+  },
+  {
+    "id": "mat-5-1-e25",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir dörtgenin üç açısı 80°, 95° ve 110°'dir. Dördüncü açısı kaç derecedir?",
+    "choices": [
+      "85°",
+      "65°",
+      "75°",
+      "105°"
+    ],
+    "answer": 2,
+    "explanation": "Üç açının toplamı 80° + 95° + 110° = 285°'dir. Dörtgenin iç açıları toplamı 360° olduğundan dördüncü açı 360° − 285° = 75° olur."
+  },
+  {
+    "id": "mat-5-1-e26",
+    "unit": "mat-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "En az sayıda kenarı olan çokgen hangisidir?",
+    "choices": [
+      "Dörtgen",
+      "Beşgen",
+      "Altıgen",
+      "Üçgen"
+    ],
+    "answer": 3,
+    "explanation": "Bir çokgen oluşturmak için en az 3 doğru parçası gerekir. Bu yüzden en az kenarlı çokgen üçgendir."
+  },
+  {
+    "id": "mat-5-2-e01",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "4 725 368 sayısında 7 rakamının basamak değeri kaçtır?",
+    "choices": [
+      "70 000",
+      "7 000 000",
+      "700 000",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "7 rakamı yüz binler basamağındadır. Basamak değeri 7 × 100 000 = 700 000'dir."
+  },
+  {
+    "id": "mat-5-2-e02",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Üç milyon kırk bin beş yüz iki\" sayısı rakamla nasıl yazılır?",
+    "choices": [
+      "3 400 502",
+      "3 040 502",
+      "3 040 520",
+      "30 040 502"
+    ],
+    "answer": 1,
+    "explanation": "Milyonlar bölüğü 3, binler bölüğü 040, birler bölüğü 502 olur: 3 040 502."
+  },
+  {
+    "id": "mat-5-2-e03",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "38 652 sayısı en yakın binliğe yuvarlanırsa hangi sayı elde edilir?",
+    "choices": [
+      "39 000",
+      "38 000",
+      "38 700",
+      "40 000"
+    ],
+    "answer": 0,
+    "explanation": "Yüzler basamağındaki rakam 6'dır; 5 ya da daha büyük olduğu için binler basamağı bir artırılır: 39 000."
+  },
+  {
+    "id": "mat-5-2-e04",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "6 249 sayısı en yakın yüzlüğe yuvarlanırsa kaç olur?",
+    "choices": [
+      "6 300",
+      "6 250",
+      "6 000",
+      "6 200"
+    ],
+    "answer": 3,
+    "explanation": "Onlar basamağındaki rakam 4'tür; 5'ten küçük olduğu için yüzler basamağı değişmez ve sağdakiler sıfır olur: 6 200."
+  },
+  {
+    "id": "mat-5-2-e05",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Rakamları birbirinden farklı beş basamaklı en büyük doğal sayı kaçtır?",
+    "choices": [
+      "98 765",
+      "99 999",
+      "98 760",
+      "56 789"
+    ],
+    "answer": 0,
+    "explanation": "En büyük sayı için soldan başlayarak en büyük rakamlar sırayla yazılır: 9, 8, 7, 6, 5. Rakamlar farklı olmalı, bu yüzden 99 999 olmaz."
+  },
+  {
+    "id": "mat-5-2-e06",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Rakamları birbirinden farklı dört basamaklı en küçük çift doğal sayı kaçtır?",
+    "choices": [
+      "1 023",
+      "1 000",
+      "1 032",
+      "1 024"
+    ],
+    "answer": 3,
+    "explanation": "En küçük olması için 1, 0, 2 ile başlanır. 1 023 tek sayıdır; birler basamağına kullanılmamış en küçük çift rakam 4 gelir: 1 024."
+  },
+  {
+    "id": "mat-5-2-e07",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "6² + 2³ işleminin sonucu kaçtır?",
+    "choices": [
+      "18",
+      "20",
+      "44",
+      "38"
+    ],
+    "answer": 2,
+    "explanation": "6² = 6 × 6 = 36, 2³ = 2 × 2 × 2 = 8'dir. 36 + 8 = 44 olur."
+  },
+  {
+    "id": "mat-5-2-e08",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "10⁴ ifadesinin değeri kaçtır?",
+    "choices": [
+      "40",
+      "10 000",
+      "1 000",
+      "100 000"
+    ],
+    "answer": 1,
+    "explanation": "10⁴ = 10 × 10 × 10 × 10 = 10 000'dir. 10'un kuvvetinde üs, 1'in yanına yazılan sıfır sayısını verir."
+  },
+  {
+    "id": "mat-5-2-e09",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3 × 3 × 3 × 3 çarpımının üslü gösterimi hangisidir?",
+    "choices": [
+      "4³",
+      "3³",
+      "3⁵",
+      "3⁴"
+    ],
+    "answer": 3,
+    "explanation": "Aynı sayı 4 kez çarpıldığı için taban 3, üs 4'tür: 3⁴."
+  },
+  {
+    "id": "mat-5-2-e10",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1 milyon kaç tane binden oluşur?",
+    "choices": [
+      "100",
+      "1 000",
+      "10 000",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "1 000 000 ÷ 1 000 = 1 000'dir. Yani 1 milyon, 1 000 tane binden oluşur."
+  },
+  {
+    "id": "mat-5-2-e11",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "48 + 52 ÷ 4 − 3 işleminin sonucu kaçtır?",
+    "choices": [
+      "22",
+      "25",
+      "58",
+      "61"
+    ],
+    "answer": 2,
+    "explanation": "Önce bölme yapılır: 52 ÷ 4 = 13. Sonra soldan sağa: 48 + 13 − 3 = 58."
+  },
+  {
+    "id": "mat-5-2-e12",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "(15 + 9) ÷ (8 − 2) × 5 işleminin sonucu kaçtır?",
+    "choices": [
+      "20",
+      "4",
+      "30",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "Önce parantezler: 24 ÷ 6 × 5. Bölme ve çarpma soldan sağa yapılır: 24 ÷ 6 = 4, 4 × 5 = 20."
+  },
+  {
+    "id": "mat-5-2-e13",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir bölme işleminde bölen 12, bölüm 15 ve kalan 7'dir. Bölünen kaçtır?",
+    "choices": [
+      "187",
+      "180",
+      "34",
+      "173"
+    ],
+    "answer": 0,
+    "explanation": "Bölünen = bölen × bölüm + kalan = 12 × 15 + 7 = 180 + 7 = 187."
+  },
+  {
+    "id": "mat-5-2-e14",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bölenin 9 olduğu bir bölme işleminde kalan en çok kaç olabilir?",
+    "choices": [
+      "9",
+      "0",
+      "10",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Kalan her zaman bölenden küçüktür. Bölen 9 ise kalan en çok 8 olabilir."
+  },
+  {
+    "id": "mat-5-2-e15",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir okulun 18 sınıfında 32'şer öğrenci vardır. Okulda kaç öğrenci vardır?",
+    "choices": [
+      "556",
+      "586",
+      "576",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "Toplam öğrenci sayısı 18 × 32 = 576'dır."
+  },
+  {
+    "id": "mat-5-2-e16",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ayşe 750 TL ile tanesi 45 TL olan kitaplardan en çok kaç tane alabilir?",
+    "choices": [
+      "17",
+      "16",
+      "15",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "45 × 16 = 720 TL, 45 × 17 = 765 TL'dir. 765 TL parası yetmez; en çok 16 kitap alır ve 30 TL'si artar."
+  },
+  {
+    "id": "mat-5-2-e17",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir otobüs 42 yolcu alıyor. 500 öğrencinin hepsinin geziye gitmesi için en az kaç otobüs gerekir?",
+    "choices": [
+      "11",
+      "12",
+      "13",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "500 ÷ 42 işleminde bölüm 11, kalan 38'dir. 11 otobüs 462 kişi taşır; kalan 38 öğrenci için bir otobüs daha gerekir: 12."
+  },
+  {
+    "id": "mat-5-2-e18",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "297 × 4 işleminde 297 yerine 300 alınarak yapılan tahminin sonucu kaçtır?",
+    "choices": [
+      "1 188",
+      "900",
+      "1 600",
+      "1 200"
+    ],
+    "answer": 3,
+    "explanation": "297 sayısı 300'e yuvarlanır: 300 × 4 = 1 200. Gerçek sonuç 1 188 olup tahmine çok yakındır."
+  },
+  {
+    "id": "mat-5-2-e19",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Karesi 64 olan doğal sayının küpü kaçtır?",
+    "choices": [
+      "512",
+      "192",
+      "24",
+      "256"
+    ],
+    "answer": 0,
+    "explanation": "8 × 8 = 64 olduğundan sayı 8'dir. 8³ = 8 × 8 × 8 = 512."
+  },
+  {
+    "id": "mat-5-2-e20",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2 365 + 1 498 işleminin sonucu kaçtır?",
+    "choices": [
+      "3 763",
+      "3 853",
+      "3 863",
+      "3 963"
+    ],
+    "answer": 2,
+    "explanation": "Birler: 5 + 8 = 13 (3 yaz, 1 elde). Onlar: 6 + 9 + 1 = 16 (6 yaz, 1 elde). Yüzler: 3 + 4 + 1 = 8. Binler: 2 + 1 = 3. Sonuç 3 863."
+  },
+  {
+    "id": "mat-5-2-e21",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "5 004 − 2 678 işleminin sonucu kaçtır?",
+    "choices": [
+      "2 336",
+      "3 326",
+      "2 426",
+      "2 326"
+    ],
+    "answer": 3,
+    "explanation": "5 004 − 2 678 = 2 326. Sağlama: 2 326 + 2 678 = 5 004."
+  },
+  {
+    "id": "mat-5-2-e22",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1 260 yumurta 30'luk viyollere dolduruluyor. Viyollerin tanesi 75 TL'den satılırsa kaç TL elde edilir?",
+    "choices": [
+      "3 000",
+      "3 150",
+      "2 520",
+      "94 500"
+    ],
+    "answer": 1,
+    "explanation": "Viyol sayısı 1 260 ÷ 30 = 42'dir. Kazanç 42 × 75 = 3 150 TL olur."
+  },
+  {
+    "id": "mat-5-2-e23",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "4 binlik, 6 yüzlük ve 5 birlikten oluşan sayı hangisidir?",
+    "choices": [
+      "4 650",
+      "465",
+      "4 605",
+      "4 065"
+    ],
+    "answer": 2,
+    "explanation": "4 000 + 600 + 5 = 4 605. Onlar basamağında hiç onluk olmadığı için oraya 0 yazılır."
+  },
+  {
+    "id": "mat-5-2-e24",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "7 362 901 sayısında yüz binler ile onlar basamağındaki rakamların toplamı kaçtır?",
+    "choices": [
+      "3",
+      "4",
+      "12",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Yüz binler basamağında 3, onlar basamağında 0 vardır. 3 + 0 = 3."
+  },
+  {
+    "id": "mat-5-2-e25",
+    "unit": "mat-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saatte 85 km yol alan bir araç aynı hızla 6 saatte kaç km yol alır?",
+    "choices": [
+      "480",
+      "91",
+      "520",
+      "510"
+    ],
+    "answer": 3,
+    "explanation": "Her saat 85 km gidildiğinden 6 saatte 85 × 6 = 510 km yol alınır."
+  },
+  {
+    "id": "mat-5-3-e01",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kenar uzunlukları 7 cm, 9 cm ve 11 cm olan üçgenin çevresi kaç cm'dir?",
+    "choices": [
+      "26",
+      "27",
+      "29",
+      "37"
+    ],
+    "answer": 1,
+    "explanation": "Çevre, kenar uzunluklarının toplamıdır: 7 + 9 + 11 = 27 cm."
+  },
+  {
+    "id": "mat-5-3-e02",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir kenarı 12 cm olan eşkenar üçgenin çevresi kaç cm'dir?",
+    "choices": [
+      "24",
+      "48",
+      "36",
+      "144"
+    ],
+    "answer": 2,
+    "explanation": "Eşkenar üçgenin üç kenarı eşittir: 3 × 12 = 36 cm."
+  },
+  {
+    "id": "mat-5-3-e03",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çevresi 48 cm olan karenin bir kenarı kaç cm'dir?",
+    "choices": [
+      "12",
+      "24",
+      "16",
+      "44"
+    ],
+    "answer": 0,
+    "explanation": "Karenin dört kenarı eşittir. Bir kenar 48 ÷ 4 = 12 cm'dir."
+  },
+  {
+    "id": "mat-5-3-e04",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kısa kenarı 6 cm olan bir dikdörtgenin uzun kenarı, kısa kenarının 3 katıdır. Dikdörtgenin çevresi kaç cm'dir?",
+    "choices": [
+      "24",
+      "108",
+      "36",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "Uzun kenar 3 × 6 = 18 cm'dir. Çevre 2 × (6 + 18) = 48 cm olur."
+  },
+  {
+    "id": "mat-5-3-e05",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alanı 72 cm² olan dikdörtgenin bir kenarı 8 cm'dir. Diğer kenarı kaç cm'dir?",
+    "choices": [
+      "8",
+      "64",
+      "28",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgenin alanı kenarların çarpımıdır: 8 × ? = 72. Diğer kenar 72 ÷ 8 = 9 cm'dir."
+  },
+  {
+    "id": "mat-5-3-e06",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kenarı 15 m olan kare biçimindeki bahçenin alanı kaç m²'dir?",
+    "choices": [
+      "60",
+      "225",
+      "30",
+      "150"
+    ],
+    "answer": 1,
+    "explanation": "Karenin alanı bir kenarın kendisiyle çarpımıdır: 15 × 15 = 225 m²."
+  },
+  {
+    "id": "mat-5-3-e07",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kenarları 20 m ve 14 m olan dikdörtgen tarlanın her m²'sinden 3 kg ürün alınıyor. Tarladan kaç kg ürün alınır?",
+    "choices": [
+      "280",
+      "204",
+      "840",
+      "102"
+    ],
+    "answer": 2,
+    "explanation": "Tarlanın alanı 20 × 14 = 280 m²'dir. Ürün miktarı 280 × 3 = 840 kg olur."
+  },
+  {
+    "id": "mat-5-3-e08",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir dikdörtgenin çevresi 40 cm, kısa kenarı 8 cm'dir. Bu dikdörtgenin alanı kaç cm²'dir?",
+    "choices": [
+      "96",
+      "256",
+      "320",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "İki kenarın toplamı çevrenin yarısıdır: 20 cm. Uzun kenar 20 − 8 = 12 cm, alan 8 × 12 = 96 cm² olur."
+  },
+  {
+    "id": "mat-5-3-e09",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1 m kaç milimetredir?",
+    "choices": [
+      "1 000",
+      "100",
+      "10",
+      "10 000"
+    ],
+    "answer": 0,
+    "explanation": "1 m = 100 cm ve 1 cm = 10 mm'dir. 100 × 10 = 1 000 mm olur."
+  },
+  {
+    "id": "mat-5-3-e10",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "450 cm kaç metredir?",
+    "choices": [
+      "45",
+      "0,45",
+      "4 500",
+      "4,5"
+    ],
+    "answer": 3,
+    "explanation": "Santimetre metreye çevrilirken 100'e bölünür: 450 ÷ 100 = 4,5 m."
+  },
+  {
+    "id": "mat-5-3-e11",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2 km 80 m kaç metredir?",
+    "choices": [
+      "2 800",
+      "280",
+      "2 080",
+      "20 080"
+    ],
+    "answer": 2,
+    "explanation": "2 km = 2 000 m'dir. 2 000 + 80 = 2 080 m olur."
+  },
+  {
+    "id": "mat-5-3-e12",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3 m 25 cm ile 1 m 90 cm'nin toplamı kaç santimetredir?",
+    "choices": [
+      "415",
+      "515",
+      "505",
+      "5 150"
+    ],
+    "answer": 1,
+    "explanation": "3 m 25 cm = 325 cm, 1 m 90 cm = 190 cm'dir. 325 + 190 = 515 cm."
+  },
+  {
+    "id": "mat-5-3-e13",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir koşucu 400 m uzunluğundaki pistte 12 tur koşuyor. Koşucu toplam kaç km koşmuştur?",
+    "choices": [
+      "48",
+      "4 800",
+      "0,48",
+      "4,8"
+    ],
+    "answer": 3,
+    "explanation": "Toplam yol 400 × 12 = 4 800 m'dir. Metre kilometreye çevrilirken 1 000'e bölünür: 4,8 km."
+  },
+  {
+    "id": "mat-5-3-e14",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir kenarı 1 cm olan 24 kare yan yana konularak boşluksuz bir dikdörtgen oluşturuluyor. Dikdörtgenin alanı kaç cm²'dir?",
+    "choices": [
+      "24",
+      "48",
+      "12",
+      "96"
+    ],
+    "answer": 0,
+    "explanation": "Her birim karenin alanı 1 cm²'dir. 24 birim kareden oluşan şeklin alanı 24 cm²'dir."
+  },
+  {
+    "id": "mat-5-3-e15",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Alanı 36 cm² ve kenar uzunlukları cm cinsinden doğal sayı olan dikdörtgenlerden çevresi en büyük olanın çevresi kaç cm'dir?",
+    "choices": [
+      "24",
+      "74",
+      "40",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "Kenarlar 1 ve 36, 2 ve 18, 3 ve 12, 4 ve 9, 6 ve 6 olabilir. En büyük çevre 1 × 36 dikdörtgenindedir: 2 × (1 + 36) = 74 cm."
+  },
+  {
+    "id": "mat-5-3-e16",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çevresi 20 cm olan, kenarları cm cinsinden doğal sayı olan dikdörtgen ya da karelerden alanı en büyük olanınki kaç cm²'dir?",
+    "choices": [
+      "24",
+      "21",
+      "25",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "Kenarlar toplamı 10 olmalıdır: 1-9, 2-8, 3-7, 4-6, 5-5. Alanlar 9, 16, 21, 24, 25'tir. En büyüğü 5 × 5 karesinin alanı, 25 cm²'dir."
+  },
+  {
+    "id": "mat-5-3-e17",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir karenin kenar uzunluğu 2 katına çıkarılırsa çevresi nasıl değişir?",
+    "choices": [
+      "2 katına çıkar",
+      "4 katına çıkar",
+      "Değişmez",
+      "Yarıya iner"
+    ],
+    "answer": 0,
+    "explanation": "Çevre 4 × kenar olduğundan kenar 2 katına çıkınca çevre de 2 katına çıkar."
+  },
+  {
+    "id": "mat-5-3-e18",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir karenin kenar uzunluğu 2 katına çıkarılırsa alanı nasıl değişir?",
+    "choices": [
+      "2 katına çıkar",
+      "8 katına çıkar",
+      "4 katına çıkar",
+      "Değişmez"
+    ],
+    "answer": 2,
+    "explanation": "Kenarı 3 cm olan karenin alanı 9 cm², kenarı 6 cm olanınki 36 cm²'dir. Alan 2 × 2 = 4 katına çıkar."
+  },
+  {
+    "id": "mat-5-3-e19",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenarları 9 cm ve 4 cm olan dikdörtgenle aynı alana sahip karenin bir kenarı kaç cm'dir?",
+    "choices": [
+      "13",
+      "6",
+      "36",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Dikdörtgenin alanı 9 × 4 = 36 cm²'dir. 6 × 6 = 36 olduğundan karenin bir kenarı 6 cm'dir."
+  },
+  {
+    "id": "mat-5-3-e20",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenarları 5 m ve 4 m olan dikdörtgen odanın tabanına m²'si 120 TL olan parke döşenecektir. Parke kaç TL tutar?",
+    "choices": [
+      "2 160",
+      "1 080",
+      "600",
+      "2 400"
+    ],
+    "answer": 3,
+    "explanation": "Odanın alanı 5 × 4 = 20 m²'dir. Parke 20 × 120 = 2 400 TL tutar."
+  },
+  {
+    "id": "mat-5-3-e21",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir karenin alanı nasıl bulunur?",
+    "choices": [
+      "Bir kenar uzunluğu 4 ile çarpılır",
+      "Bir kenar uzunluğu kendisiyle çarpılır",
+      "Bir kenar uzunluğu 2 ile çarpılır",
+      "Bir kenar uzunluğu 2'ye bölünür"
+    ],
+    "answer": 1,
+    "explanation": "Karenin alanı kenar × kenar ile bulunur. Bir kenarı 4 ile çarpmak çevreyi verir."
+  },
+  {
+    "id": "mat-5-3-e22",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3,6 m uzunluğundaki bir ip 9 eş parçaya bölünüyor. Bir parça kaç cm'dir?",
+    "choices": [
+      "4",
+      "0,4",
+      "400",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "3,6 m = 360 cm'dir. 360 ÷ 9 = 40 cm olur."
+  },
+  {
+    "id": "mat-5-3-e23",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kenarı 10 cm olan kare kâğıdın her köşesinden kenarı 2 cm olan birer kare kesiliyor. Kalan kâğıdın alanı kaç cm²'dir?",
+    "choices": [
+      "92",
+      "96",
+      "84",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "Kâğıdın alanı 10 × 10 = 100 cm²'dir. Kesilen 4 karenin alanı 4 × (2 × 2) = 16 cm²'dir. Kalan alan 100 − 16 = 84 cm²."
+  },
+  {
+    "id": "mat-5-3-e24",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kenarı 10 cm olan kare kâğıdın her köşesinden kenarı 2 cm olan birer kare kesiliyor. Kalan şeklin çevresi kaç cm'dir?",
+    "choices": [
+      "40",
+      "32",
+      "24",
+      "48"
+    ],
+    "answer": 0,
+    "explanation": "Her köşede dışarıdan kaybolan 2 + 2 cm'lik kenarın yerine içeride 2 + 2 cm'lik yeni kenar oluşur. Bu yüzden çevre değişmez: 4 × 10 = 40 cm."
+  },
+  {
+    "id": "mat-5-3-e25",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çevresi 36 m olan kare bahçenin kenarlarına, köşelerden başlayarak 2 m arayla direk dikilecektir. Kaç direk gerekir?",
+    "choices": [
+      "19",
+      "18",
+      "17",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Kapalı bir şeklin çevresinde direk sayısı, çevrenin aralık uzunluğuna bölümüdür: 36 ÷ 2 = 18 direk."
+  },
+  {
+    "id": "mat-5-3-e26",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir uzunluk ölçme birimi değildir?",
+    "choices": [
+      "Metre",
+      "Santimetre",
+      "Kilometre",
+      "Kilogram"
+    ],
+    "answer": 3,
+    "explanation": "Kilogram bir kütle (tartma) birimidir. Metre, santimetre ve kilometre uzunluk birimidir."
+  },
+  {
+    "id": "mat-5-3-e27",
+    "unit": "mat-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kenarları 8 cm ve 5 cm olan iki eş dikdörtgen uzun kenarlarından birleştirilerek tek dikdörtgen yapılıyor. Yeni dikdörtgenin çevresi kaç cm'dir?",
+    "choices": [
+      "36",
+      "52",
+      "42",
+      "26"
+    ],
+    "answer": 0,
+    "explanation": "Uzun kenarlar yan yana gelince yeni dikdörtgenin kenarları 8 cm ve 5 + 5 = 10 cm olur. Çevre 2 × (8 + 10) = 36 cm."
+  },
+  {
+    "id": "mat-5-4-e01",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "7/9 − 4/9 işleminin sonucu kaçtır?",
+    "choices": [
+      "11/9",
+      "3/9",
+      "3/18",
+      "4/9"
+    ],
+    "answer": 1,
+    "explanation": "Paydaları eşit kesirlerde paylar çıkarılır, payda aynen yazılır: (7 − 4)/9 = 3/9."
+  },
+  {
+    "id": "mat-5-4-e02",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "3/4 + 5/8 işleminin sonucu kaçtır?",
+    "choices": [
+      "8/12",
+      "8/8",
+      "15/32",
+      "11/8"
+    ],
+    "answer": 3,
+    "explanation": "Paydalar eşitlenir: 3/4 = 6/8. Sonra 6/8 + 5/8 = 11/8 olur."
+  },
+  {
+    "id": "mat-5-4-e03",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "5/6 − 1/3 işleminin sonucu kaçtır?",
+    "choices": [
+      "1/2",
+      "4/6",
+      "4/3",
+      "1/6"
+    ],
+    "answer": 0,
+    "explanation": "1/3 = 2/6'dır. 5/6 − 2/6 = 3/6 = 1/2 olur."
+  },
+  {
+    "id": "mat-5-4-e04",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "23/6 bileşik kesrinin tam sayılı kesir olarak yazılışı hangisidir?",
+    "choices": [
+      "5 tam 3/6",
+      "2 tam 5/6",
+      "3 tam 5/6",
+      "3 tam 2/6"
+    ],
+    "answer": 2,
+    "explanation": "23 ÷ 6 işleminde bölüm 3, kalan 5'tir. Bölüm tam kısım, kalan pay olur: 3 tam 5/6."
+  },
+  {
+    "id": "mat-5-4-e05",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "4 tam 2/7 kesrinin bileşik kesir olarak yazılışı hangisidir?",
+    "choices": [
+      "8/7",
+      "30/7",
+      "13/7",
+      "28/7"
+    ],
+    "answer": 1,
+    "explanation": "Tam kısım payda ile çarpılıp paya eklenir: 4 × 7 + 2 = 30. Sonuç 30/7."
+  },
+  {
+    "id": "mat-5-4-e06",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir sınıftaki 32 öğrencinin 3/8'i gözlüklüdür. Bu sınıfta gözlük takmayan kaç öğrenci vardır?",
+    "choices": [
+      "12",
+      "24",
+      "8",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "32'nin 1/8'i 4, 3/8'i 12'dir. Gözlüklü 12 öğrenci varsa gözlüksüz 32 − 12 = 20 öğrenci vardır."
+  },
+  {
+    "id": "mat-5-4-e07",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi kesir 1/2'den büyüktür?",
+    "choices": [
+      "4/9",
+      "3/7",
+      "5/9",
+      "6/13"
+    ],
+    "answer": 2,
+    "explanation": "Payın iki katı paydadan büyükse kesir 1/2'den büyüktür. 5 × 2 = 10 > 9 olduğu için 5/9 > 1/2'dir; diğerlerinde payın iki katı paydadan küçüktür."
+  },
+  {
+    "id": "mat-5-4-e08",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3/5, 3/7, 3/4 ve 3/8 kesirlerinden en büyüğü hangisidir?",
+    "choices": [
+      "3/4",
+      "3/5",
+      "3/7",
+      "3/8"
+    ],
+    "answer": 0,
+    "explanation": "Payları eşit kesirlerde paydası küçük olan daha büyüktür; bütün daha az parçaya bölünür. En küçük payda 4 olduğundan 3/4 en büyüktür."
+  },
+  {
+    "id": "mat-5-4-e09",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "2/3 kesrine denk olan ve paydası 21 olan kesrin payı kaçtır?",
+    "choices": [
+      "7",
+      "14",
+      "20",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "3'ten 21'e çıkmak için payda 7 ile çarpılır. Pay da 7 ile çarpılır: 2 × 7 = 14. Kesir 14/21'dir."
+  },
+  {
+    "id": "mat-5-4-e10",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "0,7 ondalık gösteriminin kesir olarak yazılışı hangisidir?",
+    "choices": [
+      "7/10",
+      "7/100",
+      "1/7",
+      "70/10"
+    ],
+    "answer": 0,
+    "explanation": "0,7 \"sıfır tam onda yedi\" diye okunur ve 7/10 kesrine eşittir."
+  },
+  {
+    "id": "mat-5-4-e11",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "35/100 kesrinin ondalık gösterimi hangisidir?",
+    "choices": [
+      "3,5",
+      "0,035",
+      "35",
+      "0,35"
+    ],
+    "answer": 3,
+    "explanation": "Paydası 100 olan kesirlerde virgülden sonra iki basamak olur: 35/100 = 0,35."
+  },
+  {
+    "id": "mat-5-4-e12",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2,08 ondalık gösteriminde 8 rakamı hangi basamaktadır?",
+    "choices": [
+      "Onda birler",
+      "Birler",
+      "Yüzde birler",
+      "Binde birler"
+    ],
+    "answer": 2,
+    "explanation": "Virgülden sonraki ilk basamak onda birler, ikinci basamak yüzde birlerdir. 8 ikinci basamakta olduğundan yüzde birler basamağındadır."
+  },
+  {
+    "id": "mat-5-4-e13",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sıralama doğrudur?",
+    "choices": [
+      "0,45 < 0,3 < 0,5",
+      "0,3 < 0,45 < 0,5",
+      "0,5 < 0,45 < 0,3",
+      "0,3 < 0,5 < 0,45"
+    ],
+    "answer": 1,
+    "explanation": "Onda birler basamakları karşılaştırılır: 0,3'te 3, 0,45'te 4, 0,5'te 5 onda bir vardır. Doğru sıra 0,3 < 0,45 < 0,5'tir."
+  },
+  {
+    "id": "mat-5-4-e14",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "4,6 + 2,75 işleminin sonucu kaçtır?",
+    "choices": [
+      "7,35",
+      "7,81",
+      "6,35",
+      "7,30"
+    ],
+    "answer": 0,
+    "explanation": "Virgüller alt alta gelecek şekilde yazılır: 4,60 + 2,75 = 7,35."
+  },
+  {
+    "id": "mat-5-4-e15",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "8 − 3,25 işleminin sonucu kaçtır?",
+    "choices": [
+      "5,25",
+      "5,75",
+      "4,85",
+      "4,75"
+    ],
+    "answer": 3,
+    "explanation": "8 = 8,00 olarak yazılır. 8,00 − 3,25 = 4,75 olur."
+  },
+  {
+    "id": "mat-5-4-e16",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "%85 ifadesinin ondalık gösterimi hangisidir?",
+    "choices": [
+      "8,5",
+      "0,085",
+      "0,85",
+      "85"
+    ],
+    "answer": 2,
+    "explanation": "%85 = 85/100 = 0,85'tir."
+  },
+  {
+    "id": "mat-5-4-e17",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "400 sayısının %15'i kaçtır?",
+    "choices": [
+      "6",
+      "45",
+      "385",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "400'ün %1'i 4'tür. %15'i ise 15 × 4 = 60 olur."
+  },
+  {
+    "id": "mat-5-4-e18",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fiyatı 240 TL olan bir oyuncağa %10 indirim yapılıyor. Oyuncağın indirimli fiyatı kaç TL olur?",
+    "choices": [
+      "24",
+      "230",
+      "216",
+      "264"
+    ],
+    "answer": 2,
+    "explanation": "240'ın %10'u 24 TL'dir. İndirimli fiyat 240 − 24 = 216 TL olur."
+  },
+  {
+    "id": "mat-5-4-e19",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "120 sayfalık bir kitabın %40'ını okuyan Zeynep'in okuması gereken kaç sayfa kalmıştır?",
+    "choices": [
+      "48",
+      "72",
+      "80",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "120'nin %40'ı 48 sayfadır. Kalan sayfa sayısı 120 − 48 = 72'dir."
+  },
+  {
+    "id": "mat-5-4-e20",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir pizzanın 3/8'ini Can, 2/8'ini Ece yemiştir. Pizzanın ne kadarı kalmıştır?",
+    "choices": [
+      "3/8",
+      "5/8",
+      "1/8",
+      "5/16"
+    ],
+    "answer": 0,
+    "explanation": "Yenen kısım 3/8 + 2/8 = 5/8'dir. Bütün 8/8 olduğundan kalan 8/8 − 5/8 = 3/8 olur."
+  },
+  {
+    "id": "mat-5-4-e21",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir bidonun 2/5'i su ile doludur. Bidona 9 litre su daha eklenince bidon tamamen doluyor. Bidon kaç litre su alır?",
+    "choices": [
+      "9",
+      "6",
+      "45",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "Boş kısım 1 − 2/5 = 3/5'tir ve 9 litredir. 1/5'i 3 litre, tamamı 5 × 3 = 15 litredir."
+  },
+  {
+    "id": "mat-5-4-e22",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sayı doğrusunda 0 ile 1 arası 5 eş parçaya bölünüyor. 0'dan başlayıp 3 parça ilerlenen nokta hangi kesri gösterir?",
+    "choices": [
+      "1/3",
+      "3/5",
+      "3/6",
+      "2/5"
+    ],
+    "answer": 1,
+    "explanation": "Bütün 5 eş parçaya bölündüğünden her parça 1/5'tir. 3 parça ilerlenince 3/5 noktasına gelinir."
+  },
+  {
+    "id": "mat-5-4-e23",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi kesir 0,25 ile 0,5 arasındadır?",
+    "choices": [
+      "1/5",
+      "3/5",
+      "2/5",
+      "1/10"
+    ],
+    "answer": 2,
+    "explanation": "2/5 = 0,4'tür ve 0,25 ile 0,5 arasındadır. 1/5 = 0,2; 3/5 = 0,6; 1/10 = 0,1 bu aralıkta değildir."
+  },
+  {
+    "id": "mat-5-4-e24",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1/4 + 1/4 + 1/4 + 1/4 toplamı kaçtır?",
+    "choices": [
+      "1",
+      "4/16",
+      "1/16",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Dört tane çeyrek bir bütünü oluşturur: 4/4 = 1."
+  },
+  {
+    "id": "mat-5-4-e25",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aynı bütünün 1/3'ü ile 2/6'sı için hangisi doğrudur?",
+    "choices": [
+      "1/3'ü daha büyüktür",
+      "2/6'sı daha büyüktür",
+      "Karşılaştırılamaz",
+      "Birbirine eşittir"
+    ],
+    "answer": 3,
+    "explanation": "1/3'ün payı ve paydası 2 ile çarpılınca 2/6 elde edilir. Denk kesirler aynı miktarı gösterir."
+  },
+  {
+    "id": "mat-5-4-e26",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ece parasının 1/4'ü ile kitap, 1/2'si ile ayakkabı aldı ve 50 TL'si kaldı. Ece'nin başta kaç TL'si vardı?",
+    "choices": [
+      "200",
+      "150",
+      "100",
+      "250"
+    ],
+    "answer": 0,
+    "explanation": "Harcanan kısım 1/4 + 2/4 = 3/4'tür; kalan 1/4'ü 50 TL'dir. Paranın tamamı 4 × 50 = 200 TL'dir."
+  },
+  {
+    "id": "mat-5-4-e27",
+    "unit": "mat-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "0,6 + 0,25 toplamının yüzde olarak gösterimi hangisidir?",
+    "choices": [
+      "%31",
+      "%8,5",
+      "%85",
+      "%58"
+    ],
+    "answer": 2,
+    "explanation": "0,60 + 0,25 = 0,85'tir. 0,85 = 85/100 = %85 olur."
+  },
+  {
+    "id": "mat-5-5-e01",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çetele tablosunda her 5 sayım bir demet olarak çizilir. 4 demet ve 3 çizgi kaç sayımı gösterir?",
+    "choices": [
+      "43",
+      "7",
+      "23",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "Her demet 5 sayımdır: 4 × 5 = 20. Kalan 3 çizgi eklenince 20 + 3 = 23 olur."
+  },
+  {
+    "id": "mat-5-5-e02",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sınıftaki öğrencilerin en sevdiği meyveyi öğrenmek için en uygun veri toplama yolu hangisidir?",
+    "choices": [
+      "Manavdaki fiyatlara bakmak",
+      "Ders kitabını incelemek",
+      "Meyvelerin ağırlığını ölçmek",
+      "Öğrencilere anket uygulamak"
+    ],
+    "answer": 3,
+    "explanation": "Kişilerin görüş ve tercihlerini öğrenmek için onlara soru sorulur; bunun düzenli yolu ankettir."
+  },
+  {
+    "id": "mat-5-5-e03",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi veri toplanarak cevaplanan bir araştırma sorusu değildir?",
+    "choices": [
+      "Türkiye'nin başkenti neresidir?",
+      "Sınıfımızdaki öğrenciler okula nasıl geliyor?",
+      "Okulumuzdaki öğrenciler günde kaç saat uyuyor?",
+      "Sınıfımızda en çok hangi renk seviliyor?"
+    ],
+    "answer": 0,
+    "explanation": "Başkentin neresi olduğu tek bir bilgidir; öğrenmek için veri toplamaya gerek yoktur. Diğer sorular farklı kişilerden veri toplamayı gerektirir."
+  },
+  {
+    "id": "mat-5-5-e04",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sütun grafiğinde sütunların yüksekliği neyi gösterir?",
+    "choices": [
+      "Grupların adlarını",
+      "Her gruptaki veri sayısını",
+      "Verilerin toplandığı tarihi",
+      "Araştırmanın sorusunu"
+    ],
+    "answer": 1,
+    "explanation": "Sütun ne kadar uzunsa o gruptaki veri sayısı (sıklık) o kadar fazladır. Grup adları eksen üzerine yazılır."
+  },
+  {
+    "id": "mat-5-5-e05",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ankette 15 öğrenci okula yürüyerek, 8'i servisle, 4'ü otobüsle geldiğini söylemiştir. Yürüyerek gelenler diğerlerinin toplamından kaç fazladır?",
+    "choices": [
+      "7",
+      "3",
+      "11",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "Servis ve otobüsle gelenler 8 + 4 = 12 kişidir. Yürüyerek gelenler 15 − 12 = 3 kişi fazladır."
+  },
+  {
+    "id": "mat-5-5-e06",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sıklık tablosunda kırmızı 7, mavi 11, yeşil 6, sarı 9 kez seçilmiştir. En az seçilen renk hangisidir?",
+    "choices": [
+      "Yeşil",
+      "Kırmızı",
+      "Mavi",
+      "Sarı"
+    ],
+    "answer": 0,
+    "explanation": "Sıklıkların en küçüğü 6'dır ve yeşile aittir."
+  },
+  {
+    "id": "mat-5-5-e07",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ankette kırmızı 7, mavi 11, yeşil 6 ve sarı 9 kez seçilmiştir. En çok ve en az seçilen renklerin sıklıkları farkı kaçtır?",
+    "choices": [
+      "4",
+      "2",
+      "17",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "En çok seçilen mavi (11), en az seçilen yeşildir (6). Fark 11 − 6 = 5'tir."
+  },
+  {
+    "id": "mat-5-5-e08",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir şekil grafiğinde her ★ 4 öğrenciyi gösteriyor. Bir satırda 6 ★ varsa bu satır kaç öğrenciyi gösterir?",
+    "choices": [
+      "10",
+      "6",
+      "24",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "Her simge 4 öğrenci olduğundan 6 simge 6 × 4 = 24 öğrenciyi gösterir."
+  },
+  {
+    "id": "mat-5-5-e09",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir şekil grafiğinde her ● 10 kitabı gösteriyor. 35 kitabı göstermek için kaç ● çizilmelidir?",
+    "choices": [
+      "35 ●",
+      "3 ●",
+      "4 ●",
+      "3 tam ve bir yarım ●"
+    ],
+    "answer": 3,
+    "explanation": "30 kitap için 3 tam simge çizilir. Kalan 5 kitap, 10'un yarısı olduğundan yarım simgeyle gösterilir."
+  },
+  {
+    "id": "mat-5-5-e10",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir istatistiksel araştırmada ilk yapılması gereken nedir?",
+    "choices": [
+      "Grafik çizmek",
+      "Sonuçları yorumlamak",
+      "Araştırma sorusunu belirlemek",
+      "Sıklık tablosu oluşturmak"
+    ],
+    "answer": 2,
+    "explanation": "Neyi öğrenmek istediğimizi bilmeden veri toplayamayız. Süreç araştırma sorusunun belirlenmesiyle başlar."
+  },
+  {
+    "id": "mat-5-5-e11",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İstatistiksel araştırma sürecinin doğru sıralaması hangisidir?",
+    "choices": [
+      "Veri toplama, soru, yorumlama, düzenleme ve gösterme",
+      "Soru, veri toplama, düzenleme ve gösterme, yorumlama",
+      "Yorumlama, soru, veri toplama, düzenleme ve gösterme",
+      "Soru, düzenleme ve gösterme, veri toplama, yorumlama"
+    ],
+    "answer": 1,
+    "explanation": "Önce soru belirlenir, sonra veri toplanır, veriler tablo ve grafikle düzenlenip gösterilir, en son sonuçlar yorumlanır."
+  },
+  {
+    "id": "mat-5-5-e12",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıftaki fasulye fidelerinin her gün kaç cm uzadığını öğrenmek için hangi yöntem uygundur?",
+    "choices": [
+      "Gözlem yapıp ölçüm kaydetmek",
+      "Anket uygulamak",
+      "Arkadaşlara görüş sormak",
+      "Tahmin yürütmek"
+    ],
+    "answer": 0,
+    "explanation": "Bitkinin boyu kişilere sorularak değil, düzenli ölçülüp kaydedilerek öğrenilir. Bu, gözlem ve ölçme yoluyla veri toplamadır."
+  },
+  {
+    "id": "mat-5-5-e13",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi sayısal bir veridir?",
+    "choices": [
+      "En sevdiği renk: mavi",
+      "Bir öğrencinin boyu: 142 cm",
+      "Doğduğu şehir: İzmir",
+      "Göz rengi: kahverengi"
+    ],
+    "answer": 1,
+    "explanation": "Sayısal veri, ölçme ya da sayma ile elde edilen sayılardır. Boy ölçülerek elde edilir; renk ve şehir kategorik verilerdir."
+  },
+  {
+    "id": "mat-5-5-e14",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi kategorik (sayısal olmayan) bir veridir?",
+    "choices": [
+      "Haftalık okunan sayfa sayısı",
+      "Kardeş sayısı",
+      "Günlük uyku süresi",
+      "En sevilen spor dalı"
+    ],
+    "answer": 3,
+    "explanation": "En sevilen spor dalı futbol, voleybol gibi kategorilerle ifade edilir. Diğerleri sayma ya da ölçmeyle elde edilen sayılardır."
+  },
+  {
+    "id": "mat-5-5-e15",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir sütun grafiğinde futbol sütunu 18'e, basketbol sütunu 12'ye kadar uzanıyor. Futbolu seçenler kaç kişi fazladır?",
+    "choices": [
+      "30",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Futbolu seçen 18, basketbolu seçen 12 kişidir. Fark 18 − 12 = 6'dır."
+  },
+  {
+    "id": "mat-5-5-e16",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sütun grafiğinin dikey ekseni 0'dan başlayıp 2'şer artıyor. Bir sütun 14 ile 16 çizgilerinin tam ortasında bitiyorsa kaç veriyi gösterir?",
+    "choices": [
+      "15",
+      "14",
+      "16",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "14 ile 16'nın tam ortası 15'tir. Eksen 2'şer arttığından aradaki tek sayılar çizgilerin ortasına düşer."
+  },
+  {
+    "id": "mat-5-5-e17",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi cevabı yönlendirmeyen bir anket sorusudur?",
+    "choices": [
+      "Haftada kaç saat kitap okursun?",
+      "Kitap okumanın faydalı olduğunu düşünmüyor musun?",
+      "Herkes gibi sen de kitap okumayı sever misin?",
+      "Kitap okumak sıkıcı bir uğraş değil mi?"
+    ],
+    "answer": 0,
+    "explanation": "İyi bir anket sorusu açık olur ve kişiyi belli bir cevaba yöneltmez. Diğer sorular cevabı önceden ima ettiği için verileri bozar."
+  },
+  {
+    "id": "mat-5-5-e18",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sıklık tablosuna göre 5 öğrencinin 1, 8 öğrencinin 2, 3 öğrencinin 3 kardeşi vardır. Bu öğrencilerin toplam kardeş sayısı kaçtır?",
+    "choices": [
+      "16",
+      "30",
+      "6",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "5 × 1 + 8 × 2 + 3 × 3 = 5 + 16 + 9 = 30 kardeş vardır. 16 ise öğrenci sayısıdır."
+  },
+  {
+    "id": "mat-5-5-e19",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tabloya göre 5 öğrencinin 1, 8 öğrencinin 2, 3 öğrencinin 3 kardeşi vardır. En fazla sayıda öğrencinin kaç kardeşi vardır?",
+    "choices": [
+      "8",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "En büyük sıklık 8'dir ve bu 8 öğrencinin her birinin 2 kardeşi vardır."
+  },
+  {
+    "id": "mat-5-5-e20",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "28 öğrencinin katıldığı ankette 13 öğrenci kedi, 9 öğrenci köpek, kalanlar kuş seçmiştir. Kuş seçen kaç öğrenci vardır?",
+    "choices": [
+      "22",
+      "4",
+      "6",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Kedi ve köpek seçenler 13 + 9 = 22 kişidir. Kuş seçenler 28 − 22 = 6 kişidir."
+  },
+  {
+    "id": "mat-5-5-e21",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir fırında farklı simit çeşitlerinden kaçar tane satıldığını karşılaştırmak için hangi gösterim en uygundur?",
+    "choices": [
+      "Sayı doğrusu",
+      "Venn şeması",
+      "Örüntü tablosu",
+      "Sütun grafiği"
+    ],
+    "answer": 3,
+    "explanation": "Gruplara ait sayıları karşılaştırmak için sütun grafiği kullanılır; sütunların boyları bir bakışta karşılaştırılabilir."
+  },
+  {
+    "id": "mat-5-5-e22",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kütüphaneden pazartesi 40, salı 35, çarşamba 50 kitap ödünç alınmıştır. Çarşamba alınan sayı diğer iki günün toplamından kaç eksiktir?",
+    "choices": [
+      "25",
+      "75",
+      "15",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Pazartesi ve salı toplamı 40 + 35 = 75'tir. Çarşamba 50 kitap alındığından fark 75 − 50 = 25'tir."
+  },
+  {
+    "id": "mat-5-5-e23",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mahalledeki ağaç türlerini öğrenmek isteyen Elif için en uygun veri toplama yolu hangisidir?",
+    "choices": [
+      "Arkadaşlarına en sevdikleri ağacı sormak",
+      "Mahalleyi gezip ağaçları gözlemleyerek saymak",
+      "Ansiklopedideki ağaç resimlerine bakmak",
+      "Okul bahçesindeki bir ağacı incelemek"
+    ],
+    "answer": 1,
+    "explanation": "Mahallede gerçekte hangi ağaçların olduğunu öğrenmenin yolu yerinde gözlem yapıp saymaktır. Diğer yollar mahalledeki ağaçlar hakkında veri vermez."
+  },
+  {
+    "id": "mat-5-5-e24",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dört arkadaşın topladığı kitap sayıları 12, 15, 9 ve 14'tür. En çok ve en az kitap toplayanlar arasındaki fark kaçtır?",
+    "choices": [
+      "3",
+      "5",
+      "6",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "En büyük değer 15, en küçük değer 9'dur. 15 − 9 = 6."
+  },
+  {
+    "id": "mat-5-5-e25",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sütun grafiğinde mavi sütun 24, kırmızı sütun 8 kişiyi gösteriyor. Maviyi seçenlerin sayısı kırmızıyı seçenlerin kaç katıdır?",
+    "choices": [
+      "16",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "24 ÷ 8 = 3 olduğundan maviyi seçenler kırmızıyı seçenlerin 3 katıdır."
+  },
+  {
+    "id": "mat-5-5-e26",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Anket sonuçları: elma 9, armut 4, muz 7, çilek 10 kişi. Ankete katılanların kaçta kaçı çileği seçmiştir?",
+    "choices": [
+      "1/10",
+      "1/4",
+      "10/20",
+      "1/3"
+    ],
+    "answer": 3,
+    "explanation": "Ankete 9 + 4 + 7 + 10 = 30 kişi katılmıştır. Çileği seçenler 10/30 = 1/3'tür."
+  },
+  {
+    "id": "mat-5-5-e27",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ulaşım araçları yatay eksende olan bir sütun grafiğinin dikey ekseninde ne gösterilir?",
+    "choices": [
+      "Ulaşım araçlarının adları",
+      "Grafiğin başlığı",
+      "Öğrenci sayıları",
+      "Araştırmanın tarihi"
+    ],
+    "answer": 2,
+    "explanation": "Bir eksende gruplar, diğer eksende o gruplardaki veri sayıları yer alır. Gruplar yatayda ise sayılar dikey eksendedir."
+  },
+  {
+    "id": "mat-5-5-e28",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A takımını 14, B takımını 9 kişi tutuyor. Ankete 6 kişi daha katılıp hepsi B'yi seçerse hangisi doğru olur?",
+    "choices": [
+      "B takımı 1 kişi farkla önde olur",
+      "A takımı 1 kişi farkla önde olur",
+      "İki takım eşit olur",
+      "A takımı 5 kişi farkla önde olur"
+    ],
+    "answer": 0,
+    "explanation": "B takımının taraftarı 9 + 6 = 15 olur. 15 − 14 = 1 olduğundan B takımı 1 kişi farkla önde olur."
+  },
+  {
+    "id": "mat-5-5-e29",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"En sevilen meyveler\" anketinin sütun grafiği için en uygun başlık hangisidir?",
+    "choices": [
+      "Elma",
+      "Sayılar",
+      "Sınıfımızdaki Öğrencilerin En Sevdiği Meyveler",
+      "Grafik"
+    ],
+    "answer": 2,
+    "explanation": "Grafik başlığı, grafiğin neyi gösterdiğini açıkça anlatmalıdır."
+  },
+  {
+    "id": "mat-5-5-e30",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "5-A 45 kg, 5-B 30 kg, 5-C 60 kg atık kâğıt topladı. Hedef 150 kg olduğuna göre kaç kg daha toplanmalıdır?",
+    "choices": [
+      "135",
+      "90",
+      "105",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "Toplanan kâğıt 45 + 30 + 60 = 135 kg'dır. Hedefe ulaşmak için 150 − 135 = 15 kg daha gerekir."
+  },
+  {
+    "id": "mat-5-5-e31",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi durumda veriler anketle değil, gözlemle toplanmalıdır?",
+    "choices": [
+      "Öğrencilerin en sevdiği yemeği öğrenmek",
+      "Kavşaktan 1 saatte geçen araçları saymak",
+      "Velilerin okul hakkındaki görüşünü almak",
+      "Öğretmenlerin en sevdiği kitabı öğrenmek"
+    ],
+    "answer": 1,
+    "explanation": "Geçen araç sayısı kişilere sorularak değil, izlenip sayılarak bulunur. Görüş ve tercihler ise anketle öğrenilir."
+  },
+  {
+    "id": "mat-5-5-e32",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "30 öğrencinin her biri bir oy kullanmıştır. Tiyatro 11, sinema 12 oy almış, kalan oylar müzeye gitmiştir. En az oy alan hangisidir?",
+    "choices": [
+      "Müze",
+      "Tiyatro",
+      "Sinema",
+      "Tiyatro ile müze eşittir"
+    ],
+    "answer": 0,
+    "explanation": "Müzenin oyu 30 − (11 + 12) = 7'dir. 7 oy, 11 ve 12'den az olduğundan en az oyu müze almıştır."
+  },
+  {
+    "id": "mat-5-5-e33",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir sıklık tablosunda bir seçeneğin sıklığı 0 ise bu ne anlama gelir?",
+    "choices": [
+      "Herkes o seçeneği seçmiştir",
+      "O seçeneği seçen kimse yoktur",
+      "Veriler yanlış toplanmıştır",
+      "O seçenek en çok seçilendir"
+    ],
+    "answer": 1,
+    "explanation": "Sıklık, bir seçeneğin kaç kez seçildiğidir. Sıklığın 0 olması o seçeneği hiç kimsenin seçmediğini gösterir."
+  },
+  {
+    "id": "mat-5-5-e34",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ankette 16 kişi \"Evet\", 9 kişi \"Hayır\", 5 kişi \"Kararsızım\" demiştir. Katılanların yarısından fazlası hangi cevabı vermiştir?",
+    "choices": [
+      "Hayır",
+      "Kararsızım",
+      "Hayır ve Kararsızım",
+      "Evet"
+    ],
+    "answer": 3,
+    "explanation": "Katılımcı sayısı 16 + 9 + 5 = 30'dur; yarısı 15'tir. 16 > 15 olduğundan yarıdan fazlası \"Evet\" demiştir."
+  },
+  {
+    "id": "mat-5-5-e35",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir sütun grafiğindeki 4 sütunun gösterdiği değerlerin toplamı 60'tır. Üç sütun 12, 18 ve 15'i gösteriyorsa dördüncü sütun kaçı gösterir?",
+    "choices": [
+      "15",
+      "45",
+      "25",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Üç sütunun toplamı 12 + 18 + 15 = 45'tir. Dördüncü sütun 60 − 45 = 15'i gösterir."
+  },
+  {
+    "id": "mat-5-5-e36",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Sınıfımızda en çok sevilen hayvan kedidir.\" sonucuna varmak araştırma sürecinin hangi aşamasıdır?",
+    "choices": [
+      "Soru oluşturma",
+      "Veri toplama",
+      "Sonuçları yorumlama",
+      "Verileri düzenleme"
+    ],
+    "answer": 2,
+    "explanation": "Tablo ve grafiklerden bir sonuç çıkarmak sürecin son aşaması olan yorumlamadır."
+  },
+  {
+    "id": "mat-5-5-e37",
+    "unit": "mat-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okul kantininde en çok satılan yiyeceği öğrenmek için en güvenilir veri kaynağı hangisidir?",
+    "choices": [
+      "Bir öğrencinin tahmini",
+      "Yemek kitabındaki tarifler",
+      "Kantinin satış kayıtları",
+      "Televizyon reklamları"
+    ],
+    "answer": 2,
+    "explanation": "Satış kayıtları hangi yiyecekten kaç tane satıldığını doğrudan gösterir; tahminler ve reklamlar gerçek veri değildir."
+  },
+  {
+    "id": "mat-5-6-e01",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2, 9, 16, 23, ... örüntüsünde sıradaki sayı kaçtır?",
+    "choices": [
+      "30",
+      "29",
+      "31",
+      "32"
+    ],
+    "answer": 0,
+    "explanation": "Örüntüde her adımda 7 eklenmektedir: 23 + 7 = 30."
+  },
+  {
+    "id": "mat-5-6-e02",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "100, 92, 84, 76, ... örüntüsünün 7. terimi kaçtır?",
+    "choices": [
+      "60",
+      "52",
+      "44",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "Her adımda 8 çıkarılır: 76'dan sonra 68 (5.), 60 (6.), 52 (7.) gelir."
+  },
+  {
+    "id": "mat-5-6-e03",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3, 6, 12, 24, ... örüntüsünün 6. terimi kaçtır?",
+    "choices": [
+      "48",
+      "36",
+      "192",
+      "96"
+    ],
+    "answer": 3,
+    "explanation": "Her terim bir öncekinin 2 katıdır: 5. terim 48, 6. terim 96'dır."
+  },
+  {
+    "id": "mat-5-6-e04",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1, 4, 9, 16, ... örüntüsünde sıradaki sayı kaçtır?",
+    "choices": [
+      "23",
+      "20",
+      "25",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Terimler 1², 2², 3², 4² biçimindedir; sıradaki 5² = 25'tir. Ayrıca farklar 3, 5, 7 diye artıp sonra 9 olur."
+  },
+  {
+    "id": "mat-5-6-e05",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuralı \"adım sayısının 4 katının 3 eksiği\" olan örüntünün 8. adımı kaçtır?",
+    "choices": [
+      "29",
+      "35",
+      "32",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "8. adım için 4 × 8 − 3 = 32 − 3 = 29 bulunur."
+  },
+  {
+    "id": "mat-5-6-e06",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "5, 9, 13, 17, ... örüntüsünün kuralı hangisidir?",
+    "choices": [
+      "Adım sayısının 5 katı",
+      "Adım sayısının 4 katının 1 eksiği",
+      "Adım sayısının 4 katının 1 fazlası",
+      "Adım sayısının 4 fazlası"
+    ],
+    "answer": 2,
+    "explanation": "Terimler 4'er artıyor, kural 4 katı içerir. 1. adım: 4 × 1 + 1 = 5, 2. adım: 4 × 2 + 1 = 9 olduğundan kural 4 katının 1 fazlasıdır."
+  },
+  {
+    "id": "mat-5-6-e07",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kibrit çöpleriyle yan yana kareler yapılıyor: 1 kare 4, 2 kare 7, 3 kare 10 çöp gerektiriyor. 12 kare için kaç çöp gerekir?",
+    "choices": [
+      "48",
+      "36",
+      "40",
+      "37"
+    ],
+    "answer": 3,
+    "explanation": "İlk kare 4 çöp, sonraki her kare 3 çöp ister. Kural 3 × kare sayısı + 1'dir: 3 × 12 + 1 = 37."
+  },
+  {
+    "id": "mat-5-6-e08",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir örüntüde her adımda 6 eklenmektedir. 1. adım 11 ise 5. adım kaçtır?",
+    "choices": [
+      "41",
+      "35",
+      "30",
+      "29"
+    ],
+    "answer": 1,
+    "explanation": "1. adımdan 5. adıma 4 kez 6 eklenir: 11 + 4 × 6 = 35."
+  },
+  {
+    "id": "mat-5-6-e09",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "□ − 28 = 45 eşitliğinde □ yerine hangi sayı gelmelidir?",
+    "choices": [
+      "17",
+      "73",
+      "63",
+      "83"
+    ],
+    "answer": 1,
+    "explanation": "Çıkarmanın tersi toplamadır: □ = 45 + 28 = 73."
+  },
+  {
+    "id": "mat-5-6-e10",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "72 ÷ □ = 8 eşitliğinde □ kaçtır?",
+    "choices": [
+      "576",
+      "64",
+      "80",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "72 sayısı kaça bölününce 8 bulunur? 72 ÷ 8 = 9 olduğundan □ = 9'dur."
+  },
+  {
+    "id": "mat-5-6-e11",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "9 × 8 = 6 × □ eşitliğinde □ yerine hangi sayı gelmelidir?",
+    "choices": [
+      "11",
+      "72",
+      "12",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Sol taraf 72'dir. 6 × □ = 72 olmalıdır; □ = 72 ÷ 6 = 12."
+  },
+  {
+    "id": "mat-5-6-e12",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "□ × 4 + 7 = 39 eşitliğinde □ kaçtır?",
+    "choices": [
+      "8",
+      "32",
+      "9",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Önce 7 çıkarılır: □ × 4 = 32. Sonra 4'e bölünür: □ = 8."
+  },
+  {
+    "id": "mat-5-6-e13",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "125 + 0 = 125 eşitliği toplama işleminin hangi özelliğini gösterir?",
+    "choices": [
+      "Değişme özelliği",
+      "Birleşme özelliği",
+      "Dağılma özelliği",
+      "Etkisiz eleman"
+    ],
+    "answer": 3,
+    "explanation": "Bir sayıya 0 eklemek sayıyı değiştirmez. 0, toplama işleminin etkisiz elemanıdır."
+  },
+  {
+    "id": "mat-5-6-e14",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "(7 + 5) + 8 = 7 + (5 + 8) eşitliği hangi özelliği gösterir?",
+    "choices": [
+      "Toplamada değişme özelliği",
+      "Çarpmanın dağılma özelliği",
+      "Toplamada birleşme özelliği",
+      "Toplamada etkisiz eleman"
+    ],
+    "answer": 2,
+    "explanation": "Sayılar aynı sırada kalıp yalnızca gruplama değişmiştir; sonuç değişmez. Bu birleşme özelliğidir."
+  },
+  {
+    "id": "mat-5-6-e15",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çarpma işleminin etkisiz elemanı hangisidir?",
+    "choices": [
+      "0",
+      "1",
+      "10",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Bir sayıyı 1 ile çarpmak sayıyı değiştirmez: 37 × 1 = 37. Bu yüzden 1 çarpmanın etkisiz elemanıdır."
+  },
+  {
+    "id": "mat-5-6-e16",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çarpma işleminde yutan eleman hangisidir?",
+    "choices": [
+      "0",
+      "1",
+      "10",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "Hangi sayı 0 ile çarpılırsa çarpılsın sonuç 0 olur. 0, çarpmanın yutan elemanıdır."
+  },
+  {
+    "id": "mat-5-6-e17",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "6 × (10 + 3) işleminin dağılma özelliğiyle yazılışı hangisidir?",
+    "choices": [
+      "6 × 10 + 3",
+      "6 + 10 × 3",
+      "6 × 10 + 6 × 3",
+      "6 × 10 × 3"
+    ],
+    "answer": 2,
+    "explanation": "Parantez dışındaki çarpan, içerideki her terimle ayrı ayrı çarpılır: 6 × 10 + 6 × 3 = 78."
+  },
+  {
+    "id": "mat-5-6-e18",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "15 × 99 işlemini kolayca yapmak için hangi yazım kullanılabilir?",
+    "choices": [
+      "15 × 100 − 1",
+      "15 × 100 − 15 × 1",
+      "15 × 90 + 9",
+      "15 × 100 + 15"
+    ],
+    "answer": 1,
+    "explanation": "99 = 100 − 1'dir. Dağılma özelliğiyle 15 × 100 − 15 × 1 = 1 500 − 15 = 1 485 bulunur."
+  },
+  {
+    "id": "mat-5-6-e19",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dengedeki eşit kollu terazinin bir kefesinde 3 kg ve 5 kg, diğerinde 2 kg ve bir paket vardır. Paket kaç kg'dır?",
+    "choices": [
+      "10",
+      "8",
+      "4",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Sol kefe 3 + 5 = 8 kg'dır. Sağ kefede 2 + paket = 8 olmalıdır; paket 6 kg'dır."
+  },
+  {
+    "id": "mat-5-6-e20",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dengedeki bir terazinin iki kefesine de 4'er kg eklenirse ne olur?",
+    "choices": [
+      "Terazi yine dengede kalır",
+      "Sol kefe ağır basar",
+      "Sağ kefe ağır basar",
+      "Kefeler arasında 8 kg fark oluşur"
+    ],
+    "answer": 0,
+    "explanation": "Eşitliğin iki tarafına aynı miktar eklenirse eşitlik bozulmaz; terazi dengede kalır."
+  },
+  {
+    "id": "mat-5-6-e21",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "a + 12 = 30 ise a + 15 kaçtır?",
+    "choices": [
+      "18",
+      "45",
+      "27",
+      "33"
+    ],
+    "answer": 3,
+    "explanation": "a + 12 = 30 ise a = 18'dir. a + 15 = 18 + 15 = 33. Kısaca 12 yerine 15 eklenince sonuç 3 artar."
+  },
+  {
+    "id": "mat-5-6-e22",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir eşitliğin bir tarafı 3 ile çarpılırsa eşitliğin korunması için ne yapılmalıdır?",
+    "choices": [
+      "Diğer tarafa 3 eklenmelidir",
+      "Diğer taraf 3'e bölünmelidir",
+      "Diğer taraf da 3 ile çarpılmalıdır",
+      "Diğer taraftan 3 çıkarılmalıdır"
+    ],
+    "answer": 2,
+    "explanation": "Eşitliğin korunması için iki tarafa da aynı işlem yapılmalıdır. Bir taraf 3 ile çarpıldıysa diğeri de 3 ile çarpılır."
+  },
+  {
+    "id": "mat-5-6-e23",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir şekil örüntüsünün 1. adımında 2, 2. adımında 4, 3. adımında 6 kare vardır. 15. adımda kaç kare olur?",
+    "choices": [
+      "17",
+      "30",
+      "32",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "Her adımdaki kare sayısı adım sayısının 2 katıdır: 2 × 15 = 30."
+  },
+  {
+    "id": "mat-5-6-e24",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İlk dört terimi 7, 12, 17, 22 olan örüntüde hangi sayı bulunmaz?",
+    "choices": [
+      "45",
+      "52",
+      "77",
+      "102"
+    ],
+    "answer": 0,
+    "explanation": "Terimler 5'er artar ve 5'e bölündüğünde 2 kalanını verir (5'in katlarının 2 fazlası). 52, 77, 102 bu kurala uyar; 45 ise 5'in katıdır."
+  },
+  {
+    "id": "mat-5-6-e25",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sayı 7 ile çarpılıp sonuca 5 eklenince 61 bulunuyor. Bu sayı kaçtır?",
+    "choices": [
+      "56",
+      "8",
+      "9",
+      "66"
+    ],
+    "answer": 1,
+    "explanation": "Tersten gidilir: 61 − 5 = 56, sonra 56 ÷ 7 = 8."
+  },
+  {
+    "id": "mat-5-6-e26",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ardışık iki doğal sayının toplamı 47'dir. Küçük sayı kaçtır?",
+    "choices": [
+      "24",
+      "22",
+      "23",
+      "46"
+    ],
+    "answer": 2,
+    "explanation": "Büyük sayı küçükten 1 fazladır. 47 − 1 = 46, 46 ÷ 2 = 23. Sayılar 23 ve 24'tür."
+  },
+  {
+    "id": "mat-5-6-e27",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elif'in 3 yıl sonraki yaşı 14 olacaktır. Elif'in 5 yıl önceki yaşı kaçtır?",
+    "choices": [
+      "11",
+      "9",
+      "16",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Elif şimdi 14 − 3 = 11 yaşındadır. 5 yıl önce 11 − 5 = 6 yaşındaydı."
+  },
+  {
+    "id": "mat-5-6-e28",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "40, 20, 10, 5, ... örüntüsünde sıradaki terim kaçtır?",
+    "choices": [
+      "2,5",
+      "0",
+      "2",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Her terim bir öncekinin yarısıdır: 5 ÷ 2 = 2,5."
+  },
+  {
+    "id": "mat-5-6-e29",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saat 08.00'de 12 °C olan hava sıcaklığı her saat 2 °C artıyor. Saat 13.00'te sıcaklık kaç °C olur?",
+    "choices": [
+      "24",
+      "20",
+      "26",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "08.00'den 13.00'e 5 saat geçer. Sıcaklık 5 × 2 = 10 °C artar: 12 + 10 = 22 °C."
+  },
+  {
+    "id": "mat-5-6-e30",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Boyu 8 cm olan bir bitki her hafta 3 cm uzuyor. Kaç hafta sonra boyu 26 cm olur?",
+    "choices": [
+      "18",
+      "6",
+      "9",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Bitkinin uzaması gereken miktar 26 − 8 = 18 cm'dir. Her hafta 3 cm uzadığından 18 ÷ 3 = 6 hafta gerekir."
+  },
+  {
+    "id": "mat-5-6-e31",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16 örüntüsüne göre 1 + 3 + 5 + 7 + 9 + 11 toplamı kaçtır?",
+    "choices": [
+      "36",
+      "25",
+      "49",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "İlk n tek sayının toplamı n²'dir. Burada 6 tek sayı toplandığından sonuç 6² = 36'dır."
+  },
+  {
+    "id": "mat-5-6-e32",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "48 × 25 = 25 × □ eşitliğinde □ yerine hangi sayı gelmelidir?",
+    "choices": [
+      "25",
+      "73",
+      "48",
+      "1 200"
+    ],
+    "answer": 2,
+    "explanation": "Çarpmada değişme özelliğine göre çarpanların yeri değişse de sonuç değişmez; □ = 48."
+  },
+  {
+    "id": "mat-5-6-e33",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "25 × 7 × 4 işleminde önce 25 × 4 yapılırsa hangi özellikler kullanılmış olur?",
+    "choices": [
+      "Dağılma ve etkisiz eleman",
+      "Yalnızca dağılma",
+      "Yutan eleman ve değişme",
+      "Değişme ve birleşme"
+    ],
+    "answer": 3,
+    "explanation": "7 ile 4'ün yeri değiştirilir (değişme), sonra 25 ile 4 gruplanır (birleşme): (25 × 4) × 7 = 700."
+  },
+  {
+    "id": "mat-5-6-e34",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "□ + □ + □ = 36 ise □ + 5 kaçtır?",
+    "choices": [
+      "41",
+      "17",
+      "12",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Üç eş sayının toplamı 36 ise bir tanesi 36 ÷ 3 = 12'dir. 12 + 5 = 17."
+  },
+  {
+    "id": "mat-5-6-e35",
+    "unit": "mat-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "2, 5, 11, 23, ... örüntüsünde her terim bir öncekinin 2 katının 1 fazlasıdır. Sıradaki terim kaçtır?",
+    "choices": [
+      "46",
+      "35",
+      "47",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "23'ün 2 katı 46, bir fazlası 47'dir."
+  },
+  {
+    "id": "mat-5-7-e01",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir zar atıldığında üst yüze kaç farklı sayı gelebilir?",
+    "choices": [
+      "5",
+      "12",
+      "6",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Zarın 6 yüzü vardır ve 1, 2, 3, 4, 5, 6 sayılarından biri gelebilir. Olası çıktı sayısı 6'dır."
+  },
+  {
+    "id": "mat-5-7-e02",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir madenî para ve bir zar birlikte atılıyor. Kaç farklı sonuç elde edilebilir?",
+    "choices": [
+      "8",
+      "12",
+      "6",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Paranın 2, zarın 6 çıktısı vardır. Her yazı ya da tura 6 sayıyla eşleşir: 2 × 6 = 12 sonuç."
+  },
+  {
+    "id": "mat-5-7-e03",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Torbada 1'den 10'a kadar numaralı kartlar var. Hangi olay imkânsızdır?",
+    "choices": [
+      "Numarası 12 olan kartın çekilmesi",
+      "Numarası çift olan kartın çekilmesi",
+      "Numarası 10 olan kartın çekilmesi",
+      "Numarası tek olan kartın çekilmesi"
+    ],
+    "answer": 0,
+    "explanation": "Torbada 12 numaralı kart olmadığı için bu kartın çekilmesi hiçbir zaman gerçekleşmez; imkânsız olaydır."
+  },
+  {
+    "id": "mat-5-7-e04",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Torbada 1'den 10'a kadar numaralı kartlar var. Hangi olay kesindir?",
+    "choices": [
+      "Numarası 5'ten büyük kartın çekilmesi",
+      "Numarası çift kartın çekilmesi",
+      "Numarası 10 olan kartın çekilmesi",
+      "Numarası 11'den küçük kartın çekilmesi"
+    ],
+    "answer": 3,
+    "explanation": "Torbadaki bütün kartların numarası 11'den küçüktür. Hangi kart çekilirse çekilsin bu olay gerçekleşir."
+  },
+  {
+    "id": "mat-5-7-e05",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir torbada 4 kırmızı ve 4 mavi top vardır. Kırmızı ya da mavi top çekme için hangisi doğrudur?",
+    "choices": [
+      "Kırmızı daha olasıdır",
+      "Mavi daha olasıdır",
+      "Kırmızı çekmek imkânsızdır",
+      "Eşit olasıdır"
+    ],
+    "answer": 3,
+    "explanation": "Her renkten eşit sayıda top olduğu için iki rengin çekilme olasılığı eşittir."
+  },
+  {
+    "id": "mat-5-7-e06",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "8 eş bölmeli bir çarkın 5 bölmesi yeşil, 2'si sarı, 1'i mordur. Renkler gelme olasılığına göre çoktan aza nasıl sıralanır?",
+    "choices": [
+      "Yeşil, sarı, mor",
+      "Mor, sarı, yeşil",
+      "Sarı, yeşil, mor",
+      "Yeşil, mor, sarı"
+    ],
+    "answer": 0,
+    "explanation": "Bölme sayısı arttıkça o rengin gelme olasılığı artar. 5 > 2 > 1 olduğundan sıralama yeşil, sarı, mordur."
+  },
+  {
+    "id": "mat-5-7-e07",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 3 kırmızı, 7 beyaz top var. Kırmızı ve beyaz çekme olasılıklarının eşit olması için kaç kırmızı top eklenmelidir?",
+    "choices": [
+      "7",
+      "4",
+      "3",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Olasılıkların eşit olması için iki renkten eşit sayıda top olmalıdır. 7 − 3 = 4 kırmızı top eklenmelidir."
+  },
+  {
+    "id": "mat-5-7-e08",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hilesiz bir zar atılıyor. Hangi olayın olma olasılığı en fazladır?",
+    "choices": [
+      "5 gelmesi",
+      "6'dan büyük sayı gelmesi",
+      "3'ten büyük sayı gelmesi",
+      "1 ya da 2 gelmesi"
+    ],
+    "answer": 2,
+    "explanation": "3'ten büyük sayılar 4, 5, 6'dır (3 çıktı). 1 ya da 2 gelmesinin 2, 5 gelmesinin 1 çıktısı vardır; 6'dan büyük sayı gelmesi imkânsızdır."
+  },
+  {
+    "id": "mat-5-7-e09",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hilesiz bir zar atıldığında 2 gelmesi ile 5 gelmesi için ne söylenebilir?",
+    "choices": [
+      "2 gelmesi daha olasıdır",
+      "Eşit olasıdır",
+      "5 gelmesi daha olasıdır",
+      "İkisi de imkânsızdır"
+    ],
+    "answer": 1,
+    "explanation": "Hilesiz zarda her yüzün gelme şansı aynıdır. 2 ve 5'in her birinin birer çıktısı vardır."
+  },
+  {
+    "id": "mat-5-7-e10",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Olasılık çizgisinde imkânsız olay 0, kesin olay 1 ile gösteriliyor. Eşit olası bir olay hangi noktaya yerleşir?",
+    "choices": [
+      "1/2",
+      "0",
+      "1",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": "Eşit olası olay, gerçekleşme ve gerçekleşmeme şansı aynı olan olaydır; 0 ile 1'in tam ortasına, 1/2'ye yerleşir."
+  },
+  {
+    "id": "mat-5-7-e11",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir madenî para art arda iki kez atılıyor. Olası bütün sonuçlar kaç tanedir?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Sonuçlar YY, YT, TY ve TT'dir (Y: yazı, T: tura). Toplam 4 olası sonuç vardır."
+  },
+  {
+    "id": "mat-5-7-e12",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sınıftaki 20 öğrencinin 12'si kız, 8'i erkektir. Rastgele seçilen öğrenci için hangisi doğrudur?",
+    "choices": [
+      "Erkek olması daha olasıdır",
+      "Kız ve erkek olması eşit olasıdır",
+      "Kız olması kesindir",
+      "Kız olması daha olasıdır"
+    ],
+    "answer": 3,
+    "explanation": "Kız öğrenci sayısı erkeklerden fazla olduğu için seçilenin kız olma olasılığı daha yüksektir; ama kesin değildir."
+  },
+  {
+    "id": "mat-5-7-e13",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali parayı 20 kez attı; 11 kez tura, 9 kez yazı geldi. Hangisi doğrudur?",
+    "choices": [
+      "Para kesinlikle hilelidir",
+      "Bu denemelerde tura daha çok gelmiştir",
+      "Bir sonraki atış kesin tura gelir",
+      "Yazı gelmesi imkânsızdır"
+    ],
+    "answer": 1,
+    "explanation": "Az sayıda denemede sonuçlar eşit çıkmayabilir; bu paranın hileli olduğunu göstermez. Yalnızca bu denemelerde turanın daha çok geldiği söylenebilir."
+  },
+  {
+    "id": "mat-5-7-e14",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hilesiz bir zar 60 kez atılıyor. 4 gelmesi yaklaşık kaç kez beklenir?",
+    "choices": [
+      "4",
+      "6",
+      "10",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Her yüzün gelme şansı eşittir; 60 atışta her yüzün yaklaşık 60 ÷ 6 = 10 kez gelmesi beklenir."
+  },
+  {
+    "id": "mat-5-7-e15",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Torbada 5 mavi, 3 yeşil, 5 turuncu ve 2 mor bilye vardır. Hangi iki rengin çekilme olasılığı eşittir?",
+    "choices": [
+      "Mavi ve turuncu",
+      "Mavi ve yeşil",
+      "Yeşil ve mor",
+      "Turuncu ve mor"
+    ],
+    "answer": 0,
+    "explanation": "Mavi ve turuncu bilyelerin sayısı eşittir (5'er). Sayıları eşit olan renklerin çekilme olasılıkları da eşittir."
+  },
+  {
+    "id": "mat-5-7-e16",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi olay olası ama kesin olmayan bir olaydır?",
+    "choices": [
+      "Bir haftanın 7 gün olması",
+      "Bir zar atıldığında 9 gelmesi",
+      "Bir yılın 12 aydan oluşması",
+      "Yarın yağmur yağması"
+    ],
+    "answer": 3,
+    "explanation": "Yağmurun yağması gerçekleşebilir ama kesin değildir. Haftanın 7 gün ve yılın 12 ay olması kesin, zarda 9 gelmesi imkânsızdır."
+  },
+  {
+    "id": "mat-5-7-e17",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 2 kırmızı, 5 mavi ve bir miktar yeşil top var. Yeşil top çekmek en olası olay ise torbada en az kaç yeşil top vardır?",
+    "choices": [
+      "5",
+      "7",
+      "3",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Yeşilin en olası olması için yeşil top sayısı, en kalabalık renk olan maviden (5) fazla olmalıdır. En az 6 yeşil top gerekir."
+  },
+  {
+    "id": "mat-5-7-e18",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eş bölmeli bir çarkta 1'den 8'e kadar sayılar var. Hangi olayın olasılığı en fazladır?",
+    "choices": [
+      "8'den küçük sayı gelmesi",
+      "Tek sayı gelmesi",
+      "5'ten büyük sayı gelmesi",
+      "3'ün katı gelmesi"
+    ],
+    "answer": 0,
+    "explanation": "8'den küçük sayıların 7, tek sayıların 4, 5'ten büyüklerin 3 (6, 7, 8), 3'ün katlarının 2 (3, 6) çıktısı vardır."
+  },
+  {
+    "id": "mat-5-7-e19",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hilesiz bir zar atıldığında \"çift sayı gelmesi\" olayının çıktıları hangileridir?",
+    "choices": [
+      "1, 3, 5",
+      "2, 4",
+      "2, 4, 6",
+      "0, 2, 4, 6"
+    ],
+    "answer": 2,
+    "explanation": "Zarda 1'den 6'ya kadar sayılar vardır. Bunlardan çift olanlar 2, 4 ve 6'dır."
+  },
+  {
+    "id": "mat-5-7-e20",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hilesiz bir zar atıldığında \"4'ten küçük sayı gelmesi\" olayının kaç çıktısı vardır?",
+    "choices": [
+      "4",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "4'ten küçük sayılar 1, 2 ve 3'tür. Bu olayın 3 çıktısı vardır."
+  },
+  {
+    "id": "mat-5-7-e21",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada yalnızca kırmızı ve mavi olmak üzere 10 top var. Kırmızı çekmek daha olası ise en az kaç kırmızı top vardır?",
+    "choices": [
+      "6",
+      "5",
+      "4",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Kırmızı topların maviden fazla olması gerekir. 5 kırmızı olursa eşit olur; en az 6 kırmızı top olmalıdır."
+  },
+  {
+    "id": "mat-5-7-e22",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kantinde 3 çeşit tost ve 2 çeşit meyve suyu var. Bir tost ve bir meyve suyu alan Ece kaç farklı seçim yapabilir?",
+    "choices": [
+      "5",
+      "3",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Her tost 2 meyve suyuyla eşleşebilir: 3 × 2 = 6 farklı seçim vardır."
+  },
+  {
+    "id": "mat-5-7-e23",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Eş bölmeli bir çarkta kırmızı gelme olasılığı, mavi gelme olasılığının 2 katıdır. 3 mavi bölme varsa kaç kırmızı bölme vardır?",
+    "choices": [
+      "5",
+      "3",
+      "9",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Bölmeler eş olduğundan olasılık bölme sayısıyla orantılıdır. Kırmızı bölme sayısı mavinin 2 katı olmalıdır: 2 × 3 = 6."
+  },
+  {
+    "id": "mat-5-7-e24",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi imkânsız bir olaydır?",
+    "choices": [
+      "Madenî para atıldığında tura gelmesi",
+      "Bir haftanın 8 gün olması",
+      "Zar atıldığında 1 gelmesi",
+      "Zar atıldığında tek sayı gelmesi"
+    ],
+    "answer": 1,
+    "explanation": "Bir hafta her zaman 7 gündür; 8 gün olması hiçbir zaman gerçekleşmez. Diğer olaylar gerçekleşebilir."
+  },
+  {
+    "id": "mat-5-7-e25",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ayşe bir zarı 30 kez atıyor ve 6 sayısı 9 kez geliyor. Hangisi doğrudur?",
+    "choices": [
+      "6, beklenen 5 kezden fazla gelmiştir",
+      "6, beklenen kadar gelmiştir",
+      "6, beklenenden az gelmiştir",
+      "Sonraki atışta 6 gelmesi kesindir"
+    ],
+    "answer": 0,
+    "explanation": "30 atışta her yüzün yaklaşık 30 ÷ 6 = 5 kez gelmesi beklenir. 9 kez gelmesi beklenenden fazladır; deneylerde böyle farklar olabilir."
+  },
+  {
+    "id": "mat-5-7-e26",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hilesiz bir para 3 kez atılıyor ve hepsinde tura geliyor. 4. atış için hangisi doğrudur?",
+    "choices": [
+      "Tura gelmesi kesindir",
+      "Yazı gelmesi kesindir",
+      "Tura gelmesi imkânsızdır",
+      "Tura ile yazı eşit olasıdır"
+    ],
+    "answer": 3,
+    "explanation": "Para önceki atışları hatırlamaz. Her atışta yazı ve tura gelme olasılığı yine eşittir."
+  },
+  {
+    "id": "mat-5-7-e27",
+    "unit": "mat-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 3 yeşil, 3 sarı top var. Bir yeşil top çekilip geri konmuyor. İkinci çekilişte hangisi daha olasıdır?",
+    "choices": [
+      "Yeşil top çekmek",
+      "Sarı top çekmek",
+      "Yeşil ve sarı eşit olasıdır",
+      "Mavi top çekmek"
+    ],
+    "answer": 1,
+    "explanation": "Torbada 2 yeşil ve 3 sarı top kalır. Sarı top sayısı daha fazla olduğu için sarı çekmek daha olasıdır."
+  }
+]

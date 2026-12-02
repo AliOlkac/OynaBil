@@ -1,0 +1,282 @@
+ders	sinif	unite	mevcut_cs_bilgi	yazilacak	baslik
+turkce	1	tr-1-1	21	19	Harf ve Ses Bilgisi
+turkce	1	tr-1-2	15	25	Hece Bilgisi
+turkce	1	tr-1-3	15	25	Sözcükte Anlam (Zıt ve Eş Anlam)
+turkce	1	tr-1-4	15	25	Cümle Bilgisi
+turkce	1	tr-1-5	11	29	Yazım ve Noktalama
+turkce	1	tr-1-6	7	33	Okuduğunu Anlama
+turkce	2	tr-2-1	26	14	Harf, Hece ve Alfabetik Sıra
+turkce	2	tr-2-2	34	6	Sözcükte Anlam (Eş, Zıt, Eş Sesli)
+turkce	2	tr-2-3	7	33	Cümle Bilgisi
+turkce	2	tr-2-4	7	33	Yazım Kuralları
+turkce	2	tr-2-5	12	28	Noktalama İşaretleri
+turkce	2	tr-2-6	7	33	Okuduğunu Anlama
+turkce	3	tr-3-1	35	5	Sözcükte Anlam (Eş, Zıt, Eş Sesli)
+turkce	3	tr-3-2	17	23	Adlar ve Sözcük Türleri
+turkce	3	tr-3-3	7	33	Cümle Bilgisi ve Cümlede Anlam
+turkce	3	tr-3-4	8	32	Yazım Kuralları
+turkce	3	tr-3-5	13	27	Noktalama İşaretleri
+turkce	3	tr-3-6	13	27	Okuduğunu Anlama
+turkce	4	tr-4-1	31	9	Sözcükte Anlam (Eş, Zıt, Eş Sesli, Mecaz)
+turkce	4	tr-4-2	23	17	Deyimler ve Atasözleri
+turkce	4	tr-4-3	7	33	Cümlede Anlam
+turkce	4	tr-4-4	14	26	Yazım Kuralları
+turkce	4	tr-4-5	14	26	Noktalama İşaretleri
+turkce	4	tr-4-6	8	32	Okuduğunu Anlama
+turkce	5	tr-5-1	20	20	Sözcükte Anlam
+turkce	5	tr-5-2	24	16	Deyimler, Atasözleri ve Söz Sanatları
+turkce	5	tr-5-3	6	34	Cümlede Anlam
+turkce	5	tr-5-4	6	34	Paragrafta Anlam
+turkce	5	tr-5-5	6	34	Yazım Kuralları
+turkce	5	tr-5-6	13	27	Noktalama İşaretleri
+turkce	5	tr-5-7	18	22	Dil Bilgisi: Kök ve Ekler
+turkce	6	tr-6-1	13	27	Sözcükte Anlam
+turkce	6	tr-6-2	6	34	Cümlede Anlam
+turkce	6	tr-6-3	6	34	Paragrafta Anlam
+turkce	6	tr-6-4	18	22	Söz Sanatları ve Metin Türleri
+turkce	6	tr-6-5	6	34	Yazım Kuralları
+turkce	6	tr-6-6	13	27	Noktalama İşaretleri
+turkce	6	tr-6-7	35	5	Dil Bilgisi: İsim, Sıfat, Zamir, Edat ve Bağlaç
+turkce	7	tr-7-1	13	27	Sözcükte Anlam
+turkce	7	tr-7-2	6	34	Cümlede Anlam
+turkce	7	tr-7-3	6	34	Paragrafta Anlam
+turkce	7	tr-7-4	18	22	Söz Sanatları ve Metin Türleri
+turkce	7	tr-7-5	6	34	Yazım Kuralları
+turkce	7	tr-7-6	6	34	Noktalama İşaretleri
+turkce	7	tr-7-7	34	6	Dil Bilgisi: Fiiller, Ek Fiil ve Zarflar
+turkce	8	tr-8-1	13	27	Sözcükte ve Cümlede Anlam
+turkce	8	tr-8-2	16	24	Paragrafta Anlam
+turkce	8	tr-8-3	14	26	Söz Sanatları ve Metin Türleri
+turkce	8	tr-8-4	6	34	Yazım ve Noktalama
+turkce	8	tr-8-5	25	15	Fiilimsiler
+turkce	8	tr-8-6	11	29	Cümlenin Ögeleri ve Cümle Türleri
+turkce	8	tr-8-7	13	27	Fiilde Çatı ve Anlatım Bozuklukları
+matematik	1	mat-1-1	9	31	Nesnelerin Geometrisi (1)
+matematik	1	mat-1-2	13	27	Sayılar ve Nicelikler (1)
+matematik	1	mat-1-3	18	22	Sayılar ve Nicelikler (2)
+matematik	1	mat-1-4	24	16	İşlemlerden Cebirsel Düşünmeye
+matematik	1	mat-1-5	14	26	Sayılar ve Nicelikler (3)
+matematik	1	mat-1-6	6	34	Nesnelerin Geometrisi (2)
+matematik	1	mat-1-7	6	34	Veriye Dayalı Araştırma
+matematik	2	mat-2-1	15	25	Sayılar ve Nicelikler (1)
+matematik	2	mat-2-2	8	32	Sayılar ve Nicelikler (2)
+matematik	2	mat-2-3	14	26	Sayılar ve Nicelikler (3)
+matematik	2	mat-2-4	39	1	İşlemlerden Cebirsel Düşünmeye
+matematik	2	mat-2-5	11	29	Nesnelerin Geometrisi (1)
+matematik	2	mat-2-6	6	34	Nesnelerin Geometrisi (2)
+matematik	2	mat-2-7	7	33	Veriye Dayalı Araştırma
+matematik	3	mat-3-1	29	11	Sayılar ve Nicelikler (1)
+matematik	3	mat-3-2	19	21	Sayılar ve Nicelikler (2)
+matematik	3	mat-3-3	53	0	İşlemlerden Cebirsel Düşünmeye
+matematik	3	mat-3-4	8	32	Nesnelerin Geometrisi (1)
+matematik	3	mat-3-5	9	31	Nesnelerin Geometrisi (2)
+matematik	3	mat-3-6	8	32	Veriye Dayalı Araştırma
+matematik	4	mat-4-1	21	19	Doğal Sayılar
+matematik	4	mat-4-2	20	20	Doğal Sayılarla Dört İşlem
+matematik	4	mat-4-3	20	20	Kesirler
+matematik	4	mat-4-4	20	20	Geometri
+matematik	4	mat-4-5	22	18	Ölçme
+matematik	4	mat-4-6	9	31	Veri İşleme
+matematik	5	mat-5-1	18	22	Geometrik Şekiller
+matematik	5	mat-5-2	16	24	Sayılar ve Nicelikler (1)
+matematik	5	mat-5-3	14	26	Geometrik Nicelikler
+matematik	5	mat-5-4	15	25	Sayılar ve Nicelikler (2)
+matematik	5	mat-5-5	6	34	İstatistiksel Araştırma Süreci
+matematik	5	mat-5-6	7	33	İşlemlerle Cebirsel Düşünme ve Değişimler
+matematik	5	mat-5-7	14	26	Veriden Olasılığa
+matematik	6	mat-6-1	31	9	Sayılar ve Nicelikler (1)
+matematik	6	mat-6-2	15	25	İşlemlerle Cebirsel Düşünme ve Değişimler
+matematik	6	mat-6-3	16	24	Sayılar ve Nicelikler (2)
+matematik	6	mat-6-4	18	22	Geometrik Şekiller
+matematik	6	mat-6-5	6	34	Geometrik Nicelikler
+matematik	6	mat-6-6	6	34	İstatistiksel Araştırma Süreci
+matematik	6	mat-6-7	6	34	Veriden Olasılığa
+matematik	7	mat-7-1	24	16	Sayılar ve Nicelikler (1)
+matematik	7	mat-7-2	15	25	İşlemlerle Cebirsel Düşünme ve Değişimler
+matematik	7	mat-7-3	15	25	Sayılar ve Nicelikler (2)
+matematik	7	mat-7-4	19	21	Geometrik Şekiller
+matematik	7	mat-7-5	7	33	Geometrik Nicelikler
+matematik	7	mat-7-6	11	29	İstatistiksel Araştırma Süreci
+matematik	7	mat-7-7	7	33	Veriden Olasılığa
+matematik	8	mat-8-1	14	26	Çarpanlar ve Katlar
+matematik	8	mat-8-2	15	25	Üslü İfadeler
+matematik	8	mat-8-3	26	14	Kareköklü İfadeler
+matematik	8	mat-8-4	6	34	Veri Analizi ve Basit Olayların Olma Olasılığı
+matematik	8	mat-8-5	15	25	Cebirsel İfadeler ve Özdeşlikler
+matematik	8	mat-8-6	15	25	Doğrusal Denklemler ve Eşitsizlikler
+matematik	8	mat-8-7	15	25	Üçgenler, Eşlik ve Benzerlik
+matematik	8	mat-8-8	13	27	Dönüşüm Geometrisi ve Geometrik Cisimler
+hayat-bilgisi	1	hb-1-1	14	26	Ben ve Okulum
+hayat-bilgisi	1	hb-1-2	14	26	Sağlığım ve Güvenliğim
+hayat-bilgisi	1	hb-1-3	13	27	Ailem ve Toplum
+hayat-bilgisi	1	hb-1-4	10	30	Yaşadığım Yer ve Ülkem
+hayat-bilgisi	1	hb-1-5	15	25	Doğa ve Çevre
+hayat-bilgisi	1	hb-1-6	6	34	Bilim, Teknoloji ve Sanat
+hayat-bilgisi	2	hb-2-1	11	29	Ben ve Okulum
+hayat-bilgisi	2	hb-2-2	19	21	Sağlığım ve Güvenliğim
+hayat-bilgisi	2	hb-2-3	11	29	Ailem ve Toplum
+hayat-bilgisi	2	hb-2-4	10	30	Yaşadığım Yer ve Ülkem
+hayat-bilgisi	2	hb-2-5	15	25	Doğa ve Çevre
+hayat-bilgisi	2	hb-2-6	11	29	Bilim, Teknoloji ve Sanat
+hayat-bilgisi	3	hb-3-1	6	34	Ben ve Okulum
+hayat-bilgisi	3	hb-3-2	15	25	Sağlığım ve Güvenliğim
+hayat-bilgisi	3	hb-3-3	12	28	Ailem ve Toplum
+hayat-bilgisi	3	hb-3-4	16	24	Yaşadığım Yer ve Ülkem
+hayat-bilgisi	3	hb-3-5	16	24	Doğa ve Çevre
+hayat-bilgisi	3	hb-3-6	11	29	Bilim, Teknoloji ve Sanat
+fen-bilimleri	3	fen-3-1	13	27	Bilimsel Keşif Yolculuğu
+fen-bilimleri	3	fen-3-2	15	25	Canlılar Dünyasına Yolculuk
+fen-bilimleri	3	fen-3-3	8	32	Yer Bilimciler İş Başında
+fen-bilimleri	3	fen-3-4	10	30	Maddeyi Tanıyalım, Karıştırıp Ayıralım
+fen-bilimleri	3	fen-3-5	10	30	Hareketi Keşfediyorum
+fen-bilimleri	3	fen-3-6	15	25	Yaşamımızı Kolaylaştıran Elektrik
+fen-bilimleri	3	fen-3-7	9	31	Toprağı Tanıyorum, Tarımı Keşfediyorum
+fen-bilimleri	3	fen-3-8	9	31	Canlıların Yaşam Alanlarına Yolculuk
+fen-bilimleri	4	fen-4-1	10	30	Yer Kabuğu ve Dünya'mızın Hareketleri
+fen-bilimleri	4	fen-4-2	18	22	Besinlerimiz
+fen-bilimleri	4	fen-4-3	22	18	Kuvvetin Etkileri
+fen-bilimleri	4	fen-4-4	10	30	Maddenin Özellikleri
+fen-bilimleri	4	fen-4-5	15	25	Aydınlatma ve Ses Teknolojileri
+fen-bilimleri	4	fen-4-6	7	33	İnsan ve Çevre
+fen-bilimleri	4	fen-4-7	13	27	Basit Elektrik Devreleri
+fen-bilimleri	5	fen-5-1	14	26	Gökyüzündeki Komşularımız ve Biz
+fen-bilimleri	5	fen-5-2	15	25	Kuvveti Tanıyalım
+fen-bilimleri	5	fen-5-3	15	25	Canlıların Yapısına Yolculuk
+fen-bilimleri	5	fen-5-4	10	30	Işığın Dünyası
+fen-bilimleri	5	fen-5-5	13	27	Maddenin Doğası
+fen-bilimleri	5	fen-5-6	12	28	Yaşamımızdaki Elektrik
+fen-bilimleri	5	fen-5-7	16	24	Sürdürülebilir Yaşam ve Geri Dönüşüm
+fen-bilimleri	6	fen-6-1	23	17	Güneş Sistemi ve Tutulmalar
+fen-bilimleri	6	fen-6-2	7	33	Kuvvetin Etkisinde Hareket
+fen-bilimleri	6	fen-6-3	13	27	Canlılarda Sistemler
+fen-bilimleri	6	fen-6-4	15	25	Işığın Yansıması ve Renkler
+fen-bilimleri	6	fen-6-5	16	24	Maddenin Ayırt Edici Özellikleri
+fen-bilimleri	6	fen-6-6	18	22	Elektriğin İletimi ve Direnç
+fen-bilimleri	6	fen-6-7	7	33	Sürdürülebilir Yaşam ve Etkileşim
+fen-bilimleri	7	fen-7-1	8	32	Uzay Çağı
+fen-bilimleri	7	fen-7-2	15	25	Kuvvet ve Enerjiyi Keşfedelim
+fen-bilimleri	7	fen-7-3	16	24	Vücudumuzdaki Sistemler
+fen-bilimleri	7	fen-7-4	15	25	Işığın Kırılması ve Mercekler
+fen-bilimleri	7	fen-7-5	26	14	Maddenin Doğasına Yolculuk
+fen-bilimleri	7	fen-7-6	9	31	Elektriklenme
+fen-bilimleri	7	fen-7-7	17	23	Sürdürülebilir Yaşam ve Enerji
+fen-bilimleri	8	fen-8-1	8	32	Mevsimler ve İklim
+fen-bilimleri	8	fen-8-2	21	19	DNA ve Genetik Kod
+fen-bilimleri	8	fen-8-3	11	29	Basınç
+fen-bilimleri	8	fen-8-4	40	0	Madde ve Endüstri
+fen-bilimleri	8	fen-8-5	15	25	Basit Makineler
+fen-bilimleri	8	fen-8-6	10	30	Enerji Dönüşümleri ve Çevre Bilimi
+fen-bilimleri	8	fen-8-7	19	21	Elektrik Yükleri ve Elektrik Enerjisi
+sosyal-bilgiler	4	sos-4-1	5	35	Birey ve Toplum
+sosyal-bilgiler	4	sos-4-2	10	30	Kültür ve Miras
+sosyal-bilgiler	4	sos-4-3	13	27	İnsanlar, Yerler ve Çevreler
+sosyal-bilgiler	4	sos-4-4	11	29	Bilim, Teknoloji ve Toplum
+sosyal-bilgiler	4	sos-4-5	13	27	Üretim, Dağıtım ve Tüketim
+sosyal-bilgiler	4	sos-4-6	14	26	Etkin Vatandaşlık
+sosyal-bilgiler	4	sos-4-7	13	27	Küresel Bağlantılar
+sosyal-bilgiler	5	sos-5-1	10	30	Birlikte Yaşamak
+sosyal-bilgiler	5	sos-5-2	16	24	Evimiz Dünya
+sosyal-bilgiler	5	sos-5-3	17	23	Ortak Mirasımız
+sosyal-bilgiler	5	sos-5-4	6	34	Yaşayan Demokrasimiz
+sosyal-bilgiler	5	sos-5-5	12	28	Hayatımızdaki Ekonomi
+sosyal-bilgiler	5	sos-5-6	6	34	Teknoloji ve Sosyal Bilimler
+sosyal-bilgiler	6	sos-6-1	6	34	Birlikte Yaşamak
+sosyal-bilgiler	6	sos-6-2	14	26	Evimiz Dünya
+sosyal-bilgiler	6	sos-6-3	31	9	Ortak Mirasımız
+sosyal-bilgiler	6	sos-6-4	13	27	Yaşayan Demokrasimiz
+sosyal-bilgiler	6	sos-6-5	7	33	Hayatımızdaki Ekonomi
+sosyal-bilgiler	6	sos-6-6	12	28	Teknoloji ve Sosyal Bilimler
+sosyal-bilgiler	7	sos-7-1	15	25	Birlikte Yaşamak
+sosyal-bilgiler	7	sos-7-2	16	24	Evimiz Dünya
+sosyal-bilgiler	7	sos-7-3	29	11	Ortak Mirasımız
+sosyal-bilgiler	7	sos-7-4	12	28	Yaşayan Demokrasimiz
+sosyal-bilgiler	7	sos-7-5	7	33	Hayatımızdaki Ekonomi
+sosyal-bilgiler	7	sos-7-6	19	21	Teknoloji ve Sosyal Bilimler
+inkilap-tarihi	8	ink-8-1	14	26	Bir Kahraman Doğuyor
+inkilap-tarihi	8	ink-8-2	22	18	Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar
+inkilap-tarihi	8	ink-8-3	20	20	Millî Bir Destan: Ya İstiklal Ya Ölüm!
+inkilap-tarihi	8	ink-8-4	25	15	Atatürkçülük ve Çağdaşlaşan Türkiye
+inkilap-tarihi	8	ink-8-5	7	33	Demokratikleşme Çabaları
+inkilap-tarihi	8	ink-8-6	11	29	Atatürk Dönemi Türk Dış Politikası
+inkilap-tarihi	8	ink-8-7	7	33	Atatürk'ün Ölümü ve Sonrası
+ingilizce	2	ing-2-1	7	33	School Life
+ingilizce	2	ing-2-2	34	6	Classroom Life
+ingilizce	2	ing-2-3	15	25	Personal Life
+ingilizce	2	ing-2-4	14	26	Family Life
+ingilizce	2	ing-2-5	12	28	Homes & Houses & Neighbourhoods
+ingilizce	2	ing-2-6	26	14	Life in the City & the World
+ingilizce	3	ing-3-1	16	24	School Life
+ingilizce	3	ing-3-2	24	16	Classroom Life
+ingilizce	3	ing-3-3	23	17	Personal Life
+ingilizce	3	ing-3-4	15	25	Family Life
+ingilizce	3	ing-3-5	16	24	Homes & Houses & Neighbourhoods
+ingilizce	3	ing-3-6	21	19	Life in the City & the World
+ingilizce	4	ing-4-1	14	26	Classroom Rules
+ingilizce	4	ing-4-2	14	26	Nationality
+ingilizce	4	ing-4-3	7	33	Cartoon Characters
+ingilizce	4	ing-4-4	13	27	Free Time
+ingilizce	4	ing-4-5	22	18	My Day
+ingilizce	4	ing-4-6	14	26	Fun with Science
+ingilizce	4	ing-4-7	15	25	Jobs
+ingilizce	4	ing-4-8	14	26	My Clothes
+ingilizce	4	ing-4-9	13	27	My Friends
+ingilizce	4	ing-4-10	24	16	Food and Drinks
+ingilizce	5	ing-5-1	13	27	School Life
+ingilizce	5	ing-5-2	12	28	Classroom Life
+ingilizce	5	ing-5-3	13	27	Personal Life
+ingilizce	5	ing-5-4	5	35	Family Life
+ingilizce	5	ing-5-5	12	28	Life in the Neighbourhood & City
+ingilizce	5	ing-5-6	17	23	Life in the World
+ingilizce	5	ing-5-7	20	20	Life in Nature
+ingilizce	5	ing-5-8	5	35	Life in the Universe & Future
+ingilizce	6	ing-6-1	12	28	School Life
+ingilizce	6	ing-6-2	5	35	Classroom Life
+ingilizce	6	ing-6-3	13	27	Personal Life
+ingilizce	6	ing-6-4	12	28	Family Life
+ingilizce	6	ing-6-5	19	21	Life in the Neighbourhood & City
+ingilizce	6	ing-6-6	5	35	Life in the World & Culture
+ingilizce	6	ing-6-7	12	28	Life in Nature & Global Problems
+ingilizce	6	ing-6-8	11	29	Life in the Universe & Future
+ingilizce	7	ing-7-1	5	35	School Life
+ingilizce	7	ing-7-2	5	35	Classroom Life
+ingilizce	7	ing-7-3	13	27	Personal Life
+ingilizce	7	ing-7-4	13	27	Family Life
+ingilizce	7	ing-7-5	25	15	Life in the Neighbourhood & City
+ingilizce	7	ing-7-6	10	30	Life in the World & Culture
+ingilizce	7	ing-7-7	12	28	Life in Nature & Global Problems
+ingilizce	7	ing-7-8	5	35	Life in the Universe & Future
+ingilizce	8	ing-8-1	10	30	Friendship
+ingilizce	8	ing-8-2	5	35	Teen Life
+ingilizce	8	ing-8-3	12	28	In the Kitchen
+ingilizce	8	ing-8-4	5	35	On the Phone
+ingilizce	8	ing-8-5	11	29	The Internet
+ingilizce	8	ing-8-6	12	28	Adventures
+ingilizce	8	ing-8-7	5	35	Tourism
+ingilizce	8	ing-8-8	13	27	Chores
+ingilizce	8	ing-8-9	13	27	Science
+ingilizce	8	ing-8-10	12	28	Natural Forces
+din-kulturu	4	dkab-4-1	13	27	Günlük Hayattaki Dinî İfadeler
+din-kulturu	4	dkab-4-2	26	14	İslam'ı Tanıyalım
+din-kulturu	4	dkab-4-3	12	28	Güzel Ahlak
+din-kulturu	4	dkab-4-4	14	26	Hz. Muhammed'i Tanıyalım
+din-kulturu	4	dkab-4-5	16	24	Din ve Temizlik
+din-kulturu	5	dkab-5-1	36	4	Allah İnancı
+din-kulturu	5	dkab-5-2	24	16	Namaz
+din-kulturu	5	dkab-5-3	44	0	Kur'an-ı Kerim
+din-kulturu	5	dkab-5-4	35	5	Peygamber Kıssaları
+din-kulturu	5	dkab-5-5	42	0	Mimarimizde Dinî Motifler
+din-kulturu	6	dkab-6-1	39	1	Peygamber ve İlahi Kitap İnancı
+din-kulturu	6	dkab-6-2	40	0	Ramazan ve Oruç
+din-kulturu	6	dkab-6-3	34	6	Ahlaki Davranışlar
+din-kulturu	6	dkab-6-4	37	3	Peygamberliğinden Önce Hz. Muhammed
+din-kulturu	6	dkab-6-5	31	9	Kültürümüzdeki Dinî Motifler
+din-kulturu	7	dkab-7-1	42	0	Melek ve Ahiret İnancı
+din-kulturu	7	dkab-7-2	36	4	Hac, Umre ve Kurban
+din-kulturu	7	dkab-7-3	41	0	İslam Düşüncesinde Yorumlar
+din-kulturu	7	dkab-7-4	39	1	Peygamber Olarak Hz. Muhammed
+din-kulturu	7	dkab-7-5	36	4	Yaşayan Dünya Dinleri
+din-kulturu	8	dkab-8-1	40	0	Kader İnancı
+din-kulturu	8	dkab-8-2	25	15	Zekât ve Sadaka
+din-kulturu	8	dkab-8-3	38	2	Din ve Hayat
+din-kulturu	8	dkab-8-4	38	2	Hz. Muhammed'in Örnekliği
+din-kulturu	8	dkab-8-5	29	11	Kur'an-ı Kerim ve Özellikleri

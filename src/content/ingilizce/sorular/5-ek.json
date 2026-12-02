@@ -1,0 +1,3407 @@
+[
+  {
+    "id": "ing-5-1-e01",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ali: Hello, I'm Ali. Nice to meet you. Ece: _____",
+    "choices": [
+      "I'm fine, thanks.",
+      "Goodbye, see you.",
+      "Nice to meet you, too.",
+      "Yes, I am."
+    ],
+    "answer": 2,
+    "explanation": "\"Nice to meet you\" (Tanıştığıma memnun oldum) sözüne \"Nice to meet you, too\" (Ben de memnun oldum) diye karşılık verilir."
+  },
+  {
+    "id": "ing-5-1-e02",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Teacher: How are you today? Student: _____",
+    "choices": [
+      "I'm ten years old.",
+      "I'm fine, thank you.",
+      "I'm from Ankara.",
+      "My name is Ece."
+    ],
+    "answer": 1,
+    "explanation": "\"How are you?\" hal hatır sorar. Uygun cevap \"I'm fine, thank you\" (İyiyim, teşekkür ederim) olur."
+  },
+  {
+    "id": "ing-5-1-e03",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Can: How old are you? Lena: _____",
+    "choices": [
+      "I'm eleven.",
+      "I'm fine.",
+      "I'm German.",
+      "I'm in the classroom."
+    ],
+    "answer": 0,
+    "explanation": "\"How old are you?\" yaşı sorar. Yaş söylerken \"I'm eleven\" (On bir yaşındayım) deriz."
+  },
+  {
+    "id": "ing-5-1-e04",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Selin: _____ Tom: I'm from Canada.",
+    "choices": [
+      "How are you?",
+      "What's your name?",
+      "How old are you?",
+      "Where are you from?"
+    ],
+    "answer": 3,
+    "explanation": "\"I'm from Canada\" nereli olduğunu söyler. Bu cevabın sorusu \"Where are you from?\" (Nerelisin?) olur."
+  },
+  {
+    "id": "ing-5-1-e05",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hans is from Germany. He speaks _____.",
+    "choices": [
+      "Germany",
+      "Italian",
+      "German",
+      "Turkish"
+    ],
+    "answer": 2,
+    "explanation": "Almanya'da (Germany) Almanca konuşulur. Dil adı \"German\" olur; \"Germany\" ülkenin adıdır."
+  },
+  {
+    "id": "ing-5-1-e06",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "In Spain and Mexico, people speak _____.",
+    "choices": [
+      "Mexican",
+      "Spanish",
+      "Portuguese",
+      "French"
+    ],
+    "answer": 1,
+    "explanation": "İspanya ve Meksika'da konuşulan dil İspanyolcadır (Spanish). \"Mexican\" bir dil değil, milliyettir."
+  },
+  {
+    "id": "ing-5-1-e07",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Teacher: How do you spell your name? Student: _____",
+    "choices": [
+      "It's T-O-M.",
+      "I'm eleven.",
+      "From England.",
+      "Nice to meet you."
+    ],
+    "answer": 0,
+    "explanation": "\"How do you spell your name?\" adını harf harf söylemeni ister. Cevap harfleri tek tek söylemektir: T-O-M."
+  },
+  {
+    "id": "ing-5-1-e08",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Students eat lunch in the _____.",
+    "choices": [
+      "library",
+      "laboratory",
+      "gym",
+      "canteen"
+    ],
+    "answer": 3,
+    "explanation": "Okulda öğle yemeği kantinde (canteen) ya da yemekhanede yenir. \"Laboratory\" deney yapılan yerdir."
+  },
+  {
+    "id": "ing-5-1-e09",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We do experiments in the science _____.",
+    "choices": [
+      "library",
+      "canteen",
+      "playground",
+      "laboratory"
+    ],
+    "answer": 3,
+    "explanation": "Deneyler fen laboratuvarında (science laboratory) yapılır. Kısaca \"science lab\" da denir."
+  },
+  {
+    "id": "ing-5-1-e10",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Students do sports and play basketball in the _____.",
+    "choices": [
+      "library",
+      "gym",
+      "office",
+      "canteen"
+    ],
+    "answer": 1,
+    "explanation": "\"Gym\" spor salonu demektir. Basketbol ve beden eğitimi dersleri spor salonunda yapılır."
+  },
+  {
+    "id": "ing-5-1-e11",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Who is the head of a school?",
+    "choices": [
+      "The principal",
+      "The cleaner",
+      "The cook",
+      "The student"
+    ],
+    "answer": 0,
+    "explanation": "Okulun yöneticisi müdürdür; İngilizcede \"principal\" ya da \"head teacher\" denir."
+  },
+  {
+    "id": "ing-5-1-e12",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mehmet loves computers and coding. Which club is good for him?",
+    "choices": [
+      "Drama club",
+      "Football club",
+      "Robotics club",
+      "Art club"
+    ],
+    "answer": 2,
+    "explanation": "Bilgisayar ve kodlamayı seven biri için en uygun kulüp robotik kulübüdür (robotics club)."
+  },
+  {
+    "id": "ing-5-1-e13",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zehra likes acting on stage. Which club is good for her?",
+    "choices": [
+      "Chess club",
+      "Science club",
+      "Drama club",
+      "Nature club"
+    ],
+    "answer": 2,
+    "explanation": "\"Acting on stage\" sahnede oyunculuk yapmak demektir. Bunun kulübü tiyatro, yani drama kulübüdür."
+  },
+  {
+    "id": "ing-5-1-e14",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which one is NOT a school rule?",
+    "choices": [
+      "Be on time.",
+      "Run in the corridors.",
+      "Listen to your teacher.",
+      "Respect your friends."
+    ],
+    "answer": 1,
+    "explanation": "Koridorlarda koşmak tehlikelidir, bu yüzden kural olamaz. Diğerleri (zamanında gel, öğretmenini dinle, arkadaşlarına saygı göster) okul kurallarıdır."
+  },
+  {
+    "id": "ing-5-1-e15",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Please _____ in the library. People are reading.",
+    "choices": [
+      "be loud",
+      "shout",
+      "run",
+      "be quiet"
+    ],
+    "answer": 3,
+    "explanation": "Kütüphanede insanlar kitap okur, bu yüzden sessiz olmalıyız: \"be quiet\" (sessiz ol)."
+  },
+  {
+    "id": "ing-5-1-e16",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "There are 28 students in our class. How do we say 28?",
+    "choices": [
+      "twenty-eight",
+      "eighty-two",
+      "twenty-nine",
+      "eighteen"
+    ],
+    "answer": 0,
+    "explanation": "28 sayısı \"twenty-eight\" diye okunur. \"Eighty-two\" 82, \"eighteen\" 18 demektir."
+  },
+  {
+    "id": "ing-5-1-e17",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "It's 8 o'clock in the morning. You meet your teacher and say: _____",
+    "choices": [
+      "Good evening!",
+      "Good morning!",
+      "Good night!",
+      "Good afternoon!"
+    ],
+    "answer": 1,
+    "explanation": "Sabah selamlaşırken \"Good morning\" (Günaydın) deriz. \"Good night\" yatarken söylenir."
+  },
+  {
+    "id": "ing-5-1-e18",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "School is over. You leave your friend and say: _____",
+    "choices": [
+      "See you tomorrow!",
+      "Good morning!",
+      "Nice to meet you!",
+      "How old are you?"
+    ],
+    "answer": 0,
+    "explanation": "Ayrılırken \"See you tomorrow!\" (Yarın görüşürüz!) deriz. \"Nice to meet you\" ilk tanışmada söylenir."
+  },
+  {
+    "id": "ing-5-1-e19",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which word is a nationality, not a country?",
+    "choices": [
+      "China",
+      "Japan",
+      "Spain",
+      "Chinese"
+    ],
+    "answer": 3,
+    "explanation": "\"Chinese\" Çinli demektir, bir milliyettir. China, Japan ve Spain ise ülke adlarıdır."
+  },
+  {
+    "id": "ing-5-1-e20",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Lucas and Emma are from France. _____ French.",
+    "choices": [
+      "He's",
+      "She's",
+      "They're",
+      "We're"
+    ],
+    "answer": 2,
+    "explanation": "Lucas ve Emma iki kişidir, onlar için \"they\" kullanılır: They're (They are) French."
+  },
+  {
+    "id": "ing-5-1-e21",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I _____ a student at Atatürk Secondary School.",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "\"I\" öznesiyle \"am\" kullanılır: I am a student."
+  },
+  {
+    "id": "ing-5-1-e22",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "_____ your English teacher from İzmir?",
+    "choices": [
+      "Is",
+      "Are",
+      "Am",
+      "Do"
+    ],
+    "answer": 0,
+    "explanation": "\"Your English teacher\" tek kişidir (he/she), soru \"Is\" ile başlar: Is your English teacher from İzmir?"
+  },
+  {
+    "id": "ing-5-1-e23",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Teacher: Are you a new student? Student: _____ I'm new here.",
+    "choices": [
+      "Yes, I do.",
+      "No, I'm not.",
+      "Yes, you are.",
+      "Yes, I am."
+    ],
+    "answer": 3,
+    "explanation": "\"Are you...?\" sorusuna kısa cevap \"Yes, I am\" olur. \"I'm new here\" dediği için cevap olumludur."
+  },
+  {
+    "id": "ing-5-1-e24",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "In Türkiye, Victory Day is on _____.",
+    "choices": [
+      "19th May",
+      "23rd April",
+      "30th August",
+      "29th October"
+    ],
+    "answer": 2,
+    "explanation": "Zafer Bayramı (Victory Day) her yıl 30 Ağustos'ta kutlanır."
+  },
+  {
+    "id": "ing-5-1-e25",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Maria _____ from Italy. She speaks Italian.",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": 0,
+    "explanation": "\"Maria\" tek kişidir (she), bu yüzden \"is\" kullanılır: Maria is from Italy."
+  },
+  {
+    "id": "ing-5-1-e26",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kerem: Who is your English teacher? Ada: _____",
+    "choices": [
+      "In Room 5.",
+      "At nine o'clock.",
+      "On Monday.",
+      "Ms. Aksoy."
+    ],
+    "answer": 3,
+    "explanation": "\"Who\" kişiyi sorar. Cevap bir kişi adı olmalıdır: Ms. Aksoy."
+  },
+  {
+    "id": "ing-5-1-e27",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "My friend's name is Kemal. _____ is from Bursa.",
+    "choices": [
+      "She",
+      "He",
+      "It",
+      "They"
+    ],
+    "answer": 1,
+    "explanation": "Kemal bir erkek ismidir, onun yerine \"he\" kullanılır: He is from Bursa."
+  },
+  {
+    "id": "ing-5-1-e28",
+    "unit": "ing-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "People in England speak _____.",
+    "choices": [
+      "French",
+      "German",
+      "English",
+      "Arabic"
+    ],
+    "answer": 2,
+    "explanation": "İngiltere'de (England) konuşulan dil İngilizcedir (English)."
+  },
+  {
+    "id": "ing-5-2-e01",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which day comes before Friday?",
+    "choices": [
+      "Saturday",
+      "Thursday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": 1,
+    "explanation": "Günlerin sırası: Monday, Tuesday, Wednesday, Thursday, Friday... Cuma'dan önce Perşembe (Thursday) gelir."
+  },
+  {
+    "id": "ing-5-2-e02",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saturday and Sunday are the _____.",
+    "choices": [
+      "weekdays",
+      "lessons",
+      "months",
+      "weekend"
+    ],
+    "answer": 3,
+    "explanation": "Cumartesi ve pazar hafta sonudur (weekend). Pazartesi-cuma arası \"weekdays\" (hafta içi) olarak adlandırılır."
+  },
+  {
+    "id": "ing-5-2-e03",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "How many days are there in a week?",
+    "choices": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "answer": 2,
+    "explanation": "Bir haftada yedi gün vardır: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday."
+  },
+  {
+    "id": "ing-5-2-e04",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which day is between Monday and Wednesday?",
+    "choices": [
+      "Tuesday",
+      "Thursday",
+      "Sunday",
+      "Friday"
+    ],
+    "answer": 0,
+    "explanation": "Pazartesi (Monday) ile çarşamba (Wednesday) arasındaki gün salıdır (Tuesday)."
+  },
+  {
+    "id": "ing-5-2-e05",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Today is Thursday. The day after tomorrow is _____.",
+    "choices": [
+      "Friday",
+      "Sunday",
+      "Wednesday",
+      "Saturday"
+    ],
+    "answer": 3,
+    "explanation": "Bugün perşembe ise yarın cuma, öbür gün (the day after tomorrow) cumartesidir (Saturday)."
+  },
+  {
+    "id": "ing-5-2-e06",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "It is 3:00. What time is it?",
+    "choices": [
+      "It's half past three.",
+      "It's three o'clock.",
+      "It's quarter past three.",
+      "It's quarter to three."
+    ],
+    "answer": 1,
+    "explanation": "Tam saatlerde \"o'clock\" kullanılır: 3:00 = It's three o'clock."
+  },
+  {
+    "id": "ing-5-2-e07",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "It is 6:15. What time is it?",
+    "choices": [
+      "It's quarter to six.",
+      "It's half past six.",
+      "It's quarter past six.",
+      "It's quarter to seven."
+    ],
+    "answer": 2,
+    "explanation": "Saati 15 geçe \"quarter past\" ile söyleriz: 6:15 = quarter past six."
+  },
+  {
+    "id": "ing-5-2-e08",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "It is 10:45. What time is it?",
+    "choices": [
+      "It's quarter to eleven.",
+      "It's quarter past ten.",
+      "It's quarter to ten.",
+      "It's half past ten."
+    ],
+    "answer": 0,
+    "explanation": "10:45'te 11'e çeyrek vardır: quarter to eleven."
+  },
+  {
+    "id": "ing-5-2-e09",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"It's twenty past four.\" Which time is it?",
+    "choices": [
+      "4:40",
+      "3:40",
+      "8:20",
+      "4:20"
+    ],
+    "answer": 3,
+    "explanation": "\"Past\" saatin geçtiğini gösterir: dördü yirmi geçiyor, yani 4:20."
+  },
+  {
+    "id": "ing-5-2-e10",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"It's ten to nine.\" Which time is it?",
+    "choices": [
+      "9:10",
+      "9:50",
+      "8:50",
+      "8:10"
+    ],
+    "answer": 2,
+    "explanation": "\"To\" saate kalan süreyi gösterir: dokuza on var, yani 8:50."
+  },
+  {
+    "id": "ing-5-2-e11",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Maths is from 10:00 to 10:40. Then there is a ten-minute break. When does the next lesson start?",
+    "choices": [
+      "At twenty to eleven.",
+      "At ten to eleven.",
+      "At ten past eleven.",
+      "At quarter to eleven."
+    ],
+    "answer": 1,
+    "explanation": "10:40'a 10 dakika eklenince 10:50 olur. 10:50 \"ten to eleven\" (on bire on var) diye söylenir."
+  },
+  {
+    "id": "ing-5-2-e12",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We draw and paint pictures in _____ lessons.",
+    "choices": [
+      "Art",
+      "Maths",
+      "Science",
+      "Turkish"
+    ],
+    "answer": 0,
+    "explanation": "Resim yapıp boyadığımız ders görsel sanatlardır: Art."
+  },
+  {
+    "id": "ing-5-2-e13",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We learn about plants and animals in _____ lessons.",
+    "choices": [
+      "Music",
+      "Science",
+      "P.E.",
+      "Maths"
+    ],
+    "answer": 1,
+    "explanation": "Bitkiler ve hayvanlar fen bilimleri (Science) dersinde öğrenilir."
+  },
+  {
+    "id": "ing-5-2-e14",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We play football and do exercises in _____ lessons.",
+    "choices": [
+      "Art",
+      "Science",
+      "Social Studies",
+      "P.E."
+    ],
+    "answer": 3,
+    "explanation": "Futbol oynayıp egzersiz yaptığımız ders beden eğitimidir: P.E. (Physical Education)."
+  },
+  {
+    "id": "ing-5-2-e15",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which one is NOT a school subject?",
+    "choices": [
+      "Geography",
+      "History",
+      "Canteen",
+      "Science"
+    ],
+    "answer": 2,
+    "explanation": "\"Canteen\" kantin demektir, bir ders değil okuldaki bir yerdir. Diğerleri derslerdir."
+  },
+  {
+    "id": "ing-5-2-e16",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Melis: What's your favourite lesson? Arda: _____",
+    "choices": [
+      "It's English.",
+      "It's Monday.",
+      "It's half past nine.",
+      "It's in my bag."
+    ],
+    "answer": 0,
+    "explanation": "\"Favourite lesson\" en sevdiğin dersi sorar; cevap bir ders adı olmalı: It's English."
+  },
+  {
+    "id": "ing-5-2-e17",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ece: When do you have Music? Can: _____",
+    "choices": [
+      "On Wednesdays.",
+      "In the classroom.",
+      "With Mr. Kaya.",
+      "It's fun."
+    ],
+    "answer": 0,
+    "explanation": "\"When\" zamanı sorar. Gün söylerken \"on\" kullanılır: On Wednesdays."
+  },
+  {
+    "id": "ing-5-2-e18",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sara: What time is your English lesson? Ozan: _____",
+    "choices": [
+      "On Tuesday.",
+      "In Room 4.",
+      "At ten past nine.",
+      "Forty minutes."
+    ],
+    "answer": 2,
+    "explanation": "\"What time\" saati sorar. Saat söylerken \"at\" kullanılır: At ten past nine."
+  },
+  {
+    "id": "ing-5-2-e19",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We have English _____ Monday.",
+    "choices": [
+      "in",
+      "on",
+      "at",
+      "to"
+    ],
+    "answer": 1,
+    "explanation": "Günlerden önce \"on\" kullanılır: on Monday, on Friday."
+  },
+  {
+    "id": "ing-5-2-e20",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The lesson starts _____ nine o'clock.",
+    "choices": [
+      "on",
+      "in",
+      "of",
+      "at"
+    ],
+    "answer": 3,
+    "explanation": "Saatlerden önce \"at\" kullanılır: at nine o'clock."
+  },
+  {
+    "id": "ing-5-2-e21",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Our school finishes _____ the afternoon.",
+    "choices": [
+      "in",
+      "on",
+      "at",
+      "to"
+    ],
+    "answer": 0,
+    "explanation": "Günün bölümleriyle \"in\" kullanılır: in the morning, in the afternoon, in the evening."
+  },
+  {
+    "id": "ing-5-2-e22",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I need _____ to cut the paper.",
+    "choices": [
+      "glue",
+      "scissors",
+      "an eraser",
+      "a ruler"
+    ],
+    "answer": 1,
+    "explanation": "Kâğıt kesmek için makas (scissors) gerekir. Glue yapıştırıcı, eraser silgidir."
+  },
+  {
+    "id": "ing-5-2-e23",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I made a mistake. Can I borrow your _____?",
+    "choices": [
+      "sharpener",
+      "scissors",
+      "eraser",
+      "notebook"
+    ],
+    "answer": 2,
+    "explanation": "Yanlışı silmek için silgi (eraser) gerekir."
+  },
+  {
+    "id": "ing-5-2-e24",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My pencil is not sharp. I need a _____.",
+    "choices": [
+      "ruler",
+      "glue stick",
+      "board",
+      "sharpener"
+    ],
+    "answer": 3,
+    "explanation": "Ucu körelmiş kalemi açmak için kalemtıraş (sharpener) kullanılır."
+  },
+  {
+    "id": "ing-5-2-e25",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Teacher: Please _____ the door. It's cold.",
+    "choices": [
+      "close",
+      "open",
+      "write",
+      "draw"
+    ],
+    "answer": 0,
+    "explanation": "Hava soğuk olduğu için kapıyı kapatmak gerekir: close the door."
+  },
+  {
+    "id": "ing-5-2-e26",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Student: _____ Friend: Sure, here you are.",
+    "choices": [
+      "What time is it?",
+      "Can I borrow your pen, please?",
+      "Where is the library?",
+      "How are you today?"
+    ],
+    "answer": 1,
+    "explanation": "\"Here you are\" (Buyrun) bir şey verirken söylenir. Bu yüzden soru bir şey ödünç istemektir."
+  },
+  {
+    "id": "ing-5-2-e27",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A student says \"Can you repeat that, please?\". What does the student want?",
+    "choices": [
+      "Dışarı çıkmayı",
+      "Kalem ödünç almayı",
+      "Söylenenin tekrar edilmesini",
+      "Tahtanın silinmesini"
+    ],
+    "answer": 2,
+    "explanation": "\"Repeat\" tekrar etmek demektir. Öğrenci söylenen şeyi tekrar duymak istiyor."
+  },
+  {
+    "id": "ing-5-2-e28",
+    "unit": "ing-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Student: Sorry, I don't understand. Teacher: _____",
+    "choices": [
+      "Yes, you may go out.",
+      "It's on Monday.",
+      "Nice to meet you.",
+      "OK, let me explain it again."
+    ],
+    "answer": 3,
+    "explanation": "Öğrenci anlamadığını söylüyor; öğretmenin en uygun cevabı tekrar açıklamaktır: Let me explain it again."
+  },
+  {
+    "id": "ing-5-3-e01",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We hear with our _____.",
+    "choices": [
+      "ears",
+      "eyes",
+      "hands",
+      "feet"
+    ],
+    "answer": 0,
+    "explanation": "Kulaklarımızla (ears) duyarız. Eyes gözler, hands eller, feet ayaklardır."
+  },
+  {
+    "id": "ing-5-3-e02",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We smell with our _____.",
+    "choices": [
+      "mouth",
+      "ears",
+      "nose",
+      "eyes"
+    ],
+    "answer": 2,
+    "explanation": "Burnumuzla (nose) koku alırız."
+  },
+  {
+    "id": "ing-5-3-e03",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Each hand has got five _____.",
+    "choices": [
+      "toes",
+      "knees",
+      "teeth",
+      "fingers"
+    ],
+    "answer": 3,
+    "explanation": "Her elde beş parmak (fingers) vardır. Ayak parmaklarına \"toes\" denir."
+  },
+  {
+    "id": "ing-5-3-e04",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My brother isn't short. He is _____.",
+    "choices": [
+      "old",
+      "tall",
+      "young",
+      "slim"
+    ],
+    "answer": 1,
+    "explanation": "\"Short\" (kısa boylu) kelimesinin zıttı \"tall\" (uzun boylu) olur."
+  },
+  {
+    "id": "ing-5-3-e05",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My grandfather is old, but my baby brother is _____.",
+    "choices": [
+      "young",
+      "tall",
+      "short",
+      "slim"
+    ],
+    "answer": 0,
+    "explanation": "\"Old\" (yaşlı) kelimesinin zıttı \"young\" (genç) olur. \"But\" zıt anlam bağlar."
+  },
+  {
+    "id": "ing-5-3-e06",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "She has got blue eyes and _____ hair.",
+    "choices": [
+      "tall",
+      "slim",
+      "old",
+      "blonde"
+    ],
+    "answer": 3,
+    "explanation": "Saç rengi için \"blonde\" (sarı) kullanılır. Tall, slim ve old saçı değil kişiyi anlatır."
+  },
+  {
+    "id": "ing-5-3-e07",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kerem _____ got short black hair.",
+    "choices": [
+      "have",
+      "has",
+      "is",
+      "are"
+    ],
+    "answer": 1,
+    "explanation": "He/she/it ve tekil isimlerle \"has got\" kullanılır: Kerem has got short black hair."
+  },
+  {
+    "id": "ing-5-3-e08",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My twin sisters _____ got green eyes.",
+    "choices": [
+      "has",
+      "is",
+      "have",
+      "does"
+    ],
+    "answer": 2,
+    "explanation": "Çoğul öznelerle (they) \"have got\" kullanılır: My twin sisters have got green eyes."
+  },
+  {
+    "id": "ing-5-3-e09",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Choose the grammatically correct sentence.",
+    "choices": [
+      "She has got long black hair.",
+      "She have got long black hair.",
+      "She has got black long hair.",
+      "She is got long black hair."
+    ],
+    "answer": 0,
+    "explanation": "\"She\" ile \"has got\" gelir. Sıfat sırası önce uzunluk, sonra renk şeklindedir: long black hair."
+  },
+  {
+    "id": "ing-5-3-e10",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Leyla: What do you look like? Mert: _____",
+    "choices": [
+      "I'm fine, thanks.",
+      "I'm tall and slim.",
+      "I like pizza.",
+      "I'm from Rize."
+    ],
+    "answer": 1,
+    "explanation": "\"What do you look like?\" dış görünüşü sorar. Cevap boy, kilo, saç gibi özellikleri anlatır."
+  },
+  {
+    "id": "ing-5-3-e11",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "It's hot and sunny. I'm wearing a _____.",
+    "choices": [
+      "coat",
+      "scarf",
+      "sweater",
+      "T-shirt"
+    ],
+    "answer": 3,
+    "explanation": "Sıcak ve güneşli havada ince giysi giyilir: T-shirt. Coat, scarf ve sweater soğuk hava içindir."
+  },
+  {
+    "id": "ing-5-3-e12",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We wear _____ on our heads.",
+    "choices": [
+      "socks",
+      "gloves",
+      "hats",
+      "boots"
+    ],
+    "answer": 2,
+    "explanation": "Şapka (hat) başa takılır. Socks ve boots ayağa, gloves ele giyilir."
+  },
+  {
+    "id": "ing-5-3-e13",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "It's snowy outside. Wear your _____ and gloves.",
+    "choices": [
+      "boots",
+      "sandals",
+      "shorts",
+      "sunglasses"
+    ],
+    "answer": 0,
+    "explanation": "Karlı havada çizme (boots) giyilir. Sandals ve shorts yaz giysileridir."
+  },
+  {
+    "id": "ing-5-3-e14",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We wear _____ at the beach in summer.",
+    "choices": [
+      "boots",
+      "gloves",
+      "shorts",
+      "scarves"
+    ],
+    "answer": 2,
+    "explanation": "Yazın plajda şort (shorts) giyilir. Boots, gloves ve scarves kış giysileridir."
+  },
+  {
+    "id": "ing-5-3-e15",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I _____ my teeth twice a day.",
+    "choices": [
+      "wash",
+      "comb",
+      "take",
+      "brush"
+    ],
+    "answer": 3,
+    "explanation": "Diş fırçalamak \"brush my teeth\" diye söylenir. \"Comb\" saç taramak için kullanılır."
+  },
+  {
+    "id": "ing-5-3-e16",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Every morning, my sister _____ her face.",
+    "choices": [
+      "wash",
+      "washes",
+      "washing",
+      "washs"
+    ],
+    "answer": 1,
+    "explanation": "He/she/it ile geniş zamanda fiil -s/-es alır. \"Wash\" -sh ile bittiği için -es alır: washes."
+  },
+  {
+    "id": "ing-5-3-e17",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "First I wake up, then I _____ breakfast.",
+    "choices": [
+      "go",
+      "have",
+      "sleep",
+      "brush"
+    ],
+    "answer": 1,
+    "explanation": "Kahvaltı yapmak \"have breakfast\" diye söylenir."
+  },
+  {
+    "id": "ing-5-3-e18",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kaan goes to school _____ bus.",
+    "choices": [
+      "on",
+      "with",
+      "in",
+      "by"
+    ],
+    "answer": 3,
+    "explanation": "Ulaşım aracıyla gitmeyi anlatırken \"by\" kullanılır: by bus, by car."
+  },
+  {
+    "id": "ing-5-3-e19",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My father _____ TV in the evening.",
+    "choices": [
+      "watch",
+      "watchs",
+      "watches",
+      "watching"
+    ],
+    "answer": 2,
+    "explanation": "\"My father\" he demektir; \"watch\" -ch ile bittiği için -es alır: watches."
+  },
+  {
+    "id": "ing-5-3-e20",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "_____ your brother get up early?",
+    "choices": [
+      "Does",
+      "Do",
+      "Is",
+      "Has"
+    ],
+    "answer": 0,
+    "explanation": "Geniş zamanda he/she/it ile soru \"Does\" ile kurulur: Does your brother get up early?"
+  },
+  {
+    "id": "ing-5-3-e21",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Leyla doesn't _____ coffee. She drinks milk.",
+    "choices": [
+      "drinks",
+      "drink",
+      "drinking",
+      "drank"
+    ],
+    "answer": 1,
+    "explanation": "\"Doesn't\" dan sonra fiil yalın hâlde kullanılır: doesn't drink."
+  },
+  {
+    "id": "ing-5-3-e22",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "What does \"always\" mean?",
+    "choices": [
+      "Bazen",
+      "Asla",
+      "Genellikle",
+      "Her zaman"
+    ],
+    "answer": 3,
+    "explanation": "\"Always\" her zaman, \"sometimes\" bazen, \"never\" asla, \"usually\" genellikle demektir."
+  },
+  {
+    "id": "ing-5-3-e23",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I never eat fast food.\" What does it mean?",
+    "choices": [
+      "Her zaman fast food yerim.",
+      "Bazen fast food yerim.",
+      "Asla fast food yemem.",
+      "Genellikle fast food yerim."
+    ],
+    "answer": 2,
+    "explanation": "\"Never\" asla demektir. Cümle hiç fast food yemediğini anlatır."
+  },
+  {
+    "id": "ing-5-3-e24",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ela _____ breakfast. She eats every morning.",
+    "choices": [
+      "always has",
+      "never has",
+      "always have",
+      "always having"
+    ],
+    "answer": 0,
+    "explanation": "Her sabah kahvaltı ettiği için \"always\" kullanılır; \"Ela\" she olduğundan fiil \"has\" olur."
+  },
+  {
+    "id": "ing-5-3-e25",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I always do my homework _____ dinner.",
+    "choices": [
+      "under",
+      "behind",
+      "between",
+      "after"
+    ],
+    "answer": 3,
+    "explanation": "Zaman sırası anlatırken \"after\" (-den sonra) kullanılır: after dinner."
+  },
+  {
+    "id": "ing-5-3-e26",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ahmet can't see well. He wears _____.",
+    "choices": [
+      "gloves",
+      "glasses",
+      "socks",
+      "earrings"
+    ],
+    "answer": 1,
+    "explanation": "İyi göremeyen kişi gözlük (glasses) takar."
+  },
+  {
+    "id": "ing-5-3-e27",
+    "unit": "ing-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What time _____ Ayşe go to bed?",
+    "choices": [
+      "does",
+      "do",
+      "is",
+      "are"
+    ],
+    "answer": 0,
+    "explanation": "\"Ayşe\" she demektir. Geniş zamanda soru \"does\" ile kurulur: What time does Ayşe go to bed?"
+  },
+  {
+    "id": "ing-5-4-e01",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "My mother's sister is my _____.",
+    "choices": [
+      "uncle",
+      "cousin",
+      "grandmother",
+      "aunt"
+    ],
+    "answer": 3,
+    "explanation": "Annenin kız kardeşi teyzedir; İngilizcede hala ve teyze için \"aunt\" kullanılır."
+  },
+  {
+    "id": "ing-5-4-e02",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "My father's father is my _____.",
+    "choices": [
+      "uncle",
+      "grandfather",
+      "cousin",
+      "brother"
+    ],
+    "answer": 1,
+    "explanation": "Babamın babası dedemdir: grandfather."
+  },
+  {
+    "id": "ing-5-4-e03",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My uncle's daughter is my _____.",
+    "choices": [
+      "aunt",
+      "sister",
+      "cousin",
+      "granddaughter"
+    ],
+    "answer": 2,
+    "explanation": "Amcanın, dayının, halanın ya da teyzenin çocuğu kuzendir: cousin."
+  },
+  {
+    "id": "ing-5-4-e04",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My aunt's husband is my _____.",
+    "choices": [
+      "uncle",
+      "cousin",
+      "grandfather",
+      "brother"
+    ],
+    "answer": 0,
+    "explanation": "Halanın ya da teyzenin eşi de \"uncle\" diye adlandırılır."
+  },
+  {
+    "id": "ing-5-4-e05",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "My parents are my mother and my _____.",
+    "choices": [
+      "brother",
+      "uncle",
+      "father",
+      "grandfather"
+    ],
+    "answer": 2,
+    "explanation": "\"Parents\" anne ve baba demektir: mother and father."
+  },
+  {
+    "id": "ing-5-4-e06",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "My mother's mother has got two children: my mother and her son. Her son is my _____.",
+    "choices": [
+      "cousin",
+      "brother",
+      "grandfather",
+      "uncle"
+    ],
+    "answer": 3,
+    "explanation": "Anneannenin oğlu annemin erkek kardeşidir, yani dayımdır: uncle."
+  },
+  {
+    "id": "ing-5-4-e07",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elif is Ahmet's sister. Ahmet is Elif's _____.",
+    "choices": [
+      "sister",
+      "brother",
+      "father",
+      "cousin"
+    ],
+    "answer": 1,
+    "explanation": "Elif Ahmet'in kız kardeşi ise Ahmet de Elif'in erkek kardeşidir: brother."
+  },
+  {
+    "id": "ing-5-4-e08",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "This is _____ bike. It belongs to my brother.",
+    "choices": [
+      "my brother's",
+      "my brothers",
+      "my brother",
+      "brother's my"
+    ],
+    "answer": 0,
+    "explanation": "Sahiplik \"'s\" ile gösterilir: my brother's bike (kardeşimin bisikleti)."
+  },
+  {
+    "id": "ing-5-4-e09",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ada: Who is she? Ege: _____",
+    "choices": [
+      "She's ten.",
+      "She's my aunt.",
+      "She's fine.",
+      "She's in the kitchen."
+    ],
+    "answer": 1,
+    "explanation": "\"Who\" kim olduğunu sorar. Cevap kişiyi tanıtmalıdır: She's my aunt."
+  },
+  {
+    "id": "ing-5-4-e10",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My grandmother likes _____. She makes beautiful scarves.",
+    "choices": [
+      "swimming",
+      "fishing",
+      "knitting",
+      "cycling"
+    ],
+    "answer": 2,
+    "explanation": "Atkı (scarf) örgüyle yapılır. Örgü örmek \"knitting\" demektir."
+  },
+  {
+    "id": "ing-5-4-e11",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My uncle loves _____. He often goes to the lake with his rod.",
+    "choices": [
+      "painting",
+      "dancing",
+      "singing",
+      "fishing"
+    ],
+    "answer": 3,
+    "explanation": "Olta (rod) ile göle giden kişi balık tutmayı sever: fishing."
+  },
+  {
+    "id": "ing-5-4-e12",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My sister _____ playing the piano.",
+    "choices": [
+      "loves",
+      "love",
+      "loving",
+      "to love"
+    ],
+    "answer": 0,
+    "explanation": "\"My sister\" she demektir; geniş zamanda fiil -s alır: loves."
+  },
+  {
+    "id": "ing-5-4-e13",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My parents _____ watching documentaries.",
+    "choices": [
+      "enjoys",
+      "enjoying",
+      "enjoy",
+      "is enjoying"
+    ],
+    "answer": 2,
+    "explanation": "\"My parents\" they demektir; fiil -s almaz: enjoy."
+  },
+  {
+    "id": "ing-5-4-e14",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "My brother likes _____ computer games.",
+    "choices": [
+      "plays",
+      "playing",
+      "played",
+      "is playing"
+    ],
+    "answer": 1,
+    "explanation": "\"Like, love, enjoy, hate\" fiillerinden sonra fiil -ing alır: likes playing."
+  },
+  {
+    "id": "ing-5-4-e15",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "_____ your sister like dancing? — Yes, she does.",
+    "choices": [
+      "Does",
+      "Do",
+      "Is",
+      "Has"
+    ],
+    "answer": 0,
+    "explanation": "\"Your sister\" she demektir; geniş zamanda soru \"Does\" ile kurulur."
+  },
+  {
+    "id": "ing-5-4-e16",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Do your parents like gardening? — _____",
+    "choices": [
+      "Yes, they does.",
+      "Yes, they are.",
+      "Yes, it does.",
+      "Yes, they do."
+    ],
+    "answer": 3,
+    "explanation": "\"Do\" ile sorulan soruya kısa cevap \"Yes, they do\" olur."
+  },
+  {
+    "id": "ing-5-4-e17",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Find the correct sentence about my father.",
+    "choices": [
+      "My father don't like coffee.",
+      "My father doesn't likes coffee.",
+      "My father doesn't like coffee.",
+      "My father not like coffee."
+    ],
+    "answer": 2,
+    "explanation": "He/she ile olumsuz \"doesn't\" kullanılır ve fiil yalın kalır: doesn't like."
+  },
+  {
+    "id": "ing-5-4-e18",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "My sister _____ like horror films. She is scared of them.",
+    "choices": [
+      "don't",
+      "doesn't",
+      "isn't",
+      "not"
+    ],
+    "answer": 1,
+    "explanation": "\"My sister\" she demektir; geniş zamanda olumsuz \"doesn't\" ile kurulur."
+  },
+  {
+    "id": "ing-5-4-e19",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I _____ the dishes after dinner.",
+    "choices": [
+      "wash",
+      "cook",
+      "feed",
+      "water"
+    ],
+    "answer": 0,
+    "explanation": "Bulaşık yıkamak \"wash the dishes\" diye söylenir."
+  },
+  {
+    "id": "ing-5-4-e20",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My brother _____ the plants every Saturday.",
+    "choices": [
+      "cooks",
+      "feeds",
+      "irons",
+      "waters"
+    ],
+    "answer": 3,
+    "explanation": "Bitkileri sulamak \"water the plants\" diye söylenir; he ile \"waters\" olur."
+  },
+  {
+    "id": "ing-5-4-e21",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I _____ my bed every morning.",
+    "choices": [
+      "do",
+      "make",
+      "cook",
+      "wash"
+    ],
+    "answer": 1,
+    "explanation": "Yatak toplamak İngilizcede \"make the bed\" diye söylenir."
+  },
+  {
+    "id": "ing-5-4-e22",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My sister _____ the cat twice a day.",
+    "choices": [
+      "waters",
+      "irons",
+      "sets",
+      "feeds"
+    ],
+    "answer": 3,
+    "explanation": "Hayvanı beslemek \"feed\" ile anlatılır: She feeds the cat."
+  },
+  {
+    "id": "ing-5-4-e23",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dad _____ out the rubbish every evening.",
+    "choices": [
+      "takes",
+      "makes",
+      "does",
+      "sets"
+    ],
+    "answer": 0,
+    "explanation": "Çöpü dışarı çıkarmak \"take out the rubbish\" diye söylenir."
+  },
+  {
+    "id": "ing-5-4-e24",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Lale: Who does the shopping in your family? Arda: _____",
+    "choices": [
+      "My father is.",
+      "My father has.",
+      "My father does.",
+      "My father do."
+    ],
+    "answer": 2,
+    "explanation": "\"Who does...?\" sorusuna \"My father does\" diye kısa cevap verilir."
+  },
+  {
+    "id": "ing-5-4-e25",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I hate ironing.\" What does it mean?",
+    "choices": [
+      "Ütü yapmayı severim.",
+      "Bulaşık yıkamaktan nefret ederim.",
+      "Ütü yapmayı bilmem.",
+      "Ütü yapmaktan nefret ederim."
+    ],
+    "answer": 3,
+    "explanation": "\"Hate\" nefret etmek, \"ironing\" ütü yapmak demektir."
+  },
+  {
+    "id": "ing-5-4-e26",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "My father flies planes. He is a _____.",
+    "choices": [
+      "pilot",
+      "farmer",
+      "chef",
+      "driver"
+    ],
+    "answer": 0,
+    "explanation": "Uçak uçuran kişi pilottur: pilot."
+  },
+  {
+    "id": "ing-5-4-e27",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "My mother cooks at a restaurant. She is a _____.",
+    "choices": [
+      "pilot",
+      "chef",
+      "dentist",
+      "vet"
+    ],
+    "answer": 1,
+    "explanation": "Restoranda yemek pişiren kişi aşçıdır: chef."
+  },
+  {
+    "id": "ing-5-4-e28",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My uncle looks after sick animals. He is a _____.",
+    "choices": [
+      "dentist",
+      "pilot",
+      "vet",
+      "waiter"
+    ],
+    "answer": 2,
+    "explanation": "Hasta hayvanlara bakan kişi veterinerdir: vet."
+  },
+  {
+    "id": "ing-5-4-e29",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My grandfather grows vegetables on his farm. He is a _____.",
+    "choices": [
+      "farmer",
+      "doctor",
+      "chef",
+      "pilot"
+    ],
+    "answer": 0,
+    "explanation": "Çiftlikte sebze yetiştiren kişi çiftçidir: farmer."
+  },
+  {
+    "id": "ing-5-4-e30",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Nil: How many people are there in your family? Efe: _____",
+    "choices": [
+      "They are fine.",
+      "Yes, there are.",
+      "There are five.",
+      "It's a big house."
+    ],
+    "answer": 2,
+    "explanation": "\"How many\" sayı sorar. Cevap bir sayı içermelidir: There are five."
+  },
+  {
+    "id": "ing-5-4-e31",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ali has got two brothers and one sister. How many children are there in his family?",
+    "choices": [
+      "Three",
+      "Four",
+      "Two",
+      "Five"
+    ],
+    "answer": 1,
+    "explanation": "Ali'nin iki erkek, bir kız kardeşi var; Ali ile birlikte ailede dört çocuk olur."
+  },
+  {
+    "id": "ing-5-4-e32",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ece is an only child. This means she has got _____.",
+    "choices": [
+      "one brother",
+      "one sister",
+      "two cousins",
+      "no brothers or sisters"
+    ],
+    "answer": 3,
+    "explanation": "\"Only child\" tek çocuk demektir; hiç kardeşi yoktur."
+  },
+  {
+    "id": "ing-5-4-e33",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "On Sundays, we _____ a picnic in the park.",
+    "choices": [
+      "make",
+      "play",
+      "have",
+      "go"
+    ],
+    "answer": 2,
+    "explanation": "Piknik yapmak İngilizcede \"have a picnic\" diye söylenir."
+  },
+  {
+    "id": "ing-5-4-e34",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My family and I _____ to the cinema at weekends.",
+    "choices": [
+      "goes",
+      "go",
+      "going",
+      "to go"
+    ],
+    "answer": 1,
+    "explanation": "\"My family and I\" we demektir; fiil yalın kalır: go."
+  },
+  {
+    "id": "ing-5-4-e35",
+    "unit": "ing-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My brother is good _____ cooking.",
+    "choices": [
+      "at",
+      "in",
+      "on",
+      "of"
+    ],
+    "answer": 0,
+    "explanation": "Bir şeyde iyi olmak \"good at\" ile anlatılır: good at cooking."
+  },
+  {
+    "id": "ing-5-5-e01",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "You can buy fruit and vegetables at the _____.",
+    "choices": [
+      "pharmacy",
+      "bank",
+      "butcher's",
+      "greengrocer's"
+    ],
+    "answer": 3,
+    "explanation": "Meyve ve sebze manavda (greengrocer's) satılır. Butcher's kasaptır."
+  },
+  {
+    "id": "ing-5-5-e02",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "You can buy meat at the _____.",
+    "choices": [
+      "butcher's",
+      "bakery",
+      "bookshop",
+      "pharmacy"
+    ],
+    "answer": 0,
+    "explanation": "Et kasapta satılır: butcher's."
+  },
+  {
+    "id": "ing-5-5-e03",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Where can you buy a new book?",
+    "choices": [
+      "At the butcher's",
+      "At the bookshop",
+      "At the bank",
+      "At the bakery"
+    ],
+    "answer": 1,
+    "explanation": "Kitap satın almak için kitapçıya (bookshop) gidilir."
+  },
+  {
+    "id": "ing-5-5-e04",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Where can you keep your money?",
+    "choices": [
+      "At the bakery",
+      "At the cinema",
+      "At the bank",
+      "At the museum"
+    ],
+    "answer": 2,
+    "explanation": "Para bankada (bank) saklanır."
+  },
+  {
+    "id": "ing-5-5-e05",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where can you see old things from history?",
+    "choices": [
+      "At the zoo",
+      "At the museum",
+      "At the bank",
+      "At the stadium"
+    ],
+    "answer": 1,
+    "explanation": "Tarihî eserler müzede (museum) sergilenir."
+  },
+  {
+    "id": "ing-5-5-e06",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where can you watch a football match?",
+    "choices": [
+      "At the library",
+      "At the museum",
+      "At the pharmacy",
+      "At the stadium"
+    ],
+    "answer": 3,
+    "explanation": "Futbol maçı stadyumda (stadium) izlenir."
+  },
+  {
+    "id": "ing-5-5-e07",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where can you see lions, monkeys and zebras in a city?",
+    "choices": [
+      "At the bank",
+      "At the bakery",
+      "At the zoo",
+      "At the post office"
+    ],
+    "answer": 2,
+    "explanation": "Şehirde vahşi hayvanları hayvanat bahçesinde (zoo) görebiliriz."
+  },
+  {
+    "id": "ing-5-5-e08",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Muslims go to the _____ to pray.",
+    "choices": [
+      "mosque",
+      "museum",
+      "hospital",
+      "market"
+    ],
+    "answer": 0,
+    "explanation": "Müslümanların ibadet ettiği yer camidir: mosque."
+  },
+  {
+    "id": "ing-5-5-e09",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Firefighters work at the _____.",
+    "choices": [
+      "police station",
+      "fire station",
+      "bus station",
+      "train station"
+    ],
+    "answer": 1,
+    "explanation": "İtfaiyeciler (firefighters) itfaiye istasyonunda (fire station) çalışır."
+  },
+  {
+    "id": "ing-5-5-e10",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The cat is _____ the table. (Kedi masanın altında.)",
+    "choices": [
+      "on",
+      "next to",
+      "under",
+      "behind"
+    ],
+    "answer": 2,
+    "explanation": "\"Under\" altında demektir: under the table."
+  },
+  {
+    "id": "ing-5-5-e11",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The park is _____ the hospital. (Park hastanenin yanında.)",
+    "choices": [
+      "next to",
+      "opposite",
+      "behind",
+      "in front of"
+    ],
+    "answer": 0,
+    "explanation": "\"Next to\" yanında demektir. \"Opposite\" karşısında, \"behind\" arkasında anlamına gelir."
+  },
+  {
+    "id": "ing-5-5-e12",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The bus stop is _____ the school. (Otobüs durağı okulun önünde.)",
+    "choices": [
+      "behind",
+      "between",
+      "under",
+      "in front of"
+    ],
+    "answer": 3,
+    "explanation": "\"In front of\" önünde demektir: in front of the school."
+  },
+  {
+    "id": "ing-5-5-e13",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The car park is _____ the supermarket. (Otopark süpermarketin arkasında.)",
+    "choices": [
+      "in front of",
+      "next to",
+      "opposite",
+      "behind"
+    ],
+    "answer": 3,
+    "explanation": "\"Behind\" arkasında demektir: behind the supermarket."
+  },
+  {
+    "id": "ing-5-5-e14",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Go straight ahead.\" What does it mean?",
+    "choices": [
+      "Sağa dön.",
+      "Sola dön.",
+      "Dümdüz ilerle.",
+      "Geri dön."
+    ],
+    "answer": 2,
+    "explanation": "\"Go straight ahead\" dümdüz ileri git demektir."
+  },
+  {
+    "id": "ing-5-5-e15",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Take the second turning on the left.\" What does it mean?",
+    "choices": [
+      "Sağdaki ikinci sokağa dön.",
+      "Soldaki ikinci sokağa dön.",
+      "Soldaki ilk sokağa dön.",
+      "İkinci durakta in."
+    ],
+    "answer": 1,
+    "explanation": "\"Second\" ikinci, \"turning\" sapak/sokak, \"on the left\" solda demektir."
+  },
+  {
+    "id": "ing-5-5-e16",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Man: Is there a bank near here? Woman: _____ It's next to the café.",
+    "choices": [
+      "Yes, there is.",
+      "Yes, it is.",
+      "Yes, there are.",
+      "Yes, I do."
+    ],
+    "answer": 0,
+    "explanation": "\"Is there...?\" sorusuna kısa cevap \"Yes, there is\" ya da \"No, there isn't\" olur."
+  },
+  {
+    "id": "ing-5-5-e17",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "There _____ two parks in my neighbourhood.",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": 2,
+    "explanation": "Çoğul isimlerle \"there are\" kullanılır: There are two parks."
+  },
+  {
+    "id": "ing-5-5-e18",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "_____ there a cinema in your town?",
+    "choices": [
+      "Is",
+      "Are",
+      "Do",
+      "Does"
+    ],
+    "answer": 0,
+    "explanation": "Tekil isimle soru \"Is there...?\" diye kurulur: Is there a cinema?"
+  },
+  {
+    "id": "ing-5-5-e19",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tourist: Excuse me, where is the post office? Girl: _____",
+    "choices": [
+      "It's at nine o'clock.",
+      "It's ten liras.",
+      "It's very hot.",
+      "It's on Atatürk Street."
+    ],
+    "answer": 3,
+    "explanation": "\"Where\" yer sorar; cevap bir yer bildirmelidir: It's on Atatürk Street."
+  },
+  {
+    "id": "ing-5-5-e20",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which one travels on water?",
+    "choices": [
+      "A bus",
+      "A ferry",
+      "A train",
+      "A taxi"
+    ],
+    "answer": 1,
+    "explanation": "Vapur (ferry) suda gider. Otobüs, tren ve taksi karada gider."
+  },
+  {
+    "id": "ing-5-5-e21",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ayşe: How do you go to school? Mete: _____",
+    "choices": [
+      "At eight o'clock.",
+      "With my bag.",
+      "It's big.",
+      "I walk to school."
+    ],
+    "answer": 3,
+    "explanation": "\"How do you go...?\" nasıl gittiğini sorar. Cevap ulaşım yolunu söyler: I walk to school."
+  },
+  {
+    "id": "ing-5-5-e22",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Man: How can I get to the hospital? Woman: Go straight and _____ right.",
+    "choices": [
+      "turn",
+      "take",
+      "look",
+      "make"
+    ],
+    "answer": 0,
+    "explanation": "Yön tarif ederken \"turn right / turn left\" (sağa / sola dön) kullanılır."
+  },
+  {
+    "id": "ing-5-5-e23",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The bakery is between the bank and the school. The bank is on the left of the bakery. What is on the right of the bakery?",
+    "choices": [
+      "The bank",
+      "The school",
+      "The park",
+      "The café"
+    ],
+    "answer": 1,
+    "explanation": "Fırın bankayla okul arasında. Banka solda ise okul fırının sağında kalır."
+  },
+  {
+    "id": "ing-5-5-e24",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The pharmacy is opposite the park. What is opposite the park?",
+    "choices": [
+      "The cinema",
+      "The bank",
+      "The pharmacy",
+      "The museum"
+    ],
+    "answer": 2,
+    "explanation": "\"Opposite\" karşılıklı demektir. Eczane parkın karşısındaysa park da eczanenin karşısındadır."
+  },
+  {
+    "id": "ing-5-5-e25",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Woman: Where is the cinema? Boy: It's _____ to the bank.",
+    "choices": [
+      "next",
+      "opposite",
+      "behind",
+      "between"
+    ],
+    "answer": 0,
+    "explanation": "\"Next to\" kalıbı \"to\" ile kullanılır: It's next to the bank."
+  },
+  {
+    "id": "ing-5-5-e26",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tourist: Is the museum far from here? Girl: _____",
+    "choices": [
+      "Yes, please.",
+      "No, thank you.",
+      "It's open.",
+      "No, it's very close."
+    ],
+    "answer": 3,
+    "explanation": "\"Is it far?\" uzak mı diye sorar. Uygun cevap \"No, it's very close\" (Hayır, çok yakın) olur."
+  },
+  {
+    "id": "ing-5-5-e27",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The traffic light is red. This means _____.",
+    "choices": [
+      "go",
+      "stop",
+      "hurry",
+      "turn left"
+    ],
+    "answer": 1,
+    "explanation": "Kırmızı ışık dur (stop) anlamına gelir."
+  },
+  {
+    "id": "ing-5-5-e28",
+    "unit": "ing-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where can you cross the street safely?",
+    "choices": [
+      "At the car park",
+      "At the petrol station",
+      "At the zebra crossing",
+      "At the bakery"
+    ],
+    "answer": 2,
+    "explanation": "Yayalar caddeyi yaya geçidinden (zebra crossing) güvenle geçer."
+  },
+  {
+    "id": "ing-5-6-e01",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which one is a dairy product?",
+    "choices": [
+      "Bread",
+      "Apple",
+      "Cheese",
+      "Rice"
+    ],
+    "answer": 2,
+    "explanation": "Süt ürünlerine \"dairy products\" denir. Peynir (cheese) sütten yapılır."
+  },
+  {
+    "id": "ing-5-6-e02",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I'm hungry. I want a _____.",
+    "choices": [
+      "sandwich",
+      "glass of water",
+      "cup of tea",
+      "bottle of juice"
+    ],
+    "answer": 0,
+    "explanation": "\"Hungry\" aç demektir. Aç olan kişi yiyecek ister: sandwich."
+  },
+  {
+    "id": "ing-5-6-e03",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sushi is a famous food from _____.",
+    "choices": [
+      "Italy",
+      "Mexico",
+      "France",
+      "Japan"
+    ],
+    "answer": 3,
+    "explanation": "Suşi (sushi) Japonya'nın meşhur yemeğidir."
+  },
+  {
+    "id": "ing-5-6-e04",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tacos are a traditional food from _____.",
+    "choices": [
+      "China",
+      "Mexico",
+      "Germany",
+      "Japan"
+    ],
+    "answer": 1,
+    "explanation": "Tako (tacos) Meksika mutfağına aittir."
+  },
+  {
+    "id": "ing-5-6-e05",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İskender kebab is a famous food from _____.",
+    "choices": [
+      "Japan",
+      "Türkiye",
+      "Italy",
+      "Mexico"
+    ],
+    "answer": 1,
+    "explanation": "İskender kebap Bursa'nın, yani Türkiye'nin meşhur yemeğidir."
+  },
+  {
+    "id": "ing-5-6-e06",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Waiter: Are you ready to order? Customer: _____",
+    "choices": [
+      "Yes, a tomato soup, please.",
+      "Yes, here you are.",
+      "Yes, it's very salty.",
+      "Yes, I'm from Spain."
+    ],
+    "answer": 0,
+    "explanation": "\"Ready to order?\" sipariş vermeye hazır mısınız demektir. Müşteri ne istediğini söyler."
+  },
+  {
+    "id": "ing-5-6-e07",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Customer: _____ Waiter: It's 120 liras.",
+    "choices": [
+      "How many pizzas are there?",
+      "What would you like?",
+      "Can I have the menu?",
+      "How much is the pizza?"
+    ],
+    "answer": 3,
+    "explanation": "Fiyat sorarken \"How much is...?\" kullanılır. Cevap bir fiyattır."
+  },
+  {
+    "id": "ing-5-6-e08",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A customer says \"Can I have the bill, please?\". What does the customer want?",
+    "choices": [
+      "Menüye bakmak",
+      "Tatlı sipariş etmek",
+      "Hesabı ödemek",
+      "Su içmek"
+    ],
+    "answer": 2,
+    "explanation": "\"Bill\" hesap demektir. Müşteri hesabı istiyor."
+  },
+  {
+    "id": "ing-5-6-e09",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "There is _____ milk in the fridge.",
+    "choices": [
+      "many",
+      "some",
+      "a",
+      "an"
+    ],
+    "answer": 1,
+    "explanation": "Sayılamayan isimlerle (milk) olumlu cümlede \"some\" kullanılır."
+  },
+  {
+    "id": "ing-5-6-e10",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "There aren't _____ eggs in the box.",
+    "choices": [
+      "any",
+      "some",
+      "much",
+      "a"
+    ],
+    "answer": 0,
+    "explanation": "Olumsuz cümlelerde \"any\" kullanılır: There aren't any eggs."
+  },
+  {
+    "id": "ing-5-6-e11",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Can I have a _____ of water, please?",
+    "choices": [
+      "slice",
+      "loaf",
+      "bar",
+      "glass"
+    ],
+    "answer": 3,
+    "explanation": "Su bardakla içilir: a glass of water. \"Slice\" dilim, \"loaf\" somun demektir."
+  },
+  {
+    "id": "ing-5-6-e12",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I'd like a _____ of pizza, please.",
+    "choices": [
+      "glass",
+      "bottle",
+      "slice",
+      "cup"
+    ],
+    "answer": 2,
+    "explanation": "Pizza dilim dilim yenir: a slice of pizza."
+  },
+  {
+    "id": "ing-5-6-e13",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Lemons taste _____.",
+    "choices": [
+      "sweet",
+      "sour",
+      "salty",
+      "spicy"
+    ],
+    "answer": 1,
+    "explanation": "Limonun tadı ekşidir: sour."
+  },
+  {
+    "id": "ing-5-6-e14",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Honey tastes _____.",
+    "choices": [
+      "sour",
+      "salty",
+      "bitter",
+      "sweet"
+    ],
+    "answer": 3,
+    "explanation": "Bal tatlıdır: sweet."
+  },
+  {
+    "id": "ing-5-6-e15",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Chips have got a lot of salt. They are _____.",
+    "choices": [
+      "sweet",
+      "sour",
+      "salty",
+      "juicy"
+    ],
+    "answer": 2,
+    "explanation": "Çok tuzlu olan yiyeceklere \"salty\" denir."
+  },
+  {
+    "id": "ing-5-6-e16",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What is the long form of \"I'd like\"?",
+    "choices": [
+      "I would like",
+      "I did like",
+      "I had like",
+      "I do like"
+    ],
+    "answer": 0,
+    "explanation": "\"I'd like\" kibarca istek bildirir ve \"I would like\" ifadesinin kısaltmasıdır."
+  },
+  {
+    "id": "ing-5-6-e17",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Waiter: What would you like for dessert? Customer: _____",
+    "choices": [
+      "Lentil soup, please.",
+      "Ice cream, please.",
+      "Orange juice, please.",
+      "Grilled fish, please."
+    ],
+    "answer": 1,
+    "explanation": "\"Dessert\" tatlı demektir. Seçenekler arasında tatlı olan dondurmadır (ice cream)."
+  },
+  {
+    "id": "ing-5-6-e18",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We eat soup with a _____.",
+    "choices": [
+      "knife",
+      "fork",
+      "plate",
+      "spoon"
+    ],
+    "answer": 3,
+    "explanation": "Çorba kaşıkla (spoon) içilir."
+  },
+  {
+    "id": "ing-5-6-e19",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Zeynep is allergic to nuts. Which food can't she eat?",
+    "choices": [
+      "Walnut cake",
+      "Rice",
+      "Tomato soup",
+      "Green salad"
+    ],
+    "answer": 0,
+    "explanation": "Ceviz (walnut) bir kuruyemiştir (nut). Kuruyemiş alerjisi olan Zeynep cevizli kek yiyemez."
+  },
+  {
+    "id": "ing-5-6-e20",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali: Do you like spicy food? Can: No, I _____.",
+    "choices": [
+      "doesn't",
+      "am not",
+      "don't",
+      "not"
+    ],
+    "answer": 2,
+    "explanation": "\"Do you...?\" sorusuna olumsuz kısa cevap \"No, I don't\" olur."
+  },
+  {
+    "id": "ing-5-6-e21",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which request is polite at a restaurant?",
+    "choices": [
+      "Can I have some water, please?",
+      "Give me water.",
+      "Water now!",
+      "I want water. Quick!"
+    ],
+    "answer": 0,
+    "explanation": "Kibar istekte \"Can I have..., please?\" kalıbı kullanılır."
+  },
+  {
+    "id": "ing-5-6-e22",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The capital city of Italy is _____.",
+    "choices": [
+      "Paris",
+      "Madrid",
+      "Rome",
+      "Berlin"
+    ],
+    "answer": 2,
+    "explanation": "İtalya'nın başkenti Roma'dır (Rome). Paris Fransa'nın, Madrid İspanya'nın, Berlin Almanya'nın başkentidir."
+  },
+  {
+    "id": "ing-5-6-e23",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which drink do people in Türkiye usually drink hot?",
+    "choices": [
+      "Lemonade",
+      "Tea",
+      "Ayran",
+      "Cola"
+    ],
+    "answer": 1,
+    "explanation": "Çay (tea) sıcak içilir. Limonata, ayran ve kola soğuk içilir."
+  },
+  {
+    "id": "ing-5-6-e24",
+    "unit": "ing-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Customer: Can I have some more bread, please? Waiter: _____",
+    "choices": [
+      "No, I'm not hungry.",
+      "It's on the left.",
+      "Yes, it's delicious.",
+      "Of course. Here you are."
+    ],
+    "answer": 3,
+    "explanation": "Garson isteği yerine getirirken \"Of course. Here you are.\" (Tabii. Buyurun.) der."
+  },
+  {
+    "id": "ing-5-7-e01",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A _____ can jump very high and carries its baby in a pocket.",
+    "choices": [
+      "monkey",
+      "horse",
+      "rabbit",
+      "kangaroo"
+    ],
+    "answer": 3,
+    "explanation": "Kanguru (kangaroo) yavrusunu karnındaki kesede taşır ve çok yükseğe zıplar."
+  },
+  {
+    "id": "ing-5-7-e02",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Fish live in _____.",
+    "choices": [
+      "trees",
+      "water",
+      "caves",
+      "deserts"
+    ],
+    "answer": 1,
+    "explanation": "Balıklar suda (water) yaşar."
+  },
+  {
+    "id": "ing-5-7-e03",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Monkeys can climb trees, but they can't _____.",
+    "choices": [
+      "fly",
+      "eat",
+      "jump",
+      "run"
+    ],
+    "answer": 0,
+    "explanation": "Maymunlar ağaca tırmanır, zıplar, koşar ama uçamaz: can't fly."
+  },
+  {
+    "id": "ing-5-7-e04",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tina: Can a snake walk? Bora: _____",
+    "choices": [
+      "Yes, it can.",
+      "No, it doesn't.",
+      "No, it can't.",
+      "No, it isn't."
+    ],
+    "answer": 2,
+    "explanation": "Yılanın bacağı yoktur, yürüyemez. \"Can\" sorusuna olumsuz kısa cevap \"No, it can't\" olur."
+  },
+  {
+    "id": "ing-5-7-e05",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Cows give us _____.",
+    "choices": [
+      "eggs",
+      "wool",
+      "honey",
+      "milk"
+    ],
+    "answer": 3,
+    "explanation": "İnekler (cows) bize süt (milk) verir."
+  },
+  {
+    "id": "ing-5-7-e06",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bees make _____.",
+    "choices": [
+      "honey",
+      "milk",
+      "wool",
+      "eggs"
+    ],
+    "answer": 0,
+    "explanation": "Arılar (bees) bal (honey) yapar."
+  },
+  {
+    "id": "ing-5-7-e07",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which one is a farm animal?",
+    "choices": [
+      "Lion",
+      "Hen",
+      "Tiger",
+      "Crocodile"
+    ],
+    "answer": 1,
+    "explanation": "Tavuk (hen) çiftlik hayvanıdır. Aslan, kaplan ve timsah vahşi hayvanlardır."
+  },
+  {
+    "id": "ing-5-7-e08",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elephants use their long _____ to pick up food and drink water.",
+    "choices": [
+      "tail",
+      "ear",
+      "trunk",
+      "leg"
+    ],
+    "answer": 2,
+    "explanation": "Fil hortumuyla (trunk) yiyecek alır ve su içer."
+  },
+  {
+    "id": "ing-5-7-e09",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Cheetahs are very fast, but turtles are very _____.",
+    "choices": [
+      "slow",
+      "big",
+      "tall",
+      "noisy"
+    ],
+    "answer": 0,
+    "explanation": "\"Fast\" hızlı demektir; zıttı \"slow\" (yavaş) olur. Kaplumbağalar yavaştır."
+  },
+  {
+    "id": "ing-5-7-e10",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A tiger has got _____ on its body.",
+    "choices": [
+      "spots",
+      "feathers",
+      "stripes",
+      "scales"
+    ],
+    "answer": 2,
+    "explanation": "Kaplanın vücudunda çizgiler (stripes) vardır. Leoparın ise benekleri (spots) vardır."
+  },
+  {
+    "id": "ing-5-7-e11",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Birds are covered with _____.",
+    "choices": [
+      "fur",
+      "feathers",
+      "scales",
+      "shells"
+    ],
+    "answer": 1,
+    "explanation": "Kuşların vücudu tüylerle (feathers) kaplıdır."
+  },
+  {
+    "id": "ing-5-7-e12",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Penguins live in _____.",
+    "choices": [
+      "the Sahara Desert",
+      "rainforests",
+      "the Amazon River",
+      "Antarctica"
+    ],
+    "answer": 3,
+    "explanation": "Penguenler soğuk bölgelerde, özellikle Antarktika'da (Antarctica) yaşar."
+  },
+  {
+    "id": "ing-5-7-e13",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Plants need water, air and _____ to grow.",
+    "choices": [
+      "plastic",
+      "sand",
+      "noise",
+      "sunlight"
+    ],
+    "answer": 3,
+    "explanation": "Bitkilerin büyümesi için su, hava ve güneş ışığı (sunlight) gerekir."
+  },
+  {
+    "id": "ing-5-7-e14",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "It's _____. Leaves fall from the trees.",
+    "choices": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "answer": 1,
+    "explanation": "Sonbaharda (autumn) yapraklar ağaçlardan düşer."
+  },
+  {
+    "id": "ing-5-7-e15",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A frog lives in and near water. It can swim and _____.",
+    "choices": [
+      "fly",
+      "bark",
+      "jump",
+      "roar"
+    ],
+    "answer": 2,
+    "explanation": "Kurbağa (frog) yüzebilir ve zıplayabilir (jump)."
+  },
+  {
+    "id": "ing-5-7-e16",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A dog barks, a cat meows and a lion _____.",
+    "choices": [
+      "roars",
+      "tweets",
+      "moos",
+      "quacks"
+    ],
+    "answer": 0,
+    "explanation": "Aslan kükrer: roar. Tweet kuş, moo inek, quack ördek sesidir."
+  },
+  {
+    "id": "ing-5-7-e17",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "It lives in the jungle. It is orange and black. It is a big cat. What is it?",
+    "choices": [
+      "A zebra",
+      "A panda",
+      "A giraffe",
+      "A tiger"
+    ],
+    "answer": 3,
+    "explanation": "Ormanda yaşayan, turuncu-siyah çizgili büyük kedi kaplandır (tiger)."
+  },
+  {
+    "id": "ing-5-7-e18",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "It's black and white. It eats bamboo. It lives in China. What is it?",
+    "choices": [
+      "A panda",
+      "A penguin",
+      "A zebra",
+      "A cow"
+    ],
+    "answer": 0,
+    "explanation": "Bambu yiyen, siyah-beyaz ve Çin'de yaşayan hayvan pandadır."
+  },
+  {
+    "id": "ing-5-7-e19",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Owls sleep during the day and hunt at _____.",
+    "choices": [
+      "noon",
+      "night",
+      "lunchtime",
+      "breakfast"
+    ],
+    "answer": 1,
+    "explanation": "Baykuşlar (owls) gece (at night) avlanır, gündüz uyur."
+  },
+  {
+    "id": "ing-5-7-e20",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Many bears sleep in _____ in winter.",
+    "choices": [
+      "nests",
+      "rivers",
+      "caves",
+      "deserts"
+    ],
+    "answer": 2,
+    "explanation": "Ayıların çoğu kışı mağaralarda (caves) uyuyarak geçirir. Nests kuş yuvalarıdır."
+  },
+  {
+    "id": "ing-5-7-e21",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "A giraffe eats _____ from tall trees.",
+    "choices": [
+      "fish",
+      "leaves",
+      "meat",
+      "insects"
+    ],
+    "answer": 1,
+    "explanation": "Zürafa otçuldur; uzun ağaçların yapraklarını (leaves) yer."
+  },
+  {
+    "id": "ing-5-7-e22",
+    "unit": "ing-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which animal can live both in water and on land?",
+    "choices": [
+      "A shark",
+      "A camel",
+      "A frog",
+      "An eagle"
+    ],
+    "answer": 2,
+    "explanation": "Kurbağa hem suda hem karada yaşayabilir. Köpek balığı yalnızca suda yaşar."
+  },
+  {
+    "id": "ing-5-8-e01",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "_____ is the red planet.",
+    "choices": [
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter"
+    ],
+    "answer": 2,
+    "explanation": "Mars kırmızımsı renginden dolayı \"the red planet\" (kızıl gezegen) diye bilinir."
+  },
+  {
+    "id": "ing-5-8-e02",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "_____ is the biggest planet in our solar system.",
+    "choices": [
+      "Jupiter",
+      "Mars",
+      "Mercury",
+      "Saturn"
+    ],
+    "answer": 0,
+    "explanation": "Güneş sisteminin en büyük gezegeni Jüpiter'dir (Jupiter). Satürn ikinci sıradadır."
+  },
+  {
+    "id": "ing-5-8-e03",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "_____ is the closest planet to the Sun.",
+    "choices": [
+      "Venus",
+      "Earth",
+      "Neptune",
+      "Mercury"
+    ],
+    "answer": 3,
+    "explanation": "Güneş'e en yakın gezegen Merkür'dür (Mercury)."
+  },
+  {
+    "id": "ing-5-8-e04",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saturn has got big _____ around it.",
+    "choices": [
+      "mountains",
+      "rings",
+      "oceans",
+      "forests"
+    ],
+    "answer": 1,
+    "explanation": "Satürn etrafındaki büyük halkalarıyla (rings) bilinir."
+  },
+  {
+    "id": "ing-5-8-e05",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "How many planets are there in our solar system?",
+    "choices": [
+      "Nine",
+      "Seven",
+      "Eight",
+      "Ten"
+    ],
+    "answer": 2,
+    "explanation": "Güneş sisteminde sekiz gezegen vardır: Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün."
+  },
+  {
+    "id": "ing-5-8-e06",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We usually see the stars _____.",
+    "choices": [
+      "in the morning",
+      "at noon",
+      "at lunchtime",
+      "at night"
+    ],
+    "answer": 3,
+    "explanation": "Yıldızları genellikle geceleyin (at night) görürüz."
+  },
+  {
+    "id": "ing-5-8-e07",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The Earth goes around the _____.",
+    "choices": [
+      "Sun",
+      "Moon",
+      "Mars",
+      "stars"
+    ],
+    "answer": 0,
+    "explanation": "Dünya, Güneş'in (Sun) etrafında döner."
+  },
+  {
+    "id": "ing-5-8-e08",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The Moon goes around the _____.",
+    "choices": [
+      "Mars",
+      "Earth",
+      "Jupiter",
+      "Venus"
+    ],
+    "answer": 1,
+    "explanation": "Ay, Dünya'nın (Earth) uydusudur ve onun etrafında döner."
+  },
+  {
+    "id": "ing-5-8-e09",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "An astronaut wears a _____ in space.",
+    "choices": [
+      "swimsuit",
+      "raincoat",
+      "spacesuit",
+      "pyjamas"
+    ],
+    "answer": 2,
+    "explanation": "Astronotlar uzayda uzay giysisi (spacesuit) giyer."
+  },
+  {
+    "id": "ing-5-8-e10",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We look at the stars with a _____.",
+    "choices": [
+      "microscope",
+      "calculator",
+      "thermometer",
+      "telescope"
+    ],
+    "answer": 3,
+    "explanation": "Yıldızları teleskopla (telescope) izleriz. Mikroskop çok küçük şeyleri görmek içindir."
+  },
+  {
+    "id": "ing-5-8-e11",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Astronauts travel to space in a _____.",
+    "choices": [
+      "rocket",
+      "submarine",
+      "helicopter",
+      "bus"
+    ],
+    "answer": 0,
+    "explanation": "Astronotlar uzaya roketle (rocket) gider."
+  },
+  {
+    "id": "ing-5-8-e12",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The Sun is a _____.",
+    "choices": [
+      "planet",
+      "star",
+      "moon",
+      "comet"
+    ],
+    "answer": 1,
+    "explanation": "Güneş bir yıldızdır (star). Kendi ışığını ve ısısını üretir."
+  },
+  {
+    "id": "ing-5-8-e13",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "There is no _____ on the Moon, so astronauts take oxygen tanks.",
+    "choices": [
+      "air",
+      "light",
+      "rock",
+      "dust"
+    ],
+    "answer": 0,
+    "explanation": "Ay'da soluyabileceğimiz hava (air) yoktur, bu yüzden astronotlar oksijen tüpü taşır."
+  },
+  {
+    "id": "ing-5-8-e14",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The Earth is _____.",
+    "choices": [
+      "flat",
+      "square",
+      "round",
+      "triangular"
+    ],
+    "answer": 2,
+    "explanation": "Dünya yuvarlaktır (round)."
+  },
+  {
+    "id": "ing-5-8-e15",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Every morning, the Sun _____ in the east.",
+    "choices": [
+      "sets",
+      "sleeps",
+      "falls",
+      "rises"
+    ],
+    "answer": 3,
+    "explanation": "Güneş doğudan doğar: The Sun rises in the east."
+  },
+  {
+    "id": "ing-5-8-e16",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "In the evening, the Sun sets in the _____.",
+    "choices": [
+      "east",
+      "west",
+      "north",
+      "south"
+    ],
+    "answer": 1,
+    "explanation": "Güneş batıdan batar: The Sun sets in the west."
+  },
+  {
+    "id": "ing-5-8-e17",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I want to _____ an astronaut in the future.",
+    "choices": [
+      "is",
+      "am",
+      "being",
+      "be"
+    ],
+    "answer": 3,
+    "explanation": "\"Want to\" kalıbından sonra fiil yalın gelir: want to be."
+  },
+  {
+    "id": "ing-5-8-e18",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Nehir: What do you want to be in the future? Barış: _____",
+    "choices": [
+      "I want to be a doctor.",
+      "I'm eleven years old.",
+      "I like apples.",
+      "I live in Bursa."
+    ],
+    "answer": 0,
+    "explanation": "Gelecekte ne olmak istediğini soran soruya meslek söyleyerek cevap verilir."
+  },
+  {
+    "id": "ing-5-8-e19",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "In the future, robots _____ help us at home.",
+    "choices": [
+      "are",
+      "did",
+      "will",
+      "does"
+    ],
+    "answer": 2,
+    "explanation": "Gelecek hakkında tahminde \"will\" kullanılır ve ardından fiil yalın gelir: will help."
+  },
+  {
+    "id": "ing-5-8-e20",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I will travel to the Moon one day.\" What does this sentence talk about?",
+    "choices": [
+      "Geçmiş",
+      "Gelecek",
+      "Şu an",
+      "Her gün yapılan bir alışkanlık"
+    ],
+    "answer": 1,
+    "explanation": "\"Will\" ve \"one day\" (bir gün) gelecekten söz eder."
+  },
+  {
+    "id": "ing-5-8-e21",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which sentence about the future is correct?",
+    "choices": [
+      "People will live on Mars.",
+      "People will lives on Mars.",
+      "People wills live on Mars.",
+      "People will living on Mars."
+    ],
+    "answer": 0,
+    "explanation": "\"Will\" hiç ek almaz ve ardından fiil yalın gelir: will live."
+  },
+  {
+    "id": "ing-5-8-e22",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Will we have flying cars in the future? — I think so. Yes, we _____.",
+    "choices": [
+      "do",
+      "are",
+      "will",
+      "did"
+    ],
+    "answer": 2,
+    "explanation": "\"Will\" ile sorulan soruya kısa cevap \"Yes, we will\" olur."
+  },
+  {
+    "id": "ing-5-8-e23",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Put plastic bottles in the _____ bin.",
+    "choices": [
+      "kitchen",
+      "pencil",
+      "lunch",
+      "recycling"
+    ],
+    "answer": 3,
+    "explanation": "Plastik şişeler geri dönüşüm kutusuna (recycling bin) atılır."
+  },
+  {
+    "id": "ing-5-8-e24",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Turn off the tap when you brush your teeth. This saves _____.",
+    "choices": [
+      "electricity",
+      "water",
+      "paper",
+      "gas"
+    ],
+    "answer": 1,
+    "explanation": "Diş fırçalarken musluğu kapatmak su (water) tasarrufu sağlar."
+  },
+  {
+    "id": "ing-5-8-e25",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Solar panels make electricity from the _____.",
+    "choices": [
+      "wind",
+      "rain",
+      "Moon",
+      "Sun"
+    ],
+    "answer": 3,
+    "explanation": "Güneş panelleri (solar panels) elektriği Güneş ışığından (Sun) üretir."
+  },
+  {
+    "id": "ing-5-8-e26",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which one is a planet?",
+    "choices": [
+      "The Moon",
+      "Venus",
+      "The Sun",
+      "The Milky Way"
+    ],
+    "answer": 1,
+    "explanation": "Venüs bir gezegendir. Ay bir uydu, Güneş bir yıldız, Samanyolu bir galaksidir."
+  },
+  {
+    "id": "ing-5-8-e27",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Our galaxy is called the _____.",
+    "choices": [
+      "Solar System",
+      "Big Dipper",
+      "Milky Way",
+      "North Star"
+    ],
+    "answer": 2,
+    "explanation": "Güneş sistemimizin bulunduğu galaksinin adı Samanyolu'dur (Milky Way)."
+  },
+  {
+    "id": "ing-5-8-e28",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The Moon shines at night because it reflects light from the _____.",
+    "choices": [
+      "Sun",
+      "Earth",
+      "stars",
+      "planets"
+    ],
+    "answer": 0,
+    "explanation": "Ay'ın kendi ışığı yoktur; Güneş'ten (Sun) gelen ışığı yansıtır."
+  },
+  {
+    "id": "ing-5-8-e29",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Neptune is very far from the Sun, so it is very _____.",
+    "choices": [
+      "hot",
+      "sunny",
+      "cold",
+      "bright"
+    ],
+    "answer": 2,
+    "explanation": "Neptün Güneş'ten çok uzak olduğu için çok soğuktur (cold)."
+  },
+  {
+    "id": "ing-5-8-e30",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Venus is the _____ planet in our solar system.",
+    "choices": [
+      "hottest",
+      "coldest",
+      "biggest",
+      "smallest"
+    ],
+    "answer": 0,
+    "explanation": "Venüs'ün kalın atmosferi ısıyı tutar; bu yüzden Venüs en sıcak (hottest) gezegendir."
+  },
+  {
+    "id": "ing-5-8-e31",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "A day on Earth is _____ hours long.",
+    "choices": [
+      "12",
+      "24",
+      "365",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Dünya kendi etrafında yaklaşık 24 saatte döner; bu bir gündür."
+  },
+  {
+    "id": "ing-5-8-e32",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The Earth goes around the Sun in about one _____.",
+    "choices": [
+      "day",
+      "week",
+      "month",
+      "year"
+    ],
+    "answer": 3,
+    "explanation": "Dünya Güneş'in etrafındaki turunu yaklaşık bir yılda (365 gün) tamamlar."
+  },
+  {
+    "id": "ing-5-8-e33",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Alper Gezeravcı, the first Turkish astronaut, went to space in _____.",
+    "choices": [
+      "2004",
+      "2014",
+      "2024",
+      "1994"
+    ],
+    "answer": 2,
+    "explanation": "İlk Türk astronot Alper Gezeravcı Ocak 2024'te Uluslararası Uzay İstasyonu'na gitti."
+  },
+  {
+    "id": "ing-5-8-e34",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "In the future, I want to be an _____ and travel to space.",
+    "choices": [
+      "actor",
+      "astronaut",
+      "artist",
+      "author"
+    ],
+    "answer": 1,
+    "explanation": "Uzaya giden kişiye astronot (astronaut) denir."
+  },
+  {
+    "id": "ing-5-8-e35",
+    "unit": "ing-5-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A person who studies the stars and planets is an _____.",
+    "choices": [
+      "astronomer",
+      "astronaut",
+      "architect",
+      "artist"
+    ],
+    "answer": 0,
+    "explanation": "Yıldızları ve gezegenleri inceleyen bilim insanı gök bilimcidir: astronomer. Astronaut uzaya giden kişidir."
+  }
+]

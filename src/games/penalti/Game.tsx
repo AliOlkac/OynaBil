@@ -30,6 +30,7 @@ import { createPenalty, goalKind, KICK_LOCK_MS, KICK_WINDOW_MS, keeperFor, POWER
 import type { ArtTeam } from "./scene/art";
 import type { SceneInput } from "./scene/PenaltyScene";
 import { PenaltyStage, preloadPenaltyStage } from "./scene3d/PenaltyStage";
+import { useStageGuard } from "@/games/shared/guard";
 
 /** Şut bittikten sonra sıradaki soruya kendiliğinden geçiş; açıklama okunur. */
 const AFTER_KICK_MS = 5_000;
@@ -235,6 +236,10 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
     setKickDone((n) => Math.max(n, index + 1));
   }, []);
   const onFinale = useCallback(() => setFinaleDone(true), []);
+  // Sahne olayı gelmezse oyun takılı kalmaz: atış gösterisi, final ve (telefonda) sonuç ekranı kendiliğinden gelir.
+  useStageGuard(kickDone < s.kicks.length, s.kicks.length, () => onKickDone(s.kicks.length - 1), 9000);
+  useStageGuard(s.phase === "finished" && !finaleDone, "final", onFinale, 6000);
+  useStageGuard(Boolean(solo) && s.phase === "finished" && finaleDone && !showResults, "sonuc", () => setShowResults(true), 3500);
 
   // Klavye: sayı tuşlarıyla şut, boşluk/Enter hemen sonraki soru, P duraklat.
   useEffect(() => {
@@ -621,7 +626,7 @@ function ResultBadge({ kick, team }: { kick: Kick; team: Team }) {
   const goal = kick.result === "gol";
   const save = kick.result === "kurtardi";
   const kind = goalKind(kick);
-  const text = kind === "direkten" ? { title: "Direkten gol!", detail: "Top direği öpüp ağlara gitti." } : kind === "doksan" ? { title: "Doksana gol!", detail: "Kaleci köşeye yetişemedi." } : RESULT_TEXT[kick.result];
+  const text = kick.idle ? { title: "Şut yok!", detail: "Süre doldu, kaleci yavaş topu tuttu." } : kind === "direkten" ? { title: "Direkten gol!", detail: "Top direği öpüp ağlara gitti." } : kind === "doksan" ? { title: "Doksana gol!", detail: "Kaleci köşeye yetişemedi." } : RESULT_TEXT[kick.result];
   return (
     <motion.div
       className="flex shrink-0 items-center gap-3 rounded-xl py-2 pr-6 pl-4"

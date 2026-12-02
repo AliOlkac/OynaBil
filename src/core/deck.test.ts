@@ -47,6 +47,11 @@ describe("Deste", () => {
     expect(ids.slice(-2)).toEqual(["dkab-8-1-02", "dkab-8-1-01"]);
   });
 
+  it("aynı gruptan bir soru sorulduysa grubun öteki sorusu da sona kalır", () => {
+    const ids = buildDeckIds(pool, { unitIds: ["dkab-8-1"], types: ["multiple-choice"], seed: 5, seen: { "dkab-8-1-03": 100 } });
+    expect(ids.slice(-2).sort()).toEqual(["dkab-8-1-03", "dkab-8-1-04"]);
+  });
+
   it("şık sırası soruya ve tohuma bağlıdır, yeniden kurulunca aynıdır", () => {
     const a = toPlayable(pool[0], 42);
     const b = toPlayable(pool[0], 42);

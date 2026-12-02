@@ -1,0 +1,2717 @@
+[
+  {
+    "id": "ink-8-1-e01",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal'in babasının adı nedir?",
+    "choices": [
+      "Ömer Naci",
+      "Ali Rıza Efendi",
+      "Mustafa Sabri",
+      "Hafız Mehmet Efendi"
+    ],
+    "answer": 1,
+    "explanation": "Mustafa Kemal'in babası Ali Rıza Efendi, annesi Zübeyde Hanım'dır. Ali Rıza Efendi gümrük memurluğu ve kereste ticareti yapmıştır."
+  },
+  {
+    "id": "ink-8-1-e02",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal'in kız kardeşinin adı nedir?",
+    "choices": [
+      "Makbule",
+      "Zübeyde",
+      "Latife",
+      "Fikriye"
+    ],
+    "answer": 0,
+    "explanation": "Makbule Hanım (Atadan), Mustafa Kemal'in yetişkinliğe ulaşan tek kardeşidir."
+  },
+  {
+    "id": "ink-8-1-e03",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mustafa Kemal'in, öğretmeni Kaymak Hafız'ın dayağı üzerine ayrıldığı okul hangisidir?",
+    "choices": [
+      "Şemsi Efendi Okulu",
+      "Manastır Askerî İdadisi",
+      "Harp Akademisi",
+      "Selanik Mülkiye Rüştiyesi"
+    ],
+    "answer": 3,
+    "explanation": "Mustafa Kemal, Selanik Mülkiye Rüştiyesinde öğretmeni Kaymak Hafız'dan dayak yiyince okuldan ayrılmıştır."
+  },
+  {
+    "id": "ink-8-1-e04",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal, Harp Akademisinden hangi rütbeyle mezun olmuştur?",
+    "choices": [
+      "Kurmay yüzbaşı",
+      "Teğmen",
+      "Binbaşı",
+      "Albay"
+    ],
+    "answer": 0,
+    "explanation": "Mustafa Kemal 1905'te Harp Akademisinden kurmay yüzbaşı olarak mezun olmuştur."
+  },
+  {
+    "id": "ink-8-1-e05",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mustafa Kemal'in Harp Akademisinden sonra ilk görev yeri neresidir?",
+    "choices": [
+      "Selanik",
+      "Sofya",
+      "Şam",
+      "Trablusgarp"
+    ],
+    "answer": 2,
+    "explanation": "Mustafa Kemal 1905'te Şam'daki 5. Orduya atanmış ve burada Vatan ve Hürriyet Cemiyeti'ni kurmuştur."
+  },
+  {
+    "id": "ink-8-1-e06",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mustafa Kemal'in 1906'da Şam'da kurduğu cemiyet hangisidir?",
+    "choices": [
+      "İttihat ve Terakki Cemiyeti",
+      "Vatan ve Hürriyet Cemiyeti",
+      "Müdafaa-i Hukuk Cemiyeti",
+      "Redd-i İlhak Cemiyeti"
+    ],
+    "answer": 1,
+    "explanation": "Mustafa Kemal, Şam'da arkadaşlarıyla birlikte gizli Vatan ve Hürriyet Cemiyeti'ni kurmuştur."
+  },
+  {
+    "id": "ink-8-1-e07",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "31 Mart Olayı'nı bastırmak için Selanik'ten İstanbul'a gelen ordunun adı nedir?",
+    "choices": [
+      "Kuva-yi Milliye",
+      "Yıldırım Orduları",
+      "Hareket Ordusu",
+      "Kuva-yi İnzibatiye"
+    ],
+    "answer": 2,
+    "explanation": "1909'daki 31 Mart Olayı'nı bastıran ordunun kurmay başkanı Mustafa Kemal'dir; orduya Hareket Ordusu adını da o vermiştir."
+  },
+  {
+    "id": "ink-8-1-e08",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal'in doğduğu Selanik'in en önemli özelliği hangisidir?",
+    "choices": [
+      "Anadolu'nun ortasında bir köy olması",
+      "Yalnızca tarımla geçinen bir kasaba olması",
+      "Dış dünyaya kapalı bir şehir olması",
+      "Farklı kültürlerin bir arada yaşadığı bir liman şehri olması"
+    ],
+    "answer": 3,
+    "explanation": "Selanik, ticaretin geliştiği, farklı milletlerin bir arada yaşadığı ve yeni fikirlerin yayıldığı bir liman şehriydi."
+  },
+  {
+    "id": "ink-8-1-e09",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mustafa Kemal'in düşünce dünyasını etkileyen \"vatan şairi\" kimdir?",
+    "choices": [
+      "Mehmet Akif Ersoy",
+      "Yahya Kemal",
+      "Ziya Paşa",
+      "Namık Kemal"
+    ],
+    "answer": 3,
+    "explanation": "Namık Kemal'in vatan ve hürriyet temalı şiirleri, Mustafa Kemal'in gençlik yıllarında düşüncelerini etkilemiştir."
+  },
+  {
+    "id": "ink-8-1-e10",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Avrupa'da 18. yüzyılda buhar gücünün üretimde kullanılmasıyla başlayan gelişme hangisidir?",
+    "choices": [
+      "Coğrafi Keşifler",
+      "Rönesans",
+      "Reform",
+      "Sanayi İnkılabı"
+    ],
+    "answer": 3,
+    "explanation": "Sanayi İnkılabı İngiltere'de başlamış, makineli üretimle ham madde ve pazar ihtiyacı artmıştır."
+  },
+  {
+    "id": "ink-8-1-e11",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sanayi İnkılabı'nın Avrupalı devletleri yöneldiği politika hangisidir?",
+    "choices": [
+      "Dış ticareti tamamen durdurmak",
+      "Tarımla geçinmeye dönmek",
+      "Ham madde ve pazar için sömürgecilik",
+      "Fabrikaları kapatmak"
+    ],
+    "answer": 2,
+    "explanation": "Sanayileşen devletler ham madde ve pazar arayışıyla sömürge edinme yarışına girmiştir."
+  },
+  {
+    "id": "ink-8-1-e12",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1789 Fransız İhtilali'nin yaydığı düşüncelerden biri hangisidir?",
+    "choices": [
+      "Mutlak monarşi",
+      "Derebeylik",
+      "Kölelik",
+      "Eşitlik"
+    ],
+    "answer": 3,
+    "explanation": "Fransız İhtilali; milliyetçilik, eşitlik, özgürlük, adalet ve insan hakları gibi düşünceleri yaymıştır."
+  },
+  {
+    "id": "ink-8-1-e13",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti'ni dağılmaktan kurtarmak için ileri sürülen ve dil ile kültür birliğini öne çıkaran fikir akımı hangisidir?",
+    "choices": [
+      "Osmanlıcılık",
+      "İslamcılık",
+      "Türkçülük",
+      "Batıcılık"
+    ],
+    "answer": 2,
+    "explanation": "Türkçülük, Türklerin dil, kültür ve tarih birliğine dayanarak devleti güçlendirmeyi amaçlamıştır."
+  },
+  {
+    "id": "ink-8-1-e14",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Din ve mezhep farkı gözetmeksizin bütün Osmanlı halkını devlete bağlamayı amaçlayan fikir akımı hangisidir?",
+    "choices": [
+      "Türkçülük",
+      "Batıcılık",
+      "Turancılık",
+      "Osmanlıcılık"
+    ],
+    "answer": 3,
+    "explanation": "Osmanlıcılık, devletteki bütün unsurları eşit hak ve ortak vatan anlayışıyla bir arada tutmayı amaçlamıştır."
+  },
+  {
+    "id": "ink-8-1-e15",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Trablusgarp Savaşı sonunda imzalanan antlaşma hangisidir?",
+    "choices": [
+      "Uşi Antlaşması",
+      "Bükreş Antlaşması",
+      "Londra Antlaşması",
+      "Atina Antlaşması"
+    ],
+    "answer": 0,
+    "explanation": "1912'de imzalanan Uşi (Ouchy) Antlaşması ile Trablusgarp İtalya'ya bırakılmıştır."
+  },
+  {
+    "id": "ink-8-1-e16",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mustafa Kemal'in Balkan Savaşları'ndan sonra 1913'te askerî ataşe olarak gönderildiği şehir hangisidir?",
+    "choices": [
+      "Berlin",
+      "Paris",
+      "Sofya",
+      "Viyana"
+    ],
+    "answer": 2,
+    "explanation": "Mustafa Kemal 1913'te Sofya'ya askerî ataşe olarak atanmış; burada Batı kültürünü yakından gözlemlemiştir."
+  },
+  {
+    "id": "ink-8-1-e17",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Birinci Dünya Savaşı'nı başlatan olay hangisidir?",
+    "choices": [
+      "Avusturya-Macaristan veliahdının Saraybosna'da öldürülmesi",
+      "Almanya'nın Polonya'ya saldırması",
+      "Rusya'da ihtilal çıkması",
+      "ABD'nin savaşa girmesi"
+    ],
+    "answer": 0,
+    "explanation": "Avusturya-Macaristan veliahdının 28 Haziran 1914'te Saraybosna'da bir Sırp tarafından öldürülmesi savaşı başlatmıştır."
+  },
+  {
+    "id": "ink-8-1-e18",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Birinci Dünya Savaşı'nda İtilaf Devletleri bloğunda yer alan devletler hangileridir?",
+    "choices": [
+      "Almanya ve Avusturya-Macaristan",
+      "İngiltere, Fransa ve Rusya",
+      "Almanya, İtalya ve Japonya",
+      "Osmanlı Devleti ve Bulgaristan"
+    ],
+    "answer": 1,
+    "explanation": "Savaşın başında İtilaf bloğunu İngiltere, Fransa ve Rusya oluşturuyordu."
+  },
+  {
+    "id": "ink-8-1-e19",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na girmesine yol açan olay hangisidir?",
+    "choices": [
+      "Çanakkale'nin işgal edilmesi",
+      "Yavuz ve Midilli gemilerinin Rus limanlarını bombalaması",
+      "Mondros'un imzalanması",
+      "İzmir'in işgal edilmesi"
+    ],
+    "answer": 1,
+    "explanation": "Almanlardan alınan Yavuz ve Midilli gemilerinin Karadeniz'deki Rus limanlarını bombalamasıyla Osmanlı Devleti savaşa girmiştir."
+  },
+  {
+    "id": "ink-8-1-e20",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "18 Mart 1915'ten önce Çanakkale'de Erenköy Koyu'na mayın dökerek zaferde büyük pay sahibi olan gemi hangisidir?",
+    "choices": [
+      "Yavuz",
+      "Ertuğrul",
+      "Hamidiye",
+      "Nusret"
+    ],
+    "answer": 3,
+    "explanation": "Nusret mayın gemisinin Erenköy Koyu'na döktüğü mayınlar, İtilaf donanmasının büyük kayıplar vermesini sağlamıştır."
+  },
+  {
+    "id": "ink-8-1-e21",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mustafa Kemal'in Çanakkale'de \"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum.\" dediği birlik hangisidir?",
+    "choices": [
+      "57. Alay",
+      "27. Alay",
+      "64. Alay",
+      "72. Alay"
+    ],
+    "answer": 0,
+    "explanation": "Mustafa Kemal bu emri 25 Nisan 1915'te 57. Alay'a vermiş, alayın fedakârlığı düşmanın ilerleyişini durdurmuştur."
+  },
+  {
+    "id": "ink-8-1-e22",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çanakkale Savaşı'nın sonuçlarından biri hangisidir?",
+    "choices": [
+      "Osmanlı Devleti'nin savaştan çekilmesi",
+      "İstanbul'un işgal edilmesi",
+      "Almanya'nın savaşı kazanması",
+      "Rusya'ya yardım ulaştırılamaması"
+    ],
+    "answer": 3,
+    "explanation": "Boğazlar geçilemediği için İtilaf Devletleri Rusya'ya yardım gönderememiş, bu da Rusya'daki ihtilali hızlandırmıştır."
+  },
+  {
+    "id": "ink-8-1-e23",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Rusya'nın Birinci Dünya Savaşı'ndan çekilirken imzaladığı ve Kars, Ardahan, Batum'u Osmanlı'ya bıraktığı antlaşma hangisidir?",
+    "choices": [
+      "Mondros Ateşkes Antlaşması",
+      "Gümrü Antlaşması",
+      "Moskova Antlaşması",
+      "Brest-Litovsk Antlaşması"
+    ],
+    "answer": 3,
+    "explanation": "1918'de imzalanan Brest-Litovsk Antlaşması ile Rusya savaştan çekilmiş; Kars, Ardahan ve Batum Osmanlı Devleti'ne geri verilmiştir."
+  },
+  {
+    "id": "ink-8-1-e24",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mustafa Kemal'in 1918'de komutanlığına getirildiği ordular grubu hangisidir?",
+    "choices": [
+      "Yıldırım Orduları Grubu",
+      "Hareket Ordusu",
+      "Kafkas İslam Ordusu",
+      "Kuva-yi İnzibatiye"
+    ],
+    "answer": 0,
+    "explanation": "Mustafa Kemal savaşın sonlarında Suriye-Filistin Cephesi'ndeki Yıldırım Orduları Grubu'nun komutanı olmuştur."
+  },
+  {
+    "id": "ink-8-1-e25",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal'in Çanakkale Savaşı'nda göğsüne isabet eden şarapnel parçasından onu koruyan eşya hangisidir?",
+    "choices": [
+      "Madalya",
+      "Cep saati",
+      "Pusula",
+      "Dürbün"
+    ],
+    "answer": 1,
+    "explanation": "Conkbayırı'nda göğsüne gelen şarapnel parçası cep saatine çarpmış ve Mustafa Kemal yara almaktan kurtulmuştur."
+  },
+  {
+    "id": "ink-8-1-e26",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Birinci Dünya Savaşı'nda Osmanlı ordusunun müttefiklerine yardım için savaştığı cephelerden biri hangisidir?",
+    "choices": [
+      "Kafkas Cephesi",
+      "Galiçya Cephesi",
+      "Irak Cephesi",
+      "Çanakkale Cephesi"
+    ],
+    "answer": 1,
+    "explanation": "Galiçya, Makedonya ve Romanya cephelerinde Osmanlı askerleri müttefiklerine yardım amacıyla savaşmıştır."
+  },
+  {
+    "id": "ink-8-1-e27",
+    "unit": "ink-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fransız İhtilali'nden sonra yayılan milliyetçilik akımından en çok etkilenen devletler hangileridir?",
+    "choices": [
+      "Tek milletten oluşan küçük devletler",
+      "Ada devletleri",
+      "Şehir devletleri",
+      "Çok uluslu imparatorluklar"
+    ],
+    "answer": 3,
+    "explanation": "Milliyetçilik akımı, farklı milletleri bir arada barındıran Osmanlı ve Avusturya gibi imparatorlukları zor durumda bırakmıştır."
+  },
+  {
+    "id": "ink-8-2-e01",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mondros Ateşkes Antlaşması'nı Osmanlı Devleti adına imzalayan heyetin başkanı kimdir?",
+    "choices": [
+      "Damat Ferit Paşa",
+      "İsmet Paşa",
+      "Ali Fuat Paşa",
+      "Rauf Bey (Orbay)"
+    ],
+    "answer": 3,
+    "explanation": "Mondros Ateşkes Antlaşması, Bahriye Nazırı Rauf Bey başkanlığındaki heyet tarafından imzalanmıştır."
+  },
+  {
+    "id": "ink-8-2-e02",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mondros Ateşkes Antlaşması'nın 24. maddesi hangi amaca hizmet ediyordu?",
+    "choices": [
+      "Boğazları Türkiye'ye bırakmak",
+      "Osmanlı ordusunu güçlendirmek",
+      "Doğu Anadolu'da bir Ermeni devleti kurulmasına zemin hazırlamak",
+      "Kapitülasyonları kaldırmak"
+    ],
+    "answer": 2,
+    "explanation": "24. maddeye göre altı vilayette karışıklık çıkarsa buralar işgal edilebilecekti; amaç bölgede Ermeni devleti kurmaktı."
+  },
+  {
+    "id": "ink-8-2-e03",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal, Mondros sonrası İstanbul'a gelen İtilaf donanmasını görünce ne demiştir?",
+    "choices": [
+      "Geldikleri gibi giderler.",
+      "Ya istiklal ya ölüm!",
+      "Yurtta sulh, cihanda sulh.",
+      "Hattı müdafaa yoktur, sathı müdafaa vardır."
+    ],
+    "answer": 0,
+    "explanation": "Mustafa Kemal 13 Kasım 1918'de İstanbul'a geldiğinde düşman donanmasını görünce \"Geldikleri gibi giderler.\" demiştir."
+  },
+  {
+    "id": "ink-8-2-e04",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal, Samsun'a hangi vapurla gitmiştir?",
+    "choices": [
+      "Ertuğrul",
+      "Nusret",
+      "Yavuz",
+      "Bandırma"
+    ],
+    "answer": 3,
+    "explanation": "Mustafa Kemal ve arkadaşları 16 Mayıs 1919'da İstanbul'dan Bandırma Vapuru ile yola çıkıp 19 Mayıs'ta Samsun'a ulaşmıştır."
+  },
+  {
+    "id": "ink-8-2-e05",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İtilaf Devletleri'nin İzmir'in Yunanistan'a verilmesine karar verdiği toplantı hangisidir?",
+    "choices": [
+      "Londra Konferansı",
+      "Paris Barış Konferansı",
+      "Lozan Konferansı",
+      "Mudanya Görüşmeleri"
+    ],
+    "answer": 1,
+    "explanation": "1919'daki Paris Barış Konferansı'nda İzmir'in Yunanistan'a verilmesi kararlaştırılmıştır."
+  },
+  {
+    "id": "ink-8-2-e06",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Wilson İlkeleri'nin Osmanlı Devleti'ni ilgilendiren en önemli maddesi neyi öngörüyordu?",
+    "choices": [
+      "Osmanlı'nın bütün topraklarını korumasını",
+      "Boğazların Türkiye'ye bırakılmasını",
+      "Türklerin çoğunlukta olduğu yerlerde Türk egemenliğini",
+      "Kapitülasyonların artırılmasını"
+    ],
+    "answer": 2,
+    "explanation": "ABD Başkanı Wilson'ın ilkelerine göre Türklerin çoğunlukta olduğu bölgelerde Türk egemenliği tanınacaktı."
+  },
+  {
+    "id": "ink-8-2-e07",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Karadeniz kıyılarında bir Rum devleti kurmayı amaçlayan zararlı cemiyet hangisidir?",
+    "choices": [
+      "Redd-i İlhak Cemiyeti",
+      "Kilikyalılar Cemiyeti",
+      "Trakya Paşaeli Cemiyeti",
+      "Pontus Cemiyeti"
+    ],
+    "answer": 3,
+    "explanation": "Pontus Cemiyeti, Karadeniz Bölgesi'nde eski Pontus Rum Devleti'ni yeniden kurmayı amaçlamıştır."
+  },
+  {
+    "id": "ink-8-2-e08",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İzmir ve çevresinin Yunanlara verilmesine karşı İzmir'de kurulan millî cemiyet hangisidir?",
+    "choices": [
+      "Redd-i İlhak Cemiyeti",
+      "Kilikyalılar Cemiyeti",
+      "Trakya Paşaeli Cemiyeti",
+      "Millî Kongre Cemiyeti"
+    ],
+    "answer": 0,
+    "explanation": "Redd-i İlhak (ilhakı reddetme) Cemiyeti, İzmir'in Yunanistan'a ilhakına karşı kurulmuştur."
+  },
+  {
+    "id": "ink-8-2-e09",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Adana ve çevresinde Fransız işgaline karşı kurulan millî cemiyet hangisidir?",
+    "choices": [
+      "Redd-i İlhak Cemiyeti",
+      "Trakya Paşaeli Cemiyeti",
+      "Pontus Cemiyeti",
+      "Kilikyalılar Cemiyeti"
+    ],
+    "answer": 3,
+    "explanation": "Kilikya, Adana ve çevresinin eski adıdır. Kilikyalılar Cemiyeti bu bölgenin işgaline karşı kurulmuştur."
+  },
+  {
+    "id": "ink-8-2-e10",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Amasya Genelgesi'ne göre bütün yurttan delegelerin katılacağı kongrenin toplanacağı şehir hangisidir?",
+    "choices": [
+      "Sivas",
+      "Erzurum",
+      "Ankara",
+      "Samsun"
+    ],
+    "answer": 0,
+    "explanation": "Amasya Genelgesi'nde Sivas'ta ulusal bir kongre toplanacağı duyurulmuştur."
+  },
+  {
+    "id": "ink-8-2-e11",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mustafa Kemal, Erzurum Kongresi'ne katılabilmek için hangi kararı almıştır?",
+    "choices": [
+      "Askerlikten istifa etmek",
+      "Samsun'a geri dönmek",
+      "İstanbul'a gitmek",
+      "Sivas Kongresi'ni iptal etmek"
+    ],
+    "answer": 0,
+    "explanation": "Görevden alınan Mustafa Kemal, 8-9 Temmuz 1919'da askerlikten istifa edip Erzurum Kongresi'ne sivil olarak katılmıştır."
+  },
+  {
+    "id": "ink-8-2-e12",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sivas Kongresi'nde Batı Anadolu Kuva-yi Milliye komutanlığına getirilen kişi kimdir?",
+    "choices": [
+      "Ali Fuat Paşa (Cebesoy)",
+      "Kâzım Karabekir Paşa",
+      "Fevzi Paşa (Çakmak)",
+      "Refet Paşa (Bele)"
+    ],
+    "answer": 0,
+    "explanation": "Sivas Kongresi'nde Ali Fuat Paşa, Batı Anadolu Kuva-yi Milliye komutanlığına getirilmiştir."
+  },
+  {
+    "id": "ink-8-2-e13",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Temsil Heyeti 27 Aralık 1919'da hangi şehre gelmiştir?",
+    "choices": [
+      "Ankara",
+      "Sivas",
+      "Erzurum",
+      "Amasya"
+    ],
+    "answer": 0,
+    "explanation": "Temsil Heyeti, Batı Cephesi'ne yakın olması ve ulaşım kolaylığı nedeniyle Ankara'ya gelmiştir."
+  },
+  {
+    "id": "ink-8-2-e14",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İstanbul'un resmen işgal edilmesinin ardından Mustafa Kemal ne yapmıştır?",
+    "choices": [
+      "Ankara'da yeni bir meclis açılması için çağrı yapmıştır.",
+      "İstanbul'a dönmüştür.",
+      "Manda yönetimini kabul etmiştir.",
+      "Mücadeleye son vermiştir."
+    ],
+    "answer": 0,
+    "explanation": "16 Mart 1920'deki işgalden sonra Mustafa Kemal, olağanüstü yetkilere sahip bir meclisin Ankara'da toplanması için çağrıda bulunmuştur."
+  },
+  {
+    "id": "ink-8-2-e15",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Millî Mücadele'nin başında düzenli ordu kurulana kadar işgallere karşı savaşan halk kuvvetlerine ne ad verilir?",
+    "choices": [
+      "Kuva-yi İnzibatiye",
+      "Hareket Ordusu",
+      "Kuva-yi Milliye",
+      "Yıldırım Orduları"
+    ],
+    "answer": 2,
+    "explanation": "Kuva-yi Milliye, işgallere karşı halkın kendi imkânlarıyla oluşturduğu silahlı direniş kuvvetleridir."
+  },
+  {
+    "id": "ink-8-2-e16",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuva-yi Milliye'nin olumsuz yönlerinden biri hangisidir?",
+    "choices": [
+      "Halktan destek görmemesi",
+      "Yabancı devletlerce kurulması",
+      "İşgallere karşı hiç savaşmaması",
+      "Düzenli bir ordu gibi disiplinli olmaması"
+    ],
+    "answer": 3,
+    "explanation": "Kuva-yi Milliye düşmanı oyalamış ancak düzenli ordu kadar disiplinli ve güçlü olamamıştır; bu yüzden düzenli orduya geçilmiştir."
+  },
+  {
+    "id": "ink-8-2-e17",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Son Osmanlı Mebusan Meclisinde Misak-ı Millî'nin kabulünü sağlamak için Müdafaa-i Hukukçu milletvekillerinin kurduğu grup hangisidir?",
+    "choices": [
+      "İkinci Grup",
+      "Felah-ı Vatan",
+      "Terakkiperver Grup",
+      "Hareket Grubu"
+    ],
+    "answer": 1,
+    "explanation": "Mustafa Kemal'in isteğiyle kurulan Felah-ı Vatan (vatanın kurtuluşu) grubu, Misak-ı Millî'nin kabulünde etkili olmuştur."
+  },
+  {
+    "id": "ink-8-2-e18",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Amasya Görüşmeleri'nde İstanbul Hükûmeti'ni temsil eden kişi kimdir?",
+    "choices": [
+      "Damat Ferit Paşa",
+      "Ali Rıza Paşa",
+      "Tevfik Paşa",
+      "Salih Paşa"
+    ],
+    "answer": 3,
+    "explanation": "Ekim 1919'daki Amasya Görüşmeleri'nde İstanbul Hükûmeti'ni Bahriye Nazırı Salih Paşa temsil etmiştir."
+  },
+  {
+    "id": "ink-8-2-e19",
+    "unit": "ink-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Havza Genelgesi'nin yayımlandığı Havza hangi ildedir?",
+    "choices": [
+      "Amasya",
+      "Sivas",
+      "Samsun",
+      "Tokat"
+    ],
+    "answer": 2,
+    "explanation": "Havza, Samsun'un ilçesidir. Mustafa Kemal burada halkı işgalleri protesto etmeye çağırmıştır."
+  },
+  {
+    "id": "ink-8-3-e01",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "TBMM'nin kabul ettiği ilk anayasa hangisidir?",
+    "choices": [
+      "Kanun-i Esasi (1876)",
+      "Teşkilat-ı Esasiye Kanunu (1921)",
+      "1924 Anayasası",
+      "1961 Anayasası"
+    ],
+    "answer": 1,
+    "explanation": "20 Ocak 1921'de kabul edilen Teşkilat-ı Esasiye Kanunu ile egemenliğin kayıtsız şartsız millete ait olduğu ilk kez anayasaya girmiştir."
+  },
+  {
+    "id": "ink-8-3-e02",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İstanbul Hükûmeti'nin TBMM'ye karşı kurduğu ve Halifelik Ordusu olarak da bilinen kuvvet hangisidir?",
+    "choices": [
+      "Kuva-yi Milliye",
+      "Kuva-yi İnzibatiye",
+      "Hareket Ordusu",
+      "Yıldırım Orduları"
+    ],
+    "answer": 1,
+    "explanation": "Kuva-yi İnzibatiye, İstanbul Hükûmeti tarafından Millî Mücadele'yi bastırmak amacıyla kurulmuştur."
+  },
+  {
+    "id": "ink-8-3-e03",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hıyanet-i Vataniye Kanunu'na göre yargılama yapmak için kurulan mahkemeler hangileridir?",
+    "choices": [
+      "Divan-ı Harp",
+      "Anayasa Mahkemesi",
+      "İstiklal Mahkemeleri",
+      "Yargıtay"
+    ],
+    "answer": 2,
+    "explanation": "İstiklal Mahkemeleri, isyanları ve vatana ihanet suçlarını hızlıca yargılamak için TBMM tarafından kurulmuştur."
+  },
+  {
+    "id": "ink-8-3-e04",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sevr Antlaşması hangi tarihte imzalanmıştır?",
+    "choices": [
+      "10 Ağustos 1920",
+      "30 Ekim 1918",
+      "24 Temmuz 1923",
+      "11 Ekim 1922"
+    ],
+    "answer": 0,
+    "explanation": "Sevr Antlaşması 10 Ağustos 1920'de imzalanmış ancak hukuken geçerlilik kazanamamıştır."
+  },
+  {
+    "id": "ink-8-3-e05",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "TBMM'nin ilk uluslararası antlaşması olan Gümrü Antlaşması'nı imzalatan Doğu Cephesi komutanı kimdir?",
+    "choices": [
+      "İsmet Paşa",
+      "Ali Fuat Paşa",
+      "Kâzım Karabekir Paşa",
+      "Fevzi Paşa"
+    ],
+    "answer": 2,
+    "explanation": "Doğu Cephesi komutanı Kâzım Karabekir Paşa'nın zaferinden sonra 3 Aralık 1920'de Gümrü Antlaşması imzalanmıştır."
+  },
+  {
+    "id": "ink-8-3-e06",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güney Cephesi'nde halkın kahramanca direnişi nedeniyle TBMM tarafından \"Gazi\" unvanı verilen şehir hangisidir?",
+    "choices": [
+      "Maraş",
+      "Urfa",
+      "Antep",
+      "Adana"
+    ],
+    "answer": 2,
+    "explanation": "TBMM, Fransızlara karşı direnen Antep'e 1921'de \"Gazi\" unvanını vermiştir."
+  },
+  {
+    "id": "ink-8-3-e07",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Düzenli orduya katılmayı reddederek TBMM'ye karşı ayaklanan Kuva-yi Milliye komutanı kimdir?",
+    "choices": [
+      "Demirci Mehmet Efe",
+      "Yörük Ali Efe",
+      "Sütçü İmam",
+      "Çerkez Ethem"
+    ],
+    "answer": 3,
+    "explanation": "Çerkez Ethem düzenli orduya katılmaya karşı çıkıp ayaklanmış, yenilince Yunanlara sığınmıştır."
+  },
+  {
+    "id": "ink-8-3-e08",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sakarya Meydan Muharebesi'nin Türk tarihi açısından önemi hangisidir?",
+    "choices": [
+      "Kurtuluş Savaşı'nın sona ermesi",
+      "1683'ten beri süren geri çekilmenin durması",
+      "Cumhuriyet'in ilan edilmesi",
+      "Saltanatın kaldırılması"
+    ],
+    "answer": 1,
+    "explanation": "Sakarya Zaferi ile 1683 Viyana Kuşatması'ndan beri süren geri çekilme durmuş, Türk ordusu yeniden saldırıya geçecek güce ulaşmıştır."
+  },
+  {
+    "id": "ink-8-3-e09",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Büyük Taarruz, Mustafa Kemal'in de bulunduğu hangi tepeden başlatılmıştır?",
+    "choices": [
+      "Duatepe",
+      "Rasattepe",
+      "Conkbayırı",
+      "Kocatepe"
+    ],
+    "answer": 3,
+    "explanation": "Büyük Taarruz 26 Ağustos 1922 sabahı Afyonkarahisar'daki Kocatepe'den başlatılmıştır."
+  },
+  {
+    "id": "ink-8-3-e10",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "30 Ağustos 1922'de kazanılan ve Büyük Taarruz'un en önemli aşaması olan savaşa ne ad verilir?",
+    "choices": [
+      "Sakarya Meydan Muharebesi",
+      "Kütahya-Eskişehir Savaşları",
+      "II. İnönü Muharebesi",
+      "Başkomutan Meydan Muharebesi"
+    ],
+    "answer": 3,
+    "explanation": "30 Ağustos'ta Dumlupınar'da kazanılan Başkomutan Meydan Muharebesi ile Yunan ordusunun büyük kısmı yok edilmiştir."
+  },
+  {
+    "id": "ink-8-3-e11",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mudanya Ateşkes Antlaşması ile hangi bölge savaş yapılmadan kurtarılmıştır?",
+    "choices": [
+      "Doğu Trakya",
+      "Batı Trakya",
+      "Hatay",
+      "Musul"
+    ],
+    "answer": 0,
+    "explanation": "Mudanya Ateşkes Antlaşması ile İstanbul, Boğazlar ve Doğu Trakya savaş yapılmadan TBMM'ye bırakılmıştır."
+  },
+  {
+    "id": "ink-8-3-e12",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Lozan Antlaşması'na göre Boğazların yönetimi kime bırakılmıştır?",
+    "choices": [
+      "Yalnızca Türkiye'ye",
+      "Yalnızca İngiltere'ye",
+      "Yunanistan'a",
+      "Başkanı Türk olan uluslararası bir komisyona"
+    ],
+    "answer": 3,
+    "explanation": "Lozan'da Boğazlar, başkanı Türk olan uluslararası bir komisyona bırakılmış; bu durum 1936 Montrö ile değişmiştir."
+  },
+  {
+    "id": "ink-8-3-e13",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Lozan'da kararlaştırılan nüfus mübadelesinin dışında tutulanlar kimlerdir?",
+    "choices": [
+      "İzmir Rumları ve Selanik Türkleri",
+      "Ankara Rumları ve Atina Türkleri",
+      "Bütün Rumlar ve bütün Türkler",
+      "İstanbul Rumları ve Batı Trakya Türkleri"
+    ],
+    "answer": 3,
+    "explanation": "Türkiye'deki Rumlar ile Yunanistan'daki Türklerin yer değiştirmesinden İstanbul Rumları ve Batı Trakya Türkleri hariç tutulmuştur."
+  },
+  {
+    "id": "ink-8-3-e14",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Lozan Antlaşması'na göre Osmanlı Devleti'nden kalan borçlar nasıl çözümlenmiştir?",
+    "choices": [
+      "Tamamen silinmiştir.",
+      "Osmanlı'dan ayrılan devletler arasında paylaştırılmıştır.",
+      "Hepsi Yunanistan'a bırakılmıştır.",
+      "Tamamı bir defada ödenmiştir."
+    ],
+    "answer": 1,
+    "explanation": "Osmanlı borçları, Osmanlı'dan ayrılan devletler arasında paylaştırılmış; Türkiye'ye düşen pay taksitlerle ödenmiştir."
+  },
+  {
+    "id": "ink-8-3-e15",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Lozan Barış Konferansı'nda Türk heyetine kim başkanlık etmiştir?",
+    "choices": [
+      "İsmet Paşa",
+      "Rauf Bey",
+      "Bekir Sami Bey",
+      "Fethi Bey"
+    ],
+    "answer": 0,
+    "explanation": "Lozan'da Türk heyetinin başkanı İsmet Paşa'dır. Rıza Nur ve Hasan Saka da heyette yer almıştır."
+  },
+  {
+    "id": "ink-8-3-e16",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "TBMM'nin Londra Konferansı'na davet edilmesi hangi anlama gelmektedir?",
+    "choices": [
+      "Sevr Antlaşması'nın kabul edilmesi",
+      "Kurtuluş Savaşı'nın sona ermesi",
+      "İtilaf Devletleri'nin TBMM'yi fiilen tanıması",
+      "Saltanatın kaldırılması"
+    ],
+    "answer": 2,
+    "explanation": "İtilaf Devletleri, I. İnönü'den sonra TBMM'yi Londra Konferansı'na çağırarak onu fiilen tanımış oldu."
+  },
+  {
+    "id": "ink-8-3-e17",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sakarya Meydan Muharebesi kaç gün sürmüştür?",
+    "choices": [
+      "5 gün",
+      "22 gün",
+      "40 gün",
+      "3 ay"
+    ],
+    "answer": 1,
+    "explanation": "Sakarya Meydan Muharebesi 23 Ağustos-13 Eylül 1921 tarihleri arasında 22 gün 22 gece sürmüştür."
+  },
+  {
+    "id": "ink-8-3-e18",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1921 Ankara Antlaşması ile Hatay için ne kararlaştırılmıştır?",
+    "choices": [
+      "Türkiye'ye katılması",
+      "Özel bir yönetim kurulması",
+      "Yunanistan'a verilmesi",
+      "İngiltere'ye bırakılması"
+    ],
+    "answer": 1,
+    "explanation": "Ankara Antlaşması ile Hatay Suriye sınırları içinde kalmış ancak Türklerin haklarını koruyan özel bir yönetim kurulması kabul edilmiştir."
+  },
+  {
+    "id": "ink-8-3-e19",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kurtuluş Savaşı'nda cepheye kağnılarla cephane taşıyan, tarlada çalışan ve cephede savaşan kimlerdir?",
+    "choices": [
+      "İtilaf askerleri",
+      "Anadolu kadınları",
+      "Yabancı gazeteciler",
+      "İstanbul Hükûmeti memurları"
+    ],
+    "answer": 1,
+    "explanation": "Anadolu kadınları cephane taşımış, cephe gerisinde üretimi sürdürmüş ve gerektiğinde cephede savaşmıştır."
+  },
+  {
+    "id": "ink-8-3-e20",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Lozan Antlaşması ile Doğu Trakya'da Türkiye-Yunanistan sınırı hangi nehir olarak belirlenmiştir?",
+    "choices": [
+      "Fırat",
+      "Meriç",
+      "Sakarya",
+      "Kızılırmak"
+    ],
+    "answer": 1,
+    "explanation": "Lozan Antlaşması ile Batı sınırı Meriç Nehri olarak belirlenmiş, Karaağaç Türkiye'ye bırakılmıştır."
+  },
+  {
+    "id": "ink-8-3-e21",
+    "unit": "ink-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kurtuluş Savaşı sırasında Kuva-yi Milliye'ye karşı İstanbul Hükûmeti'nin kışkırtmasıyla çıkan ayaklanmalardan biri hangisidir?",
+    "choices": [
+      "Menemen Olayı",
+      "Şeyh Sait İsyanı",
+      "31 Mart Olayı",
+      "Anzavur Ayaklanması"
+    ],
+    "answer": 3,
+    "explanation": "Anzavur Ayaklanması, İstanbul Hükûmeti'nin desteğiyle Balıkesir çevresinde Kuva-yi Milliye'ye karşı çıkmıştır."
+  },
+  {
+    "id": "ink-8-4-e01",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ankara hangi tarihte başkent ilan edilmiştir?",
+    "choices": [
+      "13 Ekim 1923",
+      "23 Nisan 1920",
+      "29 Ekim 1923",
+      "27 Aralık 1919"
+    ],
+    "answer": 0,
+    "explanation": "Ankara, Cumhuriyet'in ilanından kısa süre önce 13 Ekim 1923'te başkent ilan edilmiştir."
+  },
+  {
+    "id": "ink-8-4-e02",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Halifeliğin kaldırıldığı 3 Mart 1924'te kaldırılan bakanlık hangisidir?",
+    "choices": [
+      "Maarif Vekâleti",
+      "Hariciye Vekâleti",
+      "Dahiliye Vekâleti",
+      "Şer'iye ve Evkaf Vekâleti"
+    ],
+    "answer": 3,
+    "explanation": "3 Mart 1924'te halifelikle birlikte Şer'iye ve Evkaf Vekâleti kaldırılmış, yerine Diyanet İşleri Başkanlığı kurulmuştur."
+  },
+  {
+    "id": "ink-8-4-e03",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atatürk ilkeleri hangi yıl anayasaya girmiştir?",
+    "choices": [
+      "1924",
+      "1937",
+      "1928",
+      "1934"
+    ],
+    "answer": 1,
+    "explanation": "Altı ilke 1937'de anayasaya girmiştir."
+  },
+  {
+    "id": "ink-8-4-e04",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Metre, kilogram ve litre gibi ölçü birimleri hangi yıl kabul edilmiştir?",
+    "choices": [
+      "1931",
+      "1925",
+      "1926",
+      "1935"
+    ],
+    "answer": 0,
+    "explanation": "1931'de kabul edilen kanunla uluslararası ölçü birimleri kullanılmaya başlanmıştır."
+  },
+  {
+    "id": "ink-8-4-e05",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hafta tatili cumadan pazara hangi yıl alınmıştır?",
+    "choices": [
+      "1925",
+      "1928",
+      "1931",
+      "1935"
+    ],
+    "answer": 3,
+    "explanation": "1935'te çıkarılan kanunla hafta tatili pazar gününe alınmıştır."
+  },
+  {
+    "id": "ink-8-4-e06",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Darülfünun'un kapatılarak yerine İstanbul Üniversitesi'nin kurulduğu düzenleme hangisidir?",
+    "choices": [
+      "Tevhid-i Tedrisat Kanunu",
+      "Harf İnkılabı",
+      "1933 Üniversite Reformu",
+      "Millet Mektepleri"
+    ],
+    "answer": 2,
+    "explanation": "1933 Üniversite Reformu ile Darülfünun kapatılmış, çağdaş eğitim veren İstanbul Üniversitesi kurulmuştur."
+  },
+  {
+    "id": "ink-8-4-e07",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sanayiyi geliştirmek için 1927'de çıkarılan kanun hangisidir?",
+    "choices": [
+      "Kabotaj Kanunu",
+      "Soyadı Kanunu",
+      "Tevhid-i Tedrisat Kanunu",
+      "Teşvik-i Sanayi Kanunu"
+    ],
+    "answer": 3,
+    "explanation": "Teşvik-i Sanayi Kanunu ile sanayi kuranlara arazi, vergi muafiyeti gibi kolaylıklar sağlanmıştır."
+  },
+  {
+    "id": "ink-8-4-e08",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Devletçilik ilkesinin uygulamaya geçirildiği ilk kalkınma planı hangisidir?",
+    "choices": [
+      "Teşvik-i Sanayi Kanunu",
+      "Birinci Beş Yıllık Sanayi Planı",
+      "Misak-ı İktisadi",
+      "Kabotaj Kanunu"
+    ],
+    "answer": 1,
+    "explanation": "1934'te uygulanmaya başlayan Birinci Beş Yıllık Sanayi Planı ile devlet eliyle fabrikalar kurulmuştur."
+  },
+  {
+    "id": "ink-8-4-e09",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1924 yılında Atatürk'ün desteğiyle kurulan ilk millî bankalardan biri hangisidir?",
+    "choices": [
+      "Türkiye İş Bankası",
+      "Merkez Bankası",
+      "Sümerbank",
+      "Etibank"
+    ],
+    "answer": 0,
+    "explanation": "Türkiye İş Bankası 1924'te kurulmuş, millî sermayenin oluşmasına katkı sağlamıştır. Merkez Bankası 1930'da kurulmuştur."
+  },
+  {
+    "id": "ink-8-4-e10",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Halkevleri hangi amaçla kurulmuştur?",
+    "choices": [
+      "Askerî eğitim vermek",
+      "İnkılapları halka benimsetmek ve kültürü yaymak",
+      "Vergi toplamak",
+      "Ticaret yapmak"
+    ],
+    "answer": 1,
+    "explanation": "1932'de açılan Halkevleri; konferans, tiyatro, kurs ve kütüphanelerle inkılapların halka benimsetilmesini amaçlamıştır."
+  },
+  {
+    "id": "ink-8-4-e11",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tekke, zaviye ve türbelerin kapatılması Atatürk'ün en çok hangi ilkesiyle ilgilidir?",
+    "choices": [
+      "Devletçilik",
+      "Laiklik",
+      "Halkçılık",
+      "Milliyetçilik"
+    ],
+    "answer": 1,
+    "explanation": "1925'te tekke ve zaviyelerin kapatılması, din ile devlet işlerinin ayrılması ve laik düzenin yerleşmesiyle ilgilidir."
+  },
+  {
+    "id": "ink-8-4-e12",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örnek bir tarım işletmesi olarak 1925'te Ankara'da kurulan çiftlik hangisidir?",
+    "choices": [
+      "Sümerbank Çiftliği",
+      "Etibank Çiftliği",
+      "Atatürk Orman Çiftliği",
+      "Halkevi Çiftliği"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk Orman Çiftliği, çağdaş tarım yöntemlerini halka göstermek amacıyla kurulmuştur."
+  },
+  {
+    "id": "ink-8-4-e13",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Hayatta en hakiki mürşit ilimdir.\" sözü hangi bütünleyici ilkeyle en çok ilgilidir?",
+    "choices": [
+      "Barışçılık",
+      "Millî egemenlik",
+      "Bağımsızlık",
+      "Akılcılık ve bilimsellik"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk bu sözle hayatta yol gösterici olarak aklı ve bilimi esas almamız gerektiğini vurgulamıştır."
+  },
+  {
+    "id": "ink-8-4-e14",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Türkiye Cumhuriyeti'nin temeli kültürdür.\" sözü kime aittir?",
+    "choices": [
+      "Mustafa Kemal Atatürk",
+      "Ziya Gökalp",
+      "Mehmet Akif Ersoy",
+      "İsmet İnönü"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk bu sözle kültürün millî varlığımızın temeli olduğunu vurgulamıştır."
+  },
+  {
+    "id": "ink-8-4-e15",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Harf İnkılabı'ndan sonra yeni harfleri halka bizzat öğrettiği için Atatürk'e verilen unvan hangisidir?",
+    "choices": [
+      "Başöğretmen",
+      "Gazi",
+      "Başkomutan",
+      "Mareşal"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk yeni Türk harflerini yurt gezilerinde halka kendisi öğretmiş ve Millet Mektepleri'nin Başöğretmeni olarak anılmıştır."
+  },
+  {
+    "id": "ink-8-4-e16",
+    "unit": "ink-8-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk ilkelerinin sayısı kaçtır?",
+    "choices": [
+      "4",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk ilkeleri cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılık olmak üzere altıdır."
+  },
+  {
+    "id": "ink-8-5-e01",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ülkede birden fazla siyasi partinin yarıştığı sisteme ne ad verilir?",
+    "choices": [
+      "Tek partili sistem",
+      "Mutlak monarşi",
+      "Çok partili sistem",
+      "Teokrasi"
+    ],
+    "answer": 2,
+    "explanation": "Çok partili sistemde farklı görüşlere sahip partiler seçimlere katılır ve halk tercihini yapar."
+  },
+  {
+    "id": "ink-8-5-e02",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Demokrasilerde iktidarı denetleyen ve eleştiren siyasi partilere ne ad verilir?",
+    "choices": [
+      "Hükûmet",
+      "Yargı",
+      "Muhalefet",
+      "Saltanat"
+    ],
+    "answer": 2,
+    "explanation": "Muhalefet partileri iktidarı denetler, eleştirir ve farklı çözüm önerileri sunar."
+  },
+  {
+    "id": "ink-8-5-e03",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Terakkiperver Cumhuriyet Fırkası hangi yıl kurulmuştur?",
+    "choices": [
+      "1924",
+      "1923",
+      "1930",
+      "1946"
+    ],
+    "answer": 0,
+    "explanation": "Terakkiperver Cumhuriyet Fırkası 17 Kasım 1924'te kurulmuştur."
+  },
+  {
+    "id": "ink-8-5-e04",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi Terakkiperver Cumhuriyet Fırkası'nın kurucularından biridir?",
+    "choices": [
+      "Kâzım Karabekir",
+      "Ali Fethi Okyar",
+      "Celal Bayar",
+      "Adnan Menderes"
+    ],
+    "answer": 0,
+    "explanation": "Partiyi Kâzım Karabekir, Ali Fuat Cebesoy, Rauf Orbay, Refet Bele ve Adnan Adıvar gibi Millî Mücadele komutanları kurmuştur."
+  },
+  {
+    "id": "ink-8-5-e05",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Terakkiperver Cumhuriyet Fırkası'nın ekonomi alanındaki görüşü hangisidir?",
+    "choices": [
+      "Devletçiliği savunması",
+      "Liberal ekonomiyi savunması",
+      "Bütün fabrikaların devlete ait olmasını istemesi",
+      "Dış ticaretin yasaklanmasını istemesi"
+    ],
+    "answer": 1,
+    "explanation": "Terakkiperver Cumhuriyet Fırkası ekonomide liberal bir anlayışı benimsemiştir."
+  },
+  {
+    "id": "ink-8-5-e06",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Halk Fırkası hangi tarihte kurulmuştur?",
+    "choices": [
+      "9 Eylül 1923",
+      "29 Ekim 1923",
+      "23 Nisan 1920",
+      "17 Kasım 1924"
+    ],
+    "answer": 0,
+    "explanation": "Mustafa Kemal'in kurduğu Halk Fırkası 9 Eylül 1923'te resmen kurulmuştur."
+  },
+  {
+    "id": "ink-8-5-e07",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Halk Fırkası'nın adı 1924'te nasıl değiştirilmiştir?",
+    "choices": [
+      "Serbest Cumhuriyet Fırkası",
+      "Terakkiperver Cumhuriyet Fırkası",
+      "Demokrat Parti",
+      "Cumhuriyet Halk Fırkası"
+    ],
+    "answer": 3,
+    "explanation": "Halk Fırkası 1924'te Cumhuriyet Halk Fırkası adını almış, 1935'te ise Cumhuriyet Halk Partisi olmuştur."
+  },
+  {
+    "id": "ink-8-5-e08",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şeyh Sait İsyanı hangi yıl çıkmıştır?",
+    "choices": [
+      "1925",
+      "1923",
+      "1930",
+      "1938"
+    ],
+    "answer": 0,
+    "explanation": "Şeyh Sait İsyanı Şubat 1925'te Doğu Anadolu'da başlamıştır."
+  },
+  {
+    "id": "ink-8-5-e09",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şeyh Sait İsyanı dış politikada hangi sorunun Türkiye aleyhine çözülmesinde etkili olmuştur?",
+    "choices": [
+      "Musul sorunu",
+      "Hatay sorunu",
+      "Boğazlar sorunu",
+      "Yabancı okullar sorunu"
+    ],
+    "answer": 0,
+    "explanation": "İsyan, Musul görüşmeleri sürerken çıkmış ve Türkiye'nin bu konudaki elini zayıflatmıştır."
+  },
+  {
+    "id": "ink-8-5-e10",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Takrir-i Sükûn Kanunu hükûmete hangi yetkiyi vermiştir?",
+    "choices": [
+      "Savaş ilan etme yetkisi",
+      "Seçimleri iptal etme yetkisi",
+      "Anayasayı değiştirme yetkisi",
+      "Rejime karşı faaliyetleri yasaklama yetkisi"
+    ],
+    "answer": 3,
+    "explanation": "Takrir-i Sükûn (huzuru sağlama) Kanunu hükûmete rejime karşı örgüt ve yayınları yasaklama yetkisi vermiştir."
+  },
+  {
+    "id": "ink-8-5-e11",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şeyh Sait İsyanı sırasında Ali Fethi Bey hükûmetinin istifasından sonra başbakanlığa kim getirilmiştir?",
+    "choices": [
+      "Kâzım Karabekir",
+      "Celal Bayar",
+      "İsmet Paşa",
+      "Rauf Bey"
+    ],
+    "answer": 2,
+    "explanation": "İsyanı bastırmakta yetersiz bulunan Fethi Bey hükûmeti istifa etmiş, yerine İsmet Paşa hükûmeti kurulmuştur."
+  },
+  {
+    "id": "ink-8-5-e12",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1926'da Atatürk'e karşı düzenlenen suikast girişimi hangi şehirde ortaya çıkarılmıştır?",
+    "choices": [
+      "Ankara",
+      "İstanbul",
+      "Bursa",
+      "İzmir"
+    ],
+    "answer": 3,
+    "explanation": "1926'da Atatürk'e İzmir'de suikast düzenlenmesi planlanmış ancak girişim önceden ortaya çıkarılmıştır."
+  },
+  {
+    "id": "ink-8-5-e13",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İzmir Suikast Girişimi'nin ortaya çıkmasından sonra hangi partinin bazı yöneticileri yargılanmıştır?",
+    "choices": [
+      "Serbest Cumhuriyet Fırkası",
+      "Demokrat Parti",
+      "Millî Kalkınma Partisi",
+      "Terakkiperver Cumhuriyet Fırkası"
+    ],
+    "answer": 3,
+    "explanation": "Suikast girişimiyle bağlantılı olduğu düşünülen kapatılmış Terakkiperver Cumhuriyet Fırkası'nın bazı yöneticileri yargılanmıştır."
+  },
+  {
+    "id": "ink-8-5-e14",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Serbest Cumhuriyet Fırkası hangi yıl kurulmuştur?",
+    "choices": [
+      "1924",
+      "1925",
+      "1930",
+      "1946"
+    ],
+    "answer": 2,
+    "explanation": "Serbest Cumhuriyet Fırkası 12 Ağustos 1930'da Ali Fethi Okyar tarafından kurulmuştur."
+  },
+  {
+    "id": "ink-8-5-e15",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atatürk'ün kız kardeşi Makbule Hanım hangi partiye üye olmuştur?",
+    "choices": [
+      "Terakkiperver Cumhuriyet Fırkası",
+      "Serbest Cumhuriyet Fırkası",
+      "Demokrat Parti",
+      "Ahali Cumhuriyet Fırkası"
+    ],
+    "answer": 1,
+    "explanation": "Makbule Hanım'ın Serbest Cumhuriyet Fırkası'na üye olması, Atatürk'ün bu partiye destek verdiğinin göstergesi sayılmıştır."
+  },
+  {
+    "id": "ink-8-5-e16",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Serbest Cumhuriyet Fırkası yaklaşık ne kadar süre faaliyet göstermiştir?",
+    "choices": [
+      "Üç yıl",
+      "On yıl",
+      "Üç ay",
+      "Bir hafta"
+    ],
+    "answer": 2,
+    "explanation": "12 Ağustos 1930'da kurulan parti 17 Kasım 1930'da kendini kapatmıştır; yaklaşık üç ay faaliyet göstermiştir."
+  },
+  {
+    "id": "ink-8-5-e17",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Serbest Cumhuriyet Fırkası nasıl kapanmıştır?",
+    "choices": [
+      "Mahkeme kararıyla",
+      "Seçimi kazanarak",
+      "Kurucusu tarafından kendi kendini feshetmesiyle",
+      "Başka bir partiyle birleşerek"
+    ],
+    "answer": 2,
+    "explanation": "Rejim karşıtlarının partide toplandığını gören Ali Fethi Okyar, partiyi kendi kararıyla kapatmıştır."
+  },
+  {
+    "id": "ink-8-5-e18",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Menemen Olayı hangi yıl yaşanmıştır?",
+    "choices": [
+      "1925",
+      "1926",
+      "1934",
+      "1930"
+    ],
+    "answer": 3,
+    "explanation": "Menemen Olayı 23 Aralık 1930'da İzmir'in Menemen ilçesinde yaşanmıştır."
+  },
+  {
+    "id": "ink-8-5-e19",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Menemen Olayı'nda Kubilay ile birlikte şehit edilen bekçiler kimlerdir?",
+    "choices": [
+      "Ahmet ve Mehmet",
+      "Ali ve Veli",
+      "Hüseyin ve Osman",
+      "Hasan ve Şevki"
+    ],
+    "answer": 3,
+    "explanation": "Menemen Olayı'nda Asteğmen Kubilay ile birlikte bekçi Hasan ve bekçi Şevki de şehit edilmiştir."
+  },
+  {
+    "id": "ink-8-5-e20",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Menemen Olayı'nın amacı neydi?",
+    "choices": [
+      "Musul'u geri almak",
+      "Ekonomiyi kalkındırmak",
+      "Cumhuriyet rejimini yıkmak",
+      "Çok partili hayatı güçlendirmek"
+    ],
+    "answer": 2,
+    "explanation": "Menemen Olayı, laik Cumhuriyet rejimine karşı gerçekleştirilmiş gerici bir ayaklanmadır."
+  },
+  {
+    "id": "ink-8-5-e21",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk'ün Gençliğe Hitabesi hangi eserinin sonunda yer alır?",
+    "choices": [
+      "Nutuk",
+      "Geometri",
+      "Medeni Bilgiler",
+      "Zabit ve Kumandan ile Hasbihal"
+    ],
+    "answer": 0,
+    "explanation": "Gençliğe Hitabe, Atatürk'ün 1927'de okuduğu Nutuk'un sonunda yer alır ve Türk gençliğine seslenir."
+  },
+  {
+    "id": "ink-8-5-e22",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Birinci TBMM'de Mustafa Kemal'in politikalarına karşı çıkan muhalif gruba ne ad verilir?",
+    "choices": [
+      "Felah-ı Vatan",
+      "Halk Fırkası",
+      "Terakkiperver Fırka",
+      "İkinci Grup"
+    ],
+    "answer": 3,
+    "explanation": "Birinci Grup Mustafa Kemal'i desteklerken, ona karşı çıkan milletvekilleri İkinci Grup adıyla anılmıştır."
+  },
+  {
+    "id": "ink-8-5-e23",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atatürk Nutuk'u kaç günde okumuştur?",
+    "choices": [
+      "2",
+      "10",
+      "6",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk Nutuk'u 15-20 Ekim 1927 tarihleri arasında, 6 günde ve yaklaşık 36,5 saatte okumuştur."
+  },
+  {
+    "id": "ink-8-5-e24",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Nutuk hangi toplantıda okunmuştur?",
+    "choices": [
+      "TBMM'nin açılış töreninde",
+      "Cumhuriyet Halk Fırkası'nın 1927 kurultayında",
+      "Sivas Kongresi'nde",
+      "Lozan Konferansı'nda"
+    ],
+    "answer": 1,
+    "explanation": "Nutuk, 15-20 Ekim 1927'de Cumhuriyet Halk Fırkası'nın kurultayında okunmuştur."
+  },
+  {
+    "id": "ink-8-5-e25",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türk kadını ilk kez hangi seçimlerde oy kullanmıştır?",
+    "choices": [
+      "1934 milletvekili seçimleri",
+      "1946 genel seçimleri",
+      "1930 belediye seçimleri",
+      "1950 genel seçimleri"
+    ],
+    "answer": 2,
+    "explanation": "1930'da tanınan hakla Türk kadınları ilk kez belediye seçimlerinde oy kullanmıştır."
+  },
+  {
+    "id": "ink-8-5-e26",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk'ün çok partili hayata geçiş denemelerine destek olmasının temel nedeni nedir?",
+    "choices": [
+      "Tek partinin yeterince güçlü olması",
+      "Seçimleri kaldırmak istemesi",
+      "Demokrasinin gelişmesi için muhalefete ihtiyaç duyulması",
+      "Yabancı devletlerin baskısı"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk, meclisin denetlenmesi ve demokrasinin yerleşmesi için muhalefet partilerinin gerekli olduğunu düşünmüştür."
+  },
+  {
+    "id": "ink-8-5-e27",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Şeyh Sait İsyanı hangi bölgede çıkmıştır?",
+    "choices": [
+      "Ege",
+      "Marmara",
+      "Karadeniz",
+      "Doğu Anadolu"
+    ],
+    "answer": 3,
+    "explanation": "Şeyh Sait İsyanı 1925'te Doğu Anadolu'da başlamış ve geniş bir alana yayılmıştır."
+  },
+  {
+    "id": "ink-8-5-e28",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Terakkiperver Cumhuriyet Fırkası'nın programındaki \"dinî inançlara saygılıdır\" ifadesi neden eleştirilmiştir?",
+    "choices": [
+      "Ekonomiyi zayıflattığı için",
+      "Rejim karşıtlarının partiye sığınmasına yol açtığı için",
+      "Dış politikayı etkilediği için",
+      "Seçim sistemini değiştirdiği için"
+    ],
+    "answer": 1,
+    "explanation": "Bu ifade, inkılaplara karşı olanların partiyi kullanmasına zemin hazırladığı gerekçesiyle eleştirilmiştir."
+  },
+  {
+    "id": "ink-8-5-e29",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Takrir-i Sükûn Kanunu hangi yıl yürürlükten kaldırılmıştır?",
+    "choices": [
+      "1925",
+      "1938",
+      "1929",
+      "1946"
+    ],
+    "answer": 2,
+    "explanation": "1925'te çıkarılan Takrir-i Sükûn Kanunu 1929'da yürürlükten kaldırılmıştır."
+  },
+  {
+    "id": "ink-8-5-e30",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Serbest Cumhuriyet Fırkası'nın kurulmasında Atatürk'ün dikkat çektiği sorunlardan biri hangisidir?",
+    "choices": [
+      "Nüfusun az olması",
+      "Mecliste hükûmeti denetleyecek muhalefetin olmaması",
+      "Ordunun zayıf olması",
+      "Başkentin uzak olması"
+    ],
+    "answer": 1,
+    "explanation": "Tek partili meclis hükûmeti yeterince denetleyemiyordu; Atatürk bu yüzden yeni bir muhalefet partisinin kurulmasını istemiştir."
+  },
+  {
+    "id": "ink-8-5-e31",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk'ün \"Egemenlik kayıtsız şartsız milletindir.\" sözü hangi yönetim anlayışının temelidir?",
+    "choices": [
+      "Mutlak monarşi",
+      "Millî egemenlik",
+      "Teokrasi",
+      "Oligarşi"
+    ],
+    "answer": 1,
+    "explanation": "Bu söz, yönetme yetkisinin millete ait olduğunu belirten millî egemenlik anlayışını ifade eder."
+  },
+  {
+    "id": "ink-8-5-e32",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk Dönemi'ndeki çok partili hayat denemeleri ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Hiç muhalefet partisi kurulmamıştır.",
+      "İki deneme de kısa sürede sona ermiştir.",
+      "Denemeler 1950'de başlamıştır.",
+      "Muhalefet partileri iktidara gelmiştir."
+    ],
+    "answer": 1,
+    "explanation": "Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası denemeleri kısa sürede sona ermiştir."
+  },
+  {
+    "id": "ink-8-5-e33",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şeyh Sait İsyanı'nın bastırılmasının ardından isyancıları yargılayan mahkemeler hangileridir?",
+    "choices": [
+      "Anayasa Mahkemesi",
+      "İstiklal Mahkemeleri",
+      "Danıştay",
+      "Yüce Divan"
+    ],
+    "answer": 1,
+    "explanation": "Takrir-i Sükûn Kanunu ile yeniden kurulan İstiklal Mahkemeleri isyancıları yargılamıştır."
+  },
+  {
+    "id": "ink-8-5-e34",
+    "unit": "ink-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali Fethi Okyar'ın kurduğu partinin İzmir'de düzenlediği miting neyi göstermiştir?",
+    "choices": [
+      "Partinin hiç destek bulmadığını",
+      "Partinin kapatıldığını",
+      "Seçimlerin iptal edildiğini",
+      "Partinin halktan büyük ilgi gördüğünü"
+    ],
+    "answer": 3,
+    "explanation": "Serbest Cumhuriyet Fırkası'nın İzmir mitingine büyük kalabalık katılmış ve olaylar çıkmıştır."
+  },
+  {
+    "id": "ink-8-6-e01",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk Dönemi dış politikasının temel ilkelerinden biri hangisidir?",
+    "choices": [
+      "Tam bağımsızlık",
+      "Yayılmacılık",
+      "Sömürgecilik",
+      "Manda yönetimi"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk Dönemi dış politikası tam bağımsızlık, barışçılık ve karşılıklı saygı ilkelerine dayanır."
+  },
+  {
+    "id": "ink-8-6-e02",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1926 Ankara Antlaşması'na göre Türkiye'ye Musul petrollerinden ne kadar pay verilecekti?",
+    "choices": [
+      "25 yıl süreyle yüzde 10",
+      "10 yıl süreyle yüzde 25",
+      "Süresiz olarak yüzde 50",
+      "5 yıl süreyle yüzde 5"
+    ],
+    "answer": 0,
+    "explanation": "Antlaşmaya göre Musul petrollerinin gelirinden 25 yıl süreyle yüzde 10 pay Türkiye'ye verilecekti."
+  },
+  {
+    "id": "ink-8-6-e03",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Lozan'dan kalan Osmanlı borçlarının ödenmesine hangi yıl başlanmıştır?",
+    "choices": [
+      "1923",
+      "1929",
+      "1936",
+      "1954"
+    ],
+    "answer": 1,
+    "explanation": "Alacaklılarla 1928'de yapılan anlaşmayla ödemeler 1929'da başlamış, son taksit 1954'te ödenmiştir."
+  },
+  {
+    "id": "ink-8-6-e04",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı borçlarının son taksiti hangi yıl ödenmiştir?",
+    "choices": [
+      "1938",
+      "1954",
+      "1945",
+      "1929"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye'ye düşen Osmanlı borçlarının son taksiti 1954 yılında ödenmiştir."
+  },
+  {
+    "id": "ink-8-6-e05",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1926 Ankara Antlaşması ile Türkiye-Irak sınırı büyük ölçüde hangi hatta göre çizilmiştir?",
+    "choices": [
+      "Brüksel Hattı",
+      "Curzon Hattı",
+      "Maginot Hattı",
+      "Mareşal Hattı"
+    ],
+    "answer": 0,
+    "explanation": "Milletler Cemiyeti'nin 1924'te belirlediği Brüksel Hattı, küçük değişikliklerle Türkiye-Irak sınırı olarak kabul edilmiştir."
+  },
+  {
+    "id": "ink-8-6-e06",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Montrö Boğazlar Sözleşmesi'nin imzalanmasına zemin hazırlayan gelişme hangisidir?",
+    "choices": [
+      "İtalya'nın Habeşistan'ı işgal etmesi",
+      "Rusya'nın I. Dünya Savaşı'ndan çekilmesi",
+      "Musul sorununun çıkması",
+      "Sadabat Paktı'nın imzalanması"
+    ],
+    "answer": 0,
+    "explanation": "İtalya'nın Habeşistan'ı işgali ve Almanya'nın silahlanması, Lozan'daki Boğazlar düzenini güvensiz hâle getirmişti."
+  },
+  {
+    "id": "ink-8-6-e07",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Montrö Sözleşmesi'ne göre Türkiye savaş durumunda Boğazlar'da hangi hakka sahiptir?",
+    "choices": [
+      "Boğazları kiraya verme",
+      "Boğazları istediği gibi açıp kapatma",
+      "Boğazları başka devlete devretme",
+      "Hiçbir söz hakkı olmama"
+    ],
+    "answer": 1,
+    "explanation": "Montrö'ye göre Türkiye savaşta ya da savaş tehlikesinde Boğazlar'ı dilediği gibi açıp kapatabilir."
+  },
+  {
+    "id": "ink-8-6-e08",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk'ün Hatay için kullandığı ifade hangisidir?",
+    "choices": [
+      "Kızıl Elma",
+      "Gazi şehir",
+      "Kırk asırlık Türk yurdu",
+      "Kahraman şehir"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk, Hatay'ı \"kırk asırlık Türk yurdu\" olarak nitelendirmiş ve bu sorunu kişisel meselesi saymıştır."
+  },
+  {
+    "id": "ink-8-6-e09",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hatay Devleti hangi yıl kurulmuştur?",
+    "choices": [
+      "1936",
+      "1939",
+      "1921",
+      "1938"
+    ],
+    "answer": 3,
+    "explanation": "Milletler Cemiyeti'nin kararıyla bağımsızlık kazanan Hatay, 1938'de Hatay Devleti adıyla kurulmuştur."
+  },
+  {
+    "id": "ink-8-6-e10",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hatay Devleti'nin cumhurbaşkanı kimdir?",
+    "choices": [
+      "Tayfur Sökmen",
+      "Abdurrahman Melek",
+      "Celal Bayar",
+      "Refik Saydam"
+    ],
+    "answer": 0,
+    "explanation": "Tayfur Sökmen, 1938'de kurulan Hatay Devleti'nin ilk ve tek cumhurbaşkanıdır."
+  },
+  {
+    "id": "ink-8-6-e11",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hatay sorununun ortaya çıkmasına yol açan gelişme hangisidir?",
+    "choices": [
+      "İngiltere'nin Irak'tan çekilmesi",
+      "İtalya'nın Habeşistan'ı işgali",
+      "Yunanistan ile yaşanan nüfus sorunu",
+      "Fransa'nın Suriye'ye bağımsızlık verme kararı"
+    ],
+    "answer": 3,
+    "explanation": "Fransa 1936'da Suriye'ye bağımsızlık vermeye karar verince Türkiye, Hatay'ın Suriye'ye bırakılmasına itiraz etmiştir."
+  },
+  {
+    "id": "ink-8-6-e12",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hatay sorunu hangi uluslararası kuruluşa götürülmüştür?",
+    "choices": [
+      "Birleşmiş Milletler",
+      "Milletler Cemiyeti",
+      "NATO",
+      "Avrupa Birliği"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye Hatay sorununu Milletler Cemiyeti'ne götürmüş, Cemiyet 1937'de Hatay'ın iç işlerinde bağımsız olmasına karar vermiştir."
+  },
+  {
+    "id": "ink-8-6-e13",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Balkan Antantı'na katılmayan Balkan devletleri hangileridir?",
+    "choices": [
+      "Yunanistan ve Romanya",
+      "Yugoslavya ve Yunanistan",
+      "Romanya ve Yugoslavya",
+      "Bulgaristan ve Arnavutluk"
+    ],
+    "answer": 3,
+    "explanation": "Bulgaristan ve Arnavutluk Balkan Antantı'na katılmamıştır."
+  },
+  {
+    "id": "ink-8-6-e14",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sadabat Paktı hangi şehirde imzalanmıştır?",
+    "choices": [
+      "Ankara",
+      "Tahran",
+      "Bağdat",
+      "Kabil"
+    ],
+    "answer": 1,
+    "explanation": "Sadabat Paktı 1937'de Tahran'daki Sadabat Sarayı'nda imzalanmış ve adını buradan almıştır."
+  },
+  {
+    "id": "ink-8-6-e15",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sadabat Paktı'nın imzalanmasında etkili olan dış tehdit hangisidir?",
+    "choices": [
+      "Rusya'nın Kafkasya'yı işgali",
+      "İtalya'nın Orta Doğu'ya yönelik yayılmacı politikası",
+      "Fransa'nın Hatay'dan çekilmesi",
+      "Yunanistan'ın Anadolu'ya saldırması"
+    ],
+    "answer": 1,
+    "explanation": "İtalya'nın Akdeniz ve Orta Doğu'daki yayılmacı politikası, bölge ülkelerini işbirliğine yöneltmiştir."
+  },
+  {
+    "id": "ink-8-6-e16",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1925'te Türkiye ile Sovyetler Birliği arasında imzalanan antlaşma hangisidir?",
+    "choices": [
+      "Tarafsızlık ve Saldırmazlık Antlaşması",
+      "Montrö Boğazlar Sözleşmesi",
+      "Balkan Antantı",
+      "Sadabat Paktı"
+    ],
+    "answer": 0,
+    "explanation": "17 Aralık 1925'te Türkiye ile Sovyetler Birliği arasında Dostluk ve Tarafsızlık (Saldırmazlık) Antlaşması imzalanmıştır."
+  },
+  {
+    "id": "ink-8-6-e17",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye Milletler Cemiyeti'ne nasıl üye olmuştur?",
+    "choices": [
+      "Başvurusu reddedildikten sonra zorla",
+      "Savaş tehdidiyle",
+      "Cemiyetin daveti üzerine",
+      "Lozan Antlaşması gereğince 1923'te"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye 1932'de Milletler Cemiyeti'nin daveti üzerine üye olmuştur."
+  },
+  {
+    "id": "ink-8-6-e18",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Nüfus mübadelesinde ortaya çıkan \"etabli\" sorunu hangi devletle yaşanmıştır?",
+    "choices": [
+      "Bulgaristan",
+      "İngiltere",
+      "Yunanistan",
+      "Fransa"
+    ],
+    "answer": 2,
+    "explanation": "Etabli, mübadele dışında tutulacak yerleşik Rumları tanımlayan terimdir ve Yunanistan ile anlaşmazlığa yol açmıştır."
+  },
+  {
+    "id": "ink-8-6-e19",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1934'te Atatürk'ü Nobel Barış Ödülü'ne aday gösteren Yunan devlet adamı kimdir?",
+    "choices": [
+      "Metaksas",
+      "Konstantin",
+      "Papandreu",
+      "Venizelos"
+    ],
+    "answer": 3,
+    "explanation": "Türk-Yunan dostluğunu geliştiren Venizelos, 1934'te Atatürk'ü Nobel Barış Ödülü'ne aday göstermiştir."
+  },
+  {
+    "id": "ink-8-6-e20",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Montrö Boğazlar Sözleşmesi'nin imzalandığı Montrö kenti hangi ülkededir?",
+    "choices": [
+      "Fransa",
+      "İtalya",
+      "Belçika",
+      "İsviçre"
+    ],
+    "answer": 3,
+    "explanation": "Montrö (Montreux), İsviçre'de Cenevre Gölü kıyısında bir kenttir. Lozan da İsviçre'dedir."
+  },
+  {
+    "id": "ink-8-6-e21",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk Dönemi'nde Türkiye'nin Balkan ve Orta Doğu ülkeleriyle ittifaklar kurmasının amacı nedir?",
+    "choices": [
+      "Yeni topraklar ele geçirmek",
+      "Sömürge edinmek",
+      "Bölgede barış ve güvenliği korumak",
+      "Savaş çıkarmak"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye, kurduğu ittifaklarla bölgede barışı korumayı ve olası saldırılara karşı güvenliğini sağlamayı amaçlamıştır."
+  },
+  {
+    "id": "ink-8-6-e22",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Musul sorunu Türkiye ile hangi devlet arasında yaşanmıştır?",
+    "choices": [
+      "Fransa",
+      "İtalya",
+      "İngiltere",
+      "Yunanistan"
+    ],
+    "answer": 2,
+    "explanation": "Musul, Irak'ı manda yönetimi altında tutan İngiltere ile Türkiye arasında sorun olmuştur."
+  },
+  {
+    "id": "ink-8-6-e23",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Lozan'dan sonra Türk-Fransız ilişkilerinde sorun olan konulardan biri hangisidir?",
+    "choices": [
+      "Osmanlı borçları ve Hatay",
+      "Musul",
+      "Boğazlar'ın silahlandırılması",
+      "Nüfus mübadelesi"
+    ],
+    "answer": 0,
+    "explanation": "Osmanlı borçlarının en büyük alacaklısı Fransa'ydı; Hatay sorunu da Fransa ile yaşanmıştır."
+  },
+  {
+    "id": "ink-8-6-e24",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1930 Türk-Yunan Ankara Antlaşması'nın önemi hangisidir?",
+    "choices": [
+      "Yunanistan'ın Anadolu'yu işgal etmesi",
+      "İki ülke arasında dostluk döneminin başlaması",
+      "Boğazlar'ın Yunanistan'a verilmesi",
+      "Musul'un Türkiye'ye katılması"
+    ],
+    "answer": 1,
+    "explanation": "Mübadele sorunlarını çözen 1930 antlaşmasıyla Türk-Yunan ilişkilerinde dostluk dönemi başlamıştır."
+  },
+  {
+    "id": "ink-8-6-e25",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Montrö Sözleşmesi'yle Türkiye Boğazlar'da hangi hakkı yeniden kazanmıştır?",
+    "choices": [
+      "Boğazlar'dan geçiş ücreti alma",
+      "Boğazlar bölgesini silahlandırma",
+      "Boğazlar'ı başka devlete kiralama",
+      "Boğazlar'ı kalıcı olarak kapatma"
+    ],
+    "answer": 1,
+    "explanation": "Lozan'da askerden arındırılan Boğazlar bölgesine Montrö ile Türk askeri yerleşmiş ve bölge silahlandırılmıştır."
+  },
+  {
+    "id": "ink-8-6-e26",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'nin üye olduğu Milletler Cemiyeti'nin merkezi hangi şehirdeydi?",
+    "choices": [
+      "Cenevre",
+      "Paris",
+      "Londra",
+      "New York"
+    ],
+    "answer": 0,
+    "explanation": "Milletler Cemiyeti I. Dünya Savaşı'ndan sonra kurulmuş ve merkezi İsviçre'nin Cenevre şehri olmuştur."
+  },
+  {
+    "id": "ink-8-6-e27",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hatay'ın Türkiye'ye katılmasından önce Türkiye ile Fransa arasında imzalanan antlaşmanın Türkiye'ye katkısı nedir?",
+    "choices": [
+      "Fransa'nın Musul'u Türkiye'ye vermesi",
+      "Fransa'nın Hatay'ın katılmasına karşı çıkmaması",
+      "Fransa'nın Boğazlar'ı silahlandırması",
+      "Fransa'nın Osmanlı borçlarını silmesi"
+    ],
+    "answer": 1,
+    "explanation": "II. Dünya Savaşı öncesinde Türkiye'nin desteğini isteyen Fransa, Hatay'ın Türkiye'ye katılmasına karşı çıkmamıştır."
+  },
+  {
+    "id": "ink-8-6-e28",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yabancı okullar sorununun çözümünde Türkiye'nin temel şartı nedir?",
+    "choices": [
+      "Yalnızca yabancı öğretmen çalıştırmaları",
+      "Türk kanunlarına uymaları",
+      "Türkçe ders vermemeleri",
+      "Türk öğrenci almamaları"
+    ],
+    "answer": 1,
+    "explanation": "Yabancı okulların açık kalabilmesi Türk kanunlarına ve eğitim düzenine uymalarına bağlanmıştır."
+  },
+  {
+    "id": "ink-8-6-e29",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk'ün dış politikada savaşa ancak hangi durumda başvurulması gerektiğini düşündüğü söylenebilir?",
+    "choices": [
+      "Yeni topraklar kazanmak istendiğinde",
+      "Komşularla ticaret azaldığında",
+      "Millî varlık tehlikeye düştüğünde",
+      "Uluslararası toplantılara davet edilmediğinde"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk \"Millet hayatı tehlikeye maruz kalmadıkça savaş bir cinayettir.\" diyerek barışçı bir politika izlemiştir."
+  },
+  {
+    "id": "ink-8-6-e30",
+    "unit": "ink-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1928'de imzalanan ve savaşı ulusal politika aracı olmaktan çıkarmayı amaçlayan pakta Türkiye de katılmıştır. Bu paktın adı nedir?",
+    "choices": [
+      "Sadabat Paktı",
+      "Balkan Antantı",
+      "Briand-Kellogg Paktı",
+      "Varşova Paktı"
+    ],
+    "answer": 2,
+    "explanation": "Briand-Kellogg Paktı, anlaşmazlıkların savaş yerine barışçı yollarla çözülmesini amaçlıyordu; Türkiye de bu pakta katılmıştır."
+  },
+  {
+    "id": "ink-8-7-e01",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk'ün yakalandığı ve ölümüne yol açan hastalık hangisidir?",
+    "choices": [
+      "Verem",
+      "Sıtma",
+      "Kolera",
+      "Siroz"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk, karaciğerini etkileyen siroz hastalığı nedeniyle 10 Kasım 1938'de hayatını kaybetmiştir."
+  },
+  {
+    "id": "ink-8-7-e02",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk hayatını kaybettiğinde saat kaçtı?",
+    "choices": [
+      "10.00",
+      "08.30",
+      "12.00",
+      "09.05"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk 10 Kasım 1938 sabahı saat 09.05'te Dolmabahçe Sarayı'nda hayata gözlerini yummuştur."
+  },
+  {
+    "id": "ink-8-7-e03",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atatürk'ün naaşı İstanbul'dan Ankara'ya getirilirken İzmit'e kadar hangi gemiyle taşınmıştır?",
+    "choices": [
+      "Nusret mayın gemisi",
+      "Bandırma Vapuru",
+      "Hamidiye kruvazörü",
+      "Yavuz zırhlısı"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk'ün naaşı Yavuz zırhlısıyla İzmit'e, oradan da trenle Ankara'ya getirilmiştir."
+  },
+  {
+    "id": "ink-8-7-e04",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk'ün naaşı Etnografya Müzesi'nde kaç yıl kalmıştır?",
+    "choices": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "Naaş 1938'de Etnografya Müzesi'ne konmuş, 1953'te Anıtkabir'e taşınmıştır; yani 15 yıl burada kalmıştır."
+  },
+  {
+    "id": "ink-8-7-e05",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Anıtkabir'in mimarları kimlerdir?",
+    "choices": [
+      "Mimar Sinan ve Mimar Kemaleddin",
+      "Emin Onat ve Orhan Arda",
+      "Vedat Tek ve Arif Hikmet",
+      "Sedad Hakkı Eldem ve Seyfi Arkan"
+    ],
+    "answer": 1,
+    "explanation": "Anıtkabir, açılan yarışmayı kazanan Emin Onat ve Orhan Arda'nın projesiyle inşa edilmiştir."
+  },
+  {
+    "id": "ink-8-7-e06",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Anıtkabir Ankara'da hangi tepe üzerine inşa edilmiştir?",
+    "choices": [
+      "Kocatepe",
+      "Rasattepe",
+      "Çaltepe",
+      "Çankaya"
+    ],
+    "answer": 1,
+    "explanation": "Anıtkabir, Ankara'daki Rasattepe üzerine inşa edilmiştir."
+  },
+  {
+    "id": "ink-8-7-e07",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk'ün ölümünden sonra İsmet İnönü'ye verilen unvan hangisidir?",
+    "choices": [
+      "Gazi",
+      "Başkomutan",
+      "Millî Şef",
+      "Mareşal"
+    ],
+    "answer": 2,
+    "explanation": "İsmet İnönü, cumhurbaşkanı seçildikten sonra \"Millî Şef\" unvanıyla anılmıştır."
+  },
+  {
+    "id": "ink-8-7-e08",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İsmet İnönü cumhurbaşkanlığına hangi tarihte seçilmiştir?",
+    "choices": [
+      "10 Kasım 1938",
+      "11 Kasım 1938",
+      "29 Ekim 1938",
+      "1 Kasım 1939"
+    ],
+    "answer": 1,
+    "explanation": "Atatürk'ün ölümünün ertesi günü, 11 Kasım 1938'de TBMM İsmet İnönü'yü cumhurbaşkanı seçmiştir."
+  },
+  {
+    "id": "ink-8-7-e09",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "II. Dünya Savaşı'nda Mihver Devletleri hangileridir?",
+    "choices": [
+      "İngiltere, Fransa ve ABD",
+      "Sovyetler Birliği ve İngiltere",
+      "Almanya, İtalya ve Japonya",
+      "Türkiye, Yunanistan ve Romanya"
+    ],
+    "answer": 2,
+    "explanation": "Mihver Devletleri Almanya, İtalya ve Japonya'dır. Karşılarında İngiltere, Fransa, Sovyetler Birliği ve ABD gibi Müttefikler vardı."
+  },
+  {
+    "id": "ink-8-7-e10",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "ABD'nin II. Dünya Savaşı'na girmesine yol açan olay hangisidir?",
+    "choices": [
+      "Almanya'nın Polonya'ya saldırması",
+      "Japonya'nın Pearl Harbor'a saldırması",
+      "İtalya'nın Habeşistan'ı işgali",
+      "Hiroşima'ya atom bombası atılması"
+    ],
+    "answer": 1,
+    "explanation": "Japonya'nın 7 Aralık 1941'de Pearl Harbor'daki ABD üssüne saldırması üzerine ABD savaşa girmiştir."
+  },
+  {
+    "id": "ink-8-7-e11",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "II. Dünya Savaşı'nda atom bombası atılan Japon şehirleri hangileridir?",
+    "choices": [
+      "Hiroşima ve Nagazaki",
+      "Tokyo ve Osaka",
+      "Kyoto ve Kobe",
+      "Yokohama ve Nagoya"
+    ],
+    "answer": 0,
+    "explanation": "ABD, Ağustos 1945'te Hiroşima ve Nagazaki'ye atom bombası atmış, Japonya kısa süre sonra teslim olmuştur."
+  },
+  {
+    "id": "ink-8-7-e12",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "II. Dünya Savaşı'nın çıkmasının nedenlerinden biri hangisidir?",
+    "choices": [
+      "Osmanlı Devleti'nin dağılması",
+      "I. Dünya Savaşı sonunda imzalanan antlaşmaların Almanya'yı memnun etmemesi",
+      "Fransız İhtilali'nin yaşanması",
+      "Sanayi İnkılabı'nın başlaması"
+    ],
+    "answer": 1,
+    "explanation": "Versay Antlaşması'nın ağır şartları Almanya'da hoşnutsuzluk yaratmış ve yayılmacı politikalara zemin hazırlamıştır."
+  },
+  {
+    "id": "ink-8-7-e13",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'nin 1939'da İngiltere ve Fransa ile imzaladığı antlaşma hangisidir?",
+    "choices": [
+      "Balkan Antantı",
+      "Üçlü İttifak Antlaşması",
+      "Sadabat Paktı",
+      "Montrö Sözleşmesi"
+    ],
+    "answer": 1,
+    "explanation": "19 Ekim 1939'da Türkiye, İngiltere ve Fransa arasında Üçlü İttifak Antlaşması imzalanmıştır."
+  },
+  {
+    "id": "ink-8-7-e14",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'nin 1941'de Almanya ile imzaladığı antlaşma hangisidir?",
+    "choices": [
+      "Saldırmazlık Paktı",
+      "Üçlü İttifak Antlaşması",
+      "Balkan Antantı",
+      "Briand-Kellogg Paktı"
+    ],
+    "answer": 0,
+    "explanation": "18 Haziran 1941'de Türkiye ile Almanya arasında Saldırmazlık Paktı imzalanmış, Türkiye tarafsızlığını korumaya çalışmıştır."
+  },
+  {
+    "id": "ink-8-7-e15",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İngiltere Başbakanı Churchill'in Türkiye'yi savaşa sokmak için İsmet İnönü ile görüştüğü 1943 toplantısı hangisidir?",
+    "choices": [
+      "Yalta Konferansı",
+      "Lozan Konferansı",
+      "Paris Barış Konferansı",
+      "Adana Görüşmesi"
+    ],
+    "answer": 3,
+    "explanation": "Ocak 1943'teki Adana Görüşmesi'nde Churchill, Türkiye'yi Müttefikler yanında savaşa sokmaya çalışmıştır."
+  },
+  {
+    "id": "ink-8-7-e16",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "II. Dünya Savaşı yıllarında temel ihtiyaç maddelerinin dağıtımı nasıl düzenlenmiştir?",
+    "choices": [
+      "Ürünler ücretsiz dağıtılmıştır.",
+      "İthalat serbest bırakılmıştır.",
+      "Fiyatlar hiç değişmemiştir.",
+      "Ekmek gibi ürünler karneyle dağıtılmıştır."
+    ],
+    "answer": 3,
+    "explanation": "Savaş yıllarında yaşanan kıtlık nedeniyle ekmek gibi temel ürünler karneyle dağıtılmıştır."
+  },
+  {
+    "id": "ink-8-7-e17",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "II. Dünya Savaşı yıllarında devlete ekonomik konularda olağanüstü yetkiler veren 1940 tarihli kanun hangisidir?",
+    "choices": [
+      "Takrir-i Sükûn Kanunu",
+      "Teşvik-i Sanayi Kanunu",
+      "Kabotaj Kanunu",
+      "Millî Korunma Kanunu"
+    ],
+    "answer": 3,
+    "explanation": "Millî Korunma Kanunu ile devlet üretim, fiyat ve dağıtımı denetleme yetkisi kazanmıştır."
+  },
+  {
+    "id": "ink-8-7-e18",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Savaş yıllarında olağanüstü kazançları vergilendirmek için 1942'de çıkarılan vergi hangisidir?",
+    "choices": [
+      "Aşar Vergisi",
+      "Gelir Vergisi",
+      "Ağnam Vergisi",
+      "Varlık Vergisi"
+    ],
+    "answer": 3,
+    "explanation": "Varlık Vergisi 1942'de savaş koşullarında devletin gelir ihtiyacını karşılamak amacıyla çıkarılmıştır."
+  },
+  {
+    "id": "ink-8-7-e19",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Köylerin kalkınması için köy çocuklarını öğretmen olarak yetiştirmek amacıyla 1940'ta açılan okullar hangileridir?",
+    "choices": [
+      "Millet Mektepleri",
+      "Köy Enstitüleri",
+      "Halkevleri",
+      "Darülfünun"
+    ],
+    "answer": 1,
+    "explanation": "17 Nisan 1940'ta açılan Köy Enstitüleri, köylerin ihtiyacı olan öğretmenleri yetiştirmeyi amaçlamıştır."
+  },
+  {
+    "id": "ink-8-7-e20",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Köy Enstitüleri kurulduğunda Millî Eğitim Bakanı kimdir?",
+    "choices": [
+      "Hasan Âli Yücel",
+      "Refik Saydam",
+      "Şükrü Saracoğlu",
+      "Celal Bayar"
+    ],
+    "answer": 0,
+    "explanation": "Köy Enstitüleri, Millî Eğitim Bakanı Hasan Âli Yücel döneminde kurulmuştur."
+  },
+  {
+    "id": "ink-8-7-e21",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye, Birleşmiş Milletler'e nasıl katılmıştır?",
+    "choices": [
+      "1960'ta başvurarak",
+      "Gözlemci üye olarak",
+      "Kurucu üye olarak",
+      "Hiç katılmamıştır"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye, 1945'teki San Francisco Konferansı'na katılarak Birleşmiş Milletlerin kurucu üyeleri arasında yer almıştır."
+  },
+  {
+    "id": "ink-8-7-e22",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Birleşmiş Milletler hangi yıl kurulmuştur?",
+    "choices": [
+      "1919",
+      "1932",
+      "1950",
+      "1945"
+    ],
+    "answer": 3,
+    "explanation": "Birleşmiş Milletler, II. Dünya Savaşı'nın sona erdiği 1945 yılında barışı korumak amacıyla kurulmuştur."
+  },
+  {
+    "id": "ink-8-7-e23",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1945'te Demokrat Parti'nin kuruluşuna giden süreci başlatan önergenin adı nedir?",
+    "choices": [
+      "Takrir-i Sükûn",
+      "Misak-ı İktisadi",
+      "Amasya Protokolü",
+      "Dörtlü Takrir"
+    ],
+    "answer": 3,
+    "explanation": "Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü'nün verdiği Dörtlü Takrir, Demokrat Parti'nin kuruluşuna yol açmıştır."
+  },
+  {
+    "id": "ink-8-7-e24",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tek parti döneminden sonra kurulan ilk muhalefet partisi hangisidir?",
+    "choices": [
+      "Demokrat Parti",
+      "Millî Kalkınma Partisi",
+      "Serbest Cumhuriyet Fırkası",
+      "Terakkiperver Cumhuriyet Fırkası"
+    ],
+    "answer": 1,
+    "explanation": "Nuri Demirağ'ın 1945'te kurduğu Millî Kalkınma Partisi, bu dönemin ilk muhalefet partisidir."
+  },
+  {
+    "id": "ink-8-7-e25",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Demokrat Parti'nin kurucularından biri hangisidir?",
+    "choices": [
+      "Ali Fethi Okyar",
+      "Kâzım Karabekir",
+      "Adnan Menderes",
+      "Rauf Orbay"
+    ],
+    "answer": 2,
+    "explanation": "Demokrat Parti 1946'da Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü tarafından kurulmuştur."
+  },
+  {
+    "id": "ink-8-7-e26",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1946 seçimleri hangi yöntemle yapılmıştır?",
+    "choices": [
+      "Gizli oy, açık sayım",
+      "İki dereceli ve gizli oy",
+      "Açık oy, gizli sayım",
+      "Kura ile seçim"
+    ],
+    "answer": 2,
+    "explanation": "1946 seçimleri açık oy, gizli sayım ilkesiyle yapıldığı için eleştirilmiştir."
+  },
+  {
+    "id": "ink-8-7-e27",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1950 seçimleri hangi ilkeyle yapılmıştır?",
+    "choices": [
+      "Açık oy, gizli sayım",
+      "Açık oy, açık sayım",
+      "Gizli oy, açık sayım ve döküm",
+      "Gizli oy, gizli sayım"
+    ],
+    "answer": 2,
+    "explanation": "1950 seçimleri gizli oy, açık sayım ve döküm ilkesiyle yapılmış; demokratik seçimlere önemli bir adım atılmıştır."
+  },
+  {
+    "id": "ink-8-7-e28",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1950 seçimlerinden sonra cumhurbaşkanı seçilen kişi kimdir?",
+    "choices": [
+      "İsmet İnönü",
+      "Celal Bayar",
+      "Adnan Menderes",
+      "Fevzi Çakmak"
+    ],
+    "answer": 1,
+    "explanation": "1950 seçimlerini Demokrat Parti kazanmış, Celal Bayar cumhurbaşkanı, Adnan Menderes başbakan olmuştur."
+  },
+  {
+    "id": "ink-8-7-e29",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1950 seçimlerinden sonra başbakan olan kişi kimdir?",
+    "choices": [
+      "Celal Bayar",
+      "Refik Saydam",
+      "Şükrü Saracoğlu",
+      "Adnan Menderes"
+    ],
+    "answer": 3,
+    "explanation": "Demokrat Parti'nin seçim zaferinden sonra hükûmeti Adnan Menderes kurmuştur."
+  },
+  {
+    "id": "ink-8-7-e30",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "II. Dünya Savaşı yıllarında Türkiye'nin temel politikası neydi?",
+    "choices": [
+      "Mihver Devletleri'nin yanında savaşmak",
+      "Komşu ülkelere saldırmak",
+      "Yeni sömürgeler edinmek",
+      "Savaşa girmeden tarafsızlığı korumak"
+    ],
+    "answer": 3,
+    "explanation": "İnönü hükûmeti savaş boyunca Türkiye'yi savaşın dışında tutmaya çalışmış ve büyük ölçüde başarmıştır."
+  },
+  {
+    "id": "ink-8-7-e31",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Anıtkabir'in temeli hangi yıl atılmıştır?",
+    "choices": [
+      "1938",
+      "1950",
+      "1953",
+      "1944"
+    ],
+    "answer": 3,
+    "explanation": "Anıtkabir'in temeli 9 Ekim 1944'te atılmış, yapı 1953'te tamamlanmıştır."
+  },
+  {
+    "id": "ink-8-7-e32",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "II. Dünya Savaşı'nın sonunda Müttefik liderlerinin bir araya geldiği 1945 konferansı hangisidir?",
+    "choices": [
+      "Yalta Konferansı",
+      "Londra Konferansı",
+      "Lozan Konferansı",
+      "Cenevre Konferansı"
+    ],
+    "answer": 0,
+    "explanation": "Şubat 1945'teki Yalta Konferansı'nda Müttefik liderler savaş sonrası düzeni görüşmüştür."
+  },
+  {
+    "id": "ink-8-7-e33",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "II. Dünya Savaşı hangi yıl sona ermiştir?",
+    "choices": [
+      "1945",
+      "1939",
+      "1941",
+      "1950"
+    ],
+    "answer": 0,
+    "explanation": "II. Dünya Savaşı 1945'te Almanya'nın ve ardından Japonya'nın teslim olmasıyla sona ermiştir."
+  },
+  {
+    "id": "ink-8-7-e34",
+    "unit": "ink-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk'ün vasiyetini hangi tarihte yazdığı bilinmektedir?",
+    "choices": [
+      "10 Kasım 1938",
+      "5 Eylül 1938",
+      "29 Ekim 1933",
+      "1 Ocak 1937"
+    ],
+    "answer": 1,
+    "explanation": "Atatürk, vasiyetini 5 Eylül 1938'de Dolmabahçe Sarayı'nda kendi el yazısıyla yazmıştır."
+  }
+]

@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "sos-4-1-e01",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "T.C. kimlik numarası kaç haneli bir sayıdır?",
+    "choices": [
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "T.C. kimlik numarası 11 hanelidir ve her vatandaşa ayrı bir numara verilir."
+  },
+  {
+    "id": "sos-4-1-e02",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Başka bir ülkeye seyahat ederken kimliğimizi kanıtlamak için hangi belgeyi kullanırız?",
+    "choices": [
+      "Pasaport",
+      "Karne",
+      "Kütüphane kartı",
+      "Öğrenci belgesi"
+    ],
+    "answer": 0,
+    "explanation": "Pasaport, yurt dışına çıkarken ve başka ülkelerde kimliğimizi gösteren resmî belgedir."
+  },
+  {
+    "id": "sos-4-1-e03",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kimlik kartımızda hangi bilgi yer almaz?",
+    "choices": [
+      "Boy uzunluğu",
+      "Doğum tarihi",
+      "Cinsiyet",
+      "Uyruk"
+    ],
+    "answer": 0,
+    "explanation": "Kimlik kartında ad, soyad, doğum tarihi, cinsiyet ve uyruk gibi bilgiler bulunur; boy uzunluğu yazmaz."
+  },
+  {
+    "id": "sos-4-1-e04",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kimlik kartımızdaki \"Uyruğu\" bölümü neyi gösterir?",
+    "choices": [
+      "Hangi ülkenin vatandaşı olduğumuzu",
+      "Hangi şehirde doğduğumuzu",
+      "Hangi okulda okuduğumuzu",
+      "Hangi mahallede oturduğumuzu"
+    ],
+    "answer": 0,
+    "explanation": "Uyruk, bir kişinin hangi devletin vatandaşı olduğunu gösterir. Türk vatandaşlarının uyruğu T.C. olarak yazılır."
+  },
+  {
+    "id": "sos-4-1-e05",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kimlik kartlarımızı hangi kurum düzenler?",
+    "choices": [
+      "Nüfus müdürlüğü",
+      "Belediye",
+      "Okul müdürlüğü",
+      "Muhtarlık"
+    ],
+    "answer": 0,
+    "explanation": "Kimlik kartları, İçişleri Bakanlığına bağlı nüfus müdürlükleri tarafından düzenlenir."
+  },
+  {
+    "id": "sos-4-1-e06",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kimlik kartının en önemli işlevi hangisidir?",
+    "choices": [
+      "Okul başarımızı göstermek",
+      "Kim olduğumuzu resmî olarak kanıtlamak",
+      "Sağlık durumumuzu göstermek",
+      "İlgi alanlarımızı tanıtmak"
+    ],
+    "answer": 1,
+    "explanation": "Kimlik kartı, kişinin kim olduğunu resmî olarak gösteren belgedir. Hastane, okul ve bankada kimliğimizi bununla kanıtlarız."
+  },
+  {
+    "id": "sos-4-1-e07",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Boy, göz rengi ve saç rengi hangi tür özelliklerimizdir?",
+    "choices": [
+      "Duygusal özellik",
+      "İlgi alanı",
+      "Fiziksel özellik",
+      "Yetenek"
+    ],
+    "answer": 2,
+    "explanation": "Dışarıdan görülebilen boy, kilo, göz ve saç rengi gibi özellikler fiziksel özelliklerimizdir."
+  },
+  {
+    "id": "sos-4-1-e08",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sevinmek, üzülmek ve heyecanlanmak hangi özelliklerimizle ilgilidir?",
+    "choices": [
+      "Fiziksel özelliklerimizle",
+      "Kimlik bilgilerimizle",
+      "Yaşadığımız yerle",
+      "Duygusal özelliklerimizle"
+    ],
+    "answer": 3,
+    "explanation": "Sevinç, üzüntü, korku ve heyecan duygulardır. Bunlar duygusal özelliklerimizi oluşturur."
+  },
+  {
+    "id": "sos-4-1-e09",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir işi kolaylıkla ve başarıyla yapabilme gücüne ne ad verilir?",
+    "choices": [
+      "Yetenek",
+      "İhtiyaç",
+      "Görev",
+      "Sorumluluk"
+    ],
+    "answer": 0,
+    "explanation": "Yetenek, bir işi kolay ve başarılı biçimde yapabilme gücüdür. Yeteneklerimiz çalışarak gelişir."
+  },
+  {
+    "id": "sos-4-1-e10",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ayşe gitar çalmayı kısa sürede öğrenip şarkıları başarıyla çalmaya başladı. Bu durum Ayşe'nin neyini gösterir?",
+    "choices": [
+      "Fiziksel özelliğini",
+      "Müzik yeteneğini",
+      "Kimlik bilgisini",
+      "Uyruğunu"
+    ],
+    "answer": 1,
+    "explanation": "Bir işi kısa sürede öğrenip başarıyla yapmak o alanda yetenekli olduğumuzu gösterir."
+  },
+  {
+    "id": "sos-4-1-e11",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Zaman şeridi ne için kullanılır?",
+    "choices": [
+      "Yön bulmak için",
+      "Uzaklıkları ölçmek için",
+      "Olayları oluş sırasına göre göstermek için",
+      "Hava durumunu göstermek için"
+    ],
+    "answer": 2,
+    "explanation": "Zaman şeridi, olayları tarihleriyle birlikte oluş sırasına göre gösteren çizgidir."
+  },
+  {
+    "id": "sos-4-1-e12",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi olayların kronolojik sırasına uygundur?",
+    "choices": [
+      "Okula başlamak, doğmak, yürümeyi öğrenmek",
+      "Yürümeyi öğrenmek, okula başlamak, doğmak",
+      "Doğmak, okula başlamak, yürümeyi öğrenmek",
+      "Doğmak, yürümeyi öğrenmek, okula başlamak"
+    ],
+    "answer": 3,
+    "explanation": "Kronolojik sıralamada olaylar eskiden yeniye dizilir: önce doğarız, sonra yürümeyi öğrenir, daha sonra okula başlarız."
+  },
+  {
+    "id": "sos-4-1-e13",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ablası 2012'de, kendisi 2016'da, kardeşi 2019'da doğan Deniz, kardeşlerini büyükten küçüğe nasıl sıralar?",
+    "choices": [
+      "Ablası, kendisi, kardeşi",
+      "Kardeşi, kendisi, ablası",
+      "Kendisi, ablası, kardeşi",
+      "Ablası, kardeşi, kendisi"
+    ],
+    "answer": 0,
+    "explanation": "Doğum yılı daha eski olan daha büyüktür: 2012 (ablası), 2016 (Deniz), 2019 (kardeşi)."
+  },
+  {
+    "id": "sos-4-1-e14",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir çocuk 2017'de doğdu, 2023'te yüzmeyi öğrendi, 2019'da bisiklete bindi, 2021'de kardeşi doğdu. Kronolojik sırada üçüncü olay hangisidir?",
+    "choices": [
+      "Yüzmeyi öğrenmesi",
+      "Kardeşinin doğması",
+      "Bisiklete binmesi",
+      "Kendi doğumu"
+    ],
+    "answer": 1,
+    "explanation": "Sıralama 2017 doğum, 2019 bisiklet, 2021 kardeşinin doğumu, 2023 yüzme şeklindedir; üçüncü olay kardeşinin doğmasıdır."
+  },
+  {
+    "id": "sos-4-1-e15",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bebekliğimize ait bilgileri öğrenmek için en çok hangisinden yararlanırız?",
+    "choices": [
+      "Hava durumu haritasından",
+      "Haftalık ders programından",
+      "Aile fotoğraf albümünden",
+      "Gazetedeki reklamlardan"
+    ],
+    "answer": 2,
+    "explanation": "Aile albümündeki fotoğraflar ve büyüklerimizin anlattıkları, bebekliğimizi öğrenmemizi sağlayan kaynaklardır."
+  },
+  {
+    "id": "sos-4-1-e16",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İnsanların görünüşlerine ve düşüncelerine saygı göstermemiz neyi gösterir?",
+    "choices": [
+      "Herkesin aynı olması gerektiğini",
+      "Yalnızca kendimizi düşündüğümüzü",
+      "Kurallara uymadığımızı",
+      "Farklılıklara saygı duyduğumuzu"
+    ],
+    "answer": 3,
+    "explanation": "Her insan farklıdır. Bu farklılıklara saygı göstermek birlikte huzur içinde yaşamamızı sağlar."
+  },
+  {
+    "id": "sos-4-1-e17",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıfa başka bir ülkeden gelen ve Türkçeyi henüz iyi konuşamayan bir arkadaşımıza nasıl davranmalıyız?",
+    "choices": [
+      "Ona yardım edip arkadaşlık kurmalıyız",
+      "Konuşmasıyla alay etmeliyiz",
+      "Onu oyunlarımıza almamalıyız",
+      "Ondan uzak durmalıyız"
+    ],
+    "answer": 0,
+    "explanation": "Yeni gelen arkadaşımıza yardım etmek onun kendini yalnız hissetmemesini sağlar ve farklılıklara saygının bir örneğidir."
+  },
+  {
+    "id": "sos-4-1-e18",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Arkadaşı üzgün olan Ali, \"Ben onun yerinde olsaydım ne hissederdim?\" diye düşünüyor. Ali ne yapmaktadır?",
+    "choices": [
+      "Kronoloji yapıyor",
+      "Empati kuruyor",
+      "Ön yargılı davranıyor",
+      "Kendini tanıtıyor"
+    ],
+    "answer": 1,
+    "explanation": "Kendimizi başkasının yerine koyarak onun duygularını anlamaya çalışmaya empati denir."
+  },
+  {
+    "id": "sos-4-1-e19",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kendini tanıtan bir öğrencinin hangi sözü onun ilgi alanını anlatır?",
+    "choices": [
+      "Boyum 140 santimetredir.",
+      "On yaşındayım.",
+      "Kitap okumayı çok severim.",
+      "Gözlerim kahverengidir."
+    ],
+    "answer": 2,
+    "explanation": "İlgi alanı, severek ve isteyerek yaptığımız etkinliklerdir. Kitap okumayı sevmek bir ilgi alanıdır."
+  },
+  {
+    "id": "sos-4-1-e20",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir fiziksel özelliktir?",
+    "choices": [
+      "Sabırlı olmak",
+      "Resim yapmayı sevmek",
+      "Çabuk heyecanlanmak",
+      "Kıvırcık saçlı olmak"
+    ],
+    "answer": 3,
+    "explanation": "Kıvırcık saç dışarıdan görülebilen bir özelliktir; bu yüzden fiziksel özelliktir."
+  },
+  {
+    "id": "sos-4-1-e21",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi bir kişinin fiziksel özelliği değildir?",
+    "choices": [
+      "Yardımsever olmak",
+      "Uzun boylu olmak",
+      "Mavi gözlü olmak",
+      "Düz saçlı olmak"
+    ],
+    "answer": 0,
+    "explanation": "Yardımseverlik bir davranış ve kişilik özelliğidir; görünüşümüzle ilgili değildir."
+  },
+  {
+    "id": "sos-4-1-e22",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Her insanın kendine özgü özellikleri olması neyi gösterir?",
+    "choices": [
+      "Herkesin aynı şeyleri sevdiğini",
+      "İnsanların birbirinden farklı olduğunu",
+      "İnsanların hiç değişmediğini",
+      "Herkesin aynı yeteneğe sahip olduğunu"
+    ],
+    "answer": 1,
+    "explanation": "Her insanın görünüşü, duyguları, ilgi ve yetenekleri farklıdır. Bu farklılıklar bizi biz yapar."
+  },
+  {
+    "id": "sos-4-1-e23",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kişisel zaman şeridi hazırlayan bir öğrenci ilk sıraya hangi olayı yazmalıdır?",
+    "choices": [
+      "Okula başlamasını",
+      "Bisiklete binmeyi öğrenmesini",
+      "Doğumunu",
+      "Dördüncü sınıfa geçmesini"
+    ],
+    "answer": 2,
+    "explanation": "Kişisel zaman şeridi doğumla başlar, çünkü yaşamımızdaki en eski olay doğumumuzdur."
+  },
+  {
+    "id": "sos-4-1-e24",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Geçen yıl\", \"bu yıl\" ve \"gelecek yıl\" ifadeleri neyi anlatmak için kullanılır?",
+    "choices": [
+      "Yönü",
+      "Uzaklığı",
+      "Ağırlığı",
+      "Zamanı"
+    ],
+    "answer": 3,
+    "explanation": "Bu ifadeler olayların ne zaman olduğunu anlatır; zaman bildiren ifadelerdir."
+  },
+  {
+    "id": "sos-4-1-e25",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yüz yıllık zaman dilimine ne ad verilir?",
+    "choices": [
+      "Yüzyıl",
+      "On yıl",
+      "Bin yıl",
+      "Yarım yüzyıl"
+    ],
+    "answer": 0,
+    "explanation": "Yüz yıllık zaman dilimine yüzyıl (asır) denir. Yarım yüzyıl 50 yıldır."
+  },
+  {
+    "id": "sos-4-1-e26",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "2026 yılı kaçıncı yüzyıl içinde yer alır?",
+    "choices": [
+      "20. yüzyıl",
+      "19. yüzyıl",
+      "22. yüzyıl",
+      "21. yüzyıl"
+    ],
+    "answer": 3,
+    "explanation": "21. yüzyıl 2001-2100 yılları arasını kapsar. 2026 yılı da bu aralıktadır."
+  },
+  {
+    "id": "sos-4-1-e27",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Öfkelendiğimizde duygumuzu ifade etmenin doğru yolu hangisidir?",
+    "choices": [
+      "Bağırıp çağırmak",
+      "Eşyalara vurmak",
+      "Neden kızdığımızı sakin bir dille anlatmak",
+      "Küsüp hiç konuşmamak"
+    ],
+    "answer": 2,
+    "explanation": "Duygularımızı sakin bir dille anlatmak sorunun çözülmesini kolaylaştırır ve karşımızdakini kırmaz."
+  },
+  {
+    "id": "sos-4-1-e28",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi davranış bir arkadaşın farklı özelliğine saygı göstermektir?",
+    "choices": [
+      "Gözlüğü için ona lakap takmak",
+      "Onu grup çalışmalarına almamak",
+      "Gözlüğüyle alay edenlere karşı çıkmak",
+      "Gözlüğünü herkese gösterip gülmek"
+    ],
+    "answer": 2,
+    "explanation": "Bir arkadaşımızla, farklı bir özelliği yüzünden alay edilmesine karşı çıkmak farklılıklara saygıdır."
+  },
+  {
+    "id": "sos-4-1-e29",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aile bireylerinin birbirine yardım etmesi neyi güçlendirir?",
+    "choices": [
+      "Aile içindeki tartışmaları",
+      "Aile içindeki sevgi ve dayanışmayı",
+      "Ev işlerinin yükünü",
+      "Aile bireyleri arasındaki kıskançlığı"
+    ],
+    "answer": 1,
+    "explanation": "Yardımlaşma aile bireylerinin birbirine bağlılığını, sevgisini ve dayanışmasını artırır."
+  },
+  {
+    "id": "sos-4-1-e30",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İlgi alanlarımızla ilgili hangisi doğrudur?",
+    "choices": [
+      "Yeni şeyler öğrendikçe değişebilir.",
+      "Doğuştan gelir, hiç değişmez.",
+      "Yalnızca yetişkinlikte değişir.",
+      "Herkeste aynıdır."
+    ],
+    "answer": 0,
+    "explanation": "İlgi alanlarımız yaşımız ilerledikçe ve yeni deneyimler kazandıkça değişebilir."
+  },
+  {
+    "id": "sos-4-1-e31",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kimlik kartındaki \"Son geçerlilik\" tarihi neyi gösterir?",
+    "choices": [
+      "Kişinin doğum tarihini",
+      "Kartın basıldığı tarihi",
+      "Kartın hangi tarihe kadar kullanılabileceğini",
+      "Kişinin okula başladığı tarihi"
+    ],
+    "answer": 2,
+    "explanation": "Son geçerlilik tarihi geçen kimlik kartı yenilenmelidir. Bu tarih kartın kullanım süresini gösterir."
+  },
+  {
+    "id": "sos-4-1-e32",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi kişisel kimlik bilgilerimizden biri değildir?",
+    "choices": [
+      "Adımız",
+      "Soyadımız",
+      "En sevdiğimiz yemek",
+      "Doğum tarihimiz"
+    ],
+    "answer": 2,
+    "explanation": "Ad, soyad ve doğum tarihi resmî kimlik bilgileridir. En sevdiğimiz yemek kişisel bir tercihtir."
+  },
+  {
+    "id": "sos-4-1-e33",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ece ile Ela ikiz kardeştir. İkisinin kimlik kartlarında hangi bilgi kesinlikle farklıdır?",
+    "choices": [
+      "T.C. kimlik numarası",
+      "Doğum tarihi",
+      "Soyadı",
+      "Anne adı"
+    ],
+    "answer": 0,
+    "explanation": "İkizlerin doğum tarihi, soyadı ve anne adı aynı olabilir; ancak T.C. kimlik numarası her kişiye özeldir."
+  },
+  {
+    "id": "sos-4-1-e34",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bebekken çekilen fotoğrafımızla bugünkü fotoğrafımızı karşılaştırdığımızda ne fark ederiz?",
+    "choices": [
+      "Hiç değişmediğimizi",
+      "Fotoğrafların aynı olduğunu",
+      "Yalnızca adımızın değiştiğini",
+      "Zamanla büyüyüp değiştiğimizi"
+    ],
+    "answer": 3,
+    "explanation": "Zaman geçtikçe büyür, gelişir ve değişiriz. Eski fotoğraflar bu değişimi görmemizi sağlar."
+  },
+  {
+    "id": "sos-4-1-e35",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elif'in doğum tarihi 12.04.2016'dır. Hangisi Elif'ten büyük bir çocuğun doğum tarihi olabilir?",
+    "choices": [
+      "20.01.2017",
+      "15.06.2016",
+      "30.12.2016",
+      "03.09.2015"
+    ],
+    "answer": 3,
+    "explanation": "Elif'ten büyük olan çocuk ondan önce doğmuştur. Seçenekler içinde 12.04.2016'dan önce olan tek tarih 03.09.2015'tir."
+  },
+  {
+    "id": "sos-4-1-e36",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kişisel bilgilerimizi korumakla ilgili hangisi doğrudur?",
+    "choices": [
+      "Kimlik numaramızı internette paylaşmalıyız.",
+      "Adresimizi herkese vermeliyiz.",
+      "Kimlik kartımızı arkadaşımıza ödünç vermeliyiz.",
+      "Kimlik numaramızı tanımadığımız kişilerle paylaşmamalıyız."
+    ],
+    "answer": 3,
+    "explanation": "Kimlik numaramız ve adresimiz gibi bilgiler kötü niyetli kişilerce kullanılabilir; bu yüzden onları korumalıyız."
+  },
+  {
+    "id": "sos-4-1-e37",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi farklılıklara saygı göstermeyen bir davranıştır?",
+    "choices": [
+      "Farklı şiveyle konuşan birini taklit edip gülmek",
+      "Farklı yöreden gelen arkadaşın yemeğini merak etmek",
+      "Farklı fikirleri sabırla dinlemek",
+      "Engelli bir arkadaşa oyunda yer açmak"
+    ],
+    "answer": 0,
+    "explanation": "Birinin konuşmasıyla alay etmek onu üzer ve farklılıklara saygısızlıktır."
+  },
+  {
+    "id": "sos-4-1-e38",
+    "unit": "sos-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Zaman şeridinde 2018 ile 2024 yılları arasında kaç yıl vardır?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "2024'ten 2018 çıkarılır: 2024 - 2018 = 6 yıl."
+  },
+  {
+    "id": "sos-4-2-e01",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Babamızın annesi bizim neyimiz olur?",
+    "choices": [
+      "Anneanne",
+      "Babaanne",
+      "Teyze",
+      "Hala"
+    ],
+    "answer": 1,
+    "explanation": "Babamızın annesine babaanne, annemizin annesine anneanne denir."
+  },
+  {
+    "id": "sos-4-2-e02",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Annemizin erkek kardeşine ne ad verilir?",
+    "choices": [
+      "Amca",
+      "Enişte",
+      "Hala",
+      "Dayı"
+    ],
+    "answer": 3,
+    "explanation": "Annemizin erkek kardeşi dayımız, babamızın erkek kardeşi amcamızdır."
+  },
+  {
+    "id": "sos-4-2-e03",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Babamızın kız kardeşi bizim neyimiz olur?",
+    "choices": [
+      "Teyze",
+      "Yenge",
+      "Abla",
+      "Hala"
+    ],
+    "answer": 3,
+    "explanation": "Babamızın kız kardeşine hala, annemizin kız kardeşine teyze denir."
+  },
+  {
+    "id": "sos-4-2-e04",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ailemizin büyüklerini ve akrabalarımızı ağaç biçiminde gösteren şemaya ne denir?",
+    "choices": [
+      "Soy ağacı",
+      "Zaman şeridi",
+      "Kroki",
+      "Harita"
+    ],
+    "answer": 0,
+    "explanation": "Soy ağacı, aile bireylerini ve akrabaları kuşaklara göre bir ağacın dalları gibi gösterir."
+  },
+  {
+    "id": "sos-4-2-e05",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dedemizin askerlik yıllarında çekilmiş bir fotoğrafı ne tür bir kaynaktır?",
+    "choices": [
+      "Yazılı kaynak",
+      "Sözlü kaynak",
+      "Görsel kaynak",
+      "İşitsel kaynak"
+    ],
+    "answer": 2,
+    "explanation": "Fotoğraf, resim ve video gibi gözle görülen kaynaklar görsel kaynaktır."
+  },
+  {
+    "id": "sos-4-2-e06",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Babaannemizin gençliğinde yazdığı bir mektup ne tür bir kaynaktır?",
+    "choices": [
+      "Görsel kaynak",
+      "Sözlü kaynak",
+      "Doğal kaynak",
+      "Yazılı kaynak"
+    ],
+    "answer": 3,
+    "explanation": "Mektup, günlük, belge ve kitap gibi yazıyla oluşturulmuş kaynaklar yazılı kaynaktır."
+  },
+  {
+    "id": "sos-4-2-e07",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aile büyüğüyle sözlü tarih görüşmesi yaparken hangisine dikkat edilmelidir?",
+    "choices": [
+      "Sözünü sık sık kesmeye",
+      "Yalnızca evet-hayır sorusu sormaya",
+      "Konuşmayı onun izniyle kaydetmeye",
+      "Anlattıklarını hiç not etmemeye"
+    ],
+    "answer": 2,
+    "explanation": "Sözlü tarih görüşmesinde kişiden izin alınır, sözü kesilmez ve anlattıkları kaydedilerek not alınır."
+  },
+  {
+    "id": "sos-4-2-e08",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir toplumun dil, yemek, giyim, müzik ve bayram gibi ortak değerlerinin bütününe ne denir?",
+    "choices": [
+      "Ekonomi",
+      "İklim",
+      "Kültür",
+      "Nüfus"
+    ],
+    "answer": 2,
+    "explanation": "Kültür, bir toplumun yaşayış biçimini oluşturan maddi ve manevi değerlerin bütünüdür."
+  },
+  {
+    "id": "sos-4-2-e09",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atalarımızdan bize kalan ve gelecek kuşaklara aktarmamız gereken değerlere ne ad verilir?",
+    "choices": [
+      "Bütçe",
+      "Doğal afet",
+      "Kültürel miras",
+      "Teknoloji"
+    ],
+    "answer": 2,
+    "explanation": "Geçmişten bugüne ulaşan eserler, gelenekler ve değerler kültürel mirasımızı oluşturur."
+  },
+  {
+    "id": "sos-4-2-e10",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "30 Ağustos'ta hangi bayramı kutlarız?",
+    "choices": [
+      "Cumhuriyet Bayramı",
+      "Ulusal Egemenlik ve Çocuk Bayramı",
+      "Zafer Bayramı",
+      "Gençlik ve Spor Bayramı"
+    ],
+    "answer": 2,
+    "explanation": "30 Ağustos 1922'de Büyük Taarruz zaferle sonuçlanmıştır. Bu gün Zafer Bayramı olarak kutlanır."
+  },
+  {
+    "id": "sos-4-2-e11",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "19 Mayıs hangi adla kutlanır?",
+    "choices": [
+      "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+      "Zafer Bayramı",
+      "Cumhuriyet Bayramı",
+      "Ulusal Egemenlik ve Çocuk Bayramı"
+    ],
+    "answer": 0,
+    "explanation": "Mustafa Kemal'in Samsun'a çıktığı 19 Mayıs, Atatürk'ü Anma, Gençlik ve Spor Bayramı olarak kutlanır."
+  },
+  {
+    "id": "sos-4-2-e12",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "23 Nisan'ı dünya çocuklarına armağan eden kimdir?",
+    "choices": [
+      "Mehmet Akif Ersoy",
+      "Kâzım Karabekir",
+      "İsmet İnönü",
+      "Mustafa Kemal Atatürk"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk, TBMM'nin açıldığı 23 Nisan'ı çocuklara armağan etmiştir. Bu bayram dünya çocuklarıyla birlikte kutlanır."
+  },
+  {
+    "id": "sos-4-2-e13",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi dinî bayramlarımızdan biridir?",
+    "choices": [
+      "Zafer Bayramı",
+      "Cumhuriyet Bayramı",
+      "Ramazan Bayramı",
+      "Ulusal Egemenlik ve Çocuk Bayramı"
+    ],
+    "answer": 2,
+    "explanation": "Ramazan ve Kurban bayramları dinî bayramlardır; diğerleri millî bayramlarımızdır."
+  },
+  {
+    "id": "sos-4-2-e14",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Millî Mücadele'de Maraş'ta Fransız askerlerine karşı ilk kurşunu atan kahraman kimdir?",
+    "choices": [
+      "Şahin Bey",
+      "Sütçü İmam",
+      "Hasan Tahsin",
+      "Kâzım Karabekir"
+    ],
+    "answer": 1,
+    "explanation": "Sütçü İmam, Maraş'ta halka saldıran Fransız askerlerine karşı ilk kurşunu atarak direnişi başlatmıştır."
+  },
+  {
+    "id": "sos-4-2-e15",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Antep savunmasında Fransızlara karşı savaşırken şehit düşen kahraman kimdir?",
+    "choices": [
+      "Sütçü İmam",
+      "Hasan Tahsin",
+      "Şahin Bey",
+      "Mehmet Akif Ersoy"
+    ],
+    "answer": 2,
+    "explanation": "Şahin Bey, Antep'i savunurken 1920'de şehit olmuştur. Antep'e daha sonra \"Gazi\" unvanı verilmiştir."
+  },
+  {
+    "id": "sos-4-2-e16",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İzmir'in işgali sırasında düşmana ilk kurşunu atan gazeteci kimdir?",
+    "choices": [
+      "Hasan Tahsin",
+      "Şahin Bey",
+      "Sütçü İmam",
+      "Ali Fuat Paşa"
+    ],
+    "answer": 0,
+    "explanation": "Hasan Tahsin, 15 Mayıs 1919'da İzmir'i işgal eden Yunan askerlerine ilk kurşunu atmıştır."
+  },
+  {
+    "id": "sos-4-2-e17",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kastamonu'dan cepheye cephane taşırken soğukta donarak şehit olan kadın kahraman kimdir?",
+    "choices": [
+      "Halide Edip",
+      "Kara Fatma",
+      "Şerife Bacı",
+      "Zübeyde Hanım"
+    ],
+    "answer": 2,
+    "explanation": "Şerife Bacı, cephaneyi ıslanmasın diye kendi örtüsüyle örtmüş ve kendisi soğuktan donarak şehit olmuştur."
+  },
+  {
+    "id": "sos-4-2-e18",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Millî Mücadele'de cepheye cephane taşımak için en çok kullanılan araç hangisidir?",
+    "choices": [
+      "Tren",
+      "Kamyon",
+      "Kağnı",
+      "Uçak"
+    ],
+    "answer": 2,
+    "explanation": "Anadolu kadınları cephane ve erzakı öküzlerin çektiği kağnılarla cepheye taşımıştır."
+  },
+  {
+    "id": "sos-4-2-e19",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal'in annesinin adı nedir?",
+    "choices": [
+      "Makbule Hanım",
+      "Latife Hanım",
+      "Halide Hanım",
+      "Zübeyde Hanım"
+    ],
+    "answer": 3,
+    "explanation": "Mustafa Kemal'in annesi Zübeyde Hanım, babası Ali Rıza Efendi'dir. Makbule Hanım ise kız kardeşidir."
+  },
+  {
+    "id": "sos-4-2-e20",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mustafa Kemal hangi şehirde doğmuştur?",
+    "choices": [
+      "İstanbul",
+      "Ankara",
+      "Manastır",
+      "Selanik"
+    ],
+    "answer": 3,
+    "explanation": "Mustafa Kemal 1881 yılında Selanik'te doğmuştur."
+  },
+  {
+    "id": "sos-4-2-e21",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir oyuncunun gözlerini bağlayıp diğerlerini yakalamaya çalıştığı geleneksel çocuk oyunu hangisidir?",
+    "choices": [
+      "Körebe",
+      "Seksek",
+      "Mendil kapmaca",
+      "Birdirbir"
+    ],
+    "answer": 0,
+    "explanation": "Körebe oyununda ebe olan oyuncunun gözleri bağlanır ve diğer oyuncuları yakalamaya çalışır."
+  },
+  {
+    "id": "sos-4-2-e22",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yere çizilen karelerin üzerinde tek ayakla sekerek oynanan oyun hangisidir?",
+    "choices": [
+      "Saklambaç",
+      "Seksek",
+      "Körebe",
+      "Yakan top"
+    ],
+    "answer": 1,
+    "explanation": "Seksek oyununda yere çizilen karelere taş atılır ve tek ayak üzerinde sekerek ilerlenir."
+  },
+  {
+    "id": "sos-4-2-e23",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir oyuncunun eğildiği ve diğerlerinin onun üzerinden atladığı geleneksel oyun hangisidir?",
+    "choices": [
+      "Mendil kapmaca",
+      "Birdirbir",
+      "Saklambaç",
+      "Seksek"
+    ],
+    "answer": 1,
+    "explanation": "Birdirbir oyununda bir oyuncu eğilir, diğerleri ellerini onun sırtına koyarak üzerinden atlar."
+  },
+  {
+    "id": "sos-4-2-e24",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Su üzerine serpilen boyalarla desen oluşturulup kâğıda aktarılan geleneksel sanat hangisidir?",
+    "choices": [
+      "Çini",
+      "Hat",
+      "Kilim",
+      "Ebru"
+    ],
+    "answer": 3,
+    "explanation": "Ebru, kitreli suyun üzerine boyalar serpilerek yapılan ve desenin kâğıda alınmasıyla oluşan bir sanattır."
+  },
+  {
+    "id": "sos-4-2-e25",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hacivat ve Karagöz hangi geleneksel sanatımızın karakterleridir?",
+    "choices": [
+      "Ebru",
+      "Gölge oyunu",
+      "Halk oyunu",
+      "Minyatür"
+    ],
+    "answer": 1,
+    "explanation": "Hacivat ve Karagöz, deriden yapılmış figürlerin perdeye yansıtılmasıyla oynanan gölge oyununun karakterleridir."
+  },
+  {
+    "id": "sos-4-2-e26",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fıkralarıyla tanınan ve türbesi Akşehir'de bulunan halk bilgesi kimdir?",
+    "choices": [
+      "Nasreddin Hoca",
+      "Dede Korkut",
+      "Yunus Emre",
+      "Evliya Çelebi"
+    ],
+    "answer": 0,
+    "explanation": "Nasreddin Hoca, güldürürken düşündüren fıkralarıyla tanınır; türbesi Konya'nın Akşehir ilçesindedir."
+  },
+  {
+    "id": "sos-4-2-e27",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Düğünlerden önce gelinin eline kına yakılan geleneksel toplantıya ne denir?",
+    "choices": [
+      "Sünnet düğünü",
+      "Asker uğurlama",
+      "Kına gecesi",
+      "Bayramlaşma"
+    ],
+    "answer": 2,
+    "explanation": "Kına gecesi, düğün geleneklerimizden biridir; gelinin eline kına yakılır, türküler söylenir."
+  },
+  {
+    "id": "sos-4-2-e28",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bayramlarda büyüklerimizi ziyaret edip ellerini öpmemiz neyin örneğidir?",
+    "choices": [
+      "Doğal afetlerin",
+      "Geleneklerimizin",
+      "Teknolojik gelişmelerin",
+      "Ekonomik faaliyetlerin"
+    ],
+    "answer": 1,
+    "explanation": "Bayram ziyaretleri ve el öpmek, kuşaktan kuşağa aktarılan geleneklerimizdendir."
+  },
+  {
+    "id": "sos-4-2-e29",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Geçmişte çocukların oynadığı oyunlarla bugünkü oyunları karşılaştırdığımızda hangisini söyleyebiliriz?",
+    "choices": [
+      "Eskiden çocuklar hiç oyun oynamazdı.",
+      "Eskiden oyunlar daha çok açık alanda ve grupla oynanırdı.",
+      "Bugün hiç grup oyunu oynanmaz.",
+      "Oyunlar geçmişten bugüne hiç değişmemiştir."
+    ],
+    "answer": 1,
+    "explanation": "Eskiden çocuklar sokakta, bahçede grupça oyunlar oynardı. Bugün dijital oyunlar da yaygınlaşmıştır."
+  },
+  {
+    "id": "sos-4-2-e30",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Millî Mücadele'de halkı işgallere karşı coşkulu konuşmalarıyla harekete geçiren kadın yazar kimdir?",
+    "choices": [
+      "Halide Edip Adıvar",
+      "Şerife Bacı",
+      "Zübeyde Hanım",
+      "Makbule Hanım"
+    ],
+    "answer": 0,
+    "explanation": "Halide Edip Adıvar, İstanbul'daki Sultanahmet mitinginde yaptığı konuşmayla tanınır ve Millî Mücadele'ye katılmıştır."
+  },
+  {
+    "id": "sos-4-2-e31",
+    "unit": "sos-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çanakkale'de ve Millî Mücadele'de savaşan Türk askerine sevgiyle verilen ad hangisidir?",
+    "choices": [
+      "Yeniçeri",
+      "Akıncı",
+      "Mehmetçik",
+      "Sipahi"
+    ],
+    "answer": 2,
+    "explanation": "Türk askeri halk arasında sevgiyle Mehmetçik olarak anılır. Bu ad özellikle Çanakkale ve Millî Mücadele kahramanlarıyla özdeşleşmiştir."
+  },
+  {
+    "id": "sos-4-3-e01",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güneş hangi yönde batar?",
+    "choices": [
+      "Doğu",
+      "Kuzey",
+      "Güney",
+      "Batı"
+    ],
+    "answer": 3,
+    "explanation": "Güneş doğudan doğar, batıdan batar. Bu yüzden akşamları batı yönü aydınlık görünür."
+  },
+  {
+    "id": "sos-4-3-e02",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kuzey, güney, doğu ve batıya ne ad verilir?",
+    "choices": [
+      "Ara yönler",
+      "Kutup noktaları",
+      "Yön okları",
+      "Ana yönler"
+    ],
+    "answer": 3,
+    "explanation": "Kuzey, güney, doğu ve batı dört ana yöndür. Bunların arasındaki yönler ara yönlerdir."
+  },
+  {
+    "id": "sos-4-3-e03",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kuzey ile doğu arasındaki ara yön hangisidir?",
+    "choices": [
+      "Kuzeybatı",
+      "Güneydoğu",
+      "Kuzeydoğu",
+      "Güneybatı"
+    ],
+    "answer": 2,
+    "explanation": "Ara yönler iki ana yönün adı birleştirilerek söylenir: kuzey ile doğu arası kuzeydoğudur."
+  },
+  {
+    "id": "sos-4-3-e04",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yüzünü kuzeye dönen bir kişinin sağ eli hangi yönü gösterir?",
+    "choices": [
+      "Batı",
+      "Güney",
+      "Doğu",
+      "Kuzeybatı"
+    ],
+    "answer": 2,
+    "explanation": "Kuzeye bakan birinin sağı doğu, solu batı, arkası güneydir."
+  },
+  {
+    "id": "sos-4-3-e05",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sırtını güneye dönen bir kişi hangi yöne bakmaktadır?",
+    "choices": [
+      "Kuzey",
+      "Doğu",
+      "Batı",
+      "Güneydoğu"
+    ],
+    "answer": 0,
+    "explanation": "Güney ile kuzey birbirinin tersidir. Sırtını güneye dönen kişi kuzeye bakar."
+  },
+  {
+    "id": "sos-4-3-e06",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ülkemizde öğle vakti gölgemiz hangi yöne düşer?",
+    "choices": [
+      "Güney",
+      "Kuzey",
+      "Doğu",
+      "Batı"
+    ],
+    "answer": 1,
+    "explanation": "Öğle vakti Güneş güney tarafımızda olduğu için ülkemizde gölgemiz kuzeye düşer."
+  },
+  {
+    "id": "sos-4-3-e07",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sabah saatlerinde ağaçların gölgesi hangi yöne doğru uzanır?",
+    "choices": [
+      "Doğu",
+      "Kuzey",
+      "Batı",
+      "Güney"
+    ],
+    "answer": 2,
+    "explanation": "Sabah Güneş doğudadır. Gölge, ışığın geldiği yönün tersine, yani batıya düşer."
+  },
+  {
+    "id": "sos-4-3-e08",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ülkemizde ağaç gövdelerindeki yosunlar genellikle hangi tarafta bulunur?",
+    "choices": [
+      "Güney",
+      "Doğu",
+      "Batı",
+      "Kuzey"
+    ],
+    "answer": 3,
+    "explanation": "Ağaçların kuzey tarafı daha az güneş alır ve nemli kalır; yosunlar bu yüzden genellikle kuzey yüzde bulunur."
+  },
+  {
+    "id": "sos-4-3-e09",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pusulanın ibresinin hep kuzeyi göstermesinin nedeni nedir?",
+    "choices": [
+      "İbrenin çok hafif olması",
+      "Pusulanın camla kaplı olması",
+      "İbrenin mıknatıslı olması",
+      "İbrenin renkli boyanması"
+    ],
+    "answer": 2,
+    "explanation": "Pusulanın ibresi mıknatıslıdır ve Dünya'nın mıknatıs etkisiyle hep kuzey-güney doğrultusunda durur."
+  },
+  {
+    "id": "sos-4-3-e10",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir yere tam tepeden bakıldığında görülen görünüşe ne ad verilir?",
+    "choices": [
+      "Kuş bakışı",
+      "Yandan görünüş",
+      "Ön görünüş",
+      "Arka görünüş"
+    ],
+    "answer": 0,
+    "explanation": "Kuşların gökyüzünden gördüğü gibi, bir yere tepeden bakmaya kuş bakışı denir. Krokiler kuş bakışı çizilir."
+  },
+  {
+    "id": "sos-4-3-e11",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Okuldan eve giden yolu gösteren bir krokiyi daha kolay anlaşılır yapmak için ne eklenmelidir?",
+    "choices": [
+      "Hava durumu bilgisi",
+      "Evdeki kişilerin isimleri",
+      "Yön oku ve önemli yerlerin işaretleri",
+      "Yolun yapıldığı yıl"
+    ],
+    "answer": 2,
+    "explanation": "Krokide yön oku ve cami, park, okul gibi önemli yerlerin işaretleri yolu bulmayı kolaylaştırır."
+  },
+  {
+    "id": "sos-4-3-e12",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi insanların yaptığı beşerî bir unsurdur?",
+    "choices": [
+      "Baraj",
+      "Göl",
+      "Orman",
+      "Ova"
+    ],
+    "answer": 0,
+    "explanation": "Baraj, köprü, yol ve bina insanlar tarafından yapılır; bunlar beşerî unsurlardır. Göl, orman ve ova doğaldır."
+  },
+  {
+    "id": "sos-4-3-e13",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi doğal bir unsurdur?",
+    "choices": [
+      "Akarsu",
+      "Köprü",
+      "Hastane",
+      "Otoyol"
+    ],
+    "answer": 0,
+    "explanation": "Akarsu doğada kendiliğinden oluşmuştur. Köprü, hastane ve otoyol ise insan yapımıdır."
+  },
+  {
+    "id": "sos-4-3-e14",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Havanın sıcaklığını ölçmek için hangi araç kullanılır?",
+    "choices": [
+      "Pusula",
+      "Rüzgâr gülü",
+      "Dürbün",
+      "Termometre"
+    ],
+    "answer": 3,
+    "explanation": "Termometre sıcaklığı ölçer. Pusula yön bulmaya, rüzgâr gülü rüzgârın yönünü görmeye yarar."
+  },
+  {
+    "id": "sos-4-3-e15",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ülkemizde hava durumu tahminlerini yapan kurum hangisidir?",
+    "choices": [
+      "Kızılay",
+      "Meteoroloji Genel Müdürlüğü",
+      "Nüfus Müdürlüğü",
+      "Belediye"
+    ],
+    "answer": 1,
+    "explanation": "Meteoroloji Genel Müdürlüğü havadaki değişimleri ölçer ve hava durumu tahminlerini yayımlar."
+  },
+  {
+    "id": "sos-4-3-e16",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgârın hangi yönden estiğini göstermeye yarayan araç hangisidir?",
+    "choices": [
+      "Termometre",
+      "Rüzgâr gülü",
+      "Yağmur ölçer",
+      "Pusula"
+    ],
+    "answer": 1,
+    "explanation": "Rüzgâr gülü, rüzgârın estiği yöne göre döner ve yönünü gösterir."
+  },
+  {
+    "id": "sos-4-3-e17",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gökyüzünden buz parçaları hâlinde düşen yağışa ne denir?",
+    "choices": [
+      "Çiğ",
+      "Sis",
+      "Dolu",
+      "Kırağı"
+    ],
+    "answer": 2,
+    "explanation": "Dolu, bulutlarda donan su damlalarının buz taneleri hâlinde yere düşmesidir."
+  },
+  {
+    "id": "sos-4-3-e18",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Deprem anında sınıftaysak ne yapmalıyız?",
+    "choices": [
+      "Pencereden dışarı atlamalıyız",
+      "Merdivenlere koşmalıyız",
+      "Sıranın yanında çök-kapan-tutun hareketi yapmalıyız",
+      "Asansörle aşağı inmeliyiz"
+    ],
+    "answer": 2,
+    "explanation": "Deprem sırasında paniğe kapılmadan çök-kapan-tutun hareketi yaparak başımızı ve boynumuzu korumalıyız."
+  },
+  {
+    "id": "sos-4-3-e19",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Afet sonrasında insanların güvenle bir araya gelmesi için önceden belirlenen yere ne denir?",
+    "choices": [
+      "Otopark",
+      "Toplanma alanı",
+      "Sanayi bölgesi",
+      "Pazar yeri"
+    ],
+    "answer": 1,
+    "explanation": "Toplanma alanları afetten sonra insanların güvenle toplanması için belirlenen açık alanlardır."
+  },
+  {
+    "id": "sos-4-3-e20",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Afet ve acil durum çantasında hangisinin bulunması gerekir?",
+    "choices": [
+      "Oyun konsolu",
+      "Ders kitapları",
+      "Süs eşyaları",
+      "El feneri ve yedek pil"
+    ],
+    "answer": 3,
+    "explanation": "Afet çantasında el feneri, su, yiyecek, ilk yardım malzemesi ve düdük gibi hayati eşyalar bulunur."
+  },
+  {
+    "id": "sos-4-3-e21",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sel tehlikesi olduğunda nereye gidilmelidir?",
+    "choices": [
+      "Dere yataklarına",
+      "Bodrum katlara",
+      "Yüksek ve güvenli yerlere",
+      "Köprü altlarına"
+    ],
+    "answer": 2,
+    "explanation": "Sel sularından korunmak için yüksek ve güvenli yerlere çıkmak gerekir; çukur ve alçak yerlerden uzak durulmalıdır."
+  },
+  {
+    "id": "sos-4-3-e22",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dumanlı bir ortamda yangından kaçarken nasıl hareket edilmelidir?",
+    "choices": [
+      "Ayağa kalkıp koşarak",
+      "Asansörü kullanarak",
+      "Yere yakın eğilerek",
+      "Gözlerimizi kapatarak"
+    ],
+    "answer": 2,
+    "explanation": "Duman yukarıda toplanır. Yere yakın ilerlemek dumanı daha az solumamızı sağlar."
+  },
+  {
+    "id": "sos-4-3-e23",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Acil bir durumda hangi numarayı aramalıyız?",
+    "choices": [
+      "100",
+      "444",
+      "112",
+      "123"
+    ],
+    "answer": 2,
+    "explanation": "Ülkemizde ambulans, itfaiye ve polis gibi acil yardımlar için 112 Acil Çağrı Merkezi aranır."
+  },
+  {
+    "id": "sos-4-3-e24",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Karlı ve dik dağ yamaçlarında hangi doğal afet görülme olasılığı en yüksektir?",
+    "choices": [
+      "Kuraklık",
+      "Sel",
+      "Çığ",
+      "Orman yangını"
+    ],
+    "answer": 2,
+    "explanation": "Dik yamaçlarda biriken kar kütlesi koparak hızla aşağı kayabilir. Bu afete çığ denir."
+  },
+  {
+    "id": "sos-4-3-e25",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Afetlerde arama kurtarma ve yardım çalışmalarını yöneten devlet kurumu hangisidir?",
+    "choices": [
+      "AFAD",
+      "TSE",
+      "TRT",
+      "PTT"
+    ],
+    "answer": 0,
+    "explanation": "AFAD, Afet ve Acil Durum Yönetimi Başkanlığıdır. Afetlere hazırlık ve afet sonrası çalışmaları yürütür."
+  },
+  {
+    "id": "sos-4-3-e26",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir krokide okul, evin kuzeyinde gösterilmiştir. Evden okula giden kişi hangi yöne yürür?",
+    "choices": [
+      "Güney",
+      "Kuzey",
+      "Doğu",
+      "Batı"
+    ],
+    "answer": 1,
+    "explanation": "Okul evin kuzeyinde olduğuna göre evden okula gitmek için kuzeye doğru yürünür."
+  },
+  {
+    "id": "sos-4-3-e27",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yaşadığımız çevrede depreme karşı alınabilecek önlem hangisidir?",
+    "choices": [
+      "Ağır eşyaları dolapların üstüne koymak",
+      "Kapı önlerini eşyayla kapatmak",
+      "Dolap ve rafları duvara sabitlemek",
+      "Afet çantası hazırlamamak"
+    ],
+    "answer": 2,
+    "explanation": "Dolap ve rafları duvara sabitlemek, deprem sırasında devrilerek zarar vermelerini önler."
+  },
+  {
+    "id": "sos-4-3-e28",
+    "unit": "sos-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir hava olayıdır?",
+    "choices": [
+      "Deprem",
+      "Heyelan",
+      "Volkan",
+      "Yağmur"
+    ],
+    "answer": 3,
+    "explanation": "Yağmur, kar, rüzgâr ve sis havada meydana gelen olaylardır. Deprem ve volkan yer kabuğuyla ilgilidir."
+  },
+  {
+    "id": "sos-4-4-e01",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrik ampulünü geliştirerek yaygın biçimde kullanılmasını sağlayan mucit kimdir?",
+    "choices": [
+      "Graham Bell",
+      "Johannes Gutenberg",
+      "Thomas Edison",
+      "Samuel Morse"
+    ],
+    "answer": 2,
+    "explanation": "Thomas Edison uzun süre yanabilen ampulü geliştirerek evlerin elektrikle aydınlatılmasının yolunu açmıştır."
+  },
+  {
+    "id": "sos-4-4-e02",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Görme engellilerin parmaklarıyla dokunarak okuyabileceği kabartma yazıyı geliştiren kimdir?",
+    "choices": [
+      "Louis Braille",
+      "Louis Pasteur",
+      "Thomas Edison",
+      "Karl Benz"
+    ],
+    "answer": 0,
+    "explanation": "Louis Braille, kabartma noktalardan oluşan ve dokunarak okunan Braille alfabesini geliştirmiştir."
+  },
+  {
+    "id": "sos-4-4-e03",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuduz aşısını geliştiren ve sütün mikroplardan arındırılması yöntemini bulan bilim insanı kimdir?",
+    "choices": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Louis Braille",
+      "Guglielmo Marconi"
+    ],
+    "answer": 0,
+    "explanation": "Louis Pasteur kuduz aşısını geliştirmiştir. Sütü ısıtarak mikropları yok etme yöntemine pastörizasyon denir."
+  },
+  {
+    "id": "sos-4-4-e04",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Benzinli motorla çalışan ilk otomobillerden birini yapan mucit kimdir?",
+    "choices": [
+      "Wright Kardeşler",
+      "Samuel Morse",
+      "Thomas Edison",
+      "Karl Benz"
+    ],
+    "answer": 3,
+    "explanation": "Karl Benz 1885 yılında benzinli motorla çalışan otomobilini yapmıştır."
+  },
+  {
+    "id": "sos-4-4-e05",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İstanbul'da Galata Kulesi'nden Üsküdar'a uçtuğu anlatılan Türk bilgini kimdir?",
+    "choices": [
+      "Lagari Hasan Çelebi",
+      "Piri Reis",
+      "Uluğ Bey",
+      "Hezarfen Ahmet Çelebi"
+    ],
+    "answer": 3,
+    "explanation": "Evliya Çelebi'nin anlattığına göre Hezarfen Ahmet Çelebi, yaptığı kanatlarla Galata Kulesi'nden Üsküdar'a uçmuştur."
+  },
+  {
+    "id": "sos-4-4-e06",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Barutla çalışan roketle havalandığı anlatılan Türk bilgini kimdir?",
+    "choices": [
+      "Lagari Hasan Çelebi",
+      "Hezarfen Ahmet Çelebi",
+      "Cezeri",
+      "Ali Kuşçu"
+    ],
+    "answer": 0,
+    "explanation": "Evliya Çelebi'nin aktardığına göre Lagari Hasan Çelebi, barutla doldurduğu roketle havalanmıştır."
+  },
+  {
+    "id": "sos-4-4-e07",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kendi kendine çalışan makineler tasarlayan ve robot biliminin öncülerinden sayılan Türk-İslam bilgini kimdir?",
+    "choices": [
+      "İbn-i Sina",
+      "Piri Reis",
+      "Harezmi",
+      "Cezeri"
+    ],
+    "answer": 3,
+    "explanation": "Cezeri, su gücüyle çalışan saatler ve otomatik makineler tasarlamıştır. Robot biliminin öncüsü kabul edilir."
+  },
+  {
+    "id": "sos-4-4-e08",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yaptığı dünya haritası ve denizcilik kitabı Kitab-ı Bahriye ile tanınan Türk denizcisi kimdir?",
+    "choices": [
+      "Piri Reis",
+      "Barbaros Hayrettin",
+      "Uluğ Bey",
+      "Ali Kuşçu"
+    ],
+    "answer": 0,
+    "explanation": "Piri Reis, 1513'te çizdiği dünya haritası ve Kitab-ı Bahriye adlı eseriyle tanınır."
+  },
+  {
+    "id": "sos-4-4-e09",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2015 yılında Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?",
+    "choices": [
+      "Cahit Arf",
+      "Oktay Sinanoğlu",
+      "Ali Kuşçu",
+      "Aziz Sancar"
+    ],
+    "answer": 3,
+    "explanation": "Aziz Sancar, DNA onarımı üzerine yaptığı çalışmalarla 2015 yılında Nobel Kimya Ödülü'nü kazanmıştır."
+  },
+  {
+    "id": "sos-4-4-e10",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tıp alanındaki eserleri yüzyıllarca ders kitabı olarak okutulan bilgin kimdir?",
+    "choices": [
+      "Harezmi",
+      "Piri Reis",
+      "İbn-i Sina",
+      "Cezeri"
+    ],
+    "answer": 2,
+    "explanation": "İbn-i Sina'nın tıp alanındaki eseri El-Kanun fi't-Tıb, Avrupa'da da yüzyıllarca okutulmuştur."
+  },
+  {
+    "id": "sos-4-4-e11",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Semerkant'ta gözlemevi kurdurarak yıldızları inceleyen Türk hükümdarı ve bilgini kimdir?",
+    "choices": [
+      "Uluğ Bey",
+      "Piri Reis",
+      "İbn-i Sina",
+      "Cezeri"
+    ],
+    "answer": 0,
+    "explanation": "Uluğ Bey, Semerkant'ta kurdurduğu gözlemevinde yıldızları incelemiş ve önemli bir yıldız kataloğu hazırlatmıştır."
+  },
+  {
+    "id": "sos-4-4-e12",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Geçmişte mektupla yapılan haberleşme bugün daha çok hangisiyle yapılmaktadır?",
+    "choices": [
+      "Güvercinle",
+      "Ulakla",
+      "Duman işaretiyle",
+      "Elektronik posta ve mesajla"
+    ],
+    "answer": 3,
+    "explanation": "Teknolojinin gelişmesiyle mektubun yerini e-posta ve anlık mesajlar almıştır; haberleşme hızlanmıştır."
+  },
+  {
+    "id": "sos-4-4-e13",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Geçmişte insanlar uzak yerlere gitmek için en çok hangisini kullanırdı?",
+    "choices": [
+      "Uçağı",
+      "At arabasını",
+      "Hızlı treni",
+      "Otomobili"
+    ],
+    "answer": 1,
+    "explanation": "Motorlu taşıtlar icat edilmeden önce insanlar at, deve ve at arabasıyla yolculuk ederdi."
+  },
+  {
+    "id": "sos-4-4-e14",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evlerde ısınmak için kullanılan araçların geçmişten bugüne doğru sıralaması hangisidir?",
+    "choices": [
+      "Kalorifer, soba, ocak",
+      "Soba, kalorifer, ocak",
+      "Ocak, soba, kalorifer",
+      "Kalorifer, ocak, soba"
+    ],
+    "answer": 2,
+    "explanation": "İnsanlar önce ocakta ateş yakarak, sonra sobayla, daha sonra kalorifer ve kombiyle ısınmıştır."
+  },
+  {
+    "id": "sos-4-4-e15",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrikli aletleri kullanırken hangisine dikkat etmeliyiz?",
+    "choices": [
+      "Kabloları suya yakın tutmaya",
+      "Prize metal cisim sokmaya",
+      "Fişi kablosundan çekmeye",
+      "Prize ıslak elle dokunmamaya"
+    ],
+    "answer": 3,
+    "explanation": "Su elektriği iletir. Islak elle prize ya da elektrikli alete dokunmak çarpılmaya yol açabilir."
+  },
+  {
+    "id": "sos-4-4-e16",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Teknolojik ürünlerin aşırı kullanımı hangi soruna yol açabilir?",
+    "choices": [
+      "Daha çok kitap okuma",
+      "Daha çok spor yapma",
+      "Uykunun düzene girmesi",
+      "Bağımlılık ve hareketsizlik"
+    ],
+    "answer": 3,
+    "explanation": "Uzun süre ekran başında kalmak bağımlılığa, göz yorgunluğuna ve hareketsizliğe neden olabilir."
+  },
+  {
+    "id": "sos-4-4-e17",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir teknolojik ürün bozulduğunda yapılabilecek en doğru davranış hangisidir?",
+    "choices": [
+      "Hemen çöpe atmak",
+      "Yetkili servise götürmek",
+      "İçini kendimiz açıp kurcalamak",
+      "Prize takılıyken tamir etmek"
+    ],
+    "answer": 1,
+    "explanation": "Bozulan ürünler güvenlik için yetkili servise götürülmelidir; tamir edilen ürün yeniden kullanılabilir."
+  },
+  {
+    "id": "sos-4-4-e18",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kullanılmayan eski telefon ve bilgisayarlar ne yapılmalıdır?",
+    "choices": [
+      "Çöp kutusuna atılmalı",
+      "Toprağa gömülmeli",
+      "Yakılmalı",
+      "Elektronik atık toplama noktalarına bırakılmalı"
+    ],
+    "answer": 3,
+    "explanation": "Elektronik atıklar doğaya zararlı maddeler içerir. Toplama noktalarına bırakılırsa geri dönüştürülebilir."
+  },
+  {
+    "id": "sos-4-4-e19",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir mucidin bir buluşu ortaya koyması için en çok hangisine ihtiyacı vardır?",
+    "choices": [
+      "Merak, araştırma ve sabra",
+      "Şansa ve tesadüfe",
+      "Çok paraya",
+      "Başkalarının buluşunu kopyalamaya"
+    ],
+    "answer": 0,
+    "explanation": "Buluşlar merakla başlar; araştırma, deneme ve sabırla geliştirilir."
+  },
+  {
+    "id": "sos-4-4-e20",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mucitlerin bir ürünü geliştirirken ilk yaptığı iş genellikle hangisidir?",
+    "choices": [
+      "Ürünü satmak",
+      "Reklam yapmak",
+      "Bir ihtiyacı ya da sorunu fark etmek",
+      "Fabrika kurmak"
+    ],
+    "answer": 2,
+    "explanation": "Buluşların çoğu bir ihtiyacı karşılamak ya da bir sorunu çözmek için ortaya çıkar."
+  },
+  {
+    "id": "sos-4-4-e21",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi aydınlanma için kullanılan teknolojik bir üründür?",
+    "choices": [
+      "Termometre",
+      "Pusula",
+      "Saat",
+      "Ampul"
+    ],
+    "answer": 3,
+    "explanation": "Ampul elektrik enerjisini ışığa çevirerek aydınlanmamızı sağlar."
+  },
+  {
+    "id": "sos-4-4-e22",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi ulaşım alanındaki teknolojik gelişmelerden biridir?",
+    "choices": [
+      "Buzdolabı",
+      "Çamaşır makinesi",
+      "Mikrodalga fırın",
+      "Hızlı tren"
+    ],
+    "answer": 3,
+    "explanation": "Hızlı tren, şehirler arasında yolculuk süresini kısaltan bir ulaşım teknolojisidir."
+  },
+  {
+    "id": "sos-4-4-e23",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnternette bulduğumuz bir resmi ödevimizde kullanırken ne yapmalıyız?",
+    "choices": [
+      "Kendi çizdiğimizi söylemeliyiz",
+      "Resmi değiştirip kendimize mal etmeliyiz",
+      "Kaynağı gizlemeliyiz",
+      "Resmin kaynağını belirtmeliyiz"
+    ],
+    "answer": 3,
+    "explanation": "Başkasının emeğine saygı göstermek için kullandığımız resim ve bilgilerin kaynağını yazmalıyız."
+  },
+  {
+    "id": "sos-4-4-e24",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Matbaanın icadından önce kitaplar nasıl çoğaltılırdı?",
+    "choices": [
+      "Elle yazılarak",
+      "Fotokopiyle",
+      "Bilgisayarla",
+      "Yazıcıyla"
+    ],
+    "answer": 0,
+    "explanation": "Matbaadan önce kitaplar elle tek tek yazılarak çoğaltılırdı. Bu yüzden kitap sayısı azdı ve pahalıydı."
+  },
+  {
+    "id": "sos-4-4-e25",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Teknolojik ürünlerin zamanla değişmesinin temel nedeni hangisidir?",
+    "choices": [
+      "Eski ürünlerin hiç işe yaramaması",
+      "Doğal kaynakların bitmesi",
+      "İnsanların hep aynı ürünü istemesi",
+      "İnsanların ihtiyaçlarının ve bilginin artması"
+    ],
+    "answer": 3,
+    "explanation": "İhtiyaçlar ve bilimsel bilgi arttıkça ürünler daha kullanışlı, hızlı ve güvenli hâle getirilir."
+  },
+  {
+    "id": "sos-4-4-e26",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Teknolojik bir ürünü güvenli kullanmak için önce neyi okumalıyız?",
+    "choices": [
+      "Garanti süresini",
+      "Fiyat etiketini",
+      "Kullanım kılavuzunu",
+      "Ambalajın rengini"
+    ],
+    "answer": 2,
+    "explanation": "Kullanım kılavuzu ürünün nasıl ve nasıl güvenli kullanılacağını anlatır."
+  },
+  {
+    "id": "sos-4-4-e27",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Radyonun icadı insanların hayatını en çok hangi alanda kolaylaştırmıştır?",
+    "choices": [
+      "Isınmada",
+      "Yemek pişirmede",
+      "Haber ve bilgiye ulaşmada",
+      "Temizlikte"
+    ],
+    "answer": 2,
+    "explanation": "Radyo sayesinde haberler ve bilgiler çok uzak yerlere aynı anda ulaşabilmiştir."
+  },
+  {
+    "id": "sos-4-4-e28",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ürünü daha önce hiç yapılmamış bir biçimde ilk kez ortaya koyan kişiye ne denir?",
+    "choices": [
+      "Tüketici",
+      "Mucit",
+      "Satıcı",
+      "Yolcu"
+    ],
+    "answer": 1,
+    "explanation": "Yeni bir araç ya da yöntem bulan kişiye mucit denir."
+  },
+  {
+    "id": "sos-4-4-e29",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Cebir biliminin kurucusu kabul edilen ve adı \"algoritma\" kelimesine kaynaklık eden bilgin kimdir?",
+    "choices": [
+      "Harezmi",
+      "İbn-i Sina",
+      "Cezeri",
+      "Uluğ Bey"
+    ],
+    "answer": 0,
+    "explanation": "Harezmi, cebir alanındaki çalışmalarıyla tanınır. Algoritma kelimesi onun adından gelmektedir."
+  },
+  {
+    "id": "sos-4-4-e30",
+    "unit": "sos-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çamaşır makinesinin icadı ev hayatını nasıl etkilemiştir?",
+    "choices": [
+      "Su kullanımını tamamen bitirmiştir",
+      "Zaman ve emek tasarrufu sağlamıştır",
+      "Çamaşırların daha çok kirlenmesine yol açmıştır",
+      "Elektrik kullanımını azaltmıştır"
+    ],
+    "answer": 1,
+    "explanation": "Çamaşır makinesi, elde yıkamaya göre çok daha az zaman ve emek harcanmasını sağlamıştır."
+  },
+  {
+    "id": "sos-4-5-e01",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ürünleri satın alıp kullanan kişiye ne ad verilir?",
+    "choices": [
+      "Tüketici",
+      "Üretici",
+      "Dağıtıcı",
+      "Mucit"
+    ],
+    "answer": 0,
+    "explanation": "Ürün ve hizmetleri satın alarak kullanan herkes tüketicidir."
+  },
+  {
+    "id": "sos-4-5-e02",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ürünü ortaya çıkaran, yetiştiren ya da yapan kişiye ne ad verilir?",
+    "choices": [
+      "Tüketici",
+      "Müşteri",
+      "Yolcu",
+      "Üretici"
+    ],
+    "answer": 3,
+    "explanation": "Ürün yetiştiren çiftçi ya da ürün yapan bir fabrika işçisi üreticidir."
+  },
+  {
+    "id": "sos-4-5-e03",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Üretilen ürünlerin tüketicilere ulaştırılmasına ne denir?",
+    "choices": [
+      "Tasarruf",
+      "Bütçe",
+      "Dağıtım",
+      "Tüketim"
+    ],
+    "answer": 2,
+    "explanation": "Ürünlerin üretildiği yerden market ve pazarlara taşınması dağıtım aşamasıdır."
+  },
+  {
+    "id": "sos-4-5-e04",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ekmeğin sofraya gelene kadarki üretim sırası hangisidir?",
+    "choices": [
+      "Un, buğday, ekmek, hamur",
+      "Hamur, buğday, un, ekmek",
+      "Buğday, hamur, un, ekmek",
+      "Buğday, un, hamur, ekmek"
+    ],
+    "answer": 3,
+    "explanation": "Tarlada yetişen buğday değirmende una dönüşür, undan hamur yoğrulur ve fırında ekmek pişirilir."
+  },
+  {
+    "id": "sos-4-5-e05",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fabrikada üretilen ürünleri marketlere taşıyan kamyon şoförü hangi aşamada görev alır?",
+    "choices": [
+      "Üretim",
+      "Dağıtım",
+      "Tüketim",
+      "Tasarruf"
+    ],
+    "answer": 1,
+    "explanation": "Ürünleri bir yerden başka bir yere taşıyan kişiler dağıtım aşamasında çalışır."
+  },
+  {
+    "id": "sos-4-5-e06",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Rize ili en çok hangi ürünüyle tanınır?",
+    "choices": [
+      "Çay",
+      "Kayısı",
+      "Pamuk",
+      "Antep fıstığı"
+    ],
+    "answer": 0,
+    "explanation": "Rize, yağışlı iklimi sayesinde ülkemizin en önemli çay üretim merkezidir."
+  },
+  {
+    "id": "sos-4-5-e07",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kayısısıyla ünlü olan ilimiz hangisidir?",
+    "choices": [
+      "Rize",
+      "Malatya",
+      "Isparta",
+      "Giresun"
+    ],
+    "answer": 1,
+    "explanation": "Malatya, kayısı üretimiyle tanınır ve kuru kayısının büyük bölümü buradan sağlanır."
+  },
+  {
+    "id": "sos-4-5-e08",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gül yağı ve gül ürünleriyle tanınan ilimiz hangisidir?",
+    "choices": [
+      "Malatya",
+      "Isparta",
+      "Rize",
+      "Gaziantep"
+    ],
+    "answer": 1,
+    "explanation": "Isparta, gül bahçeleri ve buradan elde edilen gül yağıyla tanınır."
+  },
+  {
+    "id": "sos-4-5-e09",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fıstığı kendi adıyla anılan ilimiz hangisidir?",
+    "choices": [
+      "Malatya",
+      "Rize",
+      "Gaziantep",
+      "Amasya"
+    ],
+    "answer": 2,
+    "explanation": "Gaziantep'te yetiştirilen fıstık, Antep fıstığı adıyla ünlüdür."
+  },
+  {
+    "id": "sos-4-5-e10",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Karadeniz kıyısındaki Giresun en çok hangi ürünüyle tanınır?",
+    "choices": [
+      "Fındık",
+      "Pamuk",
+      "Gül",
+      "Kayısı"
+    ],
+    "answer": 0,
+    "explanation": "Giresun ve çevresindeki Karadeniz illeri fındık üretimiyle tanınır."
+  },
+  {
+    "id": "sos-4-5-e11",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ürünün belirli bir yöreye ait olduğunu ve o yörenin özelliklerini taşıdığını gösteren işarete ne ad verilir?",
+    "choices": [
+      "Barkod",
+      "Coğrafi işaret",
+      "Fiyat etiketi",
+      "Garanti belgesi"
+    ],
+    "answer": 1,
+    "explanation": "Coğrafi işaret, ürünün kendine özgü niteliğini yetiştiği ya da üretildiği yöreden aldığını gösterir."
+  },
+  {
+    "id": "sos-4-5-e12",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ürünün belirli kalite şartlarına uygun üretildiğini gösteren TSE belgesini veren kurum hangisidir?",
+    "choices": [
+      "Türk Standartları Enstitüsü",
+      "Türk Dil Kurumu",
+      "Türk Kızılay",
+      "Türk Tarih Kurumu"
+    ],
+    "answer": 0,
+    "explanation": "Türk Standartları Enstitüsü (TSE), ürünlerin güvenli ve kaliteli olduğunu gösteren belgeyi verir."
+  },
+  {
+    "id": "sos-4-5-e13",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Satın aldığımız bir ürün belli süre içinde bozulursa ücretsiz tamir edilmesini sağlayan belge hangisidir?",
+    "choices": [
+      "Garanti belgesi",
+      "Kimlik kartı",
+      "Karne",
+      "Pasaport"
+    ],
+    "answer": 0,
+    "explanation": "Garanti belgesi, ürün garanti süresi içinde bozulursa ücretsiz onarılacağını gösterir."
+  },
+  {
+    "id": "sos-4-5-e14",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aldığımız ürün bozuk çıkarsa ilk olarak ne yapmalıyız?",
+    "choices": [
+      "Fişiyle birlikte satıcıya başvurmalıyız",
+      "Ürünü hemen çöpe atmalıyız",
+      "Kimseye söylememeliyiz",
+      "Fişi yırtıp atmalıyız"
+    ],
+    "answer": 0,
+    "explanation": "Fişimiz varsa bozuk ürünü değiştirme ya da iade isteme hakkımızı kullanabiliriz."
+  },
+  {
+    "id": "sos-4-5-e15",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aile bütçesinde hangisi bir giderdir?",
+    "choices": [
+      "Kira ödemesi",
+      "Annenin maaşı",
+      "Babanın aldığı ikramiye",
+      "Kiraya verilen evden gelen para"
+    ],
+    "answer": 0,
+    "explanation": "Gider, harcanan paradır. Kira ödemesi bir giderdir; maaş ve ikramiye ise gelirdir."
+  },
+  {
+    "id": "sos-4-5-e16",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aile bütçesinde hangisi bir gelirdir?",
+    "choices": [
+      "Elektrik faturası",
+      "Market alışverişi",
+      "Babanın aylık maaşı",
+      "Su faturası"
+    ],
+    "answer": 2,
+    "explanation": "Gelir aileye giren paradır. Maaş gelir, faturalar ve alışveriş ise giderdir."
+  },
+  {
+    "id": "sos-4-5-e17",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Para biriktirmek için kullanılan küçük kaba ne ad verilir?",
+    "choices": [
+      "Cüzdan",
+      "Kumbara",
+      "Fatura",
+      "Fiş"
+    ],
+    "answer": 1,
+    "explanation": "Kumbara, harçlığımızdan arttırdığımız paraları biriktirmemizi sağlar."
+  },
+  {
+    "id": "sos-4-5-e18",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir istektir?",
+    "choices": [
+      "Son model oyun konsolu almak",
+      "Kışın mont giymek",
+      "Su içmek",
+      "Barınacak bir ev"
+    ],
+    "answer": 0,
+    "explanation": "İstek, olmadan da yaşayabileceğimiz şeylerdir. Oyun konsolu bir istektir; giyinme, su ve barınma ihtiyaçtır."
+  },
+  {
+    "id": "sos-4-5-e19",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Arıcılık yapan bir üretici hangi ürünü elde eder?",
+    "choices": [
+      "Süt",
+      "Yün",
+      "Yumurta",
+      "Bal"
+    ],
+    "answer": 3,
+    "explanation": "Arıcılar arı kovanlarından bal ve balmumu elde eder."
+  },
+  {
+    "id": "sos-4-5-e20",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ürünün etiketinde hangisi yer alır?",
+    "choices": [
+      "Üretim ve son tüketim tarihi",
+      "Satıcının adresi",
+      "Müşterinin adı",
+      "Kasiyerin adı"
+    ],
+    "answer": 0,
+    "explanation": "Etikette ürünün adı, içeriği, üretim ve son tüketim tarihi gibi bilgiler yer alır."
+  },
+  {
+    "id": "sos-4-5-e21",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi elektrik tasarrufu sağlayan bir davranıştır?",
+    "choices": [
+      "Televizyonu boş odada açık bırakmak",
+      "Buzdolabının kapağını açık tutmak",
+      "Odadan çıkarken ışığı kapatmak",
+      "Gündüz bütün ışıkları yakmak"
+    ],
+    "answer": 2,
+    "explanation": "Kullanılmayan elektrikli aletleri kapatmak hem enerji hem de para tasarrufu sağlar."
+  },
+  {
+    "id": "sos-4-5-e22",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mevsiminde alınan sebze ve meyvelerle ilgili hangisi doğrudur?",
+    "choices": [
+      "Her zaman daha pahalı olur",
+      "Daha ucuz ve taze olur",
+      "Besin değeri yoktur",
+      "Çok daha uzun sürede yetişir"
+    ],
+    "answer": 1,
+    "explanation": "Mevsiminde yetişen ürünler doğal ortamda yetiştiği için daha taze, besleyici ve ucuz olur."
+  },
+  {
+    "id": "sos-4-5-e23",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Semt pazarına sebze getiren çiftçi için hangisi söylenebilir?",
+    "choices": [
+      "Yalnızca tüketicidir",
+      "Yalnızca dağıtıcıdır",
+      "Hem üretici hem satıcıdır",
+      "Ürünle ilgisi yoktur"
+    ],
+    "answer": 2,
+    "explanation": "Ürününü kendisi yetiştirip pazarda satan çiftçi hem üretici hem de satıcı konumundadır."
+  },
+  {
+    "id": "sos-4-5-e24",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi israfa yol açan bir davranıştır?",
+    "choices": [
+      "İhtiyaç listesiyle alışveriş yapmak",
+      "Artan yemeği değerlendirmek",
+      "Tabağa yiyebileceğimizden fazla yemek almak",
+      "Eski defterin boş sayfalarını kullanmak"
+    ],
+    "answer": 2,
+    "explanation": "Yiyemeyeceğimiz kadar yemek almak, artanın çöpe gitmesine ve israfa neden olur."
+  },
+  {
+    "id": "sos-4-5-e25",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir aile gelirinin bir kısmını ayırıp bankada biriktiriyor. Bu davranış neyi gösterir?",
+    "choices": [
+      "Bütçenin açık verdiğini",
+      "Gelirin tamamen harcandığını",
+      "Ailenin borçlandığını",
+      "Geleceği düşünerek tasarruf yapıldığını"
+    ],
+    "answer": 3,
+    "explanation": "Gelirin bir bölümünü biriktirmek tasarruftur ve ileride doğabilecek ihtiyaçlara hazırlıklı olmayı sağlar."
+  },
+  {
+    "id": "sos-4-5-e26",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İneklerden elde edilen sütü işleyerek peynir yapan iş yerine ne ad verilir?",
+    "choices": [
+      "Değirmen",
+      "Fırın",
+      "Kasap",
+      "Mandıra"
+    ],
+    "answer": 3,
+    "explanation": "Mandıra, sütün peynir, tereyağı ve yoğurt gibi ürünlere işlendiği yerdir."
+  },
+  {
+    "id": "sos-4-5-e27",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi hizmet sunan bir meslektir?",
+    "choices": [
+      "Çiftçi",
+      "Balıkçı",
+      "Arıcı",
+      "Öğretmen"
+    ],
+    "answer": 3,
+    "explanation": "Öğretmen, doktor ve hemşire gibi meslekler ürün değil hizmet sunar. Çiftçi, balıkçı ve arıcı ürün üretir."
+  },
+  {
+    "id": "sos-4-5-e28",
+    "unit": "sos-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İhtiyaçlarımızı karşılarken hangisine öncelik vermeliyiz?",
+    "choices": [
+      "Reklamlarda gördüğümüz ürünlere",
+      "Temel ihtiyaçlarımıza",
+      "Arkadaşlarımızın aldığı ürünlere",
+      "En pahalı ürünlere"
+    ],
+    "answer": 1,
+    "explanation": "Bütçe sınırlı olduğu için önce beslenme, barınma ve giyinme gibi temel ihtiyaçlar karşılanmalıdır."
+  },
+  {
+    "id": "sos-4-6-e01",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İstiklal Marşı'nın şairi kimdir?",
+    "choices": [
+      "Namık Kemal",
+      "Ziya Gökalp",
+      "Mehmet Akif Ersoy",
+      "Tevfik Fikret"
+    ],
+    "answer": 2,
+    "explanation": "İstiklal Marşı'nı Mehmet Akif Ersoy yazmıştır. Marş 12 Mart 1921'de TBMM'de kabul edilmiştir."
+  },
+  {
+    "id": "sos-4-6-e02",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İstiklal Marşı hangi tarihte TBMM tarafından kabul edilmiştir?",
+    "choices": [
+      "23 Nisan 1920",
+      "12 Mart 1921",
+      "29 Ekim 1923",
+      "19 Mayıs 1919"
+    ],
+    "answer": 1,
+    "explanation": "İstiklal Marşı 12 Mart 1921'de kabul edilmiştir. Bu gün her yıl İstiklal Marşı'nın kabulü olarak anılır."
+  },
+  {
+    "id": "sos-4-6-e03",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Törenlerde İstiklal Marşı'nın kaç kıtası okunur?",
+    "choices": [
+      "Yalnızca ilk kıtası",
+      "İlk iki kıtası",
+      "Tamamı",
+      "Son iki kıtası"
+    ],
+    "answer": 1,
+    "explanation": "İstiklal Marşı on kıtadan oluşur. Törenlerde ilk iki kıtası okunur."
+  },
+  {
+    "id": "sos-4-6-e04",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İstiklal Marşı'nın bugün kullanılan bestesi kime aittir?",
+    "choices": [
+      "Mehmet Akif Ersoy",
+      "Itri",
+      "Dede Efendi",
+      "Osman Zeki Üngör"
+    ],
+    "answer": 3,
+    "explanation": "İstiklal Marşı'nın bugün kullanılan bestesi Osman Zeki Üngör'e aittir."
+  },
+  {
+    "id": "sos-4-6-e05",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türk bayrağının renkleri hangileridir?",
+    "choices": [
+      "Kırmızı ve mavi",
+      "Beyaz ve yeşil",
+      "Kırmızı ve beyaz",
+      "Kırmızı ve sarı"
+    ],
+    "answer": 2,
+    "explanation": "Türk bayrağı kırmızı zemin üzerinde beyaz ay ve yıldızdan oluşur."
+  },
+  {
+    "id": "sos-4-6-e06",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya Çocuk Hakları Günü her yıl hangi tarihte kutlanır?",
+    "choices": [
+      "23 Nisan",
+      "1 Haziran",
+      "29 Ekim",
+      "20 Kasım"
+    ],
+    "answer": 3,
+    "explanation": "Çocuk Haklarına Dair Sözleşme, 20 Kasım 1989'da Birleşmiş Milletlerde kabul edilmiştir. Bu tarih Dünya Çocuk Hakları Günü'dür."
+  },
+  {
+    "id": "sos-4-6-e07",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çocuk Haklarına Dair Sözleşme'yi kabul eden uluslararası kuruluş hangisidir?",
+    "choices": [
+      "Birleşmiş Milletler",
+      "Türk Kızılay",
+      "AFAD",
+      "TEMA"
+    ],
+    "answer": 0,
+    "explanation": "Çocuk Haklarına Dair Sözleşme 1989'da Birleşmiş Milletler Genel Kurulunda kabul edilmiştir."
+  },
+  {
+    "id": "sos-4-6-e08",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye Büyük Millet Meclisinde yazılı olan \"Egemenlik kayıtsız şartsız milletindir.\" sözü ne anlatır?",
+    "choices": [
+      "Yönetimin tek kişiye ait olduğunu",
+      "Yönetme yetkisinin millete ait olduğunu",
+      "Kanunların yabancılarca yapılacağını",
+      "Seçimlerin yapılmayacağını"
+    ],
+    "answer": 1,
+    "explanation": "Bu söz millî egemenliği anlatır: Ülkeyi yönetme yetkisi milletindir ve millet bunu seçtiği temsilcilerle kullanır."
+  },
+  {
+    "id": "sos-4-6-e09",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye Cumhuriyeti'nin başkenti neresidir?",
+    "choices": [
+      "İstanbul",
+      "Ankara",
+      "İzmir",
+      "Bursa"
+    ],
+    "answer": 1,
+    "explanation": "Ankara, 13 Ekim 1923'te başkent ilan edilmiştir."
+  },
+  {
+    "id": "sos-4-6-e10",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ülkemizde milletvekili seçimlerinde oy kullanabilmek için en az kaç yaşında olmak gerekir?",
+    "choices": [
+      "16",
+      "15",
+      "18",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "Ülkemizde 18 yaşını dolduran vatandaşlar seçimlerde oy kullanabilir."
+  },
+  {
+    "id": "sos-4-6-e11",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Seçimlerde oyumuzu kimseye göstermeden kullanmamıza ne ad verilir?",
+    "choices": [
+      "Gizli oy",
+      "Açık sayım",
+      "Kura",
+      "Anket"
+    ],
+    "answer": 0,
+    "explanation": "Gizli oy, seçmenin baskı altında kalmadan özgürce oy vermesini sağlar."
+  },
+  {
+    "id": "sos-4-6-e12",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi okuldaki sorumluluklarımızdan biridir?",
+    "choices": [
+      "Oyun oynamak",
+      "Okul eşyalarını özenle kullanmak",
+      "Sağlık hizmeti almak",
+      "Eğitim görmek"
+    ],
+    "answer": 1,
+    "explanation": "Eğitim görmek ve oyun oynamak hakkımızdır. Okul eşyalarını korumak ise sorumluluğumuzdur."
+  },
+  {
+    "id": "sos-4-6-e13",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Haklarımızı kullanırken neye dikkat etmeliyiz?",
+    "choices": [
+      "Yalnızca kendi isteklerimizi düşünmeye",
+      "Kuralları görmezden gelmeye",
+      "Başkalarının haklarına zarar vermemeye",
+      "Başkalarının haklarını kısıtlamaya"
+    ],
+    "answer": 2,
+    "explanation": "Haklarımız başkalarının haklarının başladığı yerde sona erer. Hakkımızı kullanırken başkalarına zarar vermemeliyiz."
+  },
+  {
+    "id": "sos-4-6-e14",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sınıf başkanı seçiminde en çok oyu alan aday seçilir. Bu, hangi yönetim anlayışının örneğidir?",
+    "choices": [
+      "Krallık",
+      "Demokrasi",
+      "Padişahlık",
+      "İmparatorluk"
+    ],
+    "answer": 1,
+    "explanation": "Demokraside yöneticiler seçimle belirlenir ve çoğunluğun oyuyla seçilir."
+  },
+  {
+    "id": "sos-4-6-e15",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ülkenin bağımsız olması ne demektir?",
+    "choices": [
+      "Hiçbir ülkeyle ilişki kurmaması",
+      "Hiç kanununun olmaması",
+      "Başka bir ülkenin yönetiminde olması",
+      "Kararlarını başka devletlerin etkisi olmadan alması"
+    ],
+    "answer": 3,
+    "explanation": "Bağımsız bir ülke iç ve dış işlerinde kararlarını kendisi verir; başka devletlerin denetimi altında değildir."
+  },
+  {
+    "id": "sos-4-6-e16",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türk milletinin bağımsızlığını korumak için verdiği mücadeleye ne ad verilir?",
+    "choices": [
+      "Sanayi İnkılabı",
+      "Millî Mücadele",
+      "Coğrafi Keşifler",
+      "Rönesans"
+    ],
+    "answer": 1,
+    "explanation": "Birinci Dünya Savaşı'ndan sonra yurdumuzu işgal eden devletlere karşı verilen savaş Millî Mücadele (Kurtuluş Savaşı) olarak adlandırılır."
+  },
+  {
+    "id": "sos-4-6-e17",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi Atatürk'ün bağımsızlıkla ilgili sözlerinden biridir?",
+    "choices": [
+      "Ne mutlu Türküm diyene.",
+      "Hayatta en hakiki mürşit ilimdir.",
+      "Yurtta sulh, cihanda sulh.",
+      "Bağımsızlık benim karakterimdir."
+    ],
+    "answer": 3,
+    "explanation": "\"Bağımsızlık benim karakterimdir.\" sözü Atatürk'ün tam bağımsızlığa verdiği önemi anlatır."
+  },
+  {
+    "id": "sos-4-6-e18",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir vatandaşlık sorumluluğudur?",
+    "choices": [
+      "Eğitim almak",
+      "Sağlık hizmetinden yararlanmak",
+      "Düşüncesini açıklamak",
+      "Kanunlara uymak"
+    ],
+    "answer": 3,
+    "explanation": "Kanunlara uymak her vatandaşın sorumluluğudur. Eğitim, sağlık ve düşünce özgürlüğü ise haklardır."
+  },
+  {
+    "id": "sos-4-6-e19",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okul meclisi seçiminde aday olan bir öğrencinin yapması gereken hangisidir?",
+    "choices": [
+      "Arkadaşlarına oy vermeleri için baskı yapmak",
+      "Diğer adaylarla alay etmek",
+      "Okul için yapmak istediklerini anlatmak",
+      "Oyları kendisi saymak"
+    ],
+    "answer": 2,
+    "explanation": "Adaylar düşüncelerini ve projelerini anlatır; seçmenler de bunları değerlendirerek özgürce oy verir."
+  },
+  {
+    "id": "sos-4-6-e20",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bayrağımızı ve İstiklal Marşı'mızı ortak değerlerimiz yapan özellik hangisidir?",
+    "choices": [
+      "Millî birlik ve bağımsızlığımızın simgesi olmaları",
+      "Yalnızca törenlerde kullanılmaları",
+      "Her ülkede aynı olmaları",
+      "Kişisel eşyalar olmaları"
+    ],
+    "answer": 0,
+    "explanation": "Bayrağımız ve İstiklal Marşı'mız bağımsızlığımızın ve millî birliğimizin simgeleridir."
+  },
+  {
+    "id": "sos-4-6-e21",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ailemizin bize karşı sorumluluklarından biri hangisidir?",
+    "choices": [
+      "Ödevlerimizi bizim yerimize yapmak",
+      "Bakımımızı ve eğitimimizi sağlamak",
+      "Her istediğimizi almak",
+      "Odamızı bizim yerimize toplamak"
+    ],
+    "answer": 1,
+    "explanation": "Aileler çocuklarının beslenme, barınma, sağlık ve eğitim gibi ihtiyaçlarını karşılamakla sorumludur."
+  },
+  {
+    "id": "sos-4-6-e22",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir öğrenci okulun bahçesindeki kırık salıncağı fark edip okul yönetimine bildiriyor. Bu öğrenci nasıl bir davranış göstermiştir?",
+    "choices": [
+      "Etkin vatandaşlık",
+      "Sorumsuzluk",
+      "Haksızlık",
+      "İsraf"
+    ],
+    "answer": 0,
+    "explanation": "Çevresindeki sorunları fark edip ilgili yere bildirmek etkin bir vatandaşın davranışıdır."
+  },
+  {
+    "id": "sos-4-6-e23",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Cumhuriyet yönetiminde ülkeyi yönetecek kişiler nasıl belirlenir?",
+    "choices": [
+      "Babadan oğula geçerek",
+      "Kura çekilerek",
+      "Halkın seçimiyle",
+      "Yabancı devletlerin atamasıyla"
+    ],
+    "answer": 2,
+    "explanation": "Cumhuriyette egemenlik milletindir ve halk kendisini yönetecek kişileri seçimle belirler."
+  },
+  {
+    "id": "sos-4-6-e24",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir çocuğun korunma hakkıyla ilgilidir?",
+    "choices": [
+      "Ödev yapmak",
+      "Her türlü şiddetten uzak tutulmak",
+      "Odasını toplamak",
+      "Okul kurallarına uymak"
+    ],
+    "answer": 1,
+    "explanation": "Çocuklar şiddete, ihmale ve istismara karşı korunma hakkına sahiptir."
+  },
+  {
+    "id": "sos-4-6-e25",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye Büyük Millet Meclisi hangi şehirde bulunur?",
+    "choices": [
+      "İstanbul",
+      "Samsun",
+      "Ankara",
+      "Sivas"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye Büyük Millet Meclisi Ankara'dadır. Kanunlar burada milletvekilleri tarafından yapılır."
+  },
+  {
+    "id": "sos-4-6-e26",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir oylamada farklı fikirdeki arkadaşlarımızın düşüncesine nasıl yaklaşmalıyız?",
+    "choices": [
+      "Saygıyla dinlemeliyiz",
+      "Susturmalıyız",
+      "Alay etmeliyiz",
+      "Oy kullanmalarını engellemeliyiz"
+    ],
+    "answer": 0,
+    "explanation": "Demokraside farklı düşüncelere saygı gösterilir; herkes fikrini özgürce söyleyebilir."
+  },
+  {
+    "id": "sos-4-6-e27",
+    "unit": "sos-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türk bayrağı ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Bayrak yere serilebilir",
+      "Bayrağın üzerine yazı yazılabilir",
+      "Bayrak süs eşyası gibi kullanılabilir",
+      "Yırtık ve solmuş bayrak asılmaz"
+    ],
+    "answer": 3,
+    "explanation": "Bayrağımız bağımsızlığımızın simgesidir. Yırtık, sökük ya da solmuş bayrak asılmaz ve bayrak yere serilmez."
+  },
+  {
+    "id": "sos-4-7-e01",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gürcistan, Türkiye'nin hangi yönünde yer alır?",
+    "choices": [
+      "Güneybatı",
+      "Kuzeydoğu",
+      "Batı",
+      "Güney"
+    ],
+    "answer": 1,
+    "explanation": "Gürcistan, Türkiye'nin kuzeydoğusundadır ve Karadeniz kıyısında yer alır."
+  },
+  {
+    "id": "sos-4-7-e02",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Irak, Türkiye'nin hangi yönündeki komşusudur?",
+    "choices": [
+      "Güneydoğu",
+      "Kuzeybatı",
+      "Kuzeydoğu",
+      "Batı"
+    ],
+    "answer": 0,
+    "explanation": "Irak, Türkiye'nin güneydoğusunda yer alan komşusudur."
+  },
+  {
+    "id": "sos-4-7-e03",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye'nin kara sınırı en uzun olan komşusu hangisidir?",
+    "choices": [
+      "Gürcistan",
+      "Bulgaristan",
+      "Suriye",
+      "Yunanistan"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye ile en uzun kara sınırına sahip olan komşu ülke Suriye'dir."
+  },
+  {
+    "id": "sos-4-7-e04",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'nin kara sınırı en kısa olan komşusu hangisidir?",
+    "choices": [
+      "Azerbaycan (Nahçıvan)",
+      "İran",
+      "Irak",
+      "Suriye"
+    ],
+    "answer": 0,
+    "explanation": "Türkiye'nin en kısa kara sınırı Azerbaycan'a bağlı Nahçıvan ile olan sınırdır."
+  },
+  {
+    "id": "sos-4-7-e05",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'nin kaç komşusu ile kara sınırı vardır?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye'nin Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak ve Suriye olmak üzere 8 kara komşusu vardır."
+  },
+  {
+    "id": "sos-4-7-e06",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi komşumuzun Karadeniz'e kıyısı vardır?",
+    "choices": [
+      "Ermenistan",
+      "İran",
+      "Gürcistan",
+      "Irak"
+    ],
+    "answer": 2,
+    "explanation": "Komşularımızdan Gürcistan ve Bulgaristan'ın Karadeniz'e kıyısı vardır."
+  },
+  {
+    "id": "sos-4-7-e07",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kapıkule sınır kapısı Türkiye'yi hangi komşusuna bağlar?",
+    "choices": [
+      "Yunanistan",
+      "Gürcistan",
+      "Bulgaristan",
+      "İran"
+    ],
+    "answer": 2,
+    "explanation": "Edirne'deki Kapıkule sınır kapısı, Türkiye ile Bulgaristan arasındadır."
+  },
+  {
+    "id": "sos-4-7-e08",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sarp sınır kapısı Türkiye ile hangi ülke arasındadır?",
+    "choices": [
+      "Ermenistan",
+      "Bulgaristan",
+      "Gürcistan",
+      "Suriye"
+    ],
+    "answer": 2,
+    "explanation": "Artvin'deki Sarp sınır kapısı Türkiye'yi Gürcistan'a bağlar."
+  },
+  {
+    "id": "sos-4-7-e09",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Habur sınır kapısı Türkiye'yi hangi komşusuna bağlar?",
+    "choices": [
+      "Irak",
+      "İran",
+      "Suriye",
+      "Gürcistan"
+    ],
+    "answer": 0,
+    "explanation": "Şırnak'taki Habur sınır kapısı, Türkiye ile Irak arasındaki en önemli geçiş noktasıdır."
+  },
+  {
+    "id": "sos-4-7-e10",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kazakistan'ın başkenti neresidir?",
+    "choices": [
+      "Bişkek",
+      "Astana",
+      "Taşkent",
+      "Aşkabat"
+    ],
+    "answer": 1,
+    "explanation": "Kazakistan'ın başkenti Astana'dır. Bişkek Kırgızistan'ın, Taşkent Özbekistan'ın, Aşkabat Türkmenistan'ın başkentidir."
+  },
+  {
+    "id": "sos-4-7-e11",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kırgızistan'ın başkenti neresidir?",
+    "choices": [
+      "Astana",
+      "Bakü",
+      "Aşkabat",
+      "Bişkek"
+    ],
+    "answer": 3,
+    "explanation": "Kırgızistan'ın başkenti Bişkek'tir."
+  },
+  {
+    "id": "sos-4-7-e12",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Özbekistan'ın başkenti neresidir?",
+    "choices": [
+      "Bişkek",
+      "Taşkent",
+      "Tahran",
+      "Astana"
+    ],
+    "answer": 1,
+    "explanation": "Özbekistan'ın başkenti Taşkent'tir."
+  },
+  {
+    "id": "sos-4-7-e13",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkmenistan'ın başkenti neresidir?",
+    "choices": [
+      "Aşkabat",
+      "Taşkent",
+      "Bakü",
+      "Bişkek"
+    ],
+    "answer": 0,
+    "explanation": "Türkmenistan'ın başkenti Aşkabat'tır."
+  },
+  {
+    "id": "sos-4-7-e14",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuzey Kıbrıs Türk Cumhuriyeti'nin başkenti neresidir?",
+    "choices": [
+      "Girne",
+      "Lefkoşa",
+      "Gazimağusa",
+      "Larnaka"
+    ],
+    "answer": 1,
+    "explanation": "Kuzey Kıbrıs Türk Cumhuriyeti'nin başkenti Lefkoşa'dır."
+  },
+  {
+    "id": "sos-4-7-e15",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ülkemizde üretilen ürünlerin başka ülkelere satılmasına ne denir?",
+    "choices": [
+      "İthalat",
+      "Tasarruf",
+      "Tüketim",
+      "İhracat"
+    ],
+    "answer": 3,
+    "explanation": "İhracat, bir ülkenin ürettiği malları başka ülkelere satmasıdır."
+  },
+  {
+    "id": "sos-4-7-e16",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Başka ülkelerde üretilen ürünlerin ülkemize satın alınmasına ne denir?",
+    "choices": [
+      "İhracat",
+      "Üretim",
+      "İthalat",
+      "Dağıtım"
+    ],
+    "answer": 2,
+    "explanation": "İthalat, başka ülkelerden mal ve ürün satın alınmasıdır."
+  },
+  {
+    "id": "sos-4-7-e17",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Başka ülkeleri gezip görmek için seyahat eden kişilere ne ad verilir?",
+    "choices": [
+      "Göçmen",
+      "Mülteci",
+      "Üretici",
+      "Turist"
+    ],
+    "answer": 3,
+    "explanation": "Turistler gezmek, dinlenmek ve yeni yerler görmek amacıyla seyahat eden kişilerdir."
+  },
+  {
+    "id": "sos-4-7-e18",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "23 Nisan'da ülkemize gelen yabancı çocuklarla birlikte bayram kutlanmasının amacı nedir?",
+    "choices": [
+      "Ticaret yapmak",
+      "Yabancı dil sınavı yapmak",
+      "Spor yarışması düzenlemek",
+      "Dünya çocukları arasında dostluğu güçlendirmek"
+    ],
+    "answer": 3,
+    "explanation": "23 Nisan'da dünyanın dört bir yanından gelen çocuklar barış ve kardeşlik içinde bayramı birlikte kutlar."
+  },
+  {
+    "id": "sos-4-7-e19",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Beyaz zemin üzerinde kırmızı bir daire bulunan bayrak hangi ülkeye aittir?",
+    "choices": [
+      "Japonya",
+      "Çin",
+      "Kanada",
+      "Kazakistan"
+    ],
+    "answer": 0,
+    "explanation": "Japonya'nın bayrağında beyaz zemin üzerinde Güneş'i simgeleyen kırmızı bir daire bulunur."
+  },
+  {
+    "id": "sos-4-7-e20",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mavi, kırmızı ve yeşil renkleri ile ay yıldızı bulunan bayrak hangi ülkeye aittir?",
+    "choices": [
+      "Japonya",
+      "İtalya",
+      "Azerbaycan",
+      "Bulgaristan"
+    ],
+    "answer": 2,
+    "explanation": "Azerbaycan bayrağı mavi, kırmızı ve yeşil şeritlerden oluşur; ortasında beyaz ay ve yıldız vardır."
+  },
+  {
+    "id": "sos-4-7-e21",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye ile birlikte Türk Devletleri Teşkilatı'nın üyesi olan ülke hangisidir?",
+    "choices": [
+      "Yunanistan",
+      "İran",
+      "Gürcistan",
+      "Kazakistan"
+    ],
+    "answer": 3,
+    "explanation": "Türk Devletleri Teşkilatı'nın üyeleri Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan'dır."
+  },
+  {
+    "id": "sos-4-7-e22",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Başka bir ülkede deprem olduğunda ülkemizin yardım ekibi göndermesi neyi gösterir?",
+    "choices": [
+      "Ticaret yapıldığını",
+      "Turizmin geliştiğini",
+      "Ülkeler arası yardımlaşmayı",
+      "Sınırların kapatıldığını"
+    ],
+    "answer": 2,
+    "explanation": "Afetlerde ülkelerin birbirine yardım etmesi dostluk ve dayanışmayı güçlendirir."
+  },
+  {
+    "id": "sos-4-7-e23",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Komşularımızla ortak yemeklerimizin ve geleneklerimizin bulunmasının nedeni nedir?",
+    "choices": [
+      "Hiç ilişki kurulmamış olması",
+      "Aynı dili konuşmaları",
+      "Uzun yıllar yakın ilişkiler içinde yaşanması",
+      "Aynı bayrağı kullanmaları"
+    ],
+    "answer": 2,
+    "explanation": "Komşu toplumlar yüzyıllardır ticaret ve göç yoluyla etkileşim içindedir; bu yüzden ortak kültür ögeleri vardır."
+  },
+  {
+    "id": "sos-4-7-e24",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünyanın farklı ülkelerinden sporcuların dört yılda bir katıldığı büyük spor organizasyonu hangisidir?",
+    "choices": [
+      "Kırkpınar Güreşleri",
+      "Okul şenliği",
+      "Olimpiyat Oyunları",
+      "Köy düğünü"
+    ],
+    "answer": 2,
+    "explanation": "Olimpiyat Oyunları dört yılda bir yapılır ve dünyanın birçok ülkesinden sporcular katılır."
+  },
+  {
+    "id": "sos-4-7-e25",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Nahçıvan Özerk Cumhuriyeti hangi ülkeye bağlıdır?",
+    "choices": [
+      "Ermenistan",
+      "İran",
+      "Azerbaycan",
+      "Gürcistan"
+    ],
+    "answer": 2,
+    "explanation": "Nahçıvan, Azerbaycan'a bağlı özerk bir cumhuriyettir ve Türkiye ile sınırı vardır."
+  },
+  {
+    "id": "sos-4-7-e26",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Farklı ülkelerin kültürlerini tanımamız bize ne kazandırır?",
+    "choices": [
+      "Farklılıklara karşı hoşgörü",
+      "Ön yargı",
+      "Bencillik",
+      "Çatışma"
+    ],
+    "answer": 0,
+    "explanation": "Başka kültürleri tanımak insanları anlamamızı ve farklılıklara hoşgörüyle yaklaşmamızı sağlar."
+  },
+  {
+    "id": "sos-4-7-e27",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'nin hem Avrupa'da hem Asya'da toprağı bulunması ona hangi özelliği kazandırır?",
+    "choices": [
+      "Hiç komşusunun olmaması",
+      "Yalnızca Asya ülkesi olma",
+      "Denizlere kıyısının olmaması",
+      "İki kıta arasında köprü olma"
+    ],
+    "answer": 3,
+    "explanation": "Türkiye'nin toprakları Avrupa ve Asya kıtalarına yayılmıştır; bu yüzden iki kıta arasında köprü konumundadır."
+  },
+  {
+    "id": "sos-4-7-e28",
+    "unit": "sos-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yunanistan ve Bulgaristan ile kara sınırımız hangi coğrafi bölgemizde bulunur?",
+    "choices": [
+      "Karadeniz",
+      "Ege",
+      "Marmara",
+      "Doğu Anadolu"
+    ],
+    "answer": 2,
+    "explanation": "Yunanistan ve Bulgaristan ile kara sınırımız Edirne ve Kırklareli illerindedir; bu iller Marmara Bölgesi'nde yer alır."
+  }
+]

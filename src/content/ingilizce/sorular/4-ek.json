@@ -1,0 +1,4052 @@
+[
+  {
+    "id": "ing-4-1-e01",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"May I sharpen my pencil?\" sorusu ne demektir?",
+    "choices": [
+      "Kalemimi verir misin?",
+      "Kalemim nerede?",
+      "Kalemini alabilir miyim?",
+      "Kalemimi açabilir miyim?"
+    ],
+    "answer": 3,
+    "explanation": "\"May I ...?\" izin isterken kullanılır. \"sharpen\" kalemi açmak demektir."
+  },
+  {
+    "id": "ing-4-1-e02",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"May I use your eraser?\" sorusuna hangisi olumsuz bir cevaptır?",
+    "choices": [
+      "Of course.",
+      "Sure.",
+      "Sorry, you can't.",
+      "Yes, you can."
+    ],
+    "answer": 2,
+    "explanation": "İzin vermediğimizde kibarca \"Sorry, you can't.\" deriz."
+  },
+  {
+    "id": "ing-4-1-e03",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sınıf çok sıcak. Öğretmeninden izin isterken ne dersin?",
+    "choices": [
+      "May I open the window?",
+      "Close the door.",
+      "Be quiet, please.",
+      "Here you are."
+    ],
+    "answer": 0,
+    "explanation": "İzin isterken \"May I ...?\" kalıbını kullanırız. Sıcakta pencereyi açmak için izin isteriz."
+  },
+  {
+    "id": "ing-4-1-e04",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Turn off the lights, please.\" cümlesi ne demektir?",
+    "choices": [
+      "Lütfen ışıkları aç.",
+      "Lütfen ışıkları kapat.",
+      "Lütfen kapıyı kapat.",
+      "Lütfen pencereyi aç."
+    ],
+    "answer": 1,
+    "explanation": "\"turn off\" kapatmak, \"lights\" ışıklar demektir. \"turn on\" ise açmak demektir."
+  },
+  {
+    "id": "ing-4-1-e05",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sınıf çok karanlık. Arkadaşından ne istersin?",
+    "choices": [
+      "Turn off the lights, please.",
+      "Close the window, please.",
+      "Turn on the lights, please.",
+      "Be quiet, please."
+    ],
+    "answer": 2,
+    "explanation": "Karanlıkta ışıkların açılmasını isteriz. \"turn on\" açmak demektir."
+  },
+  {
+    "id": "ing-4-1-e06",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Don't run in the classroom.\" kuralı ne demektir?",
+    "choices": [
+      "Sınıfta otur.",
+      "Sınıfta yemek yeme.",
+      "Sınıfta koşma.",
+      "Sınıfta bağırma."
+    ],
+    "answer": 2,
+    "explanation": "\"Don't ...\" bir şeyi yapmamamızı söyler. \"run\" koşmak demektir."
+  },
+  {
+    "id": "ing-4-1-e07",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Don't shout.\" kuralı ne demektir?",
+    "choices": [
+      "Koşma.",
+      "Konuşma.",
+      "Bağırma.",
+      "Ağlama."
+    ],
+    "answer": 2,
+    "explanation": "\"shout\" bağırmak demektir. \"Don't shout.\" \"Bağırma.\" anlamına gelir."
+  },
+  {
+    "id": "ing-4-1-e08",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Öğretmen \"Pay attention!\" diyor. Bu ne demektir?",
+    "choices": [
+      "Acele edin!",
+      "Sıraya girin!",
+      "Ayağa kalkın!",
+      "Dikkat edin!"
+    ],
+    "answer": 3,
+    "explanation": "\"Pay attention!\" dikkatimizi derse vermemizi ister ve \"Dikkat edin!\" demektir."
+  },
+  {
+    "id": "ing-4-1-e09",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Stand in line.\" yönergesi ne demektir?",
+    "choices": [
+      "Ayağa kalk.",
+      "Yerine otur.",
+      "Sıraya gir.",
+      "Tahtaya gel."
+    ],
+    "answer": 2,
+    "explanation": "\"line\" sıra demektir. \"Stand in line.\" \"Sıraya gir.\" anlamına gelir."
+  },
+  {
+    "id": "ing-4-1-e10",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Can you help me, please?\" sorusu ne demektir?",
+    "choices": [
+      "Sana yardım edebilir miyim?",
+      "Bana yardım eder misin lütfen?",
+      "Bana kalemini verir misin?",
+      "Benimle oynar mısın?"
+    ],
+    "answer": 1,
+    "explanation": "\"help\" yardım etmek demektir. \"Can you ...?\" ile kibarca rica ederiz."
+  },
+  {
+    "id": "ing-4-1-e11",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Hurry up!\" sözü ne demektir?",
+    "choices": [
+      "Yavaş ol!",
+      "Acele et!",
+      "Dikkat et!",
+      "Bekle!"
+    ],
+    "answer": 1,
+    "explanation": "\"Hurry up!\" birinden daha hızlı olmasını isterken söylenir ve \"Acele et!\" demektir."
+  },
+  {
+    "id": "ing-4-1-e12",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"May I go out?\" sorusu ne demektir?",
+    "choices": [
+      "İçeri girebilir miyim?",
+      "Eve gidebilir miyim?",
+      "Oturabilir miyim?",
+      "Dışarı çıkabilir miyim?"
+    ],
+    "answer": 3,
+    "explanation": "\"go out\" dışarı çıkmak demektir. \"May I ...?\" izin istemek için kullanılır."
+  },
+  {
+    "id": "ing-4-1-e13",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"May I ask a question?\" sorusu ne demektir?",
+    "choices": [
+      "Soruyu cevaplayabilir miyim?",
+      "Bir soru sorabilir miyim?",
+      "Soruyu okur musun?",
+      "Soru var mı?"
+    ],
+    "answer": 1,
+    "explanation": "\"ask\" sormak, \"question\" soru demektir."
+  },
+  {
+    "id": "ing-4-1-e14",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Pass me the scissors, please.\" cümlesi ne demektir?",
+    "choices": [
+      "Lütfen makası masaya koy.",
+      "Lütfen makası bana uzat.",
+      "Lütfen kâğıdı kes.",
+      "Lütfen makası kullanma."
+    ],
+    "answer": 1,
+    "explanation": "\"Pass me ...\" \"Bana ... uzat\" demektir. \"scissors\" makastır."
+  },
+  {
+    "id": "ing-4-1-e15",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"thirty-six\" hangi sayıdır?",
+    "choices": [
+      "36",
+      "63",
+      "26",
+      "46"
+    ],
+    "answer": 0,
+    "explanation": "\"thirty\" 30, \"six\" 6 demektir. \"thirty-six\" 36'dır."
+  },
+  {
+    "id": "ing-4-1-e16",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"forty-seven\" hangi sayıdır?",
+    "choices": [
+      "74",
+      "47",
+      "37",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "\"forty\" 40, \"seven\" 7 demektir. \"forty-seven\" 47'dir."
+  },
+  {
+    "id": "ing-4-1-e17",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "29 sayısı İngilizcede nasıl yazılır?",
+    "choices": [
+      "twenty-five",
+      "thirty-nine",
+      "nineteen",
+      "twenty-nine"
+    ],
+    "answer": 3,
+    "explanation": "29, \"twenty\" (20) ve \"nine\" (9) ile söylenir: \"twenty-nine\"."
+  },
+  {
+    "id": "ing-4-1-e18",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "15 sayısı İngilizcede nasıl yazılır?",
+    "choices": [
+      "fifteen",
+      "fifty",
+      "five",
+      "fifty-one"
+    ],
+    "answer": 0,
+    "explanation": "15 \"fifteen\", 50 ise \"fifty\" diye söylenir. Karıştırmamaya dikkat edelim."
+  },
+  {
+    "id": "ing-4-1-e19",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "forty - twelve = ?",
+    "choices": [
+      "thirty-two",
+      "twenty-eight",
+      "eighteen",
+      "twenty-two"
+    ],
+    "answer": 1,
+    "explanation": "40 - 12 = 28 eder. 28 \"twenty-eight\" diye söylenir."
+  },
+  {
+    "id": "ing-4-1-e20",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"forty-four, forty-five, ___, forty-seven\" Boşluğa hangi sayı gelir?",
+    "choices": [
+      "fifty-six",
+      "forty-eight",
+      "forty-six",
+      "thirty-six"
+    ],
+    "answer": 2,
+    "explanation": "44, 45, 46, 47 diye sayarız. 46 \"forty-six\" demektir."
+  },
+  {
+    "id": "ing-4-1-e21",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "ten + ten + ten = ?",
+    "choices": [
+      "thirty",
+      "twenty",
+      "forty",
+      "thirteen"
+    ],
+    "answer": 0,
+    "explanation": "10 + 10 + 10 = 30 eder. 30 \"thirty\" diye söylenir."
+  },
+  {
+    "id": "ing-4-1-e22",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"There are twenty-four students in my class.\" Sınıfta kaç öğrenci vardır?",
+    "choices": [
+      "24",
+      "42",
+      "14",
+      "34"
+    ],
+    "answer": 0,
+    "explanation": "\"twenty-four\" 24 demektir."
+  },
+  {
+    "id": "ing-4-1-e23",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "seventeen + eighteen = ?",
+    "choices": [
+      "twenty-five",
+      "thirty-four",
+      "forty-five",
+      "thirty-five"
+    ],
+    "answer": 3,
+    "explanation": "17 + 18 = 35 eder. 35 \"thirty-five\" diye söylenir."
+  },
+  {
+    "id": "ing-4-1-e24",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Sorry, I'm late.\" sözünü ne zaman söyleriz?",
+    "choices": [
+      "Erken geldiğimizde",
+      "Derse geç kaldığımızda",
+      "Teşekkür ederken",
+      "Dersten çıkarken"
+    ],
+    "answer": 1,
+    "explanation": "\"late\" geç demektir. Derse geç kalınca \"Sorry, I'm late.\" (Özür dilerim, geç kaldım.) deriz."
+  },
+  {
+    "id": "ing-4-1-e25",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Listen to your teacher.\" kuralı ne demektir?",
+    "choices": [
+      "Öğretmenine sor.",
+      "Öğretmenine yardım et.",
+      "Öğretmenine bak.",
+      "Öğretmenini dinle."
+    ],
+    "answer": 3,
+    "explanation": "\"listen to\" dinlemek demektir. Sınıfta öğretmenimizi dikkatle dinleriz."
+  },
+  {
+    "id": "ing-4-1-e26",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Respect your friends.\" kuralı ne demektir?",
+    "choices": [
+      "Arkadaşlarınla oyna.",
+      "Arkadaşlarına yardım et.",
+      "Arkadaşlarını dinle.",
+      "Arkadaşlarına saygı göster."
+    ],
+    "answer": 3,
+    "explanation": "\"respect\" saygı göstermek demektir."
+  },
+  {
+    "id": "ing-4-1-e27",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Keep the classroom clean.\" kuralı ne demektir?",
+    "choices": [
+      "Sınıfı boya.",
+      "Sınıfı temiz tut.",
+      "Sınıfı terk et.",
+      "Sınıfı süsle."
+    ],
+    "answer": 1,
+    "explanation": "\"keep\" tutmak, \"clean\" temiz demektir."
+  },
+  {
+    "id": "ing-4-1-e28",
+    "unit": "ing-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"May I borrow your ruler?\" sorusuna arkadaşın \"Sure.\" diyor. Bu ne demektir?",
+    "choices": [
+      "Tabii ki.",
+      "Hayır.",
+      "Belki.",
+      "Özür dilerim."
+    ],
+    "answer": 0,
+    "explanation": "\"Sure.\" izin verirken ya da kabul ederken söylenir ve \"Tabii ki.\" demektir."
+  },
+  {
+    "id": "ing-4-2-e01",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"İtalya\" ülkesinin İngilizce adı hangisidir?",
+    "choices": [
+      "Italian",
+      "Italy",
+      "Spain",
+      "France"
+    ],
+    "answer": 1,
+    "explanation": "İtalya ülkesi İngilizcede \"Italy\" demektir. \"Italian\" ise İtalyalı demektir."
+  },
+  {
+    "id": "ing-4-2-e02",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Marco is from Italy. He is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "Italy",
+      "Spanish",
+      "French",
+      "Italian"
+    ],
+    "answer": 3,
+    "explanation": "İtalya'dan (Italy) olan kişiye \"Italian\" (İtalyan) deriz."
+  },
+  {
+    "id": "ing-4-2-e03",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Sophie is from France. She is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "French",
+      "France",
+      "Italian",
+      "German"
+    ],
+    "answer": 0,
+    "explanation": "Fransa'dan (France) olan kişiye \"French\" (Fransız) deriz."
+  },
+  {
+    "id": "ing-4-2-e04",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Li is from China. He is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "China",
+      "Chinese",
+      "Japanese",
+      "Russian"
+    ],
+    "answer": 1,
+    "explanation": "Çin'den (China) olan kişiye \"Chinese\" (Çinli) deriz."
+  },
+  {
+    "id": "ing-4-2-e05",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aysel is from Azerbaijan. What nationality is she?",
+    "choices": [
+      "Azerbaijani",
+      "Azerbaijan",
+      "Turkish",
+      "Russian"
+    ],
+    "answer": 0,
+    "explanation": "Azerbaycan'dan (Azerbaijan) olan kişiye \"Azerbaijani\" (Azerbaycanlı) deriz."
+  },
+  {
+    "id": "ing-4-2-e06",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Nikos is Greek. Where is he from?",
+    "choices": [
+      "Greek",
+      "Germany",
+      "Greece",
+      "Egypt"
+    ],
+    "answer": 2,
+    "explanation": "\"Greek\" Yunan demektir. Yunanlı bir kişi Yunanistan'dan (Greece) gelir."
+  },
+  {
+    "id": "ing-4-2-e07",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Mısır\" ülkesinin İngilizce adı hangisidir?",
+    "choices": [
+      "Egyptian",
+      "Italy",
+      "Egypt",
+      "Spain"
+    ],
+    "answer": 2,
+    "explanation": "Mısır İngilizcede \"Egypt\" demektir. Mısırlı kişiye \"Egyptian\" deriz."
+  },
+  {
+    "id": "ing-4-2-e08",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Emma is from Canada. She is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "Canada",
+      "American",
+      "British",
+      "Canadian"
+    ],
+    "answer": 3,
+    "explanation": "Kanada'dan (Canada) olan kişiye \"Canadian\" (Kanadalı) deriz."
+  },
+  {
+    "id": "ing-4-2-e09",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pedro is Brazilian. Where is he from?",
+    "choices": [
+      "Britain",
+      "Spain",
+      "Brazil",
+      "Italy"
+    ],
+    "answer": 2,
+    "explanation": "\"Brazilian\" Brezilyalı demektir. Pedro Brezilya'dan (Brazil) gelir."
+  },
+  {
+    "id": "ing-4-2-e10",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Where is she from?\" sorusunun doğru cevabı hangisidir?",
+    "choices": [
+      "She is from Japan.",
+      "She is Japan.",
+      "She is ten.",
+      "She is fine."
+    ],
+    "answer": 0,
+    "explanation": "Nereli olduğumuzu \"from\" ile söyleriz: \"She is from Japan.\""
+  },
+  {
+    "id": "ing-4-2-e11",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Are you Turkish?\" sorusuna hangisi doğru olumlu cevaptır?",
+    "choices": [
+      "Yes, you are.",
+      "Yes, he is.",
+      "Yes, I am.",
+      "Yes, it is."
+    ],
+    "answer": 2,
+    "explanation": "\"Are you ...?\" sorusuna kendimiz için \"Yes, I am.\" ya da \"No, I'm not.\" deriz."
+  },
+  {
+    "id": "ing-4-2-e12",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Where are you from?\" sorusu ne demektir?",
+    "choices": [
+      "Nerede yaşıyorsun?",
+      "Neredesin?",
+      "Nerelisin?",
+      "Nereye gidiyorsun?"
+    ],
+    "answer": 2,
+    "explanation": "\"Where are you from?\" \"Nerelisin?\" demektir. \"I'm from Türkiye.\" diye cevap veririz."
+  },
+  {
+    "id": "ing-4-2-e13",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"What nationality are you?\" sorusu neyi öğrenmek için sorulur?",
+    "choices": [
+      "Uyruğunu",
+      "Yaşını",
+      "Adresini",
+      "Mesleğini"
+    ],
+    "answer": 0,
+    "explanation": "\"nationality\" uyruk, milliyet demektir. \"I'm Turkish.\" gibi cevap veririz."
+  },
+  {
+    "id": "ing-4-2-e14",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"country\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Şehir",
+      "Köy",
+      "Ülke",
+      "Dünya"
+    ],
+    "answer": 2,
+    "explanation": "\"country\" ülke demektir. Türkiye bir ülkedir."
+  },
+  {
+    "id": "ing-4-2-e15",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"flag\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Harita",
+      "Ülke",
+      "Başkent",
+      "Bayrak"
+    ],
+    "answer": 3,
+    "explanation": "\"flag\" bayrak demektir. Her ülkenin bir bayrağı vardır."
+  },
+  {
+    "id": "ing-4-2-e16",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"The Turkish flag is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "blue and white",
+      "red and yellow",
+      "red and white",
+      "green and white"
+    ],
+    "answer": 2,
+    "explanation": "Türk bayrağı kırmızı ve beyazdır: \"red and white\"."
+  },
+  {
+    "id": "ing-4-2-e17",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Paris is in ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "Italy",
+      "France",
+      "Spain",
+      "Germany"
+    ],
+    "answer": 1,
+    "explanation": "Paris, Fransa'nın (France) başkentidir."
+  },
+  {
+    "id": "ing-4-2-e18",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Rome is in ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "France",
+      "Greece",
+      "Egypt",
+      "Italy"
+    ],
+    "answer": 3,
+    "explanation": "Roma, İtalya'nın (Italy) başkentidir."
+  },
+  {
+    "id": "ing-4-2-e19",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir uyruk (milliyet) bildirir?",
+    "choices": [
+      "China",
+      "Italy",
+      "Chinese",
+      "Egypt"
+    ],
+    "answer": 2,
+    "explanation": "\"Chinese\" Çinli demektir ve uyruk bildirir. Diğerleri ülke adıdır."
+  },
+  {
+    "id": "ing-4-2-e20",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"They ___ from Spain.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": 2,
+    "explanation": "\"They\" ile \"are\" kullanırız: \"They are from Spain.\""
+  },
+  {
+    "id": "ing-4-2-e21",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"I ___ from Türkiye.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "answer": 0,
+    "explanation": "\"I\" ile \"am\" kullanırız: \"I am from Türkiye.\""
+  },
+  {
+    "id": "ing-4-2-e22",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Carlos is from Mexico. He is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "Mexico",
+      "Spanish",
+      "Mexican",
+      "Brazilian"
+    ],
+    "answer": 2,
+    "explanation": "Meksika'dan (Mexico) olan kişiye \"Mexican\" (Meksikalı) deriz."
+  },
+  {
+    "id": "ing-4-2-e23",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ülke ve uyruk eşleştirmelerinden hangisi doğrudur?",
+    "choices": [
+      "Brazil - Spanish",
+      "France - Italian",
+      "China - Japanese",
+      "Egypt - Egyptian"
+    ],
+    "answer": 3,
+    "explanation": "Mısır'dan olan kişi \"Egyptian\"dır. Brezilyalı \"Brazilian\", Fransız \"French\", Çinli \"Chinese\" olur."
+  },
+  {
+    "id": "ing-4-2-e24",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Omar is from Egypt. He is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "Egypt",
+      "Greek",
+      "Italian",
+      "Egyptian"
+    ],
+    "answer": 3,
+    "explanation": "Mısır'dan (Egypt) olan kişiye \"Egyptian\" (Mısırlı) deriz."
+  },
+  {
+    "id": "ing-4-2-e25",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Is Hans from Germany?\" sorusuna hangisi doğru bir cevaptır?",
+    "choices": [
+      "Yes, she is.",
+      "Yes, I am.",
+      "Yes, it is.",
+      "Yes, he is."
+    ],
+    "answer": 3,
+    "explanation": "Hans bir erkek adıdır; onun için \"he\" kullanırız: \"Yes, he is.\""
+  },
+  {
+    "id": "ing-4-2-e26",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"nationality\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Ülke",
+      "Dil",
+      "Uyruk",
+      "Başkent"
+    ],
+    "answer": 2,
+    "explanation": "\"nationality\" uyruk, milliyet demektir. Örneğin \"Turkish\" bir uyruktur."
+  },
+  {
+    "id": "ing-4-2-e27",
+    "unit": "ing-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Welcome to Türkiye!\" cümlesi ne demektir?",
+    "choices": [
+      "Türkiye'yi seviyorum!",
+      "Türkiye'den geliyorum!",
+      "Türkiye'ye hoş geldiniz!",
+      "Türkiye çok güzel!"
+    ],
+    "answer": 2,
+    "explanation": "\"Welcome to ...\" \"...ye hoş geldiniz\" demektir."
+  },
+  {
+    "id": "ing-4-3-e01",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"jump\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Koşmak",
+      "Yüzmek",
+      "Tırmanmak",
+      "Zıplamak"
+    ],
+    "answer": 3,
+    "explanation": "\"jump\" zıplamak demektir. Kanguru çok yükseğe zıplayabilir."
+  },
+  {
+    "id": "ing-4-3-e02",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"climb\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Zıplamak",
+      "Tırmanmak",
+      "Uçmak",
+      "Dalmak"
+    ],
+    "answer": 1,
+    "explanation": "\"climb\" tırmanmak demektir."
+  },
+  {
+    "id": "ing-4-3-e03",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"run\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Yürümek",
+      "Zıplamak",
+      "Yüzmek",
+      "Koşmak"
+    ],
+    "answer": 3,
+    "explanation": "\"run\" koşmak demektir."
+  },
+  {
+    "id": "ing-4-3-e04",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"dive\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Yüzmek",
+      "Uçmak",
+      "Dalmak",
+      "Kaymak"
+    ],
+    "answer": 2,
+    "explanation": "\"dive\" suya dalmak demektir."
+  },
+  {
+    "id": "ing-4-3-e05",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"skate\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kayak yapmak",
+      "Bisiklete binmek",
+      "Paten kaymak",
+      "Dans etmek"
+    ],
+    "answer": 2,
+    "explanation": "\"skate\" paten kaymak demektir."
+  },
+  {
+    "id": "ing-4-3-e06",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"ski\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Paten kaymak",
+      "Kayak yapmak",
+      "Yüzmek",
+      "Kızakla kaymak"
+    ],
+    "answer": 1,
+    "explanation": "\"ski\" kayak yapmak demektir. Karlı dağlarda kayak yapılır."
+  },
+  {
+    "id": "ing-4-3-e07",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"dance\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Şarkı söylemek",
+      "Dans etmek",
+      "Zıplamak",
+      "Koşmak"
+    ],
+    "answer": 1,
+    "explanation": "\"dance\" dans etmek demektir."
+  },
+  {
+    "id": "ing-4-3-e08",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"sing a song\" ne demektir?",
+    "choices": [
+      "Şarkı dinlemek",
+      "Dans etmek",
+      "Şarkı söylemek",
+      "Şiir okumak"
+    ],
+    "answer": 2,
+    "explanation": "\"sing\" söylemek, \"song\" şarkı demektir."
+  },
+  {
+    "id": "ing-4-3-e09",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"play the drums\" ne demektir?",
+    "choices": [
+      "Gitar çalmak",
+      "Piyano çalmak",
+      "Davul çalmak",
+      "Keman çalmak"
+    ],
+    "answer": 2,
+    "explanation": "\"drums\" davul demektir. \"play the drums\" davul çalmaktır."
+  },
+  {
+    "id": "ing-4-3-e10",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"play the violin\" ne demektir?",
+    "choices": [
+      "Davul çalmak",
+      "Flüt çalmak",
+      "Keman çalmak",
+      "Gitar çalmak"
+    ],
+    "answer": 2,
+    "explanation": "\"violin\" keman demektir. \"play the violin\" keman çalmaktır."
+  },
+  {
+    "id": "ing-4-3-e11",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"speak English\" ne demektir?",
+    "choices": [
+      "İngilizce okumak",
+      "İngilizce yazmak",
+      "İngilizce konuşmak",
+      "İngilizce dinlemek"
+    ],
+    "answer": 2,
+    "explanation": "\"speak\" konuşmak demektir."
+  },
+  {
+    "id": "ing-4-3-e12",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"My favourite cartoon character is a cat.\" cümlesi ne demektir?",
+    "choices": [
+      "Kedim çizgi film izlemeyi sever.",
+      "Kedimin adı bir çizgi film karakteri.",
+      "En sevdiğim çizgi film karakteri bir kedi.",
+      "Çizgi filmdeki kedi komik."
+    ],
+    "answer": 2,
+    "explanation": "\"favourite\" en sevilen, \"cartoon character\" çizgi film karakteri demektir."
+  },
+  {
+    "id": "ing-4-3-e13",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"cartoon\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çizgi film",
+      "Masal",
+      "Oyuncak",
+      "Film yıldızı"
+    ],
+    "answer": 0,
+    "explanation": "\"cartoon\" çizgi film demektir."
+  },
+  {
+    "id": "ing-4-3-e14",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Who is your favourite cartoon character?\" sorusu ne demektir?",
+    "choices": [
+      "En sevdiğin çizgi film hangisi?",
+      "En sevdiğin oyuncak ne?",
+      "Çizgi film izler misin?",
+      "En sevdiğin çizgi film karakteri kim?"
+    ],
+    "answer": 3,
+    "explanation": "\"Who\" kim, \"favourite\" en sevilen demektir."
+  },
+  {
+    "id": "ing-4-3-e15",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"He can fly but he can't swim.\" cümlesi ne demektir?",
+    "choices": [
+      "Yüzebilir ama uçamaz.",
+      "Uçabilir ama yüzemez.",
+      "Uçabilir ve yüzebilir.",
+      "Uçamaz ve yüzemez."
+    ],
+    "answer": 1,
+    "explanation": "\"can\" yapabilir, \"can't\" yapamaz demektir. \"but\" ama anlamına gelir."
+  },
+  {
+    "id": "ing-4-3-e16",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Can a kangaroo jump?\" sorusunun doğru cevabı hangisidir?",
+    "choices": [
+      "No, it can't.",
+      "Yes, it can.",
+      "Yes, it is.",
+      "Yes, he does."
+    ],
+    "answer": 1,
+    "explanation": "Kangurular çok iyi zıplar. Hayvanlar için \"it\" kullanırız: \"Yes, it can.\""
+  },
+  {
+    "id": "ing-4-3-e17",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Can she sing?\" sorusuna hangisi doğru bir cevaptır?",
+    "choices": [
+      "Yes, she can.",
+      "Yes, he can.",
+      "Yes, I can.",
+      "Yes, she is."
+    ],
+    "answer": 0,
+    "explanation": "Soruda \"she\" ve \"can\" var; cevapta da kullanırız: \"Yes, she can.\""
+  },
+  {
+    "id": "ing-4-3-e18",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Can they dance?\" sorusuna hangisi doğru bir cevaptır?",
+    "choices": [
+      "No, they can't.",
+      "No, he can't.",
+      "No, it can't.",
+      "No, they aren't."
+    ],
+    "answer": 0,
+    "explanation": "Soruda \"they\" geçtiği için cevap \"No, they can't.\" olur."
+  },
+  {
+    "id": "ing-4-3-e19",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Elif has got a cat. ___ cat is white.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "His",
+      "My",
+      "Your",
+      "Her"
+    ],
+    "answer": 3,
+    "explanation": "Elif bir kızdır. Kızlar ve kadınlar için \"her\" (onun) kullanırız."
+  },
+  {
+    "id": "ing-4-3-e20",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Ali has got a bike. ___ bike is red.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "Her",
+      "My",
+      "His",
+      "Your"
+    ],
+    "answer": 2,
+    "explanation": "Ali bir erkektir. Erkekler için \"his\" (onun) kullanırız."
+  },
+  {
+    "id": "ing-4-3-e21",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"superhero\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çizgi film",
+      "Süper kahraman",
+      "Kötü karakter",
+      "Sihirbaz"
+    ],
+    "answer": 1,
+    "explanation": "\"superhero\" süper güçleri olan kahramandır."
+  },
+  {
+    "id": "ing-4-3-e22",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"A monkey can ___ trees.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "climb",
+      "swim",
+      "fly",
+      "drive"
+    ],
+    "answer": 0,
+    "explanation": "Maymunlar ağaçlara tırmanabilir: \"A monkey can climb trees.\""
+  },
+  {
+    "id": "ing-4-3-e23",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"An elephant can't ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "walk",
+      "eat",
+      "fly",
+      "drink"
+    ],
+    "answer": 2,
+    "explanation": "Filler yürüyebilir, yiyebilir ve içebilir ama uçamaz."
+  },
+  {
+    "id": "ing-4-3-e24",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I can't play the piano, but I can play the guitar.\" Bu kişi hangi çalgıyı çalabilir?",
+    "choices": [
+      "Piyano",
+      "Gitar",
+      "Keman",
+      "Davul"
+    ],
+    "answer": 1,
+    "explanation": "\"can't\" yapamaz, \"can\" yapabilir demektir. Kişi piyano çalamaz, gitar çalabilir."
+  },
+  {
+    "id": "ing-4-3-e25",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Bobo can swim and dance, but he can't skate.\" Bobo ne yapamaz?",
+    "choices": [
+      "Yüzmek",
+      "Dans etmek",
+      "Paten kaymak",
+      "Koşmak"
+    ],
+    "answer": 2,
+    "explanation": "\"can't skate\" paten kayamaz demektir."
+  },
+  {
+    "id": "ing-4-3-e26",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What can you do?\" sorusu ne demektir?",
+    "choices": [
+      "Ne yapabilirsin?",
+      "Ne yapıyorsun?",
+      "Ne yapmayı seversin?",
+      "Ne istersin?"
+    ],
+    "answer": 0,
+    "explanation": "\"What\" ne, \"can\" yapabilmek demektir."
+  },
+  {
+    "id": "ing-4-3-e27",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"They can play football.\" cümlesi ne demektir?",
+    "choices": [
+      "Onlar futbol oynayamaz.",
+      "Onlar futbol oynayabilir.",
+      "Onlar futbol izler.",
+      "Onlar futbolu sever."
+    ],
+    "answer": 1,
+    "explanation": "\"They\" onlar, \"can play\" oynayabilir demektir."
+  },
+  {
+    "id": "ing-4-3-e28",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Can he ride a horse?\" sorusuna hangisi doğru bir cevaptır?",
+    "choices": [
+      "Yes, she can.",
+      "Yes, he can.",
+      "Yes, I can.",
+      "Yes, he is."
+    ],
+    "answer": 1,
+    "explanation": "Soruda \"he\" ve \"can\" geçtiği için cevap \"Yes, he can.\" olur."
+  },
+  {
+    "id": "ing-4-3-e29",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"do magic\" ne demektir?",
+    "choices": [
+      "Resim yapmak",
+      "Ödev yapmak",
+      "Pasta yapmak",
+      "Sihir yapmak"
+    ],
+    "answer": 3,
+    "explanation": "\"magic\" sihir demektir. Sihirbazlar sihir yapar."
+  },
+  {
+    "id": "ing-4-3-e30",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"A rabbit is fast. A turtle is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "fast",
+      "tall",
+      "strong",
+      "slow"
+    ],
+    "answer": 3,
+    "explanation": "\"fast\" hızlı, \"slow\" yavaş demektir. Kaplumbağa yavaştır."
+  },
+  {
+    "id": "ing-4-3-e31",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"brave\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Cesur",
+      "Korkak",
+      "Komik",
+      "Güçlü"
+    ],
+    "answer": 0,
+    "explanation": "\"brave\" cesur demektir. Süper kahramanlar cesurdur."
+  },
+  {
+    "id": "ing-4-3-e32",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"funny\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Cesur",
+      "Komik",
+      "Üzgün",
+      "Kızgın"
+    ],
+    "answer": 1,
+    "explanation": "\"funny\" komik, eğlenceli demektir."
+  },
+  {
+    "id": "ing-4-3-e33",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"clever\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Zeki",
+      "Tembel",
+      "Komik",
+      "Uzun"
+    ],
+    "answer": 0,
+    "explanation": "\"clever\" zeki demektir."
+  },
+  {
+    "id": "ing-4-3-e34",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"throw a ball\" ne demektir?",
+    "choices": [
+      "Top tutmak",
+      "Top almak",
+      "Topa vurmak",
+      "Top atmak"
+    ],
+    "answer": 3,
+    "explanation": "\"throw\" atmak demektir."
+  },
+  {
+    "id": "ing-4-3-e35",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"catch\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Atmak",
+      "Vurmak",
+      "Yakalamak",
+      "Koşmak"
+    ],
+    "answer": 2,
+    "explanation": "\"catch\" yakalamak demektir. \"Catch the ball!\" \"Topu yakala!\""
+  },
+  {
+    "id": "ing-4-3-e36",
+    "unit": "ing-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Ece is Cem's sister.\" cümlesine göre Ece kimdir?",
+    "choices": [
+      "Cem'in annesi",
+      "Cem'in kız kardeşi",
+      "Cem'in arkadaşı",
+      "Cem'in teyzesi"
+    ],
+    "answer": 1,
+    "explanation": "\"Cem's\" Cem'in demektir. \"sister\" kız kardeştir."
+  },
+  {
+    "id": "ing-4-4-e01",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"play hide and seek\" ne demektir?",
+    "choices": [
+      "Saklambaç oynamak",
+      "Körebe oynamak",
+      "Ebelemece oynamak",
+      "Top oynamak"
+    ],
+    "answer": 0,
+    "explanation": "\"hide\" saklanmak, \"seek\" aramak demektir. \"hide and seek\" saklambaçtır."
+  },
+  {
+    "id": "ing-4-4-e02",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"skip rope\" ne demektir?",
+    "choices": [
+      "İp atlamak",
+      "Ağaca tırmanmak",
+      "Seksek oynamak",
+      "Top atmak"
+    ],
+    "answer": 0,
+    "explanation": "\"skip rope\" ip atlamak demektir."
+  },
+  {
+    "id": "ing-4-4-e03",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"listen to music\" ne demektir?",
+    "choices": [
+      "Şarkı söylemek",
+      "Müzik dinlemek",
+      "Müzik çalmak",
+      "Dans etmek"
+    ],
+    "answer": 1,
+    "explanation": "\"listen to\" dinlemek, \"music\" müzik demektir."
+  },
+  {
+    "id": "ing-4-4-e04",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"take photos\" ne demektir?",
+    "choices": [
+      "Resim çizmek",
+      "Fotoğraf asmak",
+      "Albüme bakmak",
+      "Fotoğraf çekmek"
+    ],
+    "answer": 3,
+    "explanation": "\"take photos\" fotoğraf çekmek demektir."
+  },
+  {
+    "id": "ing-4-4-e05",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"play computer games\" ne demektir?",
+    "choices": [
+      "Bilgisayar oyunu oynamak",
+      "Kutu oyunu oynamak",
+      "Bilgisayar tamir etmek",
+      "Ödev yapmak"
+    ],
+    "answer": 0,
+    "explanation": "\"computer games\" bilgisayar oyunları demektir."
+  },
+  {
+    "id": "ing-4-4-e06",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"go fishing\" ne demektir?",
+    "choices": [
+      "Balık yemeye gitmek",
+      "Yüzmeye gitmek",
+      "Kampa gitmek",
+      "Balık tutmaya gitmek"
+    ],
+    "answer": 3,
+    "explanation": "\"fishing\" balık tutmak demektir."
+  },
+  {
+    "id": "ing-4-4-e07",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"go camping\" ne demektir?",
+    "choices": [
+      "Pikniğe gitmek",
+      "Sinemaya gitmek",
+      "Yüzmeye gitmek",
+      "Kampa gitmek"
+    ],
+    "answer": 3,
+    "explanation": "\"camping\" kamp yapmak demektir."
+  },
+  {
+    "id": "ing-4-4-e08",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"collect stamps\" ne demektir?",
+    "choices": [
+      "Mektup yazmak",
+      "Resim yapmak",
+      "Kart göndermek",
+      "Pul biriktirmek"
+    ],
+    "answer": 3,
+    "explanation": "\"collect\" biriktirmek, toplamak; \"stamps\" pullar demektir."
+  },
+  {
+    "id": "ing-4-4-e09",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"play tag\" ne demektir?",
+    "choices": [
+      "Saklambaç oynamak",
+      "Satranç oynamak",
+      "Ebelemece oynamak",
+      "Misket oynamak"
+    ],
+    "answer": 2,
+    "explanation": "\"tag\" ebelemece oyunudur. Ebe olan, diğerlerini yakalamaya çalışır."
+  },
+  {
+    "id": "ing-4-4-e10",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"do puzzles\" ne demektir?",
+    "choices": [
+      "Yapboz yapmak",
+      "Resim boyamak",
+      "Kitap okumak",
+      "Ödev yapmak"
+    ],
+    "answer": 0,
+    "explanation": "\"puzzle\" yapboz demektir."
+  },
+  {
+    "id": "ing-4-4-e11",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I love playing football.\" cümlesi ne demektir?",
+    "choices": [
+      "Futbol oynamayı sevmem.",
+      "Futbol izlemeyi severim.",
+      "Futbol oynamayı çok severim.",
+      "Futbol oynayabilirim."
+    ],
+    "answer": 2,
+    "explanation": "\"love\" çok sevmek demektir."
+  },
+  {
+    "id": "ing-4-4-e12",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"hate\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Nefret etmek",
+      "Çok sevmek",
+      "Hoşlanmak",
+      "Beklemek"
+    ],
+    "answer": 0,
+    "explanation": "\"hate\" nefret etmek demektir. \"love\" kelimesinin zıt anlamlısıdır."
+  },
+  {
+    "id": "ing-4-4-e13",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"What do you like doing in your free time?\" sorusu ne demektir?",
+    "choices": [
+      "Boş zamanın var mı?",
+      "Boş zamanlarında ne yapmaktan hoşlanırsın?",
+      "Ne zaman boşsun?",
+      "Bugün ne yapıyorsun?"
+    ],
+    "answer": 1,
+    "explanation": "\"free time\" boş zaman, \"like doing\" yapmaktan hoşlanmak demektir."
+  },
+  {
+    "id": "ing-4-4-e14",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"free time\" ne demektir?",
+    "choices": [
+      "Ders saati",
+      "Teneffüs zili",
+      "Boş zaman",
+      "Hafta içi"
+    ],
+    "answer": 2,
+    "explanation": "\"free time\" boş zaman demektir."
+  },
+  {
+    "id": "ing-4-4-e15",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Do you like playing chess?\" sorusuna hangisi doğru olumsuz cevaptır?",
+    "choices": [
+      "No, I can't.",
+      "No, I'm not.",
+      "No, I don't.",
+      "No, it isn't."
+    ],
+    "answer": 2,
+    "explanation": "\"Do you like ...?\" sorusuna \"Yes, I do.\" ya da \"No, I don't.\" diye cevap veririz."
+  },
+  {
+    "id": "ing-4-4-e16",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I like playing volleyball but I don't like playing basketball.\" Bu kişi neyi sevmez?",
+    "choices": [
+      "Voleybol oynamayı",
+      "Basketbol oynamayı",
+      "Futbol oynamayı",
+      "Satranç oynamayı"
+    ],
+    "answer": 1,
+    "explanation": "\"don't like\" sevmemek demektir. Kişi basketbol oynamayı sevmiyor."
+  },
+  {
+    "id": "ing-4-4-e17",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"cooking\" ne demektir?",
+    "choices": [
+      "Yemek yemek",
+      "Yemek pişirmek",
+      "Bulaşık yıkamak",
+      "Alışveriş yapmak"
+    ],
+    "answer": 1,
+    "explanation": "\"cook\" yemek pişirmek demektir."
+  },
+  {
+    "id": "ing-4-4-e18",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"have a picnic\" ne demektir?",
+    "choices": [
+      "Parti vermek",
+      "Piknik yapmak",
+      "Kamp yapmak",
+      "Yürüyüş yapmak"
+    ],
+    "answer": 1,
+    "explanation": "\"picnic\" piknik demektir."
+  },
+  {
+    "id": "ing-4-4-e19",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"go to the cinema\" ne demektir?",
+    "choices": [
+      "Sinemaya gitmek",
+      "Tiyatroya gitmek",
+      "Müzeye gitmek",
+      "Parka gitmek"
+    ],
+    "answer": 0,
+    "explanation": "\"cinema\" sinema demektir."
+  },
+  {
+    "id": "ing-4-4-e20",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Let's ride a bike!\" önerisine hangisi kabul cevabıdır?",
+    "choices": [
+      "No, thanks.",
+      "I'm sorry.",
+      "Good night.",
+      "Great idea!"
+    ],
+    "answer": 3,
+    "explanation": "Bir öneriyi kabul ederken \"Great idea!\" (Harika fikir!) deriz."
+  },
+  {
+    "id": "ing-4-4-e21",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Arkadaşın \"I like reading comics.\" diyor. Sen de seviyorsan ne dersin?",
+    "choices": [
+      "Me neither!",
+      "No, I don't!",
+      "Me too!",
+      "You're welcome!"
+    ],
+    "answer": 2,
+    "explanation": "\"Me too!\" \"Ben de!\" demektir. Aynı şeyi sevdiğimizi böyle söyleriz."
+  },
+  {
+    "id": "ing-4-4-e22",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"boring\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sıkıcı",
+      "Eğlenceli",
+      "Heyecanlı",
+      "Kolay"
+    ],
+    "answer": 0,
+    "explanation": "\"boring\" sıkıcı demektir. Zıt anlamlısı \"fun\" (eğlenceli) kelimesidir."
+  },
+  {
+    "id": "ing-4-4-e23",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Playing tag is fun.\" cümlesindeki \"fun\" ne demektir?",
+    "choices": [
+      "Eğlenceli",
+      "Sıkıcı",
+      "Zor",
+      "Tehlikeli"
+    ],
+    "answer": 0,
+    "explanation": "\"fun\" eğlenceli demektir."
+  },
+  {
+    "id": "ing-4-4-e24",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"exciting\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sıkıcı",
+      "Heyecan verici",
+      "Yorucu",
+      "Korkutucu"
+    ],
+    "answer": 1,
+    "explanation": "\"exciting\" heyecan verici demektir."
+  },
+  {
+    "id": "ing-4-4-e25",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"play board games\" ne demektir?",
+    "choices": [
+      "Bilgisayar oyunu oynamak",
+      "Tahtaya yazmak",
+      "Kutu oyunu oynamak",
+      "Saklambaç oynamak"
+    ],
+    "answer": 2,
+    "explanation": "\"board games\" satranç gibi masada oynanan kutu oyunlarıdır."
+  },
+  {
+    "id": "ing-4-4-e26",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I don't like watching cartoons. They are boring.\" Bu kişi neden çizgi film izlemeyi sevmez?",
+    "choices": [
+      "Korktuğu için",
+      "Vakti olmadığı için",
+      "Sıkıcı bulduğu için",
+      "Gözleri yorulduğu için"
+    ],
+    "answer": 2,
+    "explanation": "\"boring\" sıkıcı demektir. Kişi çizgi filmleri sıkıcı buluyor."
+  },
+  {
+    "id": "ing-4-4-e27",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Do you like ___ basketball?\" Boşluğa hangisi gelir?",
+    "choices": [
+      "play",
+      "playing",
+      "plays",
+      "played"
+    ],
+    "answer": 1,
+    "explanation": "\"like\" kelimesinden sonra fiile -ing ekleriz: \"like playing\"."
+  },
+  {
+    "id": "ing-4-4-e28",
+    "unit": "ing-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"build a snowman\" ne demektir?",
+    "choices": [
+      "Kartopu oynamak",
+      "Kızak kaymak",
+      "Kardan adam yapmak",
+      "Kayak yapmak"
+    ],
+    "answer": 2,
+    "explanation": "\"build\" yapmak, inşa etmek; \"snowman\" kardan adam demektir."
+  },
+  {
+    "id": "ing-4-5-e01",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"have lunch\" ne demektir?",
+    "choices": [
+      "Kahvaltı yapmak",
+      "Akşam yemeği yemek",
+      "Yemek pişirmek",
+      "Öğle yemeği yemek"
+    ],
+    "answer": 3,
+    "explanation": "\"lunch\" öğle yemeği demektir."
+  },
+  {
+    "id": "ing-4-5-e02",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"wash my face\" ne demektir?",
+    "choices": [
+      "Ellerimi yıkamak",
+      "Dişlerimi fırçalamak",
+      "Yüzümü yıkamak",
+      "Saçımı taramak"
+    ],
+    "answer": 2,
+    "explanation": "\"wash\" yıkamak, \"face\" yüz demektir."
+  },
+  {
+    "id": "ing-4-5-e03",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"get dressed\" ne demektir?",
+    "choices": [
+      "Uyanmak",
+      "Soyunmak",
+      "Yıkanmak",
+      "Giyinmek"
+    ],
+    "answer": 3,
+    "explanation": "\"get dressed\" giyinmek demektir. Sabah kalkınca giyiniriz."
+  },
+  {
+    "id": "ing-4-5-e04",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"in the afternoon\" ne demektir?",
+    "choices": [
+      "Sabahleyin",
+      "Akşamleyin",
+      "Gece",
+      "Öğleden sonra"
+    ],
+    "answer": 3,
+    "explanation": "\"afternoon\" öğleden sonra demektir."
+  },
+  {
+    "id": "ing-4-5-e05",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"in the evening\" ne demektir?",
+    "choices": [
+      "Akşamleyin",
+      "Sabahleyin",
+      "Öğlen",
+      "Gece yarısı"
+    ],
+    "answer": 0,
+    "explanation": "\"evening\" akşam demektir."
+  },
+  {
+    "id": "ing-4-5-e06",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"It's half past eight.\" cümlesine göre saat kaçtır?",
+    "choices": [
+      "08.00",
+      "09.30",
+      "08.30",
+      "08.15"
+    ],
+    "answer": 2,
+    "explanation": "\"half past\" buçuk demektir. \"half past eight\" sekiz buçuk, yani 08.30'dur."
+  },
+  {
+    "id": "ing-4-5-e07",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What time do you get up?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "It's Monday.",
+      "In the kitchen.",
+      "Yes, I do.",
+      "At seven o'clock."
+    ],
+    "answer": 3,
+    "explanation": "\"What time\" saat kaçta demektir. Saati söyleyerek cevap veririz."
+  },
+  {
+    "id": "ing-4-5-e08",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"weekend\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Hafta sonu",
+      "Hafta içi",
+      "Bütün hafta",
+      "Tatil günü"
+    ],
+    "answer": 0,
+    "explanation": "\"weekend\" hafta sonu demektir; cumartesi ve pazar günlerini kapsar."
+  },
+  {
+    "id": "ing-4-5-e09",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which day comes after Friday?",
+    "choices": [
+      "Thursday",
+      "Sunday",
+      "Saturday",
+      "Monday"
+    ],
+    "answer": 2,
+    "explanation": "Cuma (Friday) gününden sonra cumartesi (Saturday) gelir."
+  },
+  {
+    "id": "ing-4-5-e10",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which day comes before Monday?",
+    "choices": [
+      "Sunday",
+      "Tuesday",
+      "Saturday",
+      "Friday"
+    ],
+    "answer": 0,
+    "explanation": "Pazartesiden (Monday) önce pazar (Sunday) gelir."
+  },
+  {
+    "id": "ing-4-5-e11",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "How many days are there in a week?",
+    "choices": [
+      "Five.",
+      "Seven.",
+      "Six.",
+      "Ten."
+    ],
+    "answer": 1,
+    "explanation": "Bir haftada yedi (seven) gün vardır."
+  },
+  {
+    "id": "ing-4-5-e12",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"today\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Yarın",
+      "Bugün",
+      "Dün",
+      "Her gün"
+    ],
+    "answer": 1,
+    "explanation": "\"today\" bugün demektir."
+  },
+  {
+    "id": "ing-4-5-e13",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I go to school on weekdays.\" cümlesi ne demektir?",
+    "choices": [
+      "Hafta içi okula giderim.",
+      "Hafta sonu okula giderim.",
+      "Her gün okula giderim.",
+      "Okula yürüyerek giderim."
+    ],
+    "answer": 0,
+    "explanation": "\"weekdays\" hafta içi günleri demektir (pazartesiden cumaya)."
+  },
+  {
+    "id": "ing-4-5-e14",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I go to bed at nine o'clock.\" cümlesi ne demektir?",
+    "choices": [
+      "Saat dokuzda yatarım.",
+      "Saat dokuzda kalkarım.",
+      "Dokuz saat uyurum.",
+      "Saat dokuzda okula giderim."
+    ],
+    "answer": 0,
+    "explanation": "\"go to bed\" yatmaya gitmek, \"at nine o'clock\" saat dokuzda demektir."
+  },
+  {
+    "id": "ing-4-5-e15",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What day is it today?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "It's three o'clock.",
+      "It's sunny.",
+      "It's my bag.",
+      "It's Thursday."
+    ],
+    "answer": 3,
+    "explanation": "\"What day\" hangi gün demektir. Günün adını söyleyerek cevap veririz."
+  },
+  {
+    "id": "ing-4-5-e16",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hafta sonu günleri hangileridir?",
+    "choices": [
+      "Monday and Tuesday",
+      "Saturday and Sunday",
+      "Friday and Saturday",
+      "Sunday and Monday"
+    ],
+    "answer": 1,
+    "explanation": "Hafta sonu (weekend) cumartesi (Saturday) ve pazar (Sunday) günleridir."
+  },
+  {
+    "id": "ing-4-5-e17",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"comb my hair\" ne demektir?",
+    "choices": [
+      "Saçımı yıkamak",
+      "Saçımı taramak",
+      "Saçımı kesmek",
+      "Saçımı kurutmak"
+    ],
+    "answer": 1,
+    "explanation": "\"comb\" taramak demektir."
+  },
+  {
+    "id": "ing-4-5-e18",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"tomorrow\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Bugün",
+      "Dün",
+      "Akşam",
+      "Yarın"
+    ],
+    "answer": 3,
+    "explanation": "\"tomorrow\" yarın demektir."
+  },
+  {
+    "id": "ing-4-5-e19",
+    "unit": "ing-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Today is Wednesday. Tomorrow is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "Tuesday",
+      "Friday",
+      "Thursday",
+      "Monday"
+    ],
+    "answer": 2,
+    "explanation": "Çarşambadan (Wednesday) sonra perşembe (Thursday) gelir."
+  },
+  {
+    "id": "ing-4-6-e01",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Fill the glass with water.\" yönergesi ne demektir?",
+    "choices": [
+      "Bardaktaki suyu dök.",
+      "Bardağı yıka.",
+      "Suyu iç.",
+      "Bardağı suyla doldur."
+    ],
+    "answer": 3,
+    "explanation": "\"fill\" doldurmak, \"glass\" bardak demektir."
+  },
+  {
+    "id": "ing-4-6-e02",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Add some salt.\" yönergesi ne demektir?",
+    "choices": [
+      "Biraz şeker ekle.",
+      "Tuzu karıştır.",
+      "Biraz tuz ekle.",
+      "Tuzu dök."
+    ],
+    "answer": 2,
+    "explanation": "\"add\" eklemek, \"salt\" tuz demektir."
+  },
+  {
+    "id": "ing-4-6-e03",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Wait for five minutes.\" yönergesi ne demektir?",
+    "choices": [
+      "Beş dakika bekle.",
+      "Beşe kadar say.",
+      "Beş saat bekle.",
+      "Beş kere karıştır."
+    ],
+    "answer": 0,
+    "explanation": "\"wait\" beklemek, \"minutes\" dakikalar demektir."
+  },
+  {
+    "id": "ing-4-6-e04",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Blow up the balloon.\" yönergesi ne demektir?",
+    "choices": [
+      "Balonu şişir.",
+      "Balonu patlat.",
+      "Balonu bağla.",
+      "Balonu boya."
+    ],
+    "answer": 0,
+    "explanation": "\"blow up\" şişirmek demektir."
+  },
+  {
+    "id": "ing-4-6-e05",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Draw a circle.\" yönergesi ne demektir?",
+    "choices": [
+      "Bir daire çiz.",
+      "Bir kare çiz.",
+      "Bir daire kes.",
+      "Bir çizgi çek."
+    ],
+    "answer": 0,
+    "explanation": "\"draw\" çizmek, \"circle\" daire demektir."
+  },
+  {
+    "id": "ing-4-6-e06",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Take a bottle.\" yönergesi ne demektir?",
+    "choices": [
+      "Bir bardak al.",
+      "Şişeyi aç.",
+      "Şişeyi kapat.",
+      "Bir şişe al."
+    ],
+    "answer": 3,
+    "explanation": "\"take\" almak, \"bottle\" şişe demektir."
+  },
+  {
+    "id": "ing-4-6-e07",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Glue the paper on the box.\" yönergesi ne demektir?",
+    "choices": [
+      "Kâğıdı kutunun içine koy.",
+      "Kâğıdı kutunun altına yapıştır.",
+      "Kâğıdı kutunun üstüne yapıştır.",
+      "Kâğıdı kutunun yanına koy."
+    ],
+    "answer": 2,
+    "explanation": "\"glue\" yapıştırmak, \"on\" üstüne demektir."
+  },
+  {
+    "id": "ing-4-6-e08",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Put the ice in the sun. It ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "freezes",
+      "grows",
+      "melts",
+      "folds"
+    ],
+    "answer": 2,
+    "explanation": "Buz güneşte erir. \"melt\" erimek demektir."
+  },
+  {
+    "id": "ing-4-6-e09",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Put the water in the freezer. It ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "melts",
+      "freezes",
+      "boils",
+      "grows"
+    ],
+    "answer": 1,
+    "explanation": "Su dondurucuda donar. \"freeze\" donmak demektir."
+  },
+  {
+    "id": "ing-4-6-e10",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"magnet\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Mercek",
+      "Pusula",
+      "Mıknatıs",
+      "Pil"
+    ],
+    "answer": 2,
+    "explanation": "\"magnet\" mıknatıs demektir. Mıknatıs demir eşyaları çeker."
+  },
+  {
+    "id": "ing-4-6-e11",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"seed\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Toprak",
+      "Yaprak",
+      "Çiçek",
+      "Tohum"
+    ],
+    "answer": 3,
+    "explanation": "\"seed\" tohum demektir. Tohumu toprağa ekeriz."
+  },
+  {
+    "id": "ing-4-6-e12",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"soil\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Tohum",
+      "Kum",
+      "Toprak",
+      "Taş"
+    ],
+    "answer": 2,
+    "explanation": "\"soil\" toprak demektir. Bitkiler toprakta büyür."
+  },
+  {
+    "id": "ing-4-6-e13",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"sugar\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Tuz",
+      "Şeker",
+      "Un",
+      "Süt"
+    ],
+    "answer": 1,
+    "explanation": "\"sugar\" şeker demektir."
+  },
+  {
+    "id": "ing-4-6-e14",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Plants need ___ to grow.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "salt",
+      "sugar",
+      "oil",
+      "water"
+    ],
+    "answer": 3,
+    "explanation": "Bitkilerin büyümesi için suya (water) ihtiyacı vardır."
+  },
+  {
+    "id": "ing-4-6-e15",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"next to\" ne demektir?",
+    "choices": [
+      "Arkasında",
+      "Altında",
+      "Yanında",
+      "İçinde"
+    ],
+    "answer": 2,
+    "explanation": "\"next to\" yanında demektir: \"The cup is next to the plate.\""
+  },
+  {
+    "id": "ing-4-6-e16",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"The glass is on the table.\" cümlesine göre bardak nerededir?",
+    "choices": [
+      "Masanın üstünde",
+      "Masanın altında",
+      "Masanın yanında",
+      "Masanın arkasında"
+    ],
+    "answer": 0,
+    "explanation": "\"on\" üstünde demektir."
+  },
+  {
+    "id": "ing-4-6-e17",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"The cat is between the boxes.\" cümlesine göre kedi nerededir?",
+    "choices": [
+      "Kutuların arasında",
+      "Kutuların içinde",
+      "Kutuların üstünde",
+      "Kutuların arkasında"
+    ],
+    "answer": 0,
+    "explanation": "\"between\" arasında demektir."
+  },
+  {
+    "id": "ing-4-6-e18",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"near\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Yakınında",
+      "Uzağında",
+      "Üstünde",
+      "İçinde"
+    ],
+    "answer": 0,
+    "explanation": "\"near\" yakınında demektir."
+  },
+  {
+    "id": "ing-4-6-e19",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"result\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sonuç",
+      "Deney",
+      "Soru",
+      "Malzeme"
+    ],
+    "answer": 0,
+    "explanation": "\"result\" sonuç demektir. Deneyin sonunda sonucu gözlemleriz."
+  },
+  {
+    "id": "ing-4-6-e20",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"scientist\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Öğretmen",
+      "Bilim insanı",
+      "Doktor",
+      "Mühendis"
+    ],
+    "answer": 1,
+    "explanation": "\"scientist\" bilim insanı demektir. \"science\" ise bilim demektir."
+  },
+  {
+    "id": "ing-4-6-e21",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Stir the water with a spoon.\" yönergesi ne demektir?",
+    "choices": [
+      "Suyu kaşıkla karıştır.",
+      "Suyu kaşıkla iç.",
+      "Kaşığı suya at.",
+      "Suyu kaşıkla dök."
+    ],
+    "answer": 0,
+    "explanation": "\"stir\" karıştırmak, \"spoon\" kaşık demektir."
+  },
+  {
+    "id": "ing-4-6-e22",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"spoon\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çatal",
+      "Bıçak",
+      "Kaşık",
+      "Tabak"
+    ],
+    "answer": 2,
+    "explanation": "\"spoon\" kaşık demektir."
+  },
+  {
+    "id": "ing-4-6-e23",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Fold the paper in half.\" yönergesi ne demektir?",
+    "choices": [
+      "Kâğıdı ikiye kes.",
+      "Kâğıdı ikiye katla.",
+      "Kâğıdı buruştur.",
+      "Kâğıdı boya."
+    ],
+    "answer": 1,
+    "explanation": "\"fold\" katlamak, \"in half\" ikiye demektir."
+  },
+  {
+    "id": "ing-4-6-e24",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Heat the water.\" yönergesi ne demektir?",
+    "choices": [
+      "Suyu soğut.",
+      "Suyu dondur.",
+      "Suyu ısıt.",
+      "Suyu dök."
+    ],
+    "answer": 2,
+    "explanation": "\"heat\" ısıtmak demektir."
+  },
+  {
+    "id": "ing-4-6-e25",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Deney yaparken öğretmen \"Be careful!\" diyor. Bu ne demektir?",
+    "choices": [
+      "Acele et!",
+      "Dikkatli ol!",
+      "Sessiz ol!",
+      "Yavaş konuş!"
+    ],
+    "answer": 1,
+    "explanation": "\"careful\" dikkatli demektir. \"Be careful!\" \"Dikkatli ol!\" anlamına gelir."
+  },
+  {
+    "id": "ing-4-6-e26",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"First, cut the paper. Then, fold it.\" yönergesine göre önce ne yapılır?",
+    "choices": [
+      "Kâğıt kesilir.",
+      "Kâğıt katlanır.",
+      "Kâğıt boyanır.",
+      "Kâğıt yapıştırılır."
+    ],
+    "answer": 0,
+    "explanation": "\"First\" önce, \"Then\" sonra demektir. Önce kâğıt kesilir, sonra katlanır."
+  },
+  {
+    "id": "ing-4-6-e27",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Paint the box red.\" yönergesi ne demektir?",
+    "choices": [
+      "Kırmızı kutuyu aç.",
+      "Kutuya kırmızı kâğıt koy.",
+      "Kırmızı kutuyu kes.",
+      "Kutuyu kırmızıya boya."
+    ],
+    "answer": 3,
+    "explanation": "\"paint\" boyamak demektir."
+  },
+  {
+    "id": "ing-4-6-e28",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Hold the balloon.\" yönergesi ne demektir?",
+    "choices": [
+      "Balonu tut.",
+      "Balonu bırak.",
+      "Balonu şişir.",
+      "Balonu patlat."
+    ],
+    "answer": 0,
+    "explanation": "\"hold\" tutmak demektir."
+  },
+  {
+    "id": "ing-4-6-e29",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Count to ten.\" yönergesi ne demektir?",
+    "choices": [
+      "On kere zıpla.",
+      "Ona kadar say.",
+      "On dakika bekle.",
+      "On tane al."
+    ],
+    "answer": 1,
+    "explanation": "\"count\" saymak demektir."
+  },
+  {
+    "id": "ing-4-6-e30",
+    "unit": "ing-4-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"ice\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kar",
+      "Su",
+      "Buz",
+      "Buhar"
+    ],
+    "answer": 2,
+    "explanation": "\"ice\" buz demektir. Su donunca buz olur."
+  },
+  {
+    "id": "ing-4-7-e01",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"police officer\" ne demektir?",
+    "choices": [
+      "İtfaiyeci",
+      "Asker",
+      "Şoför",
+      "Polis memuru"
+    ],
+    "answer": 3,
+    "explanation": "\"police officer\" polis memurudur."
+  },
+  {
+    "id": "ing-4-7-e02",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"driver\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Pilot",
+      "Tamirci",
+      "Şoför",
+      "Garson"
+    ],
+    "answer": 2,
+    "explanation": "\"driver\" sürücü, şoför demektir. \"drive\" sürmek demektir."
+  },
+  {
+    "id": "ing-4-7-e03",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"engineer\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Mimar",
+      "Mühendis",
+      "Doktor",
+      "Öğretmen"
+    ],
+    "answer": 1,
+    "explanation": "\"engineer\" mühendis demektir."
+  },
+  {
+    "id": "ing-4-7-e04",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"singer\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Dansçı",
+      "Oyuncu",
+      "Şarkıcı",
+      "Ressam"
+    ],
+    "answer": 2,
+    "explanation": "\"singer\" şarkıcı demektir. \"sing\" şarkı söylemektir."
+  },
+  {
+    "id": "ing-4-7-e05",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"waiter\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Aşçı",
+      "Kasiyer",
+      "Garson",
+      "Fırıncı"
+    ],
+    "answer": 2,
+    "explanation": "\"waiter\" garson demektir. Restoranda yemekleri masaya getirir."
+  },
+  {
+    "id": "ing-4-7-e06",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"builder\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Mühendis",
+      "İnşaat işçisi",
+      "Tamirci",
+      "Bahçıvan"
+    ],
+    "answer": 1,
+    "explanation": "\"builder\" binaları yapan inşaat işçisidir. \"build\" inşa etmek demektir."
+  },
+  {
+    "id": "ing-4-7-e07",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"fisherman\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Denizci",
+      "Balıkçı",
+      "Çiftçi",
+      "Kaptan"
+    ],
+    "answer": 1,
+    "explanation": "\"fisherman\" balıkçı demektir."
+  },
+  {
+    "id": "ing-4-7-e08",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"He drives a bus. He is a ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "pilot",
+      "farmer",
+      "bus driver",
+      "waiter"
+    ],
+    "answer": 2,
+    "explanation": "Otobüs kullanan kişi otobüs şoförüdür: \"bus driver\"."
+  },
+  {
+    "id": "ing-4-7-e09",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"She cuts hair.\" What is her job?",
+    "choices": [
+      "hairdresser",
+      "dentist",
+      "nurse",
+      "baker"
+    ],
+    "answer": 0,
+    "explanation": "Saç kesen kişi kuaför, berberdir: \"hairdresser\"."
+  },
+  {
+    "id": "ing-4-7-e10",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where does a farmer work?",
+    "choices": [
+      "On a farm",
+      "At a hospital",
+      "At a school",
+      "At a restaurant"
+    ],
+    "answer": 0,
+    "explanation": "Çiftçi (farmer) çiftlikte (farm) çalışır."
+  },
+  {
+    "id": "ing-4-7-e11",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where does a waiter work?",
+    "choices": [
+      "At a farm",
+      "At a hospital",
+      "At a fire station",
+      "At a restaurant"
+    ],
+    "answer": 3,
+    "explanation": "Garson (waiter) restoranda çalışır."
+  },
+  {
+    "id": "ing-4-7-e12",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where does a police officer work?",
+    "choices": [
+      "At a bakery",
+      "At a farm",
+      "At a police station",
+      "At a school"
+    ],
+    "answer": 2,
+    "explanation": "Polis memuru (police officer) karakolda (police station) çalışır."
+  },
+  {
+    "id": "ing-4-7-e13",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dişi ağrıyan bir kişi kime gider?",
+    "choices": [
+      "farmer",
+      "postman",
+      "chef",
+      "dentist"
+    ],
+    "answer": 3,
+    "explanation": "Diş hekimi (dentist) dişlerimizi tedavi eder."
+  },
+  {
+    "id": "ing-4-7-e14",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evimize mektupları kim getirir?",
+    "choices": [
+      "dentist",
+      "vet",
+      "chef",
+      "postman"
+    ],
+    "answer": 3,
+    "explanation": "Postacı (postman) mektupları evlere getirir."
+  },
+  {
+    "id": "ing-4-7-e15",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What do you want to be?\" sorusu ne demektir?",
+    "choices": [
+      "Ne yapıyorsun?",
+      "Ne olmak istiyorsun?",
+      "Ne istiyorsun?",
+      "Mesleğin ne?"
+    ],
+    "answer": 1,
+    "explanation": "\"want to be\" olmak istemek demektir. Gelecekte hangi mesleği seçeceğimizi sorar."
+  },
+  {
+    "id": "ing-4-7-e16",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"I want to be a doctor.\" cümlesi ne demektir?",
+    "choices": [
+      "Ben bir doktorum.",
+      "Doktora gitmek istiyorum.",
+      "Doktorları severim.",
+      "Doktor olmak istiyorum."
+    ],
+    "answer": 3,
+    "explanation": "\"I want to be ...\" \"... olmak istiyorum\" demektir."
+  },
+  {
+    "id": "ing-4-7-e17",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What is your job?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "I'm ten.",
+      "I'm a teacher.",
+      "I'm fine.",
+      "I'm from Spain."
+    ],
+    "answer": 1,
+    "explanation": "\"job\" meslek demektir. Mesleğimizi söyleyerek cevap veririz."
+  },
+  {
+    "id": "ing-4-7-e18",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"He fixes cars.\" What is his job?",
+    "choices": [
+      "pilot",
+      "singer",
+      "mechanic",
+      "dentist"
+    ],
+    "answer": 2,
+    "explanation": "Arabaları tamir eden kişi tamircidir: \"mechanic\". \"fix\" tamir etmek demektir."
+  },
+  {
+    "id": "ing-4-7-e19",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"She makes bread and cakes.\" What is her job?",
+    "choices": [
+      "baker",
+      "farmer",
+      "nurse",
+      "driver"
+    ],
+    "answer": 0,
+    "explanation": "Ekmek ve pasta yapan kişi fırıncıdır: \"baker\"."
+  },
+  {
+    "id": "ing-4-7-e20",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What does a farmer do?",
+    "choices": [
+      "He flies planes.",
+      "He fixes cars.",
+      "He teaches students.",
+      "He grows vegetables."
+    ],
+    "answer": 3,
+    "explanation": "Çiftçi (farmer) sebze ve meyve yetiştirir: \"He grows vegetables.\""
+  },
+  {
+    "id": "ing-4-7-e21",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What does a firefighter do?",
+    "choices": [
+      "He cooks meals.",
+      "He delivers letters.",
+      "He sells bread.",
+      "He puts out fires."
+    ],
+    "answer": 3,
+    "explanation": "İtfaiyeci (firefighter) yangın söndürür. \"put out\" söndürmek demektir."
+  },
+  {
+    "id": "ing-4-7-e22",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What does a teacher do?",
+    "choices": [
+      "She helps sick animals.",
+      "She drives a bus.",
+      "She sells fish.",
+      "She teaches students."
+    ],
+    "answer": 3,
+    "explanation": "Öğretmen (teacher) öğrencilere ders verir."
+  },
+  {
+    "id": "ing-4-7-e23",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"job\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Okul",
+      "Meslek",
+      "Maaş",
+      "Ofis"
+    ],
+    "answer": 1,
+    "explanation": "\"job\" meslek, iş demektir. \"What's your job?\" \"Mesleğin ne?\" anlamına gelir."
+  },
+  {
+    "id": "ing-4-7-e24",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Where does a pilot work?",
+    "choices": [
+      "At a hospital",
+      "At a bakery",
+      "At an airport",
+      "At a farm"
+    ],
+    "answer": 2,
+    "explanation": "Pilot (pilot) havalimanında (airport) çalışır ve uçak uçurur."
+  },
+  {
+    "id": "ing-4-7-e25",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"actor\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Oyuncu",
+      "Şarkıcı",
+      "Yazar",
+      "Ressam"
+    ],
+    "answer": 0,
+    "explanation": "\"actor\" film ya da tiyatro oyuncusudur."
+  },
+  {
+    "id": "ing-4-7-e26",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"dancer\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Şarkıcı",
+      "Oyuncu",
+      "Sporcu",
+      "Dansçı"
+    ],
+    "answer": 3,
+    "explanation": "\"dancer\" dansçı demektir. \"dance\" dans etmektir."
+  },
+  {
+    "id": "ing-4-7-e27",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Is she a nurse?\" \"No, she isn't. She is a doctor.\" Bu kadının mesleği nedir?",
+    "choices": [
+      "Hemşire",
+      "Doktor",
+      "Öğretmen",
+      "Veteriner"
+    ],
+    "answer": 1,
+    "explanation": "\"No, she isn't.\" hemşire olmadığını, \"She is a doctor.\" doktor olduğunu söyler."
+  },
+  {
+    "id": "ing-4-7-e28",
+    "unit": "ing-4-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"shop assistant\" ne demektir?",
+    "choices": [
+      "Mağaza sahibi",
+      "Müşteri",
+      "Kasa",
+      "Satış görevlisi"
+    ],
+    "answer": 3,
+    "explanation": "\"shop assistant\" mağazada müşterilere yardım eden satış görevlisidir."
+  },
+  {
+    "id": "ing-4-8-e01",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"raincoat\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Şemsiye",
+      "Yağmurluk",
+      "Çizme",
+      "Mont"
+    ],
+    "answer": 1,
+    "explanation": "\"raincoat\" yağmurluk demektir. \"rain\" yağmur, \"coat\" mont demektir."
+  },
+  {
+    "id": "ing-4-8-e02",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"sandals\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çizme",
+      "Terlik",
+      "Sandalet",
+      "Çorap"
+    ],
+    "answer": 2,
+    "explanation": "\"sandals\" sandalet demektir. Yazın sandalet giyeriz."
+  },
+  {
+    "id": "ing-4-8-e03",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"jeans\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Etek",
+      "Kot pantolon",
+      "Şort",
+      "Eşofman"
+    ],
+    "answer": 1,
+    "explanation": "\"jeans\" kot pantolon demektir."
+  },
+  {
+    "id": "ing-4-8-e04",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"swimsuit\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Pijama",
+      "Yağmurluk",
+      "Mayo",
+      "Elbise"
+    ],
+    "answer": 2,
+    "explanation": "\"swimsuit\" mayo demektir. Denize girerken mayo giyeriz."
+  },
+  {
+    "id": "ing-4-8-e05",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"It's cold and snowy. Wear your ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "sandals",
+      "shorts",
+      "swimsuit",
+      "boots"
+    ],
+    "answer": 3,
+    "explanation": "Karlı ve soğuk havada çizme (boots) giyeriz."
+  },
+  {
+    "id": "ing-4-8-e06",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"It's very sunny. Put on your ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "sunglasses",
+      "raincoat",
+      "gloves",
+      "scarf"
+    ],
+    "answer": 0,
+    "explanation": "Güneşli havada gözlerimizi korumak için güneş gözlüğü (sunglasses) takarız."
+  },
+  {
+    "id": "ing-4-8-e07",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"foggy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sisli",
+      "Fırtınalı",
+      "Bulutlu",
+      "Rüzgârlı"
+    ],
+    "answer": 0,
+    "explanation": "\"foggy\" sisli demektir. Sisli havada uzağı göremeyiz."
+  },
+  {
+    "id": "ing-4-8-e08",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"stormy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sisli",
+      "Fırtınalı",
+      "Güneşli",
+      "Karlı"
+    ],
+    "answer": 1,
+    "explanation": "\"stormy\" fırtınalı demektir."
+  },
+  {
+    "id": "ing-4-8-e09",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I'm cold.\" cümlesi ne demektir?",
+    "choices": [
+      "Hastayım.",
+      "Sıcakladım.",
+      "Yorgunum.",
+      "Üşüyorum."
+    ],
+    "answer": 3,
+    "explanation": "\"cold\" soğuk demektir. \"I'm cold.\" \"Üşüyorum.\" anlamına gelir."
+  },
+  {
+    "id": "ing-4-8-e10",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Take off your coat.\" yönergesi ne demektir?",
+    "choices": [
+      "Montunu çıkar.",
+      "Montunu giy.",
+      "Montunu as.",
+      "Montunu getir."
+    ],
+    "answer": 0,
+    "explanation": "\"take off\" çıkarmak demektir."
+  },
+  {
+    "id": "ing-4-8-e11",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which season comes after winter?",
+    "choices": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "answer": 0,
+    "explanation": "Kıştan (winter) sonra ilkbahar (spring) gelir."
+  },
+  {
+    "id": "ing-4-8-e12",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'de en sıcak mevsim hangisidir?",
+    "choices": [
+      "summer",
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "answer": 0,
+    "explanation": "Ülkemizde en sıcak mevsim yazdır (summer)."
+  },
+  {
+    "id": "ing-4-8-e13",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"autumn\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sonbahar",
+      "İlkbahar",
+      "Yaz",
+      "Kış"
+    ],
+    "answer": 0,
+    "explanation": "\"autumn\" sonbahar demektir."
+  },
+  {
+    "id": "ing-4-8-e14",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Don't forget your gloves!\" cümlesi ne demektir?",
+    "choices": [
+      "Eldivenlerini çıkar!",
+      "Eldivenlerini kaybetme!",
+      "Eldivenlerini yıka!",
+      "Eldivenlerini unutma!"
+    ],
+    "answer": 3,
+    "explanation": "\"forget\" unutmak demektir. \"Don't forget\" \"unutma\" anlamına gelir."
+  },
+  {
+    "id": "ing-4-8-e15",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"cool\" kelimesi hava için kullanıldığında ne demektir?",
+    "choices": [
+      "Sıcak",
+      "Kavurucu",
+      "Dondurucu",
+      "Serin"
+    ],
+    "answer": 3,
+    "explanation": "Hava için \"cool\" serin demektir. Ne çok sıcak ne çok soğuktur."
+  },
+  {
+    "id": "ing-4-8-e16",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"wet\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Islak",
+      "Kuru",
+      "Temiz",
+      "Kirli"
+    ],
+    "answer": 0,
+    "explanation": "\"wet\" ıslak demektir. Zıt anlamlısı \"dry\" (kuru) kelimesidir."
+  },
+  {
+    "id": "ing-4-8-e17",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi yazın giyilir?",
+    "choices": [
+      "coat",
+      "gloves",
+      "boots",
+      "T-shirt"
+    ],
+    "answer": 3,
+    "explanation": "Yazın hava sıcaktır; tişört (T-shirt) giyeriz."
+  },
+  {
+    "id": "ing-4-8-e18",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"belt\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kravat",
+      "Cüzdan",
+      "Atkı",
+      "Kemer"
+    ],
+    "answer": 3,
+    "explanation": "\"belt\" kemer demektir."
+  },
+  {
+    "id": "ing-4-8-e19",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisini başımıza takarız?",
+    "choices": [
+      "socks",
+      "hat",
+      "shorts",
+      "skirt"
+    ],
+    "answer": 1,
+    "explanation": "Şapka (hat) başa takılır."
+  },
+  {
+    "id": "ing-4-8-e20",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisini ayağımıza giyeriz?",
+    "choices": [
+      "hat",
+      "scarf",
+      "sweater",
+      "socks"
+    ],
+    "answer": 3,
+    "explanation": "Çorap (socks) ayağa giyilir."
+  },
+  {
+    "id": "ing-4-8-e21",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"It's raining.\" cümlesi ne demektir?",
+    "choices": [
+      "Kar yağıyor.",
+      "Yağmur yağıyor.",
+      "Hava güneşli.",
+      "Rüzgâr esiyor."
+    ],
+    "answer": 1,
+    "explanation": "\"rain\" yağmur yağmak demektir."
+  },
+  {
+    "id": "ing-4-8-e22",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"It's snowing.\" cümlesi ne demektir?",
+    "choices": [
+      "Yağmur yağıyor.",
+      "Hava soğuk.",
+      "Hava bulutlu.",
+      "Kar yağıyor."
+    ],
+    "answer": 3,
+    "explanation": "\"snow\" kar yağmak demektir."
+  },
+  {
+    "id": "ing-4-8-e23",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"season\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Ay",
+      "Mevsim",
+      "Hafta",
+      "Hava durumu"
+    ],
+    "answer": 1,
+    "explanation": "\"season\" mevsim demektir. Bir yılda dört mevsim vardır."
+  },
+  {
+    "id": "ing-4-8-e24",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What's the weather like in Antalya?\" \"It's hot and sunny.\" Antalya'da hava nasıldır?",
+    "choices": [
+      "Sıcak ve güneşli",
+      "Soğuk ve karlı",
+      "Serin ve rüzgârlı",
+      "Yağmurlu ve bulutlu"
+    ],
+    "answer": 0,
+    "explanation": "\"hot\" sıcak, \"sunny\" güneşli demektir."
+  },
+  {
+    "id": "ing-4-8-e25",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"It's cold. I'm wearing a coat, a scarf and ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "shorts",
+      "sandals",
+      "gloves",
+      "a swimsuit"
+    ],
+    "answer": 2,
+    "explanation": "Soğuk havada mont ve atkının yanında eldiven (gloves) giyeriz."
+  },
+  {
+    "id": "ing-4-8-e26",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"My shoes are new.\" cümlesi ne demektir?",
+    "choices": [
+      "Ayakkabılarım yeni.",
+      "Ayakkabılarım eski.",
+      "Yeni ayakkabı istiyorum.",
+      "Ayakkabılarım büyük."
+    ],
+    "answer": 0,
+    "explanation": "\"new\" yeni demektir."
+  },
+  {
+    "id": "ing-4-8-e27",
+    "unit": "ing-4-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which season comes after summer?",
+    "choices": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "answer": 1,
+    "explanation": "Yazdan (summer) sonra sonbahar (autumn) gelir."
+  },
+  {
+    "id": "ing-4-9-e01",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"straight hair\" ne demektir?",
+    "choices": [
+      "Kıvırcık saç",
+      "Kısa saç",
+      "Düz saç",
+      "Uzun saç"
+    ],
+    "answer": 2,
+    "explanation": "\"straight\" düz demektir. \"curly\" ise kıvırcıktır."
+  },
+  {
+    "id": "ing-4-9-e02",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"blond hair\" ne demektir?",
+    "choices": [
+      "Siyah saç",
+      "Sarı saç",
+      "Kızıl saç",
+      "Kahverengi saç"
+    ],
+    "answer": 1,
+    "explanation": "\"blond\" sarı saç rengi için kullanılır."
+  },
+  {
+    "id": "ing-4-9-e03",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"beard\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Bıyık",
+      "Kaş",
+      "Sakal",
+      "Saç"
+    ],
+    "answer": 2,
+    "explanation": "\"beard\" sakal demektir."
+  },
+  {
+    "id": "ing-4-9-e04",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"moustache\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sakal",
+      "Bıyık",
+      "Kaş",
+      "Kirpik"
+    ],
+    "answer": 1,
+    "explanation": "\"moustache\" bıyık demektir."
+  },
+  {
+    "id": "ing-4-9-e05",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"He wears glasses.\" cümlesi ne demektir?",
+    "choices": [
+      "Gözlük satar.",
+      "Gözleri mavidir.",
+      "Bardak taşır.",
+      "Gözlük takar."
+    ],
+    "answer": 3,
+    "explanation": "\"wear\" takmak, giymek; \"glasses\" gözlük demektir."
+  },
+  {
+    "id": "ing-4-9-e06",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"best friend\" ne demektir?",
+    "choices": [
+      "Yeni arkadaş",
+      "Sınıf arkadaşı",
+      "Eski arkadaş",
+      "En iyi arkadaş"
+    ],
+    "answer": 3,
+    "explanation": "\"best\" en iyi, \"friend\" arkadaş demektir."
+  },
+  {
+    "id": "ing-4-9-e07",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"friendly\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Utangaç",
+      "Kızgın",
+      "Arkadaş canlısı",
+      "Tembel"
+    ],
+    "answer": 2,
+    "explanation": "\"friendly\" arkadaş canlısı, cana yakın demektir."
+  },
+  {
+    "id": "ing-4-9-e08",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"kind\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kaba",
+      "Komik",
+      "Güçlü",
+      "Nazik"
+    ],
+    "answer": 3,
+    "explanation": "\"kind\" nazik, iyi kalpli demektir."
+  },
+  {
+    "id": "ing-4-9-e09",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Has she got a bike?\" sorusuna hangisi doğru olumlu cevaptır?",
+    "choices": [
+      "Yes, she is.",
+      "Yes, she can.",
+      "Yes, she has.",
+      "Yes, she does."
+    ],
+    "answer": 2,
+    "explanation": "\"Has she got ...?\" sorusuna \"Yes, she has.\" ya da \"No, she hasn't.\" diye cevap veririz."
+  },
+  {
+    "id": "ing-4-9-e10",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Has he got brown eyes?\" sorusuna hangisi doğru olumsuz cevaptır?",
+    "choices": [
+      "No, he isn't.",
+      "No, he hasn't.",
+      "No, he can't.",
+      "No, he doesn't."
+    ],
+    "answer": 1,
+    "explanation": "\"Has he got ...?\" sorusuna olumsuz cevap \"No, he hasn't.\" olur."
+  },
+  {
+    "id": "ing-4-9-e11",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"She ___ got long hair.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "have",
+      "is",
+      "are",
+      "has"
+    ],
+    "answer": 3,
+    "explanation": "\"she, he, it\" ile \"has got\" kullanırız: \"She has got long hair.\""
+  },
+  {
+    "id": "ing-4-9-e12",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I ___ got a skateboard.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "has",
+      "am",
+      "have",
+      "is"
+    ],
+    "answer": 2,
+    "explanation": "\"I, you, we, they\" ile \"have got\" kullanırız: \"I have got a skateboard.\""
+  },
+  {
+    "id": "ing-4-9-e13",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"short hair\" ne demektir?",
+    "choices": [
+      "Uzun saç",
+      "Kısa saç",
+      "Düz saç",
+      "Sarı saç"
+    ],
+    "answer": 1,
+    "explanation": "\"short\" kısa, \"hair\" saç demektir."
+  },
+  {
+    "id": "ing-4-9-e14",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"He is tall and slim.\" cümlesine göre bu kişi nasıldır?",
+    "choices": [
+      "Kısa boylu ve ince",
+      "Uzun boylu ve güçlü",
+      "Kısa boylu ve genç",
+      "Uzun boylu ve ince"
+    ],
+    "answer": 3,
+    "explanation": "\"tall\" uzun boylu, \"slim\" ince demektir."
+  },
+  {
+    "id": "ing-4-9-e15",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"My friend has got green eyes.\" Arkadaşının gözleri ne renktir?",
+    "choices": [
+      "Mavi",
+      "Kahverengi",
+      "Yeşil",
+      "Siyah"
+    ],
+    "answer": 2,
+    "explanation": "\"green\" yeşil demektir."
+  },
+  {
+    "id": "ing-4-9-e16",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Whose\" kelimesi ne demektir?",
+    "choices": [
+      "Kim",
+      "Ne",
+      "Kimin",
+      "Nerede"
+    ],
+    "answer": 2,
+    "explanation": "\"Whose\" sahiplik sorar ve \"kimin\" demektir: \"Whose bag is this?\""
+  },
+  {
+    "id": "ing-4-9-e17",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"He is old. He has got white hair.\" Bu cümleler kimi anlatıyor olabilir?",
+    "choices": [
+      "Küçük bir çocuğu",
+      "Yaşlı bir adamı",
+      "Genç bir kızı",
+      "Bir bebeği"
+    ],
+    "answer": 1,
+    "explanation": "\"old\" yaşlı, \"white hair\" beyaz saç demektir."
+  },
+  {
+    "id": "ing-4-9-e18",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Selin is short. She has got curly black hair and brown eyes.\" Hangisi Selin için doğrudur?",
+    "choices": [
+      "Uzun boyludur.",
+      "Gözleri mavidir.",
+      "Saçı düz ve sarıdır.",
+      "Saçı kıvırcık ve siyahtır."
+    ],
+    "answer": 3,
+    "explanation": "\"curly black hair\" kıvırcık siyah saç demektir. Selin kısa boyludur ve gözleri kahverengidir."
+  },
+  {
+    "id": "ing-4-9-e19",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"What does she look like?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "She is tall and has got long hair.",
+      "She likes reading.",
+      "She is from Italy.",
+      "She is fine."
+    ],
+    "answer": 0,
+    "explanation": "\"What does she look like?\" dış görünüşü sorar. Boy ve saç gibi özellikleri söyleriz."
+  },
+  {
+    "id": "ing-4-9-e20",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"What colour are his eyes?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "It's brown.",
+      "He's brown.",
+      "They're tall.",
+      "They're brown."
+    ],
+    "answer": 3,
+    "explanation": "\"eyes\" çoğuldur; bu yüzden \"They're brown.\" deriz."
+  },
+  {
+    "id": "ing-4-9-e21",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"skateboard\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kaykay",
+      "Paten",
+      "Kızak",
+      "Bisiklet"
+    ],
+    "answer": 0,
+    "explanation": "\"skateboard\" kaykay demektir."
+  },
+  {
+    "id": "ing-4-9-e22",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"She is my classmate.\" cümlesi ne demektir?",
+    "choices": [
+      "O benim öğretmenim.",
+      "O benim kuzenim.",
+      "O benim komşum.",
+      "O benim sınıf arkadaşım."
+    ],
+    "answer": 3,
+    "explanation": "\"classmate\" sınıf arkadaşı demektir."
+  },
+  {
+    "id": "ing-4-9-e23",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"wavy hair\" ne demektir?",
+    "choices": [
+      "Düz saç",
+      "Kısa saç",
+      "Dalgalı saç",
+      "Açık renk saç"
+    ],
+    "answer": 2,
+    "explanation": "\"wavy\" dalgalı demektir. Saç türleri: straight (düz), wavy (dalgalı), curly (kıvırcık)."
+  },
+  {
+    "id": "ing-4-9-e24",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"He has got a big nose and small ears.\" cümlesine göre hangisi doğrudur?",
+    "choices": [
+      "Burnu büyük, kulakları küçük.",
+      "Burnu küçük, kulakları büyük.",
+      "Burnu ve kulakları büyük.",
+      "Gözleri büyük, ağzı küçük."
+    ],
+    "answer": 0,
+    "explanation": "\"big\" büyük, \"small\" küçük; \"nose\" burun, \"ears\" kulaklar demektir."
+  },
+  {
+    "id": "ing-4-9-e25",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"pet\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Evcil hayvan",
+      "Vahşi hayvan",
+      "Oyuncak",
+      "Arkadaş"
+    ],
+    "answer": 0,
+    "explanation": "\"pet\" evde beslediğimiz evcil hayvandır. Kedi ve köpek birer \"pet\" olabilir."
+  },
+  {
+    "id": "ing-4-9-e26",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"This is my friend's dog.\" cümlesi ne demektir?",
+    "choices": [
+      "Bu benim köpeğim.",
+      "Bu arkadaşımın köpeği.",
+      "Arkadaşım köpekleri sever.",
+      "Bu köpek benim arkadaşım."
+    ],
+    "answer": 1,
+    "explanation": "\"my friend's\" arkadaşımın demektir. \"'s\" sahiplik bildirir."
+  },
+  {
+    "id": "ing-4-9-e27",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"helpful\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çalışkan",
+      "Neşeli",
+      "Utangaç",
+      "Yardımsever"
+    ],
+    "answer": 3,
+    "explanation": "\"helpful\" yardımsever demektir. \"help\" yardım etmektir."
+  },
+  {
+    "id": "ing-4-9-e28",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"hardworking\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Tembel",
+      "Yardımsever",
+      "Çalışkan",
+      "Sakin"
+    ],
+    "answer": 2,
+    "explanation": "\"hardworking\" çalışkan demektir."
+  },
+  {
+    "id": "ing-4-9-e29",
+    "unit": "ing-4-9",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Emre has got a ball and a kite, but he hasn't got a bike.\" Emre'nin neyi yoktur?",
+    "choices": [
+      "Topu",
+      "Bisikleti",
+      "Uçurtması",
+      "Hiçbir oyuncağı"
+    ],
+    "answer": 1,
+    "explanation": "\"hasn't got\" \"... yok\" demektir. Emre'nin bisikleti yoktur."
+  },
+  {
+    "id": "ing-4-10-e01",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"olives\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Üzüm",
+      "Kiraz",
+      "Zeytin",
+      "Ceviz"
+    ],
+    "answer": 2,
+    "explanation": "\"olives\" zeytinler demektir. Kahvaltıda zeytin yeriz."
+  },
+  {
+    "id": "ing-4-10-e02",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"jam\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Bal",
+      "Tereyağı",
+      "Reçel",
+      "Peynir"
+    ],
+    "answer": 2,
+    "explanation": "\"jam\" reçel demektir. Çilek reçeli \"strawberry jam\"dir."
+  },
+  {
+    "id": "ing-4-10-e03",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"rice\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Makarna",
+      "Mercimek",
+      "Pirinç",
+      "Un"
+    ],
+    "answer": 2,
+    "explanation": "\"rice\" pirinç demektir. Pilav pirinçten yapılır."
+  },
+  {
+    "id": "ing-4-10-e04",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"meat\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Et",
+      "Balık",
+      "Tavuk",
+      "Süt"
+    ],
+    "answer": 0,
+    "explanation": "\"meat\" et demektir."
+  },
+  {
+    "id": "ing-4-10-e05",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"cucumber\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Domates",
+      "Havuç",
+      "Biber",
+      "Salatalık"
+    ],
+    "answer": 3,
+    "explanation": "\"cucumber\" salatalık demektir."
+  },
+  {
+    "id": "ing-4-10-e06",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Enjoy your meal!\" sözü ne demektir?",
+    "choices": [
+      "Elinize sağlık!",
+      "Hoş geldiniz!",
+      "Afiyet olsun!",
+      "Kolay gelsin!"
+    ],
+    "answer": 2,
+    "explanation": "Yemek yiyen birine \"Enjoy your meal!\" (Afiyet olsun!) deriz."
+  },
+  {
+    "id": "ing-4-10-e07",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"It's delicious!\" cümlesi ne demektir?",
+    "choices": [
+      "Çok sıcak!",
+      "Çok lezzetli!",
+      "Çok tuzlu!",
+      "Çok pahalı!"
+    ],
+    "answer": 1,
+    "explanation": "\"delicious\" lezzetli demektir."
+  },
+  {
+    "id": "ing-4-10-e08",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Can I have some juice, please?\" sorusu ne demektir?",
+    "choices": [
+      "Meyve suyu sever misin?",
+      "Meyve suyu nerede?",
+      "Biraz meyve suyu ister misin?",
+      "Biraz meyve suyu alabilir miyim lütfen?"
+    ],
+    "answer": 3,
+    "explanation": "\"Can I have ...?\" bir şey isterken kullanılır. \"juice\" meyve suyudur."
+  },
+  {
+    "id": "ing-4-10-e09",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What would you like?\" sorusu ne demektir?",
+    "choices": [
+      "Ne seversin?",
+      "Ne istersin?",
+      "Ne yiyorsun?",
+      "Ne pişiriyorsun?"
+    ],
+    "answer": 1,
+    "explanation": "\"would like\" istemek demektir. Kibarca ne istediğimizi sorar."
+  },
+  {
+    "id": "ing-4-10-e10",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"fork\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kaşık",
+      "Çatal",
+      "Bıçak",
+      "Tabak"
+    ],
+    "answer": 1,
+    "explanation": "\"fork\" çatal demektir."
+  },
+  {
+    "id": "ing-4-10-e11",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"knife\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çatal",
+      "Kaşık",
+      "Bardak",
+      "Bıçak"
+    ],
+    "answer": 3,
+    "explanation": "\"knife\" bıçak demektir."
+  },
+  {
+    "id": "ing-4-10-e12",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"plate\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Bardak",
+      "Kâse",
+      "Tencere",
+      "Tabak"
+    ],
+    "answer": 3,
+    "explanation": "\"plate\" tabak demektir."
+  },
+  {
+    "id": "ing-4-10-e13",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I'm full.\" cümlesi ne demektir?",
+    "choices": [
+      "Tokum.",
+      "Açım.",
+      "Susadım.",
+      "Yorgunum."
+    ],
+    "answer": 0,
+    "explanation": "\"full\" tok demektir. \"hungry\" ise aç demektir."
+  },
+  {
+    "id": "ing-4-10-e14",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Do you want some water?\" sorusuna verilen \"No, thanks.\" cevabı ne demektir?",
+    "choices": [
+      "Evet, lütfen.",
+      "Rica ederim.",
+      "Hayır, teşekkürler.",
+      "Afiyet olsun."
+    ],
+    "answer": 2,
+    "explanation": "\"No, thanks.\" bir ikramı kibarca reddederken söylenir."
+  },
+  {
+    "id": "ing-4-10-e15",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir sebzedir?",
+    "choices": [
+      "carrot",
+      "apple",
+      "cheese",
+      "milk"
+    ],
+    "answer": 0,
+    "explanation": "Havuç (carrot) bir sebzedir. Elma meyve, peynir ve süt ise süt ürünüdür."
+  },
+  {
+    "id": "ing-4-10-e16",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I eat eggs, cheese and olives for breakfast.\" Bu kişi kahvaltıda ne yer?",
+    "choices": [
+      "Yumurta, bal ve tereyağı",
+      "Peynir, reçel ve ekmek",
+      "Yumurta, peynir ve zeytin",
+      "Çorba, peynir ve zeytin"
+    ],
+    "answer": 2,
+    "explanation": "\"eggs\" yumurta, \"cheese\" peynir, \"olives\" zeytin demektir."
+  },
+  {
+    "id": "ing-4-10-e17",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"a glass of milk\" ne demektir?",
+    "choices": [
+      "Bir şişe süt",
+      "Bir bardak süt",
+      "Bir kâse süt",
+      "Biraz süt"
+    ],
+    "answer": 1,
+    "explanation": "\"a glass of\" bir bardak demektir."
+  },
+  {
+    "id": "ing-4-10-e18",
+    "unit": "ing-4-10",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"a bowl of soup\" ne demektir?",
+    "choices": [
+      "Bir tabak çorba",
+      "Bir kâse çorba",
+      "Bir kaşık çorba",
+      "Bir tencere çorba"
+    ],
+    "answer": 1,
+    "explanation": "\"bowl\" kâse demektir. \"a bowl of soup\" bir kâse çorbadır."
+  }
+]

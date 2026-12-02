@@ -37,7 +37,9 @@ function ActiveGame({ gameId }: { gameId: string }) {
   const playablePool = useGradePool(subjectId, grade);
   const deck = useMemo(() => {
     if (!config || !fullPool) return null;
-    const ids = config.deckIds ?? buildDeckIds(fullPool, { unitIds: config.unitIds, types: gameTypes(game, config.settings), seed: config.seed });
+    const ids =
+      config.deckIds ??
+      buildDeckIds(fullPool, { unitIds: config.unitIds, types: gameTypes(game, config.settings), seed: config.seed, seen: getSeen(memoryScope(config.subjectId, config.grade, config.section)) });
     return deckFromIds(fullPool, ids, config.seed);
   }, [config, fullPool, game]);
 

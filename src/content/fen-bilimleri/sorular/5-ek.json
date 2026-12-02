@@ -1,0 +1,2813 @@
+[
+  {
+    "id": "fen-5-1-e01",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Güneş hangi hâldeki maddelerden oluşur?",
+    "choices": [
+      "Gaz",
+      "Sıvı",
+      "Katı"
+    ],
+    "answer": 0,
+    "explanation": "Güneş, çok sıcak gazlardan oluşan bir yıldızdır. Katı bir yüzeyi yoktur."
+  },
+  {
+    "id": "fen-5-1-e02",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güneş'in Dünya için önemi hangisidir?",
+    "choices": [
+      "Dünya'nın tek doğal uydusudur",
+      "Dünya'dan daha küçüktür",
+      "Dünya'nın etrafında dolanır",
+      "Dünya'nın ısı ve ışık kaynağıdır"
+    ],
+    "answer": 3,
+    "explanation": "Güneş, Dünya'daki canlıların yaşaması için gerekli ısı ve ışığın kaynağıdır. Bitkiler Güneş ışığıyla besin üretir."
+  },
+  {
+    "id": "fen-5-1-e03",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneş'in çapı Dünya'nın çapının yaklaşık kaç katıdır?",
+    "choices": [
+      "4",
+      "1000",
+      "109",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Güneş'in çapı Dünya'nın çapının yaklaşık 109 katıdır. Güneş'in içine bir milyondan fazla Dünya sığabilir."
+  },
+  {
+    "id": "fen-5-1-e04",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ay'ın çapı Dünya'nın çapının yaklaşık ne kadarıdır?",
+    "choices": [
+      "Dörtte biri",
+      "Onda biri",
+      "İki katı",
+      "Yarısı"
+    ],
+    "answer": 0,
+    "explanation": "Ay'ın çapı Dünya'nın çapının yaklaşık dörtte biri kadardır. Ay, Dünya'dan küçüktür."
+  },
+  {
+    "id": "fen-5-1-e05",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ay'da hava küre (atmosfer) bulunmamasının bir sonucu hangisidir?",
+    "choices": [
+      "Sert rüzgârlar eser",
+      "Sık sık yağmur yağar",
+      "Ses yayılmaz",
+      "Gökyüzü gündüz mavi görünür"
+    ],
+    "answer": 2,
+    "explanation": "Sesin yayılması için hava gibi bir ortam gerekir. Ay'da hava olmadığı için ses yayılmaz; rüzgâr ve yağmur da oluşmaz."
+  },
+  {
+    "id": "fen-5-1-e06",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ay'da gece ile gündüz arasındaki sıcaklık farkı neden çok fazladır?",
+    "choices": [
+      "Ay'da çok fazla su bulunduğu için",
+      "Ay'ın kendi ışığını ürettiği için",
+      "Ay'ın Güneş'e Dünya'dan daha yakın olduğu için",
+      "Isıyı tutacak bir hava küresi olmadığı için"
+    ],
+    "answer": 3,
+    "explanation": "Dünya'da hava küre bir örtü gibi ısıyı tutar. Ay'da hava küre olmadığı için gündüz çok ısınır, gece hızla soğur."
+  },
+  {
+    "id": "fen-5-1-e07",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ay, Dünya etrafındaki bir dolanımını yaklaşık kaç günde tamamlar?",
+    "choices": [
+      "365",
+      "27,3",
+      "1",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Ay, Dünya etrafındaki bir dolanımını yaklaşık 27,3 günde tamamlar."
+  },
+  {
+    "id": "fen-5-1-e08",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ay'ın kendi ekseni etrafında dönme süresi ile Dünya etrafında dolanma süresi için ne söylenebilir?",
+    "choices": [
+      "Birbirine eşittir",
+      "Dönme süresi daha uzundur",
+      "Aralarında bir ilişki yoktur",
+      "Dolanma süresi daha uzundur"
+    ],
+    "answer": 0,
+    "explanation": "Ay'ın kendi etrafında dönme süresi ile Dünya etrafında dolanma süresi eşittir. Bu yüzden Dünya'dan Ay'ın hep aynı yüzü görülür."
+  },
+  {
+    "id": "fen-5-1-e09",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ay'ın evreleri bir döngüyü yaklaşık kaç günde tamamlar?",
+    "choices": [
+      "365",
+      "1",
+      "7",
+      "29,5"
+    ],
+    "answer": 3,
+    "explanation": "Yeni aydan bir sonraki yeni aya kadar yaklaşık 29,5 gün geçer. Ay evreleri bu sürede bir döngüyü tamamlar."
+  },
+  {
+    "id": "fen-5-1-e10",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ay'ın ince bir yay biçiminde göründüğü ara evreye ne denir?",
+    "choices": [
+      "Dolunay",
+      "Son dördün",
+      "Hilal",
+      "İlk dördün"
+    ],
+    "answer": 2,
+    "explanation": "Ay'ın ince bir yay gibi göründüğü evreye hilal denir. Hilal, yeni aydan sonra ve yeni aydan önce görülür."
+  },
+  {
+    "id": "fen-5-1-e11",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dolunay evresinde Güneş, Dünya ve Ay'ın konumu nasıldır?",
+    "choices": [
+      "Dünya, Güneş ile Ay'ın arasındadır",
+      "Ay, Güneş ile Dünya'nın arasındadır",
+      "Güneş, Ay ile Dünya'nın arasındadır",
+      "Üçü bir dik açının köşelerindedir"
+    ],
+    "answer": 0,
+    "explanation": "Dolunayda Ay, Dünya'nın Güneş'e göre öbür tarafındadır. Güneş'in aydınlattığı yüzü tamamen Dünya'ya dönük olduğu için Ay'ı tam daire görürüz."
+  },
+  {
+    "id": "fen-5-1-e12",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yeni ay evresinde Ay nerededir?",
+    "choices": [
+      "Dünya'nın gölgesinin tam içinde",
+      "Güneş ile Dünya'nın arasında",
+      "Güneş'in arkasında",
+      "Dünya'nın Güneş'e göre arka tarafında"
+    ],
+    "answer": 1,
+    "explanation": "Yeni ayda Ay, Güneş ile Dünya arasındadır. Güneş'in aydınlattığı yüzü Dünya'ya dönük olmadığı için Ay görünmez."
+  },
+  {
+    "id": "fen-5-1-e13",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ay'a ayak basan ilk insan kimdir?",
+    "choices": [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Neil Armstrong",
+      "Yuri Gagarin"
+    ],
+    "answer": 2,
+    "explanation": "Neil Armstrong, 1969'da Apollo 11 göreviyle Ay'a ayak basan ilk insandır. Yuri Gagarin ise uzaya çıkan ilk insandır."
+  },
+  {
+    "id": "fen-5-1-e14",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnsanların Ay'a ilk kez ayak bastığı yolculuk hangi yıl gerçekleşmiştir?",
+    "choices": [
+      "1950",
+      "1923",
+      "2001",
+      "1969"
+    ],
+    "answer": 3,
+    "explanation": "Apollo 11 görevindeki astronotlar 20 Temmuz 1969'da Ay'a ayak basmıştır."
+  },
+  {
+    "id": "fen-5-1-e15",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gök cisimlerini incelemek için kullanılan araç hangisidir?",
+    "choices": [
+      "Termometre",
+      "Teleskop",
+      "Mikroskop",
+      "Dinamometre"
+    ],
+    "answer": 1,
+    "explanation": "Teleskop, uzaktaki gök cisimlerini daha büyük ve ayrıntılı görmemizi sağlar. Mikroskop ise çok küçük canlıları incelemek için kullanılır."
+  },
+  {
+    "id": "fen-5-1-e16",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Teleskopla Ay'ın yüzeyini inceleyen ilk bilim insanlarından biri kimdir?",
+    "choices": [
+      "Galileo Galilei",
+      "Neil Armstrong",
+      "Thomas Edison",
+      "Graham Bell"
+    ],
+    "answer": 0,
+    "explanation": "Galileo, 1609'da geliştirdiği teleskopla Ay'ın yüzeyindeki dağları ve kraterleri gözlemlemiştir."
+  },
+  {
+    "id": "fen-5-1-e17",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneş, Ay'dan çok daha büyük olduğu hâlde gökyüzünde neden yaklaşık aynı büyüklükte görünürler?",
+    "choices": [
+      "Güneş'in ışığı zayıf olduğu için",
+      "Ay kendi ışığını ürettiği için",
+      "Ay, Güneş'ten büyük olduğu için",
+      "Ay, Dünya'ya çok daha yakın olduğu için"
+    ],
+    "answer": 3,
+    "explanation": "Güneş, Ay'dan yaklaşık 400 kat büyük ama yaklaşık 400 kat daha uzaktır. Bu yüzden ikisi gökyüzünde yaklaşık aynı büyüklükte görünür."
+  },
+  {
+    "id": "fen-5-1-e18",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güneş'e neden çıplak gözle ya da dürbünle bakılmamalıdır?",
+    "choices": [
+      "Güneş kaybolabileceği için",
+      "Güneş'in rengi değişeceği için",
+      "Gözlere kalıcı zarar verebileceği için",
+      "Dürbün eriyebileceği için"
+    ],
+    "answer": 2,
+    "explanation": "Güneş ışığı çok güçlüdür. Doğrudan, hele dürbün ya da teleskopla bakmak gözlerde kalıcı hasara yol açabilir."
+  },
+  {
+    "id": "fen-5-1-e19",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya ile Güneş arasındaki uzaklık yaklaşık ne kadardır?",
+    "choices": [
+      "150 milyon km",
+      "384 bin km",
+      "15 bin km",
+      "1000 km"
+    ],
+    "answer": 0,
+    "explanation": "Dünya, Güneş'ten yaklaşık 150 milyon km uzaktadır. 384 bin km ise Dünya ile Ay arasındaki ortalama uzaklıktır."
+  },
+  {
+    "id": "fen-5-1-e20",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya ile Ay arasındaki ortalama uzaklık yaklaşık ne kadardır?",
+    "choices": [
+      "38 km",
+      "384 bin km",
+      "150 milyon km",
+      "3 milyar km"
+    ],
+    "answer": 1,
+    "explanation": "Ay, Dünya'dan ortalama yaklaşık 384 bin km uzaktadır."
+  },
+  {
+    "id": "fen-5-1-e21",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ay'daki astronot ayak izleri neden uzun yıllar bozulmadan kalabilir?",
+    "choices": [
+      "Ay'da rüzgâr ve yağmur olmadığı için",
+      "Ay'da canlılar ayak izlerini koruduğu için",
+      "Ay'ın yüzeyi çok sıcak olduğu için",
+      "Ay'ın yüzeyi sularla kaplı olduğu için"
+    ],
+    "answer": 0,
+    "explanation": "Ay'da hava küre olmadığı için rüzgâr ve yağmur yoktur. Ayak izlerini silecek bir etken olmadığından izler uzun süre kalır."
+  },
+  {
+    "id": "fen-5-1-e22",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Uzaya giden ilk Türk astronot kimdir?",
+    "choices": [
+      "Neil Armstrong",
+      "Cahit Arf",
+      "Aziz Sancar",
+      "Alper Gezeravcı"
+    ],
+    "answer": 3,
+    "explanation": "Alper Gezeravcı, Ocak 2024'te Uluslararası Uzay İstasyonu'na giderek uzaya çıkan ilk Türk astronot olmuştur."
+  },
+  {
+    "id": "fen-5-1-e23",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya, Güneş etrafında dolanırken Ay ne yapar?",
+    "choices": [
+      "Dünya'dan uzaklaşıp kaybolur",
+      "Dünya ile birlikte Güneş'in etrafında dolanır",
+      "Uzayda olduğu yerde sabit kalır",
+      "Güneş'e doğru giderek yaklaşır"
+    ],
+    "answer": 1,
+    "explanation": "Ay, Dünya'nın etrafında dolanırken Dünya ile birlikte Güneş'in etrafında da dolanır."
+  },
+  {
+    "id": "fen-5-1-e24",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dolunaydan sonraki günlerde Ay'ın aydınlık görünen kısmı nasıl değişir?",
+    "choices": [
+      "Bir gecede tamamen kaybolur",
+      "Hiç değişmez",
+      "Giderek küçülür",
+      "Giderek büyür"
+    ],
+    "answer": 2,
+    "explanation": "Dolunaydan sonra Ay'ın aydınlık görünen kısmı her gün biraz küçülür; önce son dördün, sonra yeni ay evresine gelinir."
+  },
+  {
+    "id": "fen-5-1-e25",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'ya en yakın yıldız hangisidir?",
+    "choices": [
+      "Güneş",
+      "Sirius",
+      "Vega",
+      "Kutup Yıldızı"
+    ],
+    "answer": 0,
+    "explanation": "Güneş, Dünya'ya en yakın yıldızdır. Geceleri gördüğümüz öteki yıldızlar çok daha uzaktadır."
+  },
+  {
+    "id": "fen-5-1-e26",
+    "unit": "fen-5-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneş ışığı Dünya'ya yaklaşık ne kadar sürede ulaşır?",
+    "choices": [
+      "1 saniyede",
+      "8 dakikada",
+      "1 yılda",
+      "1 günde"
+    ],
+    "answer": 1,
+    "explanation": "Işık çok hızlı yol alır; yine de Güneş ile Dünya arasındaki 150 milyon km'lik yolu yaklaşık 8 dakikada alır."
+  },
+  {
+    "id": "fen-5-2-e01",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir cismin kütlesi hangi araçla ölçülür?",
+    "choices": [
+      "Dinamometre",
+      "Dereceli silindir",
+      "Termometre",
+      "Eşit kollu terazi"
+    ],
+    "answer": 3,
+    "explanation": "Kütle eşit kollu terazi ile ölçülür. Dinamometre ise ağırlık gibi kuvvetleri ölçer."
+  },
+  {
+    "id": "fen-5-2-e02",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kütle ve ağırlığın birimleri için hangisi doğrudur?",
+    "choices": [
+      "Kütle kilogramla, ağırlık newtonla ölçülür",
+      "İkisi de kilogramla ölçülür",
+      "İkisi de newtonla ölçülür",
+      "Kütle newtonla, ağırlık kilogramla ölçülür"
+    ],
+    "answer": 0,
+    "explanation": "Kütle madde miktarıdır ve kilogram (kg) ile ölçülür. Ağırlık bir kuvvettir ve newton (N) ile ölçülür."
+  },
+  {
+    "id": "fen-5-2-e03",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yer çekimi kuvvetinin yönü nereye doğrudur?",
+    "choices": [
+      "Güneş'e doğru",
+      "Dünya'nın merkezine doğru",
+      "Gökyüzüne doğru",
+      "Doğuya doğru"
+    ],
+    "answer": 1,
+    "explanation": "Dünya her şeyi kendi merkezine doğru çeker. Bu yüzden bırakılan cisimler yere düşer."
+  },
+  {
+    "id": "fen-5-2-e04",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sürtünme kuvvetinin yönü nasıldır?",
+    "choices": [
+      "Her zaman aşağı doğrudur",
+      "Hareket yönüyle aynıdır",
+      "Hareket yönüne zıttır",
+      "Her zaman yukarı doğrudur"
+    ],
+    "answer": 2,
+    "explanation": "Sürtünme kuvveti harekete karşı koyar; bu yüzden hareket yönünün tersine etki eder ve cismi yavaşlatır."
+  },
+  {
+    "id": "fen-5-2-e05",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ellerimizi birbirine sürttüğümüzde ısınmasının nedeni nedir?",
+    "choices": [
+      "Yer çekimi kuvveti",
+      "Sürtünme kuvveti",
+      "Mıknatıs kuvveti",
+      "Kaldırma kuvveti"
+    ],
+    "answer": 1,
+    "explanation": "Birbirine sürtünen yüzeyler arasındaki sürtünme kuvveti ısı açığa çıkarır. Bu yüzden ellerimiz ısınır."
+  },
+  {
+    "id": "fen-5-2-e06",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi sürtünmenin zararlı olduğu bir durumdur?",
+    "choices": [
+      "Kibritin sürtülerek yanması",
+      "Frene basınca aracın durması",
+      "Araba lastiklerinin zamanla aşınması",
+      "Yürürken kaymadan ilerlememiz"
+    ],
+    "answer": 2,
+    "explanation": "Sürtünme yüzeyleri aşındırır. Lastiklerin ve ayakkabı tabanlarının aşınması sürtünmenin zararlarıdır."
+  },
+  {
+    "id": "fen-5-2-e07",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürtünme olmasaydı hangisini yapamazdık?",
+    "choices": [
+      "Kaymadan yürümeyi",
+      "Nefes almayı",
+      "Sesleri duymayı",
+      "Gökyüzünü görmeyi"
+    ],
+    "answer": 0,
+    "explanation": "Yürürken ayağımız ile yer arasındaki sürtünme kaymamızı önler. Sürtünme olmasaydı buzda yürür gibi kayardık."
+  },
+  {
+    "id": "fen-5-2-e08",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Paraşütle atlayan birinin yavaşça inmesini sağlayan kuvvet hangisidir?",
+    "choices": [
+      "Yer çekimi",
+      "Kas kuvveti",
+      "Mıknatıs kuvveti",
+      "Hava direnci"
+    ],
+    "answer": 3,
+    "explanation": "Geniş paraşüt havayla büyük bir yüzeyde sürtünür. Bu hava direnci düşüşü yavaşlatır."
+  },
+  {
+    "id": "fen-5-2-e09",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hızlı trenlerin ve yarış arabalarının ön kısmı neden sivri tasarlanır?",
+    "choices": [
+      "Hava direncini artırmak için",
+      "Daha ağır olmaları için",
+      "Hava direncini azaltmak için",
+      "Daha yavaş gitmeleri için"
+    ],
+    "answer": 2,
+    "explanation": "Sivri ön kısım havayı kolayca yarar. Böylece hava direnci azalır, araç daha hızlı ve az yakıtla gider."
+  },
+  {
+    "id": "fen-5-2-e10",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Balıkların sivri ve yassı vücut yapısı onlara ne sağlar?",
+    "choices": [
+      "Su direncini artırarak yavaşlamayı",
+      "Su direncini azaltarak kolay yüzmeyi",
+      "Suyun dışında yaşamayı",
+      "Suyun dibine batmayı"
+    ],
+    "answer": 1,
+    "explanation": "Balıkların vücut şekli suyu kolayca yarar ve su direncini azaltır. Bu sayede balıklar suda hızlı ve az enerjiyle yüzer."
+  },
+  {
+    "id": "fen-5-2-e11",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir dinamometreyle ölçebileceğinden daha büyük bir kuvvet ölçülmeye çalışılırsa ne olur?",
+    "choices": [
+      "Kuvveti kendiliğinden azaltır",
+      "Yayı kısalıp sertleşir",
+      "Daha doğru bir ölçüm yapar",
+      "Yayı esnekliğini kaybedip bozulabilir"
+    ],
+    "answer": 3,
+    "explanation": "Her dinamometrenin bir ölçüm sınırı vardır. Sınır aşılırsa yay aşırı uzar, esnekliğini kaybeder ve dinamometre bozulur."
+  },
+  {
+    "id": "fen-5-2-e12",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir dinamometreye asılan A cismi yayı, B cisminden daha fazla uzatıyor. Hangisi söylenebilir?",
+    "choices": [
+      "A'nın ağırlığı daha büyüktür",
+      "A'nın ağırlığı yoktur",
+      "Ağırlıkları eşittir",
+      "B'nin ağırlığı daha büyüktür"
+    ],
+    "answer": 0,
+    "explanation": "Dinamometrenin yayı, asılan cismin ağırlığı arttıkça daha çok uzar. Yayı daha çok uzatan A'nın ağırlığı daha büyüktür."
+  },
+  {
+    "id": "fen-5-2-e13",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya'da ağırlığı 60 N olan bir cismin Ay'daki ağırlığı yaklaşık kaç N olur? (Ay'ın çekimi Dünya'nınkinin altıda biridir.)",
+    "choices": [
+      "60",
+      "6",
+      "10",
+      "360"
+    ],
+    "answer": 2,
+    "explanation": "Ay'ın çekim kuvveti Dünya'nınkinin yaklaşık altıda biridir. Bu yüzden ağırlık da altıda birine iner: 60 ÷ 6 = 10 N."
+  },
+  {
+    "id": "fen-5-2-e14",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi temas gerektirmeyen bir kuvvettir?",
+    "choices": [
+      "Yer çekimi kuvveti",
+      "Sürtünme kuvveti",
+      "Kapıyı itme",
+      "Topa tekme atma"
+    ],
+    "answer": 0,
+    "explanation": "Yer çekimi cisimlere dokunmadan etki eder; bırakılan cisim yere düşer. Sürtünme, tekme ve itme ise temas gerektirir."
+  },
+  {
+    "id": "fen-5-2-e15",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aynı kuvvetle itilen özdeş kutulardan hangisi en uzağa gider?",
+    "choices": [
+      "Kum üzerindeki",
+      "Halı üzerindeki",
+      "Çim üzerindeki",
+      "Buz üzerindeki"
+    ],
+    "answer": 3,
+    "explanation": "Buz çok pürüzsüz olduğu için sürtünme en azdır. Kutu buzda en uzağa kayar."
+  },
+  {
+    "id": "fen-5-2-e16",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yağmurlu havada araçlar fren yaptığında neden daha uzun mesafede durur?",
+    "choices": [
+      "Yağmur aracı ittiği için",
+      "Islak yolda sürtünme azaldığı için",
+      "Araç ıslanınca ağırlaştığı için",
+      "Islak yolda sürtünme arttığı için"
+    ],
+    "answer": 1,
+    "explanation": "Islak yolda lastik ile yol arasındaki sürtünme azalır. Bu yüzden araç daha geç durur; yağışlı havada yavaş gidilmelidir."
+  },
+  {
+    "id": "fen-5-2-e17",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Suyun içinde koşmak neden karada koşmaktan daha zordur?",
+    "choices": [
+      "Suda yer çekimi daha büyük olduğu için",
+      "Suda vücudumuz hafiflediği için",
+      "Suda sürtünme hiç olmadığı için",
+      "Suyun direnci havanınkinden fazla olduğu için"
+    ],
+    "answer": 3,
+    "explanation": "Su, havaya göre hareketimize çok daha fazla karşı koyar. Su direnci büyük olduğu için suda koşmak zordur."
+  },
+  {
+    "id": "fen-5-2-e18",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Düz bir kâğıt ile aynı kâğıdın buruşturulmuş hâli aynı yükseklikten bırakılıyor. Hangisi yere önce düşer?",
+    "choices": [
+      "İkisi aynı anda düşer",
+      "Düz kâğıt",
+      "Buruşturulmuş kâğıt"
+    ],
+    "answer": 2,
+    "explanation": "Kütleleri aynıdır ama düz kâğıdın havayla temas eden yüzeyi büyüktür ve hava direnci fazladır. Buruşturulmuş kâğıt daha önce düşer."
+  },
+  {
+    "id": "fen-5-2-e19",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir cismin ağırlığı nelere bağlıdır?",
+    "choices": [
+      "Yalnızca şekline ve boyuna",
+      "Yalnızca rengine ve parlaklığına",
+      "Kütlesine ve bulunduğu gök cismine",
+      "Yalnızca sıcaklığına ve kokusuna"
+    ],
+    "answer": 2,
+    "explanation": "Ağırlık, cismin kütlesine ve bulunduğu yerin çekim kuvvetine bağlıdır. Aynı cisim Ay'da Dünya'dakinden daha hafiftir."
+  },
+  {
+    "id": "fen-5-2-e20",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kütlesi 1 kg olan bir cismin Dünya'daki ağırlığı yaklaşık kaç N'dur?",
+    "choices": [
+      "10",
+      "100",
+      "1",
+      "1000"
+    ],
+    "answer": 0,
+    "explanation": "Dünya'da 1 kg kütleli bir cisme yaklaşık 10 N (daha doğrusu 9,8 N) yer çekimi kuvveti etki eder."
+  },
+  {
+    "id": "fen-5-2-e21",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bisiklet frenleri hangi kuvvetten yararlanarak bisikleti durdurur?",
+    "choices": [
+      "Sürtünme kuvveti",
+      "Mıknatıs kuvveti",
+      "Esneklik kuvveti",
+      "Hava kaldırma kuvveti"
+    ],
+    "answer": 0,
+    "explanation": "Fren lastikleri tekerleğe sürtünür. Bu sürtünme kuvveti tekerleği yavaşlatır ve bisikleti durdurur."
+  },
+  {
+    "id": "fen-5-2-e22",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Buz üzerinde kaydırılan bir hokey diski bir süre sonra neden durur?",
+    "choices": [
+      "Mıknatıs kuvveti onu çektiği için",
+      "Yer çekimi onu ileri ittiği için",
+      "Disk kendi kendine durmak istediği için",
+      "Sürtünme kuvveti onu yavaşlattığı için"
+    ],
+    "answer": 3,
+    "explanation": "Buz pürüzsüz olsa da az bir sürtünme vardır. Sürtünme kuvveti diski yavaş yavaş yavaşlatıp durdurur."
+  },
+  {
+    "id": "fen-5-2-e23",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dinamometrede kullanılan yayın hangi özelliğinden yararlanılır?",
+    "choices": [
+      "Kırılganlığından",
+      "Renginden",
+      "Esnekliğinden",
+      "Parlaklığından"
+    ],
+    "answer": 2,
+    "explanation": "Yay kuvvet uygulanınca uzar, kuvvet kalkınca eski hâline döner. Dinamometre yayın bu esnekliğinden yararlanır."
+  },
+  {
+    "id": "fen-5-2-e24",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yer çekimi olmasaydı hangisi olurdu?",
+    "choices": [
+      "Cisimler daha hızlı düşerdi",
+      "Havaya atılan top geri düşmezdi",
+      "Sesler duyulmazdı",
+      "Gölgeler oluşmazdı"
+    ],
+    "answer": 1,
+    "explanation": "Havaya atılan cisimleri Dünya'ya geri çeken yer çekimidir. Yer çekimi olmasaydı top yere geri dönmezdi."
+  },
+  {
+    "id": "fen-5-2-e25",
+    "unit": "fen-5-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya'da kütlesi daha büyük olan bir cismin ağırlığı için ne söylenebilir?",
+    "choices": [
+      "Daha küçüktür",
+      "Kütlesi küçük olanla eşittir",
+      "Daha büyüktür"
+    ],
+    "answer": 2,
+    "explanation": "Aynı yerde kütlesi büyük olan cisme daha büyük yer çekimi kuvveti etki eder; yani ağırlığı daha büyüktür."
+  },
+  {
+    "id": "fen-5-3-e01",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hücre zarı ile çekirdek arasını dolduran sıvıya ne denir?",
+    "choices": [
+      "Kloroplast",
+      "Ribozom",
+      "Koful",
+      "Sitoplazma"
+    ],
+    "answer": 3,
+    "explanation": "Sitoplazma, hücrenin içini dolduran yarı akışkan sıvıdır. Organeller sitoplazmanın içinde bulunur."
+  },
+  {
+    "id": "fen-5-3-e02",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mantar parçasını mikroskopla inceleyip ilk kez hücre adını kullanan bilim insanı kimdir?",
+    "choices": [
+      "Thomas Edison",
+      "Isaac Newton",
+      "Robert Hooke",
+      "Galileo Galilei"
+    ],
+    "answer": 2,
+    "explanation": "Robert Hooke 1665'te mantar dokusunu incelediğinde küçük odacıklar gördü ve bunlara hücre adını verdi."
+  },
+  {
+    "id": "fen-5-3-e03",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Vücudu yalnızca bir hücreden oluşan canlılara ne denir?",
+    "choices": [
+      "Omurgalı canlılar",
+      "Tek hücreli canlılar",
+      "Çiçekli bitkiler",
+      "Çok hücreli canlılar"
+    ],
+    "answer": 1,
+    "explanation": "Vücudu tek bir hücreden oluşan canlılara tek hücreli canlılar denir. Amip ve bakteriler tek hücrelidir."
+  },
+  {
+    "id": "fen-5-3-e04",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi tek hücreli bir canlıdır?",
+    "choices": [
+      "Amip",
+      "Papatya",
+      "Solucan",
+      "Kurbağa"
+    ],
+    "answer": 0,
+    "explanation": "Amip tek hücreli bir canlıdır ve ancak mikroskopla görülebilir. Kurbağa, papatya ve solucan çok hücrelidir."
+  },
+  {
+    "id": "fen-5-3-e05",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Benzer yapıdaki ve aynı görevi yapan hücrelerin oluşturduğu topluluğa ne denir?",
+    "choices": [
+      "Organ",
+      "Doku",
+      "Sistem",
+      "Organel"
+    ],
+    "answer": 1,
+    "explanation": "Benzer hücreler bir araya gelerek dokuyu oluşturur. Kas dokusu ve kemik dokusu buna örnektir."
+  },
+  {
+    "id": "fen-5-3-e06",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çok hücreli canlılarda yapıların basitten karmaşığa doğru sıralanışı hangisidir?",
+    "choices": [
+      "Hücre, doku, organ, sistem",
+      "Organ, doku, hücre, sistem",
+      "Doku, hücre, sistem, organ",
+      "Sistem, organ, hücre, doku"
+    ],
+    "answer": 0,
+    "explanation": "Hücreler dokuları, dokular organları, organlar da sistemleri oluşturur. Sistemlerin bir araya gelmesiyle canlı (organizma) oluşur."
+  },
+  {
+    "id": "fen-5-3-e07",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kalp, mide ve akciğer hangi yapılanma düzeyine örnektir?",
+    "choices": [
+      "Hücre",
+      "Doku",
+      "Organ",
+      "Sistem"
+    ],
+    "answer": 2,
+    "explanation": "Farklı dokuların bir araya gelerek belirli bir görevi yaptığı yapılara organ denir. Kalp, mide ve akciğer birer organdır."
+  },
+  {
+    "id": "fen-5-3-e08",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Birlikte çalışarak belirli bir görevi yerine getiren organlar topluluğuna ne denir?",
+    "choices": [
+      "Hücre",
+      "Doku",
+      "Organel",
+      "Sistem"
+    ],
+    "answer": 3,
+    "explanation": "Organlar birlikte çalışarak sistemleri oluşturur. Örneğin ağız, mide ve bağırsaklar sindirim sisteminde birlikte çalışır."
+  },
+  {
+    "id": "fen-5-3-e09",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mikroskopta incelenen örneğin görüntüsünü büyüten parçalar hangileridir?",
+    "choices": [
+      "Ayar vidaları",
+      "Ayna",
+      "Mercekler",
+      "Tabla"
+    ],
+    "answer": 2,
+    "explanation": "Mikroskoptaki göz merceği ve nesne mercekleri görüntüyü büyütür. Ayna ışığı yansıtır, tabla örneği taşır, vidalar netliği ayarlar."
+  },
+  {
+    "id": "fen-5-3-e10",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mikroskopla incelenecek örnek nereye yerleştirilir?",
+    "choices": [
+      "Göz merceğinin üstüne",
+      "Lam ile lamel arasına",
+      "Mikroskobun ayağına",
+      "Ayar vidasının içine"
+    ],
+    "answer": 1,
+    "explanation": "İncelenecek örnek ince cam lamın üzerine konur ve üstü lamelle örtülür. Lam tablaya yerleştirilerek incelenir."
+  },
+  {
+    "id": "fen-5-3-e11",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sinir hücrelerinin uzun ve dallı olması onlara ne sağlar?",
+    "choices": [
+      "Besin ve su depolamayı",
+      "Vücuda destek olup dik tutmayı",
+      "Kanda oksijen taşımayı",
+      "Uyarıları uzak yerlere iletmeyi"
+    ],
+    "answer": 3,
+    "explanation": "Sinir hücreleri uzun uzantıları sayesinde uyarıları vücudun bir yerinden başka bir yerine hızla iletir."
+  },
+  {
+    "id": "fen-5-3-e12",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hücrelerin şekilleri ve büyüklükleri için hangisi söylenebilir?",
+    "choices": [
+      "Görevlerine göre farklılık gösterir",
+      "Hepsi yuvarlak şekillidir",
+      "Yalnızca bitkilerde farklıdır",
+      "Hepsi aynı şekil ve büyüklüktedir"
+    ],
+    "answer": 0,
+    "explanation": "Hücrelerin şekli yaptıkları göreve uygundur. Sinir hücresi uzun ve dallı, kırmızı kan hücresi yuvarlak ve yassıdır."
+  },
+  {
+    "id": "fen-5-3-e13",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hücre duvarı nedeniyle bitki hücreleri mikroskopta genellikle nasıl görünür?",
+    "choices": [
+      "Yıldız biçiminde",
+      "Yuvarlak",
+      "Köşeli",
+      "Uzun ve dallı"
+    ],
+    "answer": 2,
+    "explanation": "Bitki hücrelerinin dışındaki sert hücre duvarı onlara belirli bir şekil verir. Bu yüzden bitki hücreleri genellikle köşeli görünür."
+  },
+  {
+    "id": "fen-5-3-e14",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi yapı hem bitki hem de hayvan hücresinde bulunur?",
+    "choices": [
+      "Mitokondri",
+      "Kloroplast",
+      "Hücre duvarı"
+    ],
+    "answer": 0,
+    "explanation": "Mitokondri hem bitki hem hayvan hücresinde bulunur ve enerji üretir. Kloroplast ve hücre duvarı yalnızca bitki hücresinde bulunur."
+  },
+  {
+    "id": "fen-5-3-e15",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hücreleri çıplak gözle göremememizin nedeni nedir?",
+    "choices": [
+      "Çok küçük olmaları",
+      "Sürekli hareket etmeleri",
+      "Saydam olmaları",
+      "Vücudun içinde bulunmaları"
+    ],
+    "answer": 0,
+    "explanation": "Hücrelerin çoğu çıplak gözle görülemeyecek kadar küçüktür. Bu yüzden onları mikroskopla inceleriz."
+  },
+  {
+    "id": "fen-5-3-e16",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çıplak gözle görülebilen en büyük hücrelere örnek hangisidir?",
+    "choices": [
+      "Yanak hücresi",
+      "Devekuşu yumurtası",
+      "Kırmızı kan hücresi",
+      "Bakteri"
+    ],
+    "answer": 1,
+    "explanation": "Kuş yumurtalarının sarısı tek bir hücredir. Devekuşu yumurtası çıplak gözle görülebilen en büyük hücrelerdendir."
+  },
+  {
+    "id": "fen-5-3-e17",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kırmızı kan hücrelerinin görevi nedir?",
+    "choices": [
+      "Hareketi sağlamak",
+      "Uyarı iletmek",
+      "Oksijen taşımak",
+      "Besin üretmek"
+    ],
+    "answer": 2,
+    "explanation": "Kırmızı kan hücreleri akciğerlerden aldıkları oksijeni vücudun bütün hücrelerine taşır."
+  },
+  {
+    "id": "fen-5-3-e18",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çok hücreli canlılarda hücreler arasında iş bölümü olmasının yararı nedir?",
+    "choices": [
+      "Görevlerin daha verimli yapılması",
+      "Her hücrenin her işi yapması",
+      "Hücre sayısının azalması",
+      "Canlının daha yavaş büyümesi"
+    ],
+    "answer": 0,
+    "explanation": "Çok hücreli canlılarda her hücre grubu belirli bir göreve özelleşmiştir. Bu iş bölümü sayesinde görevler daha verimli yapılır."
+  },
+  {
+    "id": "fen-5-3-e19",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bitkiler fotosentez yaparken havaya hangi gazı verir?",
+    "choices": [
+      "Karbondioksit",
+      "Helyum",
+      "Azot",
+      "Oksijen"
+    ],
+    "answer": 3,
+    "explanation": "Bitkiler kloroplastlarında Güneş ışığıyla besin üretirken havaya oksijen verir. Soluduğumuz oksijenin kaynağı bitkilerdir."
+  },
+  {
+    "id": "fen-5-3-e20",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mikroskopla bir örneği incelerken işe hangi büyütmeyle başlanmalıdır?",
+    "choices": [
+      "En büyük büyütmeli mercekle",
+      "En küçük büyütmeli mercekle",
+      "Mercek kullanmadan",
+      "Rastgele bir mercekle"
+    ],
+    "answer": 1,
+    "explanation": "Önce en küçük büyütmeyle geniş bir alan görülür ve örnek bulunur. Sonra daha büyük büyütmeye geçilerek ayrıntılar incelenir."
+  },
+  {
+    "id": "fen-5-3-e21",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Soğan zarı hücrelerini mikroskopta daha net görmek için ne yapılır?",
+    "choices": [
+      "Örnek boyanır",
+      "Örnek dondurulur",
+      "Örnek tuzlanır",
+      "Örnek ısıtılır"
+    ],
+    "answer": 0,
+    "explanation": "Hücreler çoğunlukla saydamdır. İyot ya da metilen mavisi gibi boyalar hücre kısımlarının daha belirgin görünmesini sağlar."
+  },
+  {
+    "id": "fen-5-3-e22",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hücrenin kalıtım bilgisi hangi yapıda bulunur?",
+    "choices": [
+      "Hücre duvarı",
+      "Koful",
+      "Hücre zarı",
+      "Çekirdek"
+    ],
+    "answer": 3,
+    "explanation": "Kalıtım bilgisini taşıyan DNA çekirdekte bulunur. Çekirdek bu bilgiyle hücredeki olayları yönetir."
+  },
+  {
+    "id": "fen-5-3-e23",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bitki hücresinde hücre duvarı, hücre zarına göre nerededir?",
+    "choices": [
+      "Çekirdeğin içinde",
+      "İçinde",
+      "Dışında",
+      "Kofulun içinde"
+    ],
+    "answer": 2,
+    "explanation": "Bitki hücresinde hücre duvarı en dışta bulunur; hücre zarı onun hemen içindedir."
+  },
+  {
+    "id": "fen-5-3-e24",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi hücrede kloroplast bulunması beklenmez?",
+    "choices": [
+      "Maydanoz yaprağındaki hücre",
+      "Havuç kökündeki hücre",
+      "Asma yaprağındaki hücre",
+      "Ispanak yaprağındaki hücre"
+    ],
+    "answer": 1,
+    "explanation": "Kloroplastlar ışık alan yeşil kısımlarda bulunur. Toprak altında kalan havuç kökünün hücrelerinde kloroplast bulunmaz."
+  },
+  {
+    "id": "fen-5-3-e25",
+    "unit": "fen-5-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tek hücreli canlılar yaşamsal olaylarını nasıl gerçekleştirir?",
+    "choices": [
+      "Bütün yaşamsal olayları tek hücreleriyle yapar",
+      "Hiçbir yaşamsal olay gerçekleştirmez",
+      "Başka canlıların hücrelerini kullanır",
+      "Organları sayesinde yapar"
+    ],
+    "answer": 0,
+    "explanation": "Tek hücreli canlılarda beslenme, solunum, boşaltım ve üreme gibi bütün yaşamsal olayları tek bir hücre gerçekleştirir."
+  },
+  {
+    "id": "fen-5-4-e01",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi doğal bir ışık kaynağıdır?",
+    "choices": [
+      "Ampul",
+      "Mum",
+      "El feneri",
+      "Ateş böceği"
+    ],
+    "answer": 3,
+    "explanation": "Ateş böceği kendi ışığını üreten doğal bir ışık kaynağıdır. Ampul, el feneri ve mum insanların yaptığı yapay kaynaklardır."
+  },
+  {
+    "id": "fen-5-4-e02",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi yapay bir ışık kaynağıdır?",
+    "choices": [
+      "Masa lambası",
+      "Güneş",
+      "Yıldız",
+      "Ateş böceği"
+    ],
+    "answer": 0,
+    "explanation": "Masa lambası insanlar tarafından yapılmıştır; yapay bir ışık kaynağıdır. Güneş, yıldızlar ve ateş böceği doğal ışık kaynaklarıdır."
+  },
+  {
+    "id": "fen-5-4-e03",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir ışık kaynağı değildir?",
+    "choices": [
+      "Güneş",
+      "Ayna",
+      "Şimşek",
+      "Yanan mum"
+    ],
+    "answer": 1,
+    "explanation": "Ayna kendi ışığını üretmez, üzerine gelen ışığı yansıtır. Güneş, yanan mum ve şimşek ışık kaynağıdır."
+  },
+  {
+    "id": "fen-5-4-e04",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir cismi görebilmemiz için ne olmalıdır?",
+    "choices": [
+      "Ortam tamamen karanlık olmalıdır",
+      "Cisim bir ışık kaynağı olmalıdır",
+      "Cisimden gelen ışık gözümüze ulaşmalıdır",
+      "Gözümüzden çıkan ışık cisme ulaşmalıdır"
+    ],
+    "answer": 2,
+    "explanation": "Cisimlerden yansıyan ya da çıkan ışık gözümüze ulaştığında onları görürüz. Gözümüzden ışık çıkmaz."
+  },
+  {
+    "id": "fen-5-4-e05",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Işığın boşluktaki yayılma hızı saniyede yaklaşık kaç kilometredir?",
+    "choices": [
+      "30",
+      "340",
+      "3000",
+      "300 000"
+    ],
+    "answer": 3,
+    "explanation": "Işık boşlukta saniyede yaklaşık 300 000 km yol alır. Bu, evrendeki en büyük hızdır."
+  },
+  {
+    "id": "fen-5-4-e06",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şimşek çaktığında önce ışığı görür, sonra gök gürültüsünü duyarız. Bunun nedeni nedir?",
+    "choices": [
+      "Işığın önce oluşması",
+      "Işığın sesten çok daha hızlı yayılması",
+      "Sesin ışıktan daha hızlı yayılması",
+      "Kulaklarımızın gözlerimizden yavaş olması"
+    ],
+    "answer": 1,
+    "explanation": "Işık ve ses aynı anda oluşur. Ancak ışık sesten çok daha hızlı yayıldığı için şimşeği önce görürüz."
+  },
+  {
+    "id": "fen-5-4-e07",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Işığın yayılması ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Işık boşlukta da yayılabilir",
+      "Işık yalnızca havada yayılır",
+      "Işık boşlukta yayılamaz",
+      "Işık yalnızca suda yayılır"
+    ],
+    "answer": 0,
+    "explanation": "Işığın yayılması için bir ortam gerekmez. Güneş ışığı uzay boşluğunu geçerek Dünya'ya ulaşır."
+  },
+  {
+    "id": "fen-5-4-e08",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Opak bir cismin arkasında, ışık almayan karanlık bölgeye ne ad verilir?",
+    "choices": [
+      "Yansıma",
+      "Gökkuşağı",
+      "Gölge",
+      "Işın"
+    ],
+    "answer": 2,
+    "explanation": "Opak cisimler ışığı geçirmez; cismin arkasında ışık ulaşmayan karanlık bir bölge oluşur. Bu bölgeye gölge denir."
+  },
+  {
+    "id": "fen-5-4-e09",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yarı saydam bir maddenin arkasında nasıl bir gölge oluşur?",
+    "choices": [
+      "Silik, açık renkli bir gölge",
+      "Koyu, belirgin bir gölge",
+      "Renkli bir gökkuşağı",
+      "Cisimden çok büyük, koyu bir gölge"
+    ],
+    "answer": 0,
+    "explanation": "Yarı saydam maddeler ışığın bir kısmını geçirir. Bu yüzden arkalarında koyu değil, silik ve açık renkli bir gölge oluşur."
+  },
+  {
+    "id": "fen-5-4-e10",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Temiz bir cam bardağın arkasında belirgin bir gölge oluşmamasının nedeni nedir?",
+    "choices": [
+      "Opak olması",
+      "Saydam olması",
+      "Işık kaynağı olması",
+      "Renkli olması"
+    ],
+    "answer": 1,
+    "explanation": "Saydam maddeler ışığın tamamına yakınını geçirdiği için arkalarında belirgin bir gölge oluşmaz."
+  },
+  {
+    "id": "fen-5-4-e11",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir cismin gölgesinin şekli neye bağlıdır?",
+    "choices": [
+      "Cismin rengine",
+      "Perdenin rengine",
+      "Cismin şekline",
+      "Işığın rengine"
+    ],
+    "answer": 2,
+    "explanation": "Gölge, cismin ışığı engellediği bölgedir; bu yüzden şekli cismin şekline benzer. Cismin rengi gölgenin şeklini değiştirmez."
+  },
+  {
+    "id": "fen-5-4-e12",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kırmızı renkli opak bir topun gölgesi ne renk olur?",
+    "choices": [
+      "Kırmızı",
+      "Pembe",
+      "Beyaz",
+      "Koyu renkli"
+    ],
+    "answer": 3,
+    "explanation": "Gölge, ışığın ulaşmadığı karanlık bölgedir. Cismin rengi ne olursa olsun opak cismin gölgesi koyu renklidir."
+  },
+  {
+    "id": "fen-5-4-e13",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Işık kaynağı ve cisim yerinde dururken perde cisimden uzaklaştırılırsa gölge nasıl değişir?",
+    "choices": [
+      "Küçülür",
+      "Değişmez",
+      "Kaybolur",
+      "Büyür"
+    ],
+    "answer": 3,
+    "explanation": "Işık kaynaktan doğrular boyunca açılarak yayılır. Perde uzaklaştıkça bu doğrular daha çok açılır ve gölge büyür."
+  },
+  {
+    "id": "fen-5-4-e14",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gün içinde gölgemizin yönü neden değişir?",
+    "choices": [
+      "Bulutlar gökyüzünde hareket ettiği için",
+      "Güneş'in gökyüzündeki yeri değişiyor göründüğü için",
+      "Boyumuz gün içinde uzayıp kısaldığı için",
+      "Ay'ın gökyüzündeki yeri değiştiği için"
+    ],
+    "answer": 1,
+    "explanation": "Güneş gün boyunca doğudan batıya doğru hareket ediyormuş gibi görünür. Işığın geliş yönü değiştikçe gölgemizin yönü de değişir."
+  },
+  {
+    "id": "fen-5-4-e15",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneş doğudan doğarken sabah gölgemiz hangi yöne düşer?",
+    "choices": [
+      "Kuzeye",
+      "Doğuya",
+      "Batıya",
+      "Güneye"
+    ],
+    "answer": 2,
+    "explanation": "Gölge, ışık kaynağının tersi yönünde oluşur. Sabah Güneş doğuda olduğu için gölgemiz batıya düşer."
+  },
+  {
+    "id": "fen-5-4-e16",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Karagöz ve Hacivat gölge oyununda tasvirler renkli gölge verebilmek için nasıl bir maddeden yapılır?",
+    "choices": [
+      "Yarı saydam, boyalı deriden",
+      "Yontulmuş ince taştan",
+      "Parlak metal levhadan",
+      "Kalın, boyasız tahtadan"
+    ],
+    "answer": 0,
+    "explanation": "Tasvirler inceltilip boyanmış deve derisinden yapılır. Yarı saydam deri ışığın bir kısmını geçirdiği için perdede renkli görüntüler oluşur."
+  },
+  {
+    "id": "fen-5-4-e17",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi ışığın doğrular boyunca yayıldığını gösteren günlük bir gözlemdir?",
+    "choices": [
+      "Yağmurdan sonra gökkuşağı oluşması",
+      "Tencerede suyun kaynaması",
+      "Bulut aralarından süzülen düz ışık demetleri",
+      "Sonbaharda yaprakların sararması"
+    ],
+    "answer": 2,
+    "explanation": "Bulut aralarından ya da pencereden giren ışık demetleri düz çizgiler hâlinde görünür. Bu, ışığın doğrusal yayıldığını gösterir."
+  },
+  {
+    "id": "fen-5-4-e18",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Karanlık bir odada el fenerinin ışık demetinin izlediği yolu görmek için ne yapılabilir?",
+    "choices": [
+      "Havaya su buharı ya da toz saçmak",
+      "Fenerin pilini değiştirmek",
+      "Fenerin camını çıkarmak",
+      "Odayı daha da karartmak"
+    ],
+    "answer": 0,
+    "explanation": "Işığın yolu, havadaki toz ya da su damlacıklarına çarpıp gözümüze gelince görünür hâle gelir."
+  },
+  {
+    "id": "fen-5-4-e19",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Işık kaynağının önüne konan opak cismin büyüklüğü artarsa gölgesi nasıl değişir?",
+    "choices": [
+      "Küçülür",
+      "Değişmez",
+      "Kaybolur",
+      "Büyür"
+    ],
+    "answer": 3,
+    "explanation": "Daha büyük cisim ışığın daha büyük bir kısmını engeller. Bu yüzden gölgesi de büyür."
+  },
+  {
+    "id": "fen-5-4-e20",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tül perde, ışığı geçirme durumuna göre hangi gruptadır?",
+    "choices": [
+      "Saydam",
+      "Yarı saydam",
+      "Opak"
+    ],
+    "answer": 1,
+    "explanation": "Tül perde ışığın bir kısmını geçirir; arkasındaki cisimler bulanık görünür. Bu yüzden yarı saydamdır."
+  },
+  {
+    "id": "fen-5-4-e21",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi opak bir maddedir?",
+    "choices": [
+      "Hava",
+      "Temiz su",
+      "Cam bardak",
+      "Alüminyum folyo"
+    ],
+    "answer": 3,
+    "explanation": "Alüminyum folyo ışığı geçirmez; opaktır. Temiz su, hava ve cam bardak saydamdır."
+  },
+  {
+    "id": "fen-5-4-e22",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Araba ön camlarının saydam yapılmasının nedeni nedir?",
+    "choices": [
+      "Arabanın daha hızlı gitmesi",
+      "Arabanın daha hafif olması",
+      "Sürücünün yolu net görebilmesi",
+      "İçerinin dışarıdan görülmemesi"
+    ],
+    "answer": 2,
+    "explanation": "Saydam cam ışığın tamamına yakınını geçirir. Böylece sürücü yolu ve çevreyi net görür."
+  },
+  {
+    "id": "fen-5-4-e23",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Banyo pencerelerinde neden buzlu cam kullanılır?",
+    "choices": [
+      "Işığı geçirip içeriyi net göstermediği için",
+      "Öteki camlardan daha ucuz olduğu için",
+      "Işığın tamamını geçirip her şeyi gösterdiği için",
+      "Işığın hiçbirini geçirmediği için"
+    ],
+    "answer": 0,
+    "explanation": "Buzlu cam yarı saydamdır: içeriyi aydınlatacak kadar ışık geçirir ama içerisi dışarıdan net görünmez."
+  },
+  {
+    "id": "fen-5-4-e24",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gece bir sokak lambasının altından uzaklaşarak yürüyen bir çocuğun gölgesinin boyu nasıl değişir?",
+    "choices": [
+      "Kısalır",
+      "Uzar",
+      "Kaybolur",
+      "Değişmez"
+    ],
+    "answer": 1,
+    "explanation": "Çocuk lambadan uzaklaştıkça ışık ona daha eğik gelir. Eğik gelen ışık daha uzun gölge oluşturur."
+  },
+  {
+    "id": "fen-5-4-e25",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Işık kaynağından çıkan ışığın izlediği yolu gösteren düz çizgilere ne denir?",
+    "choices": [
+      "Gölge",
+      "Işık ışını",
+      "Yansıma",
+      "Kırılma"
+    ],
+    "answer": 1,
+    "explanation": "Işığın izlediği yol oklu düz çizgilerle gösterilir; bu çizgilere ışık ışını denir."
+  },
+  {
+    "id": "fen-5-4-e26",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gece gökyüzünde gördüğümüz yıldızlar için hangisi doğrudur?",
+    "choices": [
+      "Kendi ışığını üreten doğal ışık kaynaklarıdır",
+      "Güneş ışığını yansıtan gezegenlerdir",
+      "Yapay ışık kaynaklarıdır",
+      "Ay'ın ışığını yansıtırlar"
+    ],
+    "answer": 0,
+    "explanation": "Yıldızlar Güneş gibi kendi ışığını üretir. Çok uzakta oldukları için küçük ışık noktaları gibi görünürler."
+  },
+  {
+    "id": "fen-5-4-e27",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gün içinde gölgenin yer değiştirmesinden yararlanarak zamanı gösteren araç hangisidir?",
+    "choices": [
+      "Kum saati",
+      "Termometre",
+      "Kronometre",
+      "Güneş saati"
+    ],
+    "answer": 3,
+    "explanation": "Güneş saatinde bir çubuğun gölgesi gün boyunca yer değiştirir. Gölgenin düştüğü çizgi saati gösterir."
+  },
+  {
+    "id": "fen-5-4-e28",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mum alevi, yanan ampul ve Güneş'in ortak özelliği nedir?",
+    "choices": [
+      "Doğal olmaları",
+      "Yapay olmaları",
+      "Işık kaynağı olmaları",
+      "Elektrikle çalışmaları"
+    ],
+    "answer": 2,
+    "explanation": "Üçü de ışık yayar; yani ışık kaynağıdır. Ancak Güneş doğal, mum ve ampul yapay ışık kaynaklarıdır."
+  },
+  {
+    "id": "fen-5-4-e29",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gece yolculuğunda karşıdan araç gelince uzun farlar neden kısılmalıdır?",
+    "choices": [
+      "Yakıt tasarrufu yapmak için",
+      "Yolu daha iyi görmek için",
+      "Karşıdaki sürücünün gözünü kamaştırmamak için",
+      "Farların ısınmasını önlemek için"
+    ],
+    "answer": 2,
+    "explanation": "Uzun farların güçlü ışığı karşıdan gelen sürücünün gözünü kamaştırır ve kazaya yol açabilir."
+  },
+  {
+    "id": "fen-5-4-e30",
+    "unit": "fen-5-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "El feneri duvardan uzaklaştırılınca duvardaki aydınlık bölge nasıl değişir?",
+    "choices": [
+      "Hiç değişmez",
+      "Büyür ve parlaklaşır",
+      "Küçülür ve parlaklaşır",
+      "Büyür ve sönükleşir"
+    ],
+    "answer": 3,
+    "explanation": "Fener uzaklaşınca ışık daha geniş bir alana yayılır. Aynı ışık daha büyük alana dağıldığı için aydınlık bölge büyür ama sönükleşir."
+  },
+  {
+    "id": "fen-5-5-e01",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Katı maddelerde tanecikler nasıl hareket eder?",
+    "choices": [
+      "Bulundukları yerde titreşir",
+      "Birbiri üzerinden kayar",
+      "Birbirinden bağımsız ve hızlı hareket eder",
+      "Hiç hareket etmez"
+    ],
+    "answer": 0,
+    "explanation": "Katılarda tanecikler birbirine çok yakındır ve yer değiştiremez; yalnızca bulundukları yerde titreşirler."
+  },
+  {
+    "id": "fen-5-5-e02",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıvıların akışkan olmasının nedeni nedir?",
+    "choices": [
+      "Taneciklerinin yerinde titreşmesi",
+      "Taneciklerinin çok uzak olması",
+      "Taneciklerinin hiç hareket etmemesi",
+      "Taneciklerinin birbiri üzerinden kayabilmesi"
+    ],
+    "answer": 3,
+    "explanation": "Sıvılarda tanecikler birbirine yakındır ama birbiri üzerinden kayabilir. Bu yüzden sıvılar akar ve kabın şeklini alır."
+  },
+  {
+    "id": "fen-5-5-e03",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gazların sıkıştırılabilmesinin nedeni nedir?",
+    "choices": [
+      "Taneciklerinin çok büyük olması",
+      "Tanecikleri arasında çok boşluk olması",
+      "Taneciklerinin hiç hareket etmemesi",
+      "Taneciklerinin birbirine yapışık olması"
+    ],
+    "answer": 1,
+    "explanation": "Gaz tanecikleri arasında çok büyük boşluklar vardır. Sıkıştırılınca tanecikler bu boşluklara yaklaşır; bu yüzden gazlar sıkıştırılabilir."
+  },
+  {
+    "id": "fen-5-5-e04",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sıcaklık hangi birimle ifade edilir?",
+    "choices": [
+      "Newton (N)",
+      "Kilogram (kg)",
+      "Santigrat derece (°C)",
+      "Litre (L)"
+    ],
+    "answer": 2,
+    "explanation": "Sıcaklık termometreyle ölçülür ve birimi santigrat derecedir (°C). Newton kuvvet, kilogram kütle, litre hacim birimidir."
+  },
+  {
+    "id": "fen-5-5-e05",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Isı enerjisinin birimi hangisidir?",
+    "choices": [
+      "Metre",
+      "Santigrat derece",
+      "Newton",
+      "Joule"
+    ],
+    "answer": 3,
+    "explanation": "Isı bir enerji türüdür ve birimi joule (J)'dür. Santigrat derece ise sıcaklık birimidir."
+  },
+  {
+    "id": "fen-5-5-e06",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Isı ile sıcaklık arasındaki fark için hangisi doğrudur?",
+    "choices": [
+      "İkisi de joule ile ölçülür",
+      "Sıcaklık bir enerjidir, ısı bir enerji değildir",
+      "Isı bir enerjidir, sıcaklık bir enerji değildir",
+      "İkisi aynı şeydir"
+    ],
+    "answer": 2,
+    "explanation": "Isı, sıcaklık farkından dolayı aktarılan enerjidir. Sıcaklık ise maddenin ne kadar sıcak ya da soğuk olduğunu gösteren, termometreyle ölçülen bir değerdir."
+  },
+  {
+    "id": "fen-5-5-e07",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saf su deniz seviyesinde kaç °C'ta kaynar?",
+    "choices": [
+      "37",
+      "100",
+      "0",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "Saf su deniz seviyesinde 100 °C'ta kaynar. 0 °C ise suyun donma sıcaklığıdır."
+  },
+  {
+    "id": "fen-5-5-e08",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saf su kaç °C'ta donar?",
+    "choices": [
+      "0",
+      "-50",
+      "10",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "Saf su 0 °C'ta donar. Bu, buzun erime sıcaklığıyla aynıdır."
+  },
+  {
+    "id": "fen-5-5-e09",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kaynama ile buharlaşma arasındaki fark hangisidir?",
+    "choices": [
+      "Kaynamada sıvı ısı verir, buharlaşmada ise sıvı ısı alarak gaza dönüşür",
+      "Buharlaşma belli sıcaklıkta tüm sıvıda, kaynama her sıcaklıkta yüzeyde olur",
+      "İkisi de yalnızca 100 °C'ta ve sıvının yalnızca yüzeyinde gerçekleşir",
+      "Kaynama belli sıcaklıkta tüm sıvıda, buharlaşma her sıcaklıkta yüzeyde olur"
+    ],
+    "answer": 3,
+    "explanation": "Buharlaşma her sıcaklıkta yalnızca sıvının yüzeyinde olur. Kaynama ise belirli bir sıcaklıkta sıvının her yerinde kabarcıklarla gerçekleşir."
+  },
+  {
+    "id": "fen-5-5-e10",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hâl değişimi sırasında saf bir maddenin sıcaklığı nasıl değişir?",
+    "choices": [
+      "Önce artar sonra azalır",
+      "Sürekli azalır",
+      "Sabit kalır",
+      "Sürekli artar"
+    ],
+    "answer": 2,
+    "explanation": "Saf bir madde erirken ya da kaynarken aldığı ısıyı hâl değiştirmek için kullanır. Bu süre boyunca sıcaklığı sabit kalır."
+  },
+  {
+    "id": "fen-5-5-e11",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıvılı termometreler hangi olaydan yararlanarak çalışır?",
+    "choices": [
+      "Isınan sıvının genleşmesi",
+      "Sıvının renginin değişmesi",
+      "Sıvının donması",
+      "Camın erimesi"
+    ],
+    "answer": 0,
+    "explanation": "Termometredeki sıvı ısınınca genleşip yükselir, soğuyunca büzülüp alçalır. Sıvının seviyesi sıcaklığı gösterir."
+  },
+  {
+    "id": "fen-5-5-e12",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrik telleri direkler arasına neden biraz sarkık olarak bağlanır?",
+    "choices": [
+      "Daha az elektrik iletmeleri için",
+      "Soğukta büzülünce kopmamaları için",
+      "Kuşların konmaması için",
+      "Sıcakta büzülmeleri için"
+    ],
+    "answer": 1,
+    "explanation": "Teller soğuk havada büzülerek kısalır. Gergin bağlanan teller kışın kopabilir; bu yüzden biraz sarkık bağlanır."
+  },
+  {
+    "id": "fen-5-5-e13",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıkışan metal kavanoz kapağını açmak için kapağa sıcak su dökülür. Bunun nedeni nedir?",
+    "choices": [
+      "Metal kapağın ısınınca genleşmesi",
+      "Camın genleşip kapağı itmesi",
+      "Metal kapağın soğuyunca büzülmesi",
+      "Kapağın erimesi"
+    ],
+    "answer": 0,
+    "explanation": "Metaller ısınınca genleşir. Sıcak suyla ısınan metal kapak biraz genişler ve kolayca açılır."
+  },
+  {
+    "id": "fen-5-5-e14",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıcak su dolu bir kaba oda sıcaklığındaki metal bir kaşık konursa ne olur?",
+    "choices": [
+      "Kaşık erir",
+      "İkisinin sıcaklığı değişmez",
+      "Kaşık ısınır, su biraz soğur",
+      "Kaşık soğur, su ısınır"
+    ],
+    "answer": 2,
+    "explanation": "Isı sıcak sudan soğuk kaşığa aktarılır. Kaşık ısınır, su ise ısı verdiği için biraz soğur."
+  },
+  {
+    "id": "fen-5-5-e15",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Masada bırakılan sıcak bir çayın sıcaklığı zamanla nasıl değişir?",
+    "choices": [
+      "Oda sıcaklığının altına düşer",
+      "Oda sıcaklığına yaklaşır",
+      "Hiç değişmez",
+      "Giderek daha çok artar"
+    ],
+    "answer": 1,
+    "explanation": "Sıcak çay çevreye ısı verir ve soğur. Çayın sıcaklığı oda sıcaklığına eşitlenince ısı alışverişi durur."
+  },
+  {
+    "id": "fen-5-5-e16",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir madde ısı aldığında tanecikleri nasıl hareket eder?",
+    "choices": [
+      "Daha yavaş",
+      "Aynı hızda",
+      "Hiç hareket etmez",
+      "Daha hızlı"
+    ],
+    "answer": 3,
+    "explanation": "Isı alan maddenin tanecikleri daha hızlı hareket eder. Bu yüzden ısınan maddeler genellikle genleşir."
+  },
+  {
+    "id": "fen-5-5-e17",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Şişirilmiş bir balon sıcak bir ortama götürülürse ne olur?",
+    "choices": [
+      "Rengi değişir",
+      "Biraz daha şişer",
+      "Büzülür",
+      "Hiç değişmez"
+    ],
+    "answer": 1,
+    "explanation": "Balonun içindeki hava ısınınca genleşir. Bu yüzden balon biraz daha şişer; soğuk ortamda ise büzülür."
+  },
+  {
+    "id": "fen-5-5-e18",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tavada eriyen tereyağının tanecikleri arasındaki uzaklık nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Değişmez",
+      "Artar"
+    ],
+    "answer": 2,
+    "explanation": "Erime sırasında madde ısı alır ve tanecikler arasındaki uzaklık artar; tanecikler birbiri üzerinden kaymaya başlar."
+  },
+  {
+    "id": "fen-5-5-e19",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Soğuk havada konuşurken ağzımızdan çıkan buğu hangi hâl değişimiyle oluşur?",
+    "choices": [
+      "Erime",
+      "Süblimleşme",
+      "Buharlaşma",
+      "Yoğuşma"
+    ],
+    "answer": 3,
+    "explanation": "Nefesimizdeki su buharı soğuk havayla karşılaşınca ısı verir ve küçük su damlacıklarına dönüşür. Bu yoğuşmadır."
+  },
+  {
+    "id": "fen-5-5-e20",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuru buzun (katı karbondioksit) sıvılaşmadan doğrudan gaza dönüşmesi hangi hâl değişimidir?",
+    "choices": [
+      "Süblimleşme",
+      "Yoğuşma",
+      "Erime",
+      "Kırağılaşma"
+    ],
+    "answer": 0,
+    "explanation": "Katı bir maddenin ısı alarak sıvı olmadan doğrudan gaz hâline geçmesine süblimleşme denir. Kuru buz bu şekilde gaza dönüşür."
+  },
+  {
+    "id": "fen-5-5-e21",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Islak çamaşırlar hangi durumda daha geç kurur?",
+    "choices": [
+      "Hava sıcak ve rüzgârlı olduğunda",
+      "Hava nemli ve rüzgârsız olduğunda",
+      "Hava kuru ve güneşli olduğunda",
+      "Çamaşırlar geniş serildiğinde"
+    ],
+    "answer": 1,
+    "explanation": "Nemli ve durgun havada buharlaşma yavaşlar. Sıcaklık, rüzgâr ve geniş yüzey ise buharlaşmayı hızlandırır."
+  },
+  {
+    "id": "fen-5-5-e22",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi hâlde tanecikler arasındaki çekim kuvveti en büyüktür?",
+    "choices": [
+      "Sıvı",
+      "Gaz",
+      "Katı"
+    ],
+    "answer": 2,
+    "explanation": "Katılarda tanecikler birbirini çok güçlü çeker; bu yüzden birbirine yakın durur ve belirli bir şekil oluşturur."
+  },
+  {
+    "id": "fen-5-5-e23",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi maddenin taneciklerden oluştuğunu ve taneciklerin hareket ettiğini gösterir?",
+    "choices": [
+      "Bir kâğıdın ortadan yırtılması",
+      "Yere atılan topun zıplaması",
+      "Sıkılan parfüm kokusunun odaya yayılması",
+      "Bir taşın suya atılınca batması"
+    ],
+    "answer": 2,
+    "explanation": "Parfüm tanecikleri havadaki boşluklara dağılarak odanın her yerine ulaşır. Bu, maddenin hareketli taneciklerden oluştuğunu gösterir."
+  },
+  {
+    "id": "fen-5-5-e24",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şeker suda çözünüp gözden kaybolunca şekere ne olur?",
+    "choices": [
+      "Tanecikleri su tanecikleri arasına dağılır",
+      "Buharlaşıp hemen havaya karışır",
+      "Kendisi de suya dönüşmüş olur",
+      "Tamamen yok olur, geride bir şey kalmaz"
+    ],
+    "answer": 0,
+    "explanation": "Şeker yok olmaz; tanecikleri su tanecikleri arasındaki boşluklara dağılır. Bu yüzden suyun tadı tatlanır."
+  },
+  {
+    "id": "fen-5-5-e25",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sağlıklı bir insanın vücut sıcaklığı yaklaşık kaç °C'tır?",
+    "choices": [
+      "100",
+      "37",
+      "60",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Sağlıklı bir insanın vücut sıcaklığı yaklaşık 36-37 °C'tır. Ateşimiz olduğunda bu değer yükselir."
+  },
+  {
+    "id": "fen-5-5-e26",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kışın su boruları donduğunda borular neden çatlayabilir?",
+    "choices": [
+      "Buz boruyu erittiği için",
+      "Boru soğukta genleştiği için",
+      "Su donarken hacmi arttığı için",
+      "Su donarken hacmi azaldığı için"
+    ],
+    "answer": 2,
+    "explanation": "Su, öteki maddelerin çoğundan farklı olarak donarken genleşir; buzun hacmi suyun hacminden büyüktür. Genleşen buz boruyu zorlayıp çatlatabilir."
+  },
+  {
+    "id": "fen-5-5-e27",
+    "unit": "fen-5-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Belirli bir hacmi olduğu hâlde belirli bir şekli olmayan madde hâli hangisidir?",
+    "choices": [
+      "Gaz",
+      "Katı",
+      "Sıvı"
+    ],
+    "answer": 2,
+    "explanation": "Sıvıların belirli bir hacmi vardır ama belirli bir şekli yoktur; konuldukları kabın şeklini alırlar."
+  },
+  {
+    "id": "fen-5-6-e01",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Biri uzun, biri kısa iki paralel çizgiden oluşan devre sembolü hangi elemanı gösterir?",
+    "choices": [
+      "Pil",
+      "Anahtar",
+      "Ampul",
+      "Bağlantı kablosu"
+    ],
+    "answer": 0,
+    "explanation": "Pilin sembolü, biri uzun biri kısa iki paralel çizgidir. Uzun çizgi artı (+), kısa çizgi eksi (-) kutbu gösterir."
+  },
+  {
+    "id": "fen-5-6-e02",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İçinde çarpı (×) işareti bulunan daire sembolü hangi devre elemanını gösterir?",
+    "choices": [
+      "Duy",
+      "Ampul",
+      "Anahtar",
+      "Pil"
+    ],
+    "answer": 1,
+    "explanation": "Devre şemalarında ampul, içinde çarpı işareti olan bir daireyle gösterilir."
+  },
+  {
+    "id": "fen-5-6-e03",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Devre şemasında elemanları birbirine bağlayan düz çizgiler neyi gösterir?",
+    "choices": [
+      "Ampulü",
+      "Pili",
+      "Bağlantı kablosunu",
+      "Anahtarı"
+    ],
+    "answer": 2,
+    "explanation": "Devre şemalarında bağlantı kabloları düz çizgilerle gösterilir."
+  },
+  {
+    "id": "fen-5-6-e04",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pil sembolündeki uzun çizgi pilin hangi kutbunu gösterir?",
+    "choices": [
+      "Eksi (-) kutup",
+      "Pilin ortasını",
+      "Pilin gövdesini",
+      "Artı (+) kutup"
+    ],
+    "answer": 3,
+    "explanation": "Pil sembolünde uzun çizgi artı (+) kutbu, kısa çizgi eksi (-) kutbu gösterir."
+  },
+  {
+    "id": "fen-5-6-e05",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Devre şemasında bir ucu yukarı kalkık çizgiyle gösterilen eleman hangisidir?",
+    "choices": [
+      "Pil",
+      "Ampul",
+      "Kapalı anahtar",
+      "Açık anahtar"
+    ],
+    "answer": 3,
+    "explanation": "Anahtar sembolünde çizginin bir ucunun kalkık olması devrenin o noktada açık olduğunu, yani anahtarın açık olduğunu gösterir."
+  },
+  {
+    "id": "fen-5-6-e06",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Devre elemanlarının sembollerle gösterildiği çizime ne ad verilir?",
+    "choices": [
+      "Tablo",
+      "Harita",
+      "Devre şeması",
+      "Grafik"
+    ],
+    "answer": 2,
+    "explanation": "Bir elektrik devresinin elemanlarının sembollerle çizilmiş hâline devre şeması denir."
+  },
+  {
+    "id": "fen-5-6-e07",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Özdeş pil ve ampullerle kurulan iki devreden birinde 1 pil ve 1 ampul, ötekinde art arda bağlı 2 pil ve 2 ampul var. Ampullerin parlaklıkları nasıldır?",
+    "choices": [
+      "2 pilli devrede daha fazladır",
+      "Aynıdır",
+      "2 pilli devrede daha azdır"
+    ],
+    "answer": 1,
+    "explanation": "Pil sayısı iki katına çıkınca parlaklık artar, ampul sayısı iki katına çıkınca azalır. İkisi birlikte iki katına çıktığında parlaklık değişmez."
+  },
+  {
+    "id": "fen-5-6-e08",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Özdeş pil ve ampullerle, ampuller art arda bağlanarak kurulan devrelerden hangisinde ampul parlaklığı en azdır?",
+    "choices": [
+      "1 pil, 1 ampul",
+      "1 pil, 3 ampul",
+      "2 pil, 2 ampul",
+      "3 pil, 1 ampul"
+    ],
+    "answer": 1,
+    "explanation": "Pil sayısı azaldıkça ve ampul sayısı arttıkça parlaklık azalır. En az pil ve en çok ampulün olduğu devrede parlaklık en azdır."
+  },
+  {
+    "id": "fen-5-6-e09",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ampul elektrik enerjisini hangi enerjilere dönüştürür?",
+    "choices": [
+      "Yalnızca ses",
+      "Yalnızca hareket",
+      "Ses ve hareket",
+      "Işık ve ısı"
+    ],
+    "answer": 3,
+    "explanation": "Ampul elektrik enerjisini ışığa dönüştürür; bu sırada bir miktar ısı da açığa çıkar. Yanan ampule dokununca sıcak olduğunu hissederiz."
+  },
+  {
+    "id": "fen-5-6-e10",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrikli süpürge elektrik enerjisini en çok neye dönüştürür?",
+    "choices": [
+      "Isı enerjisine",
+      "Hareket enerjisine",
+      "Kimyasal enerjiye",
+      "Işık enerjisine"
+    ],
+    "answer": 1,
+    "explanation": "Elektrikli süpürgenin motoru elektrik enerjisini hareket enerjisine dönüştürür ve havayı emer."
+  },
+  {
+    "id": "fen-5-6-e11",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saç kurutma makinesi elektrik enerjisini hangi enerjilere dönüştürür?",
+    "choices": [
+      "Isı ve hareket",
+      "Yalnızca kimyasal",
+      "Işık ve kimyasal",
+      "Yalnızca ışık"
+    ],
+    "answer": 0,
+    "explanation": "Saç kurutma makinesinde teller ısınır, pervane döner. Yani elektrik enerjisi ısı ve hareket enerjisine dönüşür."
+  },
+  {
+    "id": "fen-5-6-e12",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrik tasarrufu için hangi ampul tercih edilmelidir?",
+    "choices": [
+      "Eski tip akkor ampul",
+      "Renkli akkor ampul",
+      "LED ampul",
+      "Halojen ampul"
+    ],
+    "answer": 2,
+    "explanation": "LED ampuller aynı ışığı çok daha az elektrikle verir ve uzun ömürlüdür."
+  },
+  {
+    "id": "fen-5-6-e13",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evlerimizde kullandığımız elektrik nerede üretilir?",
+    "choices": [
+      "Elektrik santrallerinde",
+      "Sigorta kutusunda",
+      "Prizlerde",
+      "Elektrik direklerinde"
+    ],
+    "answer": 0,
+    "explanation": "Elektrik santrallerde üretilir; teller ve kablolarla evlere iletilir. Priz ve direkler elektriği üretmez, yalnızca iletir."
+  },
+  {
+    "id": "fen-5-6-e14",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi yenilenebilir bir enerji kaynağından elektrik üreten santraldir?",
+    "choices": [
+      "Fuel-oil santrali",
+      "Rüzgâr santrali",
+      "Kömür santrali",
+      "Doğal gaz santrali"
+    ],
+    "answer": 1,
+    "explanation": "Rüzgâr tükenmeyen, yenilenebilir bir kaynaktır. Kömür, doğal gaz ve fuel-oil ise tükenebilir fosil yakıtlardır."
+  },
+  {
+    "id": "fen-5-6-e15",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hidroelektrik santrallerinde elektrik hangi kaynaktan üretilir?",
+    "choices": [
+      "Kömürden",
+      "Güneş ışığından",
+      "Akan sudan",
+      "Rüzgârdan"
+    ],
+    "answer": 2,
+    "explanation": "Hidroelektrik santrallerinde barajda biriken suyun akışı türbinleri döndürür ve elektrik üretilir."
+  },
+  {
+    "id": "fen-5-6-e16",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi elektriği tasarruflu kullanmaya örnektir?",
+    "choices": [
+      "Buzdolabının kapağını açık bırakmak",
+      "Televizyonu kimse izlemezken açık tutmak",
+      "Boş odada ışıkları açık bırakmak",
+      "Şarjı dolan cihazın şarj aletini prizden çekmek"
+    ],
+    "answer": 3,
+    "explanation": "Prizde takılı kalan şarj aletleri boşuna elektrik harcar. Şarj bitince fişi çekmek hem tasarruf hem güvenlik sağlar."
+  },
+  {
+    "id": "fen-5-6-e17",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi elektrikle ilgili güvenli bir davranış değildir?",
+    "choices": [
+      "Hasarlı kabloyu kullanmamak",
+      "Fişi prizden tutarak çekmek",
+      "Islak elle prize takılı şarj aletini tutmak",
+      "Priz koruyucu kullanmak"
+    ],
+    "answer": 2,
+    "explanation": "Su elektriği iletir. Islak elle prize takılı cihazlara dokunmak elektrik çarpmasına yol açabilir."
+  },
+  {
+    "id": "fen-5-6-e18",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yıldırımlı havada açık alanda yakalanan biri ne yapmalıdır?",
+    "choices": [
+      "Yüksek ağaçlardan uzak durup alçak bir yere çömelmek",
+      "Metal bir direğe yaslanmak",
+      "Yüksek bir ağacın altına sığınmak",
+      "Şemsiyeyi açıp tepeye çıkmak"
+    ],
+    "answer": 0,
+    "explanation": "Yıldırım genellikle yüksek ve sivri noktalara düşer. Ağaç altına sığınmamalı, metal cisimlerden uzak durup alçak bir yerde çömelmeliyiz."
+  },
+  {
+    "id": "fen-5-6-e19",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "El fenerindeki iki özdeş pilden biri ters takılırsa ampule ne olur?",
+    "choices": [
+      "Yanıp söner",
+      "Yanmaz",
+      "Aynı parlaklıkta yanar",
+      "Daha parlak yanar"
+    ],
+    "answer": 1,
+    "explanation": "Ters takılan pil ötekinin etkisini ortadan kaldırır. Bu yüzden devreye elektrik sağlanamaz ve ampul yanmaz."
+  },
+  {
+    "id": "fen-5-6-e20",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ampul sayısının parlaklığa etkisini araştıran bir öğrenci deneylerinde neyi aynı tutmalıdır?",
+    "choices": [
+      "Ampullerin parlaklığını",
+      "Gözlem sonuçlarını",
+      "Ampul sayısını",
+      "Pil sayısını"
+    ],
+    "answer": 3,
+    "explanation": "Ampul sayısının etkisi araştırılırken yalnızca ampul sayısı değiştirilir. Pil sayısı aynı tutulmalıdır; parlaklık ise gözlenen sonuçtur."
+  },
+  {
+    "id": "fen-5-6-e21",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi araç elektrik enerjisini ısı elde etmek için kullanır?",
+    "choices": [
+      "Elektrikli süpürge",
+      "Elektrikli fırın",
+      "Vantilatör",
+      "Radyo"
+    ],
+    "answer": 1,
+    "explanation": "Elektrikli fırın elektrik enerjisini ısıya dönüştürerek yemekleri pişirir."
+  },
+  {
+    "id": "fen-5-6-e22",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pil, hangi enerjiyi elektrik enerjisine dönüştürür?",
+    "choices": [
+      "Kimyasal enerjiyi",
+      "Hareket enerjisini",
+      "Işık enerjisini",
+      "Ses enerjisini"
+    ],
+    "answer": 0,
+    "explanation": "Pilin içindeki kimyasal maddelerde depolanan enerji elektrik enerjisine dönüşür. Bu kimyasal enerji tükenince pil biter."
+  },
+  {
+    "id": "fen-5-6-e23",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Güneş panelli bir hesap makinesi hangi enerjiyi elektrik enerjisine dönüştürür?",
+    "choices": [
+      "Kimyasal enerjiyi",
+      "Isı enerjisini",
+      "Ses enerjisini",
+      "Işık enerjisini"
+    ],
+    "answer": 3,
+    "explanation": "Güneş panelleri üzerine düşen ışık enerjisini elektrik enerjisine dönüştürür."
+  },
+  {
+    "id": "fen-5-6-e24",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektrik kesintisinde evi aydınlatmak için en güvenli seçenek hangisidir?",
+    "choices": [
+      "Yakılan kâğıt",
+      "Açık bırakılan gaz ocağı",
+      "Pilli el feneri",
+      "Gözetimsiz bırakılan mum"
+    ],
+    "answer": 2,
+    "explanation": "Pilli el feneri yangın tehlikesi oluşturmaz. Gözetimsiz mum ve açık alev yangına yol açabilir."
+  },
+  {
+    "id": "fen-5-6-e25",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ampulün yandığı bir devreye, ampulle art arda bir anahtar daha eklenip açık bırakılırsa ampule ne olur?",
+    "choices": [
+      "Daha sönük yanar",
+      "Söner",
+      "Daha parlak yanar",
+      "Aynı parlaklıkta yanmaya devam eder"
+    ],
+    "answer": 1,
+    "explanation": "Art arda bağlı elemanlardan biri devreyi açarsa elektrik akamaz. Açık bırakılan anahtar devreyi keser ve ampul söner."
+  },
+  {
+    "id": "fen-5-6-e26",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kömürle elektrik üreten santrallerin çevreye zararlarından biri hangisidir?",
+    "choices": [
+      "Hava kirliliği",
+      "Toprağın verimliliğinin artması",
+      "Su tasarrufu",
+      "Ses yalıtımı"
+    ],
+    "answer": 0,
+    "explanation": "Kömür yakılınca havaya duman ve zararlı gazlar karışır. Bu durum hava kirliliğine yol açar."
+  },
+  {
+    "id": "fen-5-6-e27",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir devrede pil sayısı artırılınca ampul çok parlak yanıp kısa sürede patlıyor. Bunun nedeni nedir?",
+    "choices": [
+      "Ampule yeterli elektrik enerjisi aktarılmaması",
+      "Anahtarın açık olması",
+      "Kabloların çok uzun olması",
+      "Ampule dayanabileceğinden fazla elektrik enerjisi aktarılması"
+    ],
+    "answer": 3,
+    "explanation": "Her ampul belirli bir pil sayısına dayanacak şekilde üretilir. Fazla pil ampule dayanabileceğinden fazla enerji aktarır ve ampulün teli kopar."
+  },
+  {
+    "id": "fen-5-6-e28",
+    "unit": "fen-5-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Art arda bağlı pil, anahtar ve ampulden oluşan bir devrede elemanların sırası değiştirilirse ampulün parlaklığı nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Ampul söner",
+      "Değişmez",
+      "Artar"
+    ],
+    "answer": 2,
+    "explanation": "Art arda bağlı bir devrede elemanların sırası parlaklığı etkilemez. Parlaklık pil ve ampul sayısına bağlıdır."
+  },
+  {
+    "id": "fen-5-7-e01",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atıklarla ilgili yapılabilecekler arasında en öncelikli olan hangisidir?",
+    "choices": [
+      "Atıkları toprağa gömmek",
+      "Atıkları yakmak",
+      "Atık oluşumunu azaltmak",
+      "Atıkları denize dökmek"
+    ],
+    "answer": 2,
+    "explanation": "En iyi atık hiç oluşmayan atıktır. Önce atığı azaltmak, sonra yeniden kullanmak, en son geri dönüştürmek gerekir."
+  },
+  {
+    "id": "fen-5-7-e02",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ülkemizde israfı önleyip atıkları kaynağında ayrı toplamayı amaçlayan proje hangisidir?",
+    "choices": [
+      "Sıfır Enerji",
+      "Sıfır Atık",
+      "Yeşil Işık",
+      "Tam Tüketim"
+    ],
+    "answer": 1,
+    "explanation": "Sıfır Atık projesi; israfı önlemeyi, atıkları kaynağında ayrı toplamayı ve geri kazanmayı amaçlar."
+  },
+  {
+    "id": "fen-5-7-e03",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi tehlikeli bir atıktır?",
+    "choices": [
+      "Kullanılmış floresan lamba",
+      "Boş cam meyve suyu şişesi",
+      "Boş karton koli",
+      "Okunmuş gazete kâğıdı"
+    ],
+    "answer": 0,
+    "explanation": "Floresan lambalar zararlı cıva içerdiği için tehlikeli atıktır ve ayrı toplanmalıdır."
+  },
+  {
+    "id": "fen-5-7-e04",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Meyve ve sebze kabukları hangi atık grubundadır?",
+    "choices": [
+      "Tehlikeli atık",
+      "Metal atık",
+      "Elektronik atık",
+      "Organik atık"
+    ],
+    "answer": 3,
+    "explanation": "Meyve ve sebze kabukları, çay posası gibi doğada çürüyebilen atıklar organik atıktır. Bunlardan kompost yapılabilir."
+  },
+  {
+    "id": "fen-5-7-e05",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Eski telefon ve bilgisayarlar hangi atık grubuna girer?",
+    "choices": [
+      "Elektronik atık",
+      "Cam atık",
+      "Organik atık",
+      "Kâğıt atık"
+    ],
+    "answer": 0,
+    "explanation": "Kullanılmayan telefon, bilgisayar ve televizyon gibi cihazlar elektronik atıktır ve ayrı toplanmalıdır."
+  },
+  {
+    "id": "fen-5-7-e06",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Alüminyum içecek kutularının geri dönüştürülmesinin en önemli yararı hangisidir?",
+    "choices": [
+      "Daha çok maden çıkarılmasını gerektirmesi",
+      "Kutuların daha ağır olması",
+      "Kutuların renginin değişmesi",
+      "Yeni kutu üretiminde büyük enerji tasarrufu sağlaması"
+    ],
+    "answer": 3,
+    "explanation": "Atık alüminyumdan yeni kutu yapmak, madenden üretmeye göre çok daha az enerji harcar ve maden kaynaklarını korur."
+  },
+  {
+    "id": "fen-5-7-e07",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Geri dönüşüm ekonomiye nasıl katkı sağlar?",
+    "choices": [
+      "Daha çok çöp alanı gerektirir",
+      "Ürünlerin daha çok atılmasını sağlar",
+      "Ham madde ihtiyacını azaltır ve iş alanı oluşturur",
+      "Fabrikaların kapanmasına yol açar"
+    ],
+    "answer": 2,
+    "explanation": "Geri dönüşüm ham madde ve enerji harcamasını azaltır; toplama ve işleme tesislerinde yeni iş alanları oluşturur."
+  },
+  {
+    "id": "fen-5-7-e08",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi yenilenebilir bir enerji kaynağıdır?",
+    "choices": [
+      "Kömür",
+      "Güneş",
+      "Doğal gaz",
+      "Petrol"
+    ],
+    "answer": 1,
+    "explanation": "Güneş enerjisi tükenmez ve sürekli yenilenir. Kömür, petrol ve doğal gaz ise kullandıkça tükenen fosil yakıtlardır."
+  },
+  {
+    "id": "fen-5-7-e09",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fosil yakıtların aşırı kullanımı hangi çevre sorununa yol açar?",
+    "choices": [
+      "Ormanların genişlemesi",
+      "Hava kirliliği ve küresel ısınma",
+      "Toprağın verimliliğinin artması",
+      "Işık kirliliği ve gürültü"
+    ],
+    "answer": 1,
+    "explanation": "Kömür, petrol ve doğal gaz yakılınca havaya zararlı gazlar karışır. Bu da hava kirliliğine ve küresel ısınmaya yol açar."
+  },
+  {
+    "id": "fen-5-7-e10",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kişinin yaşamı boyunca tükettikleriyle doğa üzerinde bıraktığı etkiye ne denir?",
+    "choices": [
+      "Biyoçeşitlilik",
+      "Kompost",
+      "Ekolojik ayak izi",
+      "Geri dönüşüm"
+    ],
+    "answer": 2,
+    "explanation": "Ekolojik ayak izi, bir kişinin tükettiği kaynakların ve oluşturduğu atıkların doğa üzerindeki etkisini gösterir. Bilinçli tüketimle küçültülebilir."
+  },
+  {
+    "id": "fen-5-7-e11",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ekolojik ayak izini küçültmek için hangisi yapılabilir?",
+    "choices": [
+      "Toplu taşıma araçlarını kullanmak",
+      "Her yere özel araçla gitmek",
+      "Elektrikli aletleri açık bırakmak",
+      "Tek kullanımlık ürünleri çoğaltmak"
+    ],
+    "answer": 0,
+    "explanation": "Toplu taşıma kullanmak yakıt tüketimini ve hava kirliliğini azaltır; böylece ekolojik ayak izimiz küçülür."
+  },
+  {
+    "id": "fen-5-7-e12",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kâğıdın geri dönüştürülmesi hangi doğal kaynağın korunmasını sağlar?",
+    "choices": [
+      "Madenlerin",
+      "Petrolün",
+      "Denizlerin",
+      "Ormanların"
+    ],
+    "answer": 3,
+    "explanation": "Kâğıt ağaçlardan üretilir. Atık kâğıtlar geri dönüştürülürse daha az ağaç kesilir ve ormanlar korunur."
+  },
+  {
+    "id": "fen-5-7-e13",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Doğal kaynakların bilinçsizce tüketilmesi gelecekte hangi soruna yol açar?",
+    "choices": [
+      "Kaynakların çoğalması",
+      "Atıkların azalması",
+      "Kaynakların tükenmesi",
+      "Havanın temizlenmesi"
+    ],
+    "answer": 2,
+    "explanation": "Kaynaklar bilinçsizce tüketilirse gelecek nesiller ihtiyaç duydukları kaynakları bulamaz."
+  },
+  {
+    "id": "fen-5-7-e14",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi su kaynaklarını sürdürülebilir kullanmaya örnektir?",
+    "choices": [
+      "Atık suyu derelere vermek",
+      "Musluğu açık bırakmak",
+      "Tarlayı suyla doldurarak sulamak",
+      "Tarımda damla sulama kullanmak"
+    ],
+    "answer": 3,
+    "explanation": "Damla sulamada su doğrudan bitki köküne verilir. Böylece çok daha az su harcanır."
+  },
+  {
+    "id": "fen-5-7-e15",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir bölgede yaşayan farklı canlı türlerinin çeşitliliğine ne denir?",
+    "choices": [
+      "Biyoçeşitlilik",
+      "Erozyon",
+      "Ekolojik ayak izi",
+      "Geri dönüşüm"
+    ],
+    "answer": 0,
+    "explanation": "Bir bölgedeki bitki, hayvan ve diğer canlı türlerinin çeşitliliğine biyoçeşitlilik denir. Doğanın dengesi için biyoçeşitlilik korunmalıdır."
+  },
+  {
+    "id": "fen-5-7-e16",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Cam atıkları geri dönüşüm kutusuna atmadan önce ne yapılması önerilir?",
+    "choices": [
+      "Kırıp tozunu kutunun yanına dökmek",
+      "Kapaklarını çıkarıp içlerini boşaltmak",
+      "İçlerine yemek artığı doldurmak",
+      "Plastik poşetle sıkıca sarmak"
+    ],
+    "answer": 1,
+    "explanation": "Camın temiz ve kapağından ayrılmış olması geri dönüşümü kolaylaştırır. Kapaklar metal ya da plastik olduğu için ayrı kutulara atılır."
+  },
+  {
+    "id": "fen-5-7-e17",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Organik atıkların çöp depolama alanlarında birikmesi hangi soruna yol açar?",
+    "choices": [
+      "Su kaynaklarının artması",
+      "Havanın temizlenmesi",
+      "Toprağın verimliliğinin artması",
+      "Kötü koku ve zararlı gaz oluşumu"
+    ],
+    "answer": 3,
+    "explanation": "Çöp alanında çürüyen organik atıklar kötü koku ve zararlı gazlar oluşturur. Bu atıklardan kompost yapmak daha iyi bir çözümdür."
+  },
+  {
+    "id": "fen-5-7-e18",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tek kullanımlık plastik şişe yerine hangisi tercih edilmelidir?",
+    "choices": [
+      "Her gün yeni pet şişe",
+      "Plastik pipet",
+      "Tekrar kullanılabilen matara",
+      "Tek kullanımlık karton bardak"
+    ],
+    "answer": 2,
+    "explanation": "Tekrar kullanılabilen matara, her gün atılan plastik şişe sayısını azaltır."
+  },
+  {
+    "id": "fen-5-7-e19",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi davranış hem su hem elektrik tasarrufu sağlar?",
+    "choices": [
+      "Bulaşıkları akan sıcak suda yıkamak",
+      "Bulaşık makinesini tam dolunca çalıştırmak",
+      "Makineyi her yemekten sonra çalıştırmak",
+      "Bulaşık makinesini yarı boş çalıştırmak"
+    ],
+    "answer": 1,
+    "explanation": "Tam dolu çalışan bulaşık makinesi aynı su ve elektrikle daha çok bulaşık yıkar."
+  },
+  {
+    "id": "fen-5-7-e20",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Denizlere atılan plastikler deniz canlılarını nasıl etkiler?",
+    "choices": [
+      "Besin sanılıp yutulur ve canlılara zarar verir",
+      "Canlıları hiç etkilemez",
+      "Canlılara besin olur ve onları güçlendirir",
+      "Suyu temizleyip berraklaştırır"
+    ],
+    "answer": 0,
+    "explanation": "Deniz kaplumbağaları poşetleri denizanası sanıp yutabilir; kuşlar ve balıklar plastik parçalara dolanabilir ya da onları yutabilir."
+  },
+  {
+    "id": "fen-5-7-e21",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürdürülebilir bir yaşam için alışverişte hangi ürünler tercih edilmelidir?",
+    "choices": [
+      "Kısa sürede bozulan ucuz ürünler",
+      "Bir kez kullanılıp atılan ürünler",
+      "Kat kat ambalajlanmış ürünler",
+      "Dayanıklı ve uzun süre kullanılabilen ürünler"
+    ],
+    "answer": 3,
+    "explanation": "Dayanıklı ürünler uzun süre kullanılır; daha az atık oluşur ve daha az kaynak tüketilir."
+  },
+  {
+    "id": "fen-5-7-e22",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi kompost yapımında kullanılmaz?",
+    "choices": [
+      "Plastik poşet",
+      "Çay posası",
+      "Kuru yaprak",
+      "Meyve kabuğu"
+    ],
+    "answer": 0,
+    "explanation": "Kompost, çürüyebilen organik atıklarla yapılır. Plastik poşet doğada çürümediği için kompost yapımında kullanılmaz."
+  },
+  {
+    "id": "fen-5-7-e23",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneş enerjisiyle suyu ısıtan, çatılara kurulan sistemlere ne denir?",
+    "choices": [
+      "Rüzgâr türbini",
+      "Güneş kolektörü",
+      "Baraj",
+      "Termik santral"
+    ],
+    "answer": 1,
+    "explanation": "Güneş kolektörleri Güneş ışığını kullanarak suyu ısıtır. Böylece yakıt ve elektrikten tasarruf edilir."
+  },
+  {
+    "id": "fen-5-7-e24",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atık suların arıtılmasının amacı nedir?",
+    "choices": [
+      "Suyun tuzlu hâle getirilmesi",
+      "Suyun daha çok kirletilip atılması",
+      "Suyun temizlenip doğaya zararsız verilmesi",
+      "Suyun renginin koyulaştırılması"
+    ],
+    "answer": 2,
+    "explanation": "Arıtma tesislerinde atık sular temizlenir. Böylece doğaya zarar vermeden geri verilir ya da sulamada yeniden kullanılır."
+  },
+  {
+    "id": "fen-5-7-e25",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ürünün üzerindeki geri dönüşüm işareti ne anlama gelir?",
+    "choices": [
+      "Ürünün son kullanma tarihini",
+      "Ürünün yerli üretim olduğunu",
+      "Ürünün geri dönüştürülebileceğini",
+      "Ürünün çok pahalı olduğunu"
+    ],
+    "answer": 2,
+    "explanation": "Birbirini izleyen üç oktan oluşan geri dönüşüm işareti, ürünün ya da ambalajının geri dönüştürülebileceğini gösterir."
+  },
+  {
+    "id": "fen-5-7-e26",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bozulan eşyaları atmak yerine tamir ederek kullanmak hangisine katkı sağlar?",
+    "choices": [
+      "Atık miktarının çoğalmasına",
+      "İsrafın giderek artmasına",
+      "Çevre kirliliğinin artmasına",
+      "Kaynakların tasarruflu kullanımına"
+    ],
+    "answer": 3,
+    "explanation": "Tamir edilen eşya daha uzun süre kullanılır. Böylece yeni ürün için kaynak harcanmaz ve atık oluşmaz."
+  },
+  {
+    "id": "fen-5-7-e27",
+    "unit": "fen-5-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kullanılmış araç lastikleri geri kazanılarak neye dönüştürülebilir?",
+    "choices": [
+      "Oyun parkı zemin kaplamasına",
+      "İçme suyu şişesine",
+      "Kâğıt mendile",
+      "Cam kavanoza"
+    ],
+    "answer": 0,
+    "explanation": "Atık lastikler parçalanarak kauçuk granüle dönüştürülür. Bu malzeme oyun parkı ve spor sahası zemini yapımında kullanılır."
+  }
+]

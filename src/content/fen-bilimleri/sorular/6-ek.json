@@ -1,0 +1,2822 @@
+[
+  {
+    "id": "fen-6-1-e01",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güneş sisteminin en küçük gezegeni hangisidir?",
+    "choices": [
+      "Mars",
+      "Merkür",
+      "Venüs",
+      "Neptün"
+    ],
+    "answer": 1,
+    "explanation": "Merkür hem Güneş'e en yakın hem de Güneş sisteminin en küçük gezegenidir."
+  },
+  {
+    "id": "fen-6-1-e02",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yüzeyindeki demir oksit nedeniyle kırmızımsı görünen ve \"Kızıl Gezegen\" olarak bilinen gezegen hangisidir?",
+    "choices": [
+      "Venüs",
+      "Mars",
+      "Jüpiter",
+      "Merkür"
+    ],
+    "answer": 1,
+    "explanation": "Mars'ın yüzeyindeki kayaç ve tozlarda bulunan demir oksit (pas) gezegene kırmızımsı rengini verir."
+  },
+  {
+    "id": "fen-6-1-e03",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dönme ekseni çok eğik olduğu için yan yatmış gibi dönen gezegen hangisidir?",
+    "choices": [
+      "Neptün",
+      "Uranüs",
+      "Satürn",
+      "Mars"
+    ],
+    "answer": 1,
+    "explanation": "Uranüs'ün dönme ekseni yaklaşık 98° eğiktir; bu nedenle Güneş çevresinde yan yatmış gibi döner."
+  },
+  {
+    "id": "fen-6-1-e04",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mars ile Jüpiter'in yörüngeleri arasında çok sayıda kaya parçasının dolandığı bölgeye ne ad verilir?",
+    "choices": [
+      "Samanyolu",
+      "Bulutsu",
+      "Asteroit kuşağı",
+      "Takımyıldız"
+    ],
+    "answer": 2,
+    "explanation": "Mars ile Jüpiter arasında Güneş çevresinde dolanan çok sayıda asteroit bulunur; bu bölgeye asteroit kuşağı denir."
+  },
+  {
+    "id": "fen-6-1-e05",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gezegenlerin Güneş çevresinde dolanırken izledikleri yola ne ad verilir?",
+    "choices": [
+      "Eksen",
+      "Ekvator",
+      "Yörünge",
+      "Meridyen"
+    ],
+    "answer": 2,
+    "explanation": "Bir gök cisminin başka bir gök cismi çevresinde dolanırken izlediği yola yörünge denir."
+  },
+  {
+    "id": "fen-6-1-e06",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gezegenlerin Güneş'ten uzaklığı arttıkça Güneş çevresindeki bir tam dolanma süreleri nasıl değişir?",
+    "choices": [
+      "Kısalır",
+      "Değişmez",
+      "Önce kısalır sonra uzar",
+      "Uzar"
+    ],
+    "answer": 3,
+    "explanation": "Güneş'ten uzak gezegenlerin yörüngesi daha uzundur ve daha yavaş dolanırlar; bu yüzden bir yılları daha uzun sürer. Merkür'ün yılı 88 gün, Neptün'ünki yaklaşık 165 Dünya yılıdır."
+  },
+  {
+    "id": "fen-6-1-e07",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Her yeni Ay evresinde Güneş tutulması gerçekleşmemesinin nedeni nedir?",
+    "choices": [
+      "Ay'ın yörüngesinin Dünya'nın yörüngesine göre eğik olması",
+      "Ay'ın kendi ışığının olmaması",
+      "Dünya'nın kendi ekseni çevresinde dönmesi",
+      "Güneş'in Ay'dan çok daha büyük olması"
+    ],
+    "answer": 0,
+    "explanation": "Ay'ın yörüngesi Dünya'nın yörünge düzlemine göre yaklaşık 5° eğiktir. Bu yüzden Güneş, Ay ve Dünya çoğu yeni Ay evresinde tam aynı doğrultuya gelmez."
+  },
+  {
+    "id": "fen-6-1-e08",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tam Güneş tutulması Dünya'nın hangi bölgelerinden gözlenebilir?",
+    "choices": [
+      "Gece yaşanan bütün bölgelerden",
+      "Dünya'nın her yerinden",
+      "Ay'ın tam gölgesinin düştüğü bölgelerden",
+      "Yalnızca kutup bölgelerinden"
+    ],
+    "answer": 2,
+    "explanation": "Ay'ın tam gölgesi Dünya'da dar bir alana düşer. Tam Güneş tutulması yalnızca bu dar bölgeden izlenebilir."
+  },
+  {
+    "id": "fen-6-1-e09",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Güneş tutulması sırasında Ay'ın yarı gölgesinin düştüğü yerlerdeki gözlemciler hangi olayı görür?",
+    "choices": [
+      "Tam Güneş tutulması",
+      "Tam Ay tutulması",
+      "Parçalı Güneş tutulması",
+      "Parçalı Ay tutulması"
+    ],
+    "answer": 2,
+    "explanation": "Yarı gölge bölgesine Güneş ışığının bir kısmı ulaşır. Buradaki gözlemciler Güneş'in yalnızca bir bölümünün kapandığını, yani parçalı Güneş tutulmasını görür."
+  },
+  {
+    "id": "fen-6-1-e10",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ay tutulması sırasında Ay'ın üzerine hangi gök cisminin gölgesi düşer?",
+    "choices": [
+      "Venüs'ün",
+      "Mars'ın",
+      "Dünya'nın",
+      "Merkür'ün"
+    ],
+    "answer": 2,
+    "explanation": "Ay tutulmasında Dünya, Güneş ile Ay'ın arasına girer ve Dünya'nın gölgesi Ay'ın üzerine düşer."
+  },
+  {
+    "id": "fen-6-1-e11",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ay tutulması, Güneş tutulmasına göre Dünya'nın çok daha geniş bir bölgesinden izlenebilir. Bunun nedeni nedir?",
+    "choices": [
+      "Ay'ın Güneş'ten daha parlak olması",
+      "Ay tutulmasının daha kısa sürmesi",
+      "O sırada gece yaşanan her yerden Ay'ın görülebilmesi",
+      "Ay'ın Dünya'dan daha büyük olması"
+    ],
+    "answer": 2,
+    "explanation": "Ay tutulmasında Ay'ın kendisi kararır. Bu sırada Dünya'nın gece yaşanan yarısındaki herkes Ay'ı görebildiği için tutulmayı izleyebilir."
+  },
+  {
+    "id": "fen-6-1-e12",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tam Ay tutulması sırasında Ay çoğunlukla hangi renkte görünür?",
+    "choices": [
+      "Mavi",
+      "Yeşil",
+      "Kızıl",
+      "Parlak beyaz"
+    ],
+    "answer": 2,
+    "explanation": "Dünya'nın atmosferi Güneş ışığının kırmızı kısmını kırarak gölge içindeki Ay'a ulaştırır. Bu yüzden Ay, tam tutulmada kızıl ya da bakır renginde görünür."
+  },
+  {
+    "id": "fen-6-1-e13",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güneş tutulmasını gözlemlerken hangi davranış doğrudur?",
+    "choices": [
+      "Güneş gözlüğüyle bakmak",
+      "Çıplak gözle kısa süre bakmak",
+      "Dürbünle bakmak",
+      "Özel tutulma gözlüğü kullanmak"
+    ],
+    "answer": 3,
+    "explanation": "Güneş'e çıplak gözle, güneş gözlüğüyle ya da dürbünle bakmak gözde kalıcı hasara yol açabilir. Tutulma yalnızca özel filtreli tutulma gözlükleriyle izlenmelidir."
+  },
+  {
+    "id": "fen-6-1-e14",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gezegenlerin gece gökyüzünde parlak görünmesinin nedeni nedir?",
+    "choices": [
+      "Kendi ışıklarını üretmeleri",
+      "Güneş'ten aldıkları ışığı yansıtmaları",
+      "Yüzeylerindeki yanardağlar",
+      "Yıldızlardan daha sıcak olmaları"
+    ],
+    "answer": 1,
+    "explanation": "Gezegenler ışık kaynağı değildir. Güneş'ten gelen ışığı yansıttıkları için gökyüzünde parlak görünürler."
+  },
+  {
+    "id": "fen-6-1-e15",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Güneş sistemindeki gezegenleri Güneş çevresindeki yörüngelerinde tutan kuvvet hangisidir?",
+    "choices": [
+      "Sürtünme kuvveti",
+      "Esneklik kuvveti",
+      "Kütle çekim kuvveti",
+      "Manyetik kuvvet"
+    ],
+    "answer": 2,
+    "explanation": "Güneş, kütlesi çok büyük olduğu için gezegenleri kütle çekim kuvvetiyle kendine çeker ve onların yörüngelerinde dolanmasını sağlar."
+  },
+  {
+    "id": "fen-6-1-e16",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir öğrenci el feneri, büyük top ve küçük topla Güneş tutulmasını modelleyecek. Bu cisimleri hangi sırayla dizmelidir?",
+    "choices": [
+      "El feneri - büyük top - küçük top",
+      "Büyük top - el feneri - küçük top",
+      "El feneri - küçük top - büyük top",
+      "Küçük top - el feneri - büyük top"
+    ],
+    "answer": 2,
+    "explanation": "Modelde el feneri Güneş'i, küçük top Ay'ı, büyük top Dünya'yı temsil eder. Güneş tutulmasında Ay, Güneş ile Dünya'nın arasına girer."
+  },
+  {
+    "id": "fen-6-1-e17",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Merkür Güneş'e Venüs'ten daha yakın olduğu hâlde en sıcak gezegen Venüs'tür. Bunun nedeni nedir?",
+    "choices": [
+      "Venüs'ün Merkür'den büyük olması",
+      "Venüs'ün kendi ışığını üretmesi",
+      "Venüs'ün kalın atmosferinin ısıyı tutması",
+      "Merkür'ün yüzeyinin buzla kaplı olması"
+    ],
+    "answer": 2,
+    "explanation": "Venüs'ün büyük ölçüde karbondioksitten oluşan çok kalın bir atmosferi vardır. Bu atmosfer güçlü bir sera etkisi oluşturarak ısıyı tutar."
+  },
+  {
+    "id": "fen-6-1-e18",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doğal uydusu bulunmayan iki gezegen hangileridir?",
+    "choices": [
+      "Mars ve Venüs",
+      "Merkür ve Venüs",
+      "Merkür ve Mars",
+      "Dünya ve Merkür"
+    ],
+    "answer": 1,
+    "explanation": "Merkür ve Venüs'ün doğal uydusu yoktur. Dünya'nın bir (Ay), Mars'ın iki uydusu (Phobos ve Deimos) vardır."
+  },
+  {
+    "id": "fen-6-1-e19",
+    "unit": "fen-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Güneş'i Güneş sistemindeki gezegenlerden ayıran özellik hangisidir?",
+    "choices": [
+      "Küre biçiminde olması",
+      "Kendi ekseni çevresinde dönmesi",
+      "Uzayda bulunması",
+      "Kendi ışığını ve ısısını üretmesi"
+    ],
+    "answer": 3,
+    "explanation": "Güneş bir yıldızdır; ışık ve ısı üretir. Gezegenler ise ışık üretmez, Güneş'ten aldıkları ışığı yansıtır."
+  },
+  {
+    "id": "fen-6-2-e01",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kuvvetin büyüklüğünü ölçmek için kullanılan araç hangisidir?",
+    "choices": [
+      "Termometre",
+      "Barometre",
+      "Dinamometre",
+      "Eşit kollu terazi"
+    ],
+    "answer": 2,
+    "explanation": "Dinamometre, içindeki yayın uzama miktarından yararlanarak kuvvetin büyüklüğünü newton (N) cinsinden ölçer."
+  },
+  {
+    "id": "fen-6-2-e02",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir cismin sürati nasıl hesaplanır?",
+    "choices": [
+      "Geçen süre ÷ alınan yol",
+      "Alınan yol × geçen süre",
+      "Alınan yol ÷ geçen süre",
+      "Alınan yol + geçen süre"
+    ],
+    "answer": 2,
+    "explanation": "Sürat, birim zamanda alınan yoldur. Alınan yol geçen süreye bölünerek bulunur."
+  },
+  {
+    "id": "fen-6-2-e03",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi bir sürat birimidir?",
+    "choices": [
+      "N/m",
+      "kg/m³",
+      "m/s",
+      "s/m"
+    ],
+    "answer": 2,
+    "explanation": "Sürat, yol bölü zaman olduğu için birimi metre/saniye (m/s) ya da kilometre/saat (km/h) olur."
+  },
+  {
+    "id": "fen-6-2-e04",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir cisme doğu yönünde 10 N ve 6 N, batı yönünde 4 N kuvvet etki ediyor. Bileşke kuvvet nedir?",
+    "choices": [
+      "Batı yönünde 12 N",
+      "Doğu yönünde 20 N",
+      "Doğu yönünde 12 N",
+      "Doğu yönünde 8 N"
+    ],
+    "answer": 2,
+    "explanation": "Aynı yöndeki kuvvetler toplanır: 10 + 6 = 16 N doğu. Zıt yöndeki kuvvet çıkarılır: 16 − 4 = 12 N. Bileşke, büyük olan doğu yönündedir."
+  },
+  {
+    "id": "fen-6-2-e05",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zıt yönlü iki kuvvetin bileşkesi hangi yöndedir?",
+    "choices": [
+      "Küçük olan kuvvetin yönünde",
+      "İki kuvvete dik yönde",
+      "Büyük olan kuvvetin yönünde",
+      "Her zaman cismin hareket yönünün tersinde"
+    ],
+    "answer": 2,
+    "explanation": "Zıt yönlü kuvvetlerde bileşkenin büyüklüğü kuvvetlerin farkına eşittir ve yönü büyük kuvvetin yönündedir."
+  },
+  {
+    "id": "fen-6-2-e06",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Halat çekme oyununda iki takım halatı zıt yönlere 300'er N kuvvetle çekiyor. Halat için hangisi doğrudur?",
+    "choices": [
+      "Sağa doğru hareket eder",
+      "Hareket etmez",
+      "Sola doğru hareket eder",
+      "Önce sağa sonra sola gider"
+    ],
+    "answer": 1,
+    "explanation": "Eşit büyüklükteki zıt yönlü kuvvetlerin bileşkesi sıfırdır. Kuvvetler dengelendiği için duran halat hareketsiz kalır."
+  },
+  {
+    "id": "fen-6-2-e07",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Halat çekme oyununda soldaki takım 450 N, sağdaki takım 380 N kuvvet uyguluyor. Bileşke kuvvet nedir?",
+    "choices": [
+      "Sağa doğru 70 N",
+      "Sola doğru 70 N",
+      "Sola doğru 830 N",
+      "Sağa doğru 830 N"
+    ],
+    "answer": 1,
+    "explanation": "Zıt yönlü kuvvetlerin bileşkesi farklarına eşittir: 450 − 380 = 70 N. Yönü büyük kuvvetin yönü, yani soldur."
+  },
+  {
+    "id": "fen-6-2-e08",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir cisme doğu yönünde 18 N kuvvet etki ediyor. Bileşke kuvvetin sıfır olması için cisme hangi kuvvet uygulanmalıdır?",
+    "choices": [
+      "Doğu yönünde 18 N",
+      "Batı yönünde 9 N",
+      "Batı yönünde 18 N",
+      "Doğu yönünde 36 N"
+    ],
+    "answer": 2,
+    "explanation": "Bileşkenin sıfır olması için aynı büyüklükte ve zıt yönde bir kuvvet gerekir. Bu nedenle batı yönünde 18 N uygulanmalıdır."
+  },
+  {
+    "id": "fen-6-2-e09",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı doğrultuda etki eden iki kuvvetin bileşkesi en çok 14 N, en az 4 N olabiliyor. Kuvvetlerin büyüklükleri nedir?",
+    "choices": [
+      "9 N ve 5 N",
+      "10 N ve 4 N",
+      "7 N ve 7 N",
+      "12 N ve 2 N"
+    ],
+    "answer": 0,
+    "explanation": "En büyük bileşke kuvvetler aynı yöndeyken (toplam), en küçük bileşke zıt yöndeyken (fark) oluşur. 9 + 5 = 14 ve 9 − 5 = 4 olduğundan kuvvetler 9 N ve 5 N'dir."
+  },
+  {
+    "id": "fen-6-2-e10",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dengelenmemiş kuvvetlerin etkisindeki duran bir cisim için hangisi doğrudur?",
+    "choices": [
+      "Harekete başlar",
+      "Durmaya devam eder",
+      "Kütlesi artar",
+      "Üzerindeki bileşke kuvvet sıfırdır"
+    ],
+    "answer": 0,
+    "explanation": "Dengelenmemiş kuvvetlerin bileşkesi sıfırdan farklıdır. Duran cisim bileşke kuvvetin yönünde harekete başlar."
+  },
+  {
+    "id": "fen-6-2-e11",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hareket hâlindeki bir cisme dengelenmemiş kuvvetler etki ederse cisimde hangi değişiklik olabilir?",
+    "choices": [
+      "Kütlesi değişir",
+      "Hacmi küçülür",
+      "Hiçbir değişiklik olmaz",
+      "Sürati ya da hareket yönü değişir"
+    ],
+    "answer": 3,
+    "explanation": "Dengelenmemiş kuvvetler hareketli bir cismi hızlandırabilir, yavaşlatabilir ya da yönünü değiştirebilir. Kütle kuvvetle değişmez."
+  },
+  {
+    "id": "fen-6-2-e12",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Masanın üzerinde duran bir kitaba etki eden kuvvetler için hangisi doğrudur?",
+    "choices": [
+      "Dengelenmiş kuvvetlerdir",
+      "Dengelenmemiş kuvvetlerdir",
+      "Kitaba hiç kuvvet etki etmez",
+      "Kitaba yalnızca masanın kuvveti etki eder"
+    ],
+    "answer": 0,
+    "explanation": "Kitaba yer çekimi aşağı, masa ise yukarı doğru eşit büyüklükte kuvvet uygular. Bileşke sıfır olduğu için kitap durmaya devam eder."
+  },
+  {
+    "id": "fen-6-2-e13",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Paraşütle sabit süratle aşağı inen bir paraşütçüye etki eden kuvvetler için hangisi doğrudur?",
+    "choices": [
+      "Ağırlığı hava direncinden büyüktür",
+      "Hava direnci ağırlığından büyüktür",
+      "Paraşütçüye hiç kuvvet etki etmez",
+      "Hava direnci ile ağırlığı eşittir"
+    ],
+    "answer": 3,
+    "explanation": "Sabit süratle hareket eden cisme etki eden kuvvetler dengelenmiştir. Yukarı yönlü hava direnci, aşağı yönlü ağırlığa eşittir."
+  },
+  {
+    "id": "fen-6-2-e14",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir koşucu 400 m'lik pisti sabit süratle 80 saniyede koşuyor. Koşucunun sürati kaç m/s'dir?",
+    "choices": [
+      "4 m/s",
+      "8 m/s",
+      "320 m/s",
+      "5 m/s"
+    ],
+    "answer": 3,
+    "explanation": "Sürat = yol ÷ zaman = 400 ÷ 80 = 5 m/s."
+  },
+  {
+    "id": "fen-6-2-e15",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürati 15 m/s olan bir araba sabit süratle 1 dakikada kaç metre yol alır?",
+    "choices": [
+      "900 m",
+      "75 m",
+      "150 m",
+      "4 m"
+    ],
+    "answer": 0,
+    "explanation": "1 dakika 60 saniyedir. Alınan yol = sürat × zaman = 15 × 60 = 900 m."
+  },
+  {
+    "id": "fen-6-2-e16",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sabit 4 m/s süratle bisiklet süren Ela, 200 m'lik yolu kaç saniyede tamamlar?",
+    "choices": [
+      "800 s",
+      "50 s",
+      "204 s",
+      "25 s"
+    ],
+    "answer": 1,
+    "explanation": "Zaman = yol ÷ sürat = 200 ÷ 4 = 50 saniye."
+  },
+  {
+    "id": "fen-6-2-e17",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "72 km/h sabit süratle giden bir araç her saniyede kaç metre yol alır?",
+    "choices": [
+      "20 m",
+      "72 m",
+      "36 m",
+      "7,2 m"
+    ],
+    "answer": 0,
+    "explanation": "72 km = 72 000 m, 1 saat = 3600 s. 72 000 ÷ 3600 = 20 m/s; araç her saniyede 20 m yol alır."
+  },
+  {
+    "id": "fen-6-2-e18",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali 100 m'yi 20 s'de, Can 150 m'yi 25 s'de, Efe 60 m'yi 15 s'de koşuyor. En süratli koşan kimdir?",
+    "choices": [
+      "Ali",
+      "Efe",
+      "Üçünün sürati eşittir",
+      "Can"
+    ],
+    "answer": 3,
+    "explanation": "Süratler: Ali 100 ÷ 20 = 5 m/s, Can 150 ÷ 25 = 6 m/s, Efe 60 ÷ 15 = 4 m/s. En süratli Can'dır."
+  },
+  {
+    "id": "fen-6-2-e19",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sabit süratle hareket eden bir cismin yol-zaman grafiği nasıl bir çizgidir?",
+    "choices": [
+      "Başlangıç noktasından geçen eğik bir doğru",
+      "Zaman eksenine paralel bir doğru",
+      "Yol eksenine paralel bir doğru",
+      "Aşağı doğru kıvrılan bir eğri"
+    ],
+    "answer": 0,
+    "explanation": "Sabit süratli harekette eşit sürelerde eşit yollar alınır. Bu yüzden yol-zaman grafiği eğik bir doğru olur."
+  },
+  {
+    "id": "fen-6-2-e20",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yol-zaman grafiği zaman eksenine paralel bir doğru olan cisim için ne söylenebilir?",
+    "choices": [
+      "Sabit süratle hareket ediyordur",
+      "Duruyordur",
+      "Süratlenmektedir",
+      "Yavaşlamaktadır"
+    ],
+    "answer": 1,
+    "explanation": "Zaman geçtiği hâlde alınan yol değişmiyorsa cisim hareket etmiyor, yani duruyordur."
+  },
+  {
+    "id": "fen-6-2-e21",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sürat-zaman grafiği zaman eksenine paralel bir doğru olan aracın hareketi için hangisi doğrudur?",
+    "choices": [
+      "Durmaktadır",
+      "Sürekli hızlanır",
+      "Sabit süratle hareket eder",
+      "Sürekli yavaşlar"
+    ],
+    "answer": 2,
+    "explanation": "Sürat-zaman grafiğinin zaman eksenine paralel olması, süratin zamanla değişmediğini gösterir; araç sabit süratle hareket eder."
+  },
+  {
+    "id": "fen-6-2-e22",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir aracın sürat göstergesi sabit olarak 90 km/h gösteriyor. Bu ne anlama gelir?",
+    "choices": [
+      "1 dakikada 90 km yol alır",
+      "Gideceği yer 90 km uzaktadır",
+      "1 saatte 90 km yol alır",
+      "90 saatte 1 km yol alır"
+    ],
+    "answer": 2,
+    "explanation": "km/h, bir saatte kaç kilometre yol alındığını gösterir. 90 km/h süratle giden araç 1 saatte 90 km yol alır."
+  },
+  {
+    "id": "fen-6-2-e23",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kuvvet bir cisme uygulandığında aşağıdakilerden hangisini değiştiremez?",
+    "choices": [
+      "Cismin hareket yönünü",
+      "Cismin şeklini",
+      "Cismin süratini",
+      "Cismin kütlesini"
+    ],
+    "answer": 3,
+    "explanation": "Kuvvet cismin süratini, yönünü ve şeklini değiştirebilir; ancak cismin madde miktarını, yani kütlesini değiştiremez."
+  },
+  {
+    "id": "fen-6-2-e24",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı doğrultuda etki eden 20 N ve 8 N büyüklüğündeki iki kuvvetin bileşkesi kaç N olabilir?",
+    "choices": [
+      "10 N",
+      "20 N",
+      "12 N",
+      "16 N"
+    ],
+    "answer": 2,
+    "explanation": "Kuvvetler aynı yöndeyse bileşke 20 + 8 = 28 N, zıt yöndeyse 20 − 8 = 12 N olur. Seçeneklerde yalnızca 12 N vardır."
+  },
+  {
+    "id": "fen-6-2-e25",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuvvet bir okla gösterildiğinde okun uzunluğu neyi belirtir?",
+    "choices": [
+      "Kuvvetin büyüklüğünü",
+      "Kuvvetin uygulandığı süreyi",
+      "Cismin kütlesini",
+      "Cismin süratini"
+    ],
+    "answer": 0,
+    "explanation": "Kuvvet büyüklüğü ve yönü olan bir niceliktir. Okun uzunluğu büyüklüğü, ucunun gösterdiği taraf ise yönü belirtir."
+  },
+  {
+    "id": "fen-6-2-e26",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kuvveti gösteren okun ucunun baktığı taraf neyi belirtir?",
+    "choices": [
+      "Kuvvetin büyüklüğünü",
+      "Kuvvetin uygulandığı süreyi",
+      "Cismin ağırlığını",
+      "Kuvvetin yönünü"
+    ],
+    "answer": 3,
+    "explanation": "Okun ucu kuvvetin hangi yöne uygulandığını gösterir; okun uzunluğu ise kuvvetin büyüklüğüyle orantılıdır."
+  },
+  {
+    "id": "fen-6-2-e27",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Duran bir kutuya sağa doğru 25 N, sola doğru 25 N ve sağa doğru 10 N kuvvet uygulanıyor. Kutu için hangisi doğrudur?",
+    "choices": [
+      "Sola doğru harekete başlar",
+      "Sağa doğru harekete başlar",
+      "Durmaya devam eder",
+      "Önce sola sonra sağa gider"
+    ],
+    "answer": 1,
+    "explanation": "Sağa toplam 35 N, sola 25 N kuvvet vardır. Bileşke sağa doğru 10 N olduğundan kuvvetler dengelenmemiştir ve kutu sağa doğru harekete başlar."
+  },
+  {
+    "id": "fen-6-2-e28",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dinamometrenin içinde bulunan ve uygulanan kuvvete göre uzayan parça hangisidir?",
+    "choices": [
+      "Mıknatıs",
+      "Mercek",
+      "Pil",
+      "Yay"
+    ],
+    "answer": 3,
+    "explanation": "Dinamometredeki yay, asılan cismin uyguladığı kuvvet arttıkça daha çok uzar. Bu uzama ölçek üzerinden newton olarak okunur."
+  },
+  {
+    "id": "fen-6-2-e29",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "K aracı 3 saatte 240 km, L aracı 2 saatte 180 km yol alıyor. Araçların süratleri için hangisi doğrudur?",
+    "choices": [
+      "K'nin sürati L'ninkinden 10 km/h fazladır",
+      "L'nin sürati K'ninkinden 10 km/h fazladır",
+      "İki aracın sürati eşittir",
+      "L'nin sürati K'ninkinden 60 km/h fazladır"
+    ],
+    "answer": 1,
+    "explanation": "K'nin sürati 240 ÷ 3 = 80 km/h, L'nin sürati 180 ÷ 2 = 90 km/h'dir. L, K'den 10 km/h daha süratlidir."
+  },
+  {
+    "id": "fen-6-2-e30",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sabit süratle giden bir araç 2 saatte 160 km yol alıyor. Aynı süratle 5 saatte kaç km yol alır?",
+    "choices": [
+      "320 km",
+      "400 km",
+      "800 km",
+      "240 km"
+    ],
+    "answer": 1,
+    "explanation": "Aracın sürati 160 ÷ 2 = 80 km/h'dir. 5 saatte 80 × 5 = 400 km yol alır."
+  },
+  {
+    "id": "fen-6-2-e31",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir cismin birim zamanda aldığı yola ne ad verilir?",
+    "choices": [
+      "Kuvvet",
+      "Sürat",
+      "Kütle",
+      "Enerji"
+    ],
+    "answer": 1,
+    "explanation": "Sürat, birim zamanda alınan yoldur; yol ÷ zaman ile hesaplanır."
+  },
+  {
+    "id": "fen-6-2-e32",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir cisme birden fazla kuvvet etki ediyorsa cismin hareket durumunu ne belirler?",
+    "choices": [
+      "En küçük kuvvet",
+      "Kuvvetlerin sayısı",
+      "Cismin rengi",
+      "Bileşke kuvvet"
+    ],
+    "answer": 3,
+    "explanation": "Cismin hareketini, üzerindeki tüm kuvvetlerin ortak etkisi olan bileşke kuvvet belirler. Bileşke sıfırsa hareket durumu değişmez."
+  },
+  {
+    "id": "fen-6-2-e33",
+    "unit": "fen-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir otobüs ilk 2 saatte 150 km, sonraki 1 saatte 60 km yol alıyor. Otobüsün ortalama sürati kaç km/h'dir?",
+    "choices": [
+      "75 km/h",
+      "60 km/h",
+      "70 km/h",
+      "105 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Ortalama sürat = toplam yol ÷ toplam süre = (150 + 60) ÷ (2 + 1) = 210 ÷ 3 = 70 km/h."
+  },
+  {
+    "id": "fen-6-3-e01",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Düşünme, konuşma ve hafıza gibi etkinlikleri yöneten merkezî sinir sistemi bölümü hangisidir?",
+    "choices": [
+      "Beyincik",
+      "Omurilik soğanı",
+      "Beyin",
+      "Omurilik"
+    ],
+    "answer": 2,
+    "explanation": "Beyin; düşünme, öğrenme, hafıza, konuşma ve istemli hareketleri yönetir. Beyincik dengeyi, omurilik soğanı istemsiz olayları denetler."
+  },
+  {
+    "id": "fen-6-3-e02",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Merkezî sinir sistemi ile vücut organları arasında iletişimi sağlayan sinirler hangi sistemi oluşturur?",
+    "choices": [
+      "Çevresel sinir sistemi",
+      "Merkezî sinir sistemi",
+      "İç salgı sistemi",
+      "Dolaşım sistemi"
+    ],
+    "answer": 0,
+    "explanation": "Beyin ve omurilikten çıkıp vücudun her yerine dağılan sinirler çevresel sinir sistemini oluşturur ve organlarla merkez arasında bilgi taşır."
+  },
+  {
+    "id": "fen-6-3-e03",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Beyin ve omuriliği koruyan kemik yapılar hangileridir?",
+    "choices": [
+      "Kaburgalar ve göğüs kemiği",
+      "Leğen ve uyluk kemiği",
+      "Kafatası ve omurga",
+      "Kürek ve köprücük kemiği"
+    ],
+    "answer": 2,
+    "explanation": "Beyin kafatası içinde, omurilik ise omurganın içindeki kanalda korunur."
+  },
+  {
+    "id": "fen-6-3-e04",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir uyarının tepkiye dönüşmesinde nöronların görev sırası hangisidir?",
+    "choices": [
+      "Motor nöron - ara nöron - duyu nöronu",
+      "Duyu nöronu - ara nöron - motor nöron",
+      "Ara nöron - duyu nöronu - motor nöron",
+      "Duyu nöronu - motor nöron - ara nöron"
+    ],
+    "answer": 1,
+    "explanation": "Duyu nöronu uyarıyı merkeze taşır, ara nöron bilgiyi değerlendirir, motor nöron ise emri kas ya da beze ileterek tepki oluşturur."
+  },
+  {
+    "id": "fen-6-3-e05",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Refleksler için hangisi doğrudur?",
+    "choices": [
+      "Beyinde düşünülerek oluşturulur",
+      "Gerçekleşmesi uzun sürer",
+      "Her seferinde farklı tepki verilir",
+      "İstemsiz ve çok hızlı gerçekleşir"
+    ],
+    "answer": 3,
+    "explanation": "Refleksler, düşünmeden ve çok kısa sürede verilen istemsiz tepkilerdir. Vücudu ani tehlikelere karşı korur."
+  },
+  {
+    "id": "fen-6-3-e06",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İç salgı bezlerinin ürettiği hormonlar vücutta nasıl taşınır?",
+    "choices": [
+      "Kan yoluyla",
+      "Sinirler yoluyla",
+      "Özel kanallarla doğrudan organa",
+      "Lenf düğümleriyle depolanarak"
+    ],
+    "answer": 0,
+    "explanation": "İç salgı bezlerinin kanalı yoktur; ürettikleri hormonları doğrudan kana verir. Hormonlar kanla hedef organlara taşınır."
+  },
+  {
+    "id": "fen-6-3-e07",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Erkeklerde ergenlikte ses kalınlaşması, sakal ve bıyık çıkması gibi değişimlerden sorumlu hormon hangisidir?",
+    "choices": [
+      "Testosteron",
+      "Östrojen",
+      "İnsülin",
+      "Adrenalin"
+    ],
+    "answer": 0,
+    "explanation": "Testislerden salgılanan testosteron, erkeklerde ergenlik döneminde görülen ses kalınlaşması, kıllanma ve kas gelişimi gibi değişimleri sağlar."
+  },
+  {
+    "id": "fen-6-3-e08",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kızlarda ergenlik değişimlerinde etkili olan östrojen hormonunu salgılayan yapı hangisidir?",
+    "choices": [
+      "Testisler",
+      "Yumurtalıklar",
+      "Tiroit bezi",
+      "Pankreas"
+    ],
+    "answer": 1,
+    "explanation": "Östrojen, kadın eşey bezleri olan yumurtalıklardan salgılanır ve kızlarda ergenlikteki bedensel değişimleri düzenler."
+  },
+  {
+    "id": "fen-6-3-e09",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kandaki şeker miktarı yükseldiğinde pankreas hangi hormonu salgılayarak şeker miktarını düşürür?",
+    "choices": [
+      "Glukagon",
+      "Adrenalin",
+      "İnsülin",
+      "Tiroksin"
+    ],
+    "answer": 2,
+    "explanation": "İnsülin, kandaki şekerin hücrelere geçmesini ve karaciğerde depolanmasını sağlayarak kan şekerini düşürür. Glukagon ise kan şekerini yükseltir."
+  },
+  {
+    "id": "fen-6-3-e10",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pankreasın yeterince insülin üretememesi sonucunda görülen hastalık hangisidir?",
+    "choices": [
+      "Guatr",
+      "Cücelik",
+      "Kansızlık",
+      "Şeker hastalığı (diyabet)"
+    ],
+    "answer": 3,
+    "explanation": "İnsülin yetersizliğinde kandaki şeker hücrelere geçemez ve kan şekeri yükselir. Bu duruma şeker hastalığı (diyabet) denir."
+  },
+  {
+    "id": "fen-6-3-e11",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Besinlerle yeterince iyot alınmadığında tiroit bezinin büyümesiyle ortaya çıkan rahatsızlık hangisidir?",
+    "choices": [
+      "Diyabet",
+      "Guatr",
+      "Kansızlık",
+      "Kemik erimesi"
+    ],
+    "answer": 1,
+    "explanation": "Tiroit bezi tiroksin üretmek için iyota ihtiyaç duyar. İyot eksikliğinde bez büyür; bu duruma guatr denir. İyotlu tuz kullanımı guatrı önler."
+  },
+  {
+    "id": "fen-6-3-e12",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çiçekli bitkilerde erkek organın başçığında üretilen tozlara ne denir?",
+    "choices": [
+      "Tohum",
+      "Meyve",
+      "Polen",
+      "Yumurta hücresi"
+    ],
+    "answer": 2,
+    "explanation": "Erkek organın (başçık) içinde polenler oluşur. Polenler tozlaşma ile dişi organın tepeciğine taşınır."
+  },
+  {
+    "id": "fen-6-3-e13",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Döllenmeden sonra çiçeğin yumurtalığı gelişerek neye dönüşür?",
+    "choices": [
+      "Tohuma",
+      "Polene",
+      "Meyveye",
+      "Köke"
+    ],
+    "answer": 2,
+    "explanation": "Döllenmeden sonra yumurtalık gelişip meyveyi oluşturur; içindeki tohum taslakları ise tohuma dönüşür."
+  },
+  {
+    "id": "fen-6-3-e14",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çiçekli bitkilerde döllenmiş tohum taslağı neye dönüşür?",
+    "choices": [
+      "Meyveye",
+      "Çiçeğe",
+      "Yaprağa",
+      "Tohuma"
+    ],
+    "answer": 3,
+    "explanation": "Tohum taslağının içindeki yumurta hücresi döllenir ve tohum taslağı tohuma dönüşür. Tohumun içinde yeni bitkinin embriyosu bulunur."
+  },
+  {
+    "id": "fen-6-3-e15",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Arılar çiçekten çiçeğe konarken bitkilerde hangi olayın gerçekleşmesine yardımcı olur?",
+    "choices": [
+      "Çimlenme",
+      "Fotosentez",
+      "Tozlaşma",
+      "Terleme"
+    ],
+    "answer": 2,
+    "explanation": "Arılar nektar toplarken vücutlarına yapışan polenleri başka çiçeklerin tepeciğine taşır ve tozlaşmayı sağlar."
+  },
+  {
+    "id": "fen-6-3-e16",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çilek bitkisinin toprak üstünde yayılan gövdelerinden yeni bitkilerin oluşması hangi üreme şeklidir?",
+    "choices": [
+      "Eşeyli üreme",
+      "Tozlaşma",
+      "Eşeysiz üreme",
+      "Döllenme"
+    ],
+    "answer": 2,
+    "explanation": "Çilekte yeni bitkiler üreme hücreleri birleşmeden, gövde parçalarından oluşur. Üreme hücresi kullanılmadığı için bu eşeysiz üremedir."
+  },
+  {
+    "id": "fen-6-3-e17",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Eşeyli üremeyle oluşan yavrular için hangisi doğrudur?",
+    "choices": [
+      "Tek bir atadan oluşur",
+      "Ataya tıpatıp benzer",
+      "Üreme hücreleri olmadan oluşur",
+      "Anne ve babanın özelliklerini birlikte taşır"
+    ],
+    "answer": 3,
+    "explanation": "Eşeyli üremede iki farklı bireyin üreme hücreleri birleşir. Yavrular her iki atadan özellik alır, bu da çeşitliliği artırır."
+  },
+  {
+    "id": "fen-6-3-e18",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hidrada ana bireyin vücudunda oluşan çıkıntının gelişerek yeni bir bireye dönüşmesi hangi üreme şeklidir?",
+    "choices": [
+      "Tomurcuklanma",
+      "Bölünme",
+      "Rejenerasyon",
+      "Başkalaşım"
+    ],
+    "answer": 0,
+    "explanation": "Tomurcuklanmada ana canlının üzerinde bir çıkıntı (tomurcuk) oluşur, büyür ve yeni bir birey hâline gelir. Hidra ve bira mayasında görülür."
+  },
+  {
+    "id": "fen-6-3-e19",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Deniz yıldızının kopan bir kolundan yeniden tam bir deniz yıldızı oluşması hangi üreme şeklidir?",
+    "choices": [
+      "Tomurcuklanma",
+      "Bölünme",
+      "Başkalaşım",
+      "Rejenerasyon (yenilenme)"
+    ],
+    "answer": 3,
+    "explanation": "Bazı canlılar kopan vücut parçalarından eksik kısımlarını tamamlayarak yeni birey oluşturur. Bu eşeysiz üreme şekline rejenerasyon denir."
+  },
+  {
+    "id": "fen-6-3-e20",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tek hücreli bir canlının ikiye ayrılarak iki yeni birey oluşturduğu üreme şekli hangisidir?",
+    "choices": [
+      "Tomurcuklanma",
+      "Rejenerasyon",
+      "Tozlaşma",
+      "Bölünme"
+    ],
+    "answer": 3,
+    "explanation": "Amip ve bakteri gibi tek hücreli canlılar hücrelerini ikiye bölerek çoğalır. Bu eşeysiz üreme şekline bölünme denir."
+  },
+  {
+    "id": "fen-6-3-e21",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kelebeğin gelişim evreleri hangi seçenekte doğru sırayla verilmiştir?",
+    "choices": [
+      "Yumurta - pupa - tırtıl - ergin",
+      "Tırtıl - yumurta - pupa - ergin",
+      "Yumurta - tırtıl - pupa - ergin",
+      "Yumurta - ergin - pupa - tırtıl"
+    ],
+    "answer": 2,
+    "explanation": "Kelebek tam başkalaşım geçirir: yumurtadan tırtıl çıkar, tırtıl pupa (koza) evresine girer ve pupadan ergin kelebek çıkar."
+  },
+  {
+    "id": "fen-6-3-e22",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Eksik başkalaşım geçiren çekirgenin gelişiminde hangi evre görülmez?",
+    "choices": [
+      "Yumurta",
+      "Nimf",
+      "Ergin",
+      "Pupa"
+    ],
+    "answer": 3,
+    "explanation": "Çekirgede yumurtadan erginin küçük bir benzeri olan nimf çıkar ve deri değiştirerek ergin olur. Pupa evresi yalnızca tam başkalaşımda görülür."
+  },
+  {
+    "id": "fen-6-3-e23",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kurbağanın yumurtadan çıkan, suda yaşayan ve solungaçla solunum yapan yavrusuna ne ad verilir?",
+    "choices": [
+      "Tırtıl",
+      "İribaş",
+      "Pupa",
+      "Nimf"
+    ],
+    "answer": 1,
+    "explanation": "Kurbağa yavrusu iribaş, suda yaşar ve solungaçla solunum yapar. Başkalaşım sırasında bacakları çıkar, kuyruğu kaybolur ve akciğerleri gelişir."
+  },
+  {
+    "id": "fen-6-3-e24",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İnsanda döllenme genellikle nerede gerçekleşir?",
+    "choices": [
+      "Rahimde",
+      "Yumurtalıkta",
+      "Yumurta kanalında",
+      "Plasentada"
+    ],
+    "answer": 2,
+    "explanation": "Yumurtalıktan atılan yumurta, yumurta kanalında sperm ile karşılaşır ve döllenme burada gerçekleşir. Oluşan zigot daha sonra rahme yerleşir."
+  },
+  {
+    "id": "fen-6-3-e25",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Anne karnındaki bebeğin besin ve oksijeni anneden almasını sağlayan yapı hangisidir?",
+    "choices": [
+      "Yumurtalık",
+      "Yumurta kanalı",
+      "Plasenta (etene)",
+      "Testis"
+    ],
+    "answer": 2,
+    "explanation": "Plasenta, anne ile bebek arasında madde alışverişini sağlar. Besin ve oksijen göbek kordonu aracılığıyla bebeğe ulaşır."
+  },
+  {
+    "id": "fen-6-3-e26",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi ergenlik döneminde görülen bir değişimdir?",
+    "choices": [
+      "Boyun hızla uzaması",
+      "Süt dişlerinin çıkması",
+      "İlk adımların atılması",
+      "Saçların beyazlaması"
+    ],
+    "answer": 0,
+    "explanation": "Ergenlikte hormonların etkisiyle boy hızla uzar, vücut şekli değişir ve eşey bezleri olgunlaşır."
+  },
+  {
+    "id": "fen-6-3-e27",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çimlenen bir fasulye tohumundan ilk olarak hangi yapı çıkar?",
+    "choices": [
+      "Yaprak",
+      "Çiçek",
+      "Gövde",
+      "Kökçük"
+    ],
+    "answer": 3,
+    "explanation": "Çimlenmede tohum kabuğu çatlar ve önce kökçük çıkarak toprağa doğru büyür. Ardından gövde ve yapraklar gelişir."
+  },
+  {
+    "id": "fen-6-3-e28",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fasulye tohumunda embriyoya çimlenme sırasında besin sağlayan yapı hangisidir?",
+    "choices": [
+      "Tohum kabuğu",
+      "Çenek (tohum yaprağı)",
+      "Kökçük",
+      "Polen"
+    ],
+    "answer": 1,
+    "explanation": "Fasulyede besin, iki çenekte depolanır. Embriyo, yaprakları gelişip fotosentez yapana kadar bu besini kullanır."
+  },
+  {
+    "id": "fen-6-3-e29",
+    "unit": "fen-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sinir sistemi ile iç salgı sistemini karşılaştıran bir öğrenci hangi sonuca ulaşır?",
+    "choices": [
+      "Hormonların etkisi sinirlerden daha hızlı başlar",
+      "Hormonlar sinirler boyunca taşınır",
+      "Sinir sistemi yalnızca uykuda çalışır",
+      "Sinirsel iletim hormonal düzenlemeden daha hızlıdır"
+    ],
+    "answer": 3,
+    "explanation": "Sinirsel iletim elektriksel uyarılarla çok kısa sürede gerçekleşir. Hormonlar ise kanla taşındığı için daha yavaş ama daha uzun süreli etki gösterir."
+  },
+  {
+    "id": "fen-6-4-e01",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Işığın pürüzsüz ve parlak bir yüzeye çarpıp ışınların paralel olarak tek yönde yansımasına ne denir?",
+    "choices": [
+      "Dağınık yansıma",
+      "Kırılma",
+      "Soğurma",
+      "Düzgün yansıma"
+    ],
+    "answer": 3,
+    "explanation": "Ayna gibi pürüzsüz yüzeylere paralel gelen ışınlar yansıdıktan sonra da paralel kalır. Buna düzgün yansıma denir ve net görüntü oluşur."
+  },
+  {
+    "id": "fen-6-4-e02",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yansıma kanunlarına göre gelen ışın, yansıyan ışın ve normal için hangisi doğrudur?",
+    "choices": [
+      "Üçü birbirine diktir",
+      "Üçü aynı düzlemdedir",
+      "Üçü de yüzeye paraleldir",
+      "Normal yüzeye paraleldir"
+    ],
+    "answer": 1,
+    "explanation": "Yansıma kanunlarına göre gelen ışın, normal ve yansıyan ışın aynı düzlemdedir; ayrıca gelme açısı yansıma açısına eşittir."
+  },
+  {
+    "id": "fen-6-4-e03",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gelen ışının yüzeyin normaliyle yaptığı açıya ne ad verilir?",
+    "choices": [
+      "Yansıma açısı",
+      "Kırılma açısı",
+      "Tümler açı",
+      "Gelme açısı"
+    ],
+    "answer": 3,
+    "explanation": "Gelen ışın ile normal arasındaki açı gelme açısı, yansıyan ışın ile normal arasındaki açı ise yansıma açısıdır."
+  },
+  {
+    "id": "fen-6-4-e04",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Düz aynaya dik olarak gelen bir ışının yansıma açısı kaç derecedir?",
+    "choices": [
+      "90°",
+      "45°",
+      "180°",
+      "0°"
+    ],
+    "answer": 3,
+    "explanation": "Aynaya dik gelen ışın normal üzerindedir; gelme açısı 0° olduğundan yansıma açısı da 0° olur ve ışın geldiği yoldan geri döner."
+  },
+  {
+    "id": "fen-6-4-e05",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Düz aynada gelen ışın ile yansıyan ışın arasındaki açı 80°'dir. Gelme açısı kaç derecedir?",
+    "choices": [
+      "80°",
+      "40°",
+      "50°",
+      "10°"
+    ],
+    "answer": 1,
+    "explanation": "Gelme açısı yansıma açısına eşittir ve ikisinin toplamı gelen ile yansıyan ışın arasındaki açıyı verir: 80° ÷ 2 = 40°."
+  },
+  {
+    "id": "fen-6-4-e06",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gelen ışın düz ayna yüzeyiyle 25° açı yapıyor. Gelen ışın ile yansıyan ışın arasındaki açı kaç derecedir?",
+    "choices": [
+      "50°",
+      "65°",
+      "130°",
+      "115°"
+    ],
+    "answer": 2,
+    "explanation": "Normal yüzeye diktir: gelme açısı 90° − 25° = 65°. Yansıma açısı da 65° olduğundan iki ışın arasındaki açı 65° + 65° = 130° olur."
+  },
+  {
+    "id": "fen-6-4-e07",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Düz aynada oluşan görüntü için hangisi doğrudur?",
+    "choices": [
+      "Cisimden büyüktür",
+      "Cisimle aynı boydadır",
+      "Cisimden küçüktür",
+      "Baş aşağı görünür"
+    ],
+    "answer": 1,
+    "explanation": "Düz aynada görüntü cisimle aynı boyda ve düzdür; aynaya uzaklığı cismin aynaya uzaklığına eşittir. Sağ ve sol yer değiştirmiş görünür."
+  },
+  {
+    "id": "fen-6-4-e08",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Düz aynanın 2 m önünde duran bir çocuğun görüntüsü çocuğun kendisine kaç m uzaklıktadır?",
+    "choices": [
+      "2 m",
+      "4 m",
+      "1 m",
+      "8 m"
+    ],
+    "answer": 1,
+    "explanation": "Görüntü aynanın 2 m arkasında oluşur. Çocuk ile görüntüsü arasındaki uzaklık 2 + 2 = 4 m'dir."
+  },
+  {
+    "id": "fen-6-4-e09",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ambulansların önündeki \"AMBULANS\" yazısının ters yazılmasının nedeni nedir?",
+    "choices": [
+      "Öndeki sürücülerin aynada düz okuması için",
+      "Gece daha parlak görünmesi için",
+      "Yayaların kolay okuması için",
+      "Rüzgârda silinmemesi için"
+    ],
+    "answer": 0,
+    "explanation": "Düz ayna sağ ile solu yer değiştirmiş gösterir. Ters yazılan yazı, öndeki aracın dikiz aynasında düz okunur."
+  },
+  {
+    "id": "fen-6-4-e10",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tümsek aynada oluşan görüntü için hangisi doğrudur?",
+    "choices": [
+      "Cisimden büyük ve terstir",
+      "Cisimden küçük ve düzdür",
+      "Cisimle aynı boydadır",
+      "Her zaman baş aşağıdır"
+    ],
+    "answer": 1,
+    "explanation": "Tümsek aynada görüntü her zaman cisimden küçük ve düzdür. Bu sayede geniş bir alan aynaya sığar."
+  },
+  {
+    "id": "fen-6-4-e11",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çukur aynaya paralel olarak gelen ışınlar yansıdıktan sonra nasıl hareket eder?",
+    "choices": [
+      "Birbirinden uzaklaşarak dağılır",
+      "Aynanın arkasına geçer",
+      "Paralel olarak geri döner",
+      "Bir noktada toplanır"
+    ],
+    "answer": 3,
+    "explanation": "Çukur ayna, üzerine paralel gelen ışınları yansıttıktan sonra bir noktada (odakta) toplar. Bu yüzden güneş ocaklarında ve farlarda kullanılır."
+  },
+  {
+    "id": "fen-6-4-e12",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tümsek aynaya paralel olarak gelen ışınlar yansıdıktan sonra nasıl hareket eder?",
+    "choices": [
+      "Birbirinden uzaklaşarak dağılır",
+      "Bir noktada toplanır",
+      "Aynanın arkasına geçer",
+      "Paralel olarak geri döner"
+    ],
+    "answer": 0,
+    "explanation": "Tümsek ayna ışınları dağıtarak yansıtır. Bu özelliği sayesinde geniş bir alanı gösterir."
+  },
+  {
+    "id": "fen-6-4-e13",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Denizaltılarda su üstünü gözlemek için kullanılan periskopta hangi ayna kullanılır?",
+    "choices": [
+      "Tümsek ayna",
+      "Çukur ayna",
+      "Kalın kenarlı mercek",
+      "Düz ayna"
+    ],
+    "answer": 3,
+    "explanation": "Periskopta birbirine paralel ve 45° eğik yerleştirilmiş iki düz ayna bulunur. Işık iki kez yansıyarak gözlemcinin gözüne ulaşır."
+  },
+  {
+    "id": "fen-6-4-e14",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Beyaz ışığın bir prizmadan geçerek renklere ayrılmasıyla oluşan renk dizisine ne ad verilir?",
+    "choices": [
+      "Tayf",
+      "Gölge",
+      "Görüntü",
+      "Yarı gölge"
+    ],
+    "answer": 0,
+    "explanation": "Beyaz ışık prizmadan geçerken kırmızıdan mora kadar renklere ayrılır. Bu renk dizisine tayf (spektrum) denir."
+  },
+  {
+    "id": "fen-6-4-e15",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Beyaz bir kâğıt beyaz ışık altında neden beyaz görünür?",
+    "choices": [
+      "Bütün renkleri soğurduğu için",
+      "Yalnızca beyazı soğurduğu için",
+      "Bütün renkleri yansıttığı için",
+      "Işığı içinden geçirdiği için"
+    ],
+    "answer": 2,
+    "explanation": "Beyaz cisimler üzerlerine düşen ışığın tüm renklerini yansıtır. Bu renklerin karışımı göze beyaz olarak ulaşır."
+  },
+  {
+    "id": "fen-6-4-e16",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yalnızca mavi ışıkla aydınlatılan beyaz bir kâğıt hangi renkte görünür?",
+    "choices": [
+      "Beyaz",
+      "Mavi",
+      "Siyah",
+      "Sarı"
+    ],
+    "answer": 1,
+    "explanation": "Beyaz kâğıt üzerine düşen her rengi yansıtır. Üzerine yalnızca mavi ışık düştüğü için mavi ışığı yansıtır ve mavi görünür."
+  },
+  {
+    "id": "fen-6-4-e17",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Işığın bir maddenin üzerine düştüğünde madde tarafından tutulmasına ne ad verilir?",
+    "choices": [
+      "Yansıma",
+      "Kırılma",
+      "Yayılma",
+      "Soğurma"
+    ],
+    "answer": 3,
+    "explanation": "Maddenin üzerine düşen ışığı tutmasına soğurma denir. Koyu renkli cisimler ışığı daha çok soğurur."
+  },
+  {
+    "id": "fen-6-4-e18",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Soğurulan ışık enerjisi cisimlerde çoğunlukla hangi enerjiye dönüşür?",
+    "choices": [
+      "Ses enerjisi",
+      "Isı enerjisi",
+      "Elektrik enerjisi",
+      "Hareket enerjisi"
+    ],
+    "answer": 1,
+    "explanation": "Cisimler soğurdukları ışık enerjisini çoğunlukla ısı enerjisine dönüştürür; bu yüzden güneşte kalan cisimler ısınır."
+  },
+  {
+    "id": "fen-6-4-e19",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Geceleri Ay'ı görebilmemizi sağlayan olay hangisidir?",
+    "choices": [
+      "Ay'ın Güneş ışığını yansıtması",
+      "Ay'ın kendi ışığını üretmesi",
+      "Ay'ın ışığı soğurması",
+      "Ay'ın Dünya'nın ışığını üretmesi"
+    ],
+    "answer": 0,
+    "explanation": "Ay bir ışık kaynağı değildir. Güneş'ten aldığı ışığı yansıttığı için onu görebiliriz."
+  },
+  {
+    "id": "fen-6-4-e20",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pürüzlü bir yüzeyde ışınlar farklı yönlere yansır. Bu yüzeye çarpan her bir ışın için hangisi doğrudur?",
+    "choices": [
+      "Gelme açısı yansıma açısından büyüktür",
+      "Yansıma kanunlarına uyar",
+      "Tamamen soğurulur",
+      "Yüzeyin arkasına geçer"
+    ],
+    "answer": 1,
+    "explanation": "Dağınık yansımada da her ışın için gelme açısı yansıma açısına eşittir. Yüzey pürüzlü olduğu için normaller farklı yönlerde olur ve ışınlar dağılır."
+  },
+  {
+    "id": "fen-6-4-e21",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gözümüzün bir cismi görebilmesi için ne gerekir?",
+    "choices": [
+      "Gözden çıkan ışığın cisme ulaşması",
+      "Cismin sıcak olması",
+      "Ortamın sessiz olması",
+      "Cisimden çıkan ya da yansıyan ışığın göze ulaşması"
+    ],
+    "answer": 3,
+    "explanation": "Bir cismi görebilmemiz için cismin ürettiği ya da yansıttığı ışığın gözümüze ulaşması gerekir."
+  },
+  {
+    "id": "fen-6-4-e22",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Parlak bir metal kaşığın iç yüzeyi hangi ayna gibi davranır?",
+    "choices": [
+      "Tümsek ayna",
+      "Düz ayna",
+      "İnce kenarlı mercek",
+      "Çukur ayna"
+    ],
+    "answer": 3,
+    "explanation": "Kaşığın içe doğru kavisli iç yüzeyi çukur ayna, dışa doğru kavisli sırt kısmı ise tümsek ayna gibi davranır."
+  },
+  {
+    "id": "fen-6-4-e23",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Düz aynaya bakan bir öğrenci sağ elini kaldırıyor. Aynadaki görüntü hangi elini kaldırıyormuş gibi görünür?",
+    "choices": [
+      "Sağ elini",
+      "Sol elini",
+      "Sol ayağını",
+      "Sağ ayağını"
+    ],
+    "answer": 1,
+    "explanation": "Düz aynada görüntünün sağı ile solu yer değiştirmiş görünür. Bu yüzden sağ elini kaldıran kişinin görüntüsü sol elini kaldırıyor gibi görünür."
+  },
+  {
+    "id": "fen-6-4-e24",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Güneş ışınlarını bir noktada toplayarak yemek pişiren güneş ocaklarında hangi ayna kullanılır?",
+    "choices": [
+      "Çukur ayna",
+      "Tümsek ayna",
+      "Düz ayna",
+      "Kalın kenarlı mercek"
+    ],
+    "answer": 0,
+    "explanation": "Çukur ayna paralel gelen güneş ışınlarını bir noktada toplar. Bu noktada biriken enerji yemeği ısıtır."
+  },
+  {
+    "id": "fen-6-4-e25",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tayfın bir ucunda kırmızı renk bulunur. Diğer ucunda hangi renk yer alır?",
+    "choices": [
+      "Sarı",
+      "Yeşil",
+      "Mor",
+      "Turuncu"
+    ],
+    "answer": 2,
+    "explanation": "Tayftaki renkler sırasıyla kırmızı, turuncu, sarı, yeşil, mavi, lacivert ve mordur. Kırmızının karşı ucunda mor bulunur."
+  },
+  {
+    "id": "fen-6-4-e26",
+    "unit": "fen-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kıyafetin gerçek rengini görmek için kıyafet hangi ışık altında incelenmelidir?",
+    "choices": [
+      "Kırmızı ışık",
+      "Beyaz ışık",
+      "Mavi ışık",
+      "Yeşil ışık"
+    ],
+    "answer": 1,
+    "explanation": "Beyaz ışık bütün renkleri içerir. Cisim kendi rengini ancak bu ışık altında yansıtabileceği için gerçek rengi görünür."
+  },
+  {
+    "id": "fen-6-5-e01",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yoğunluk için kullanılan birim hangisidir?",
+    "choices": [
+      "cm³/g",
+      "g·cm³",
+      "kg·m",
+      "g/cm³"
+    ],
+    "answer": 3,
+    "explanation": "Yoğunluk kütlenin hacme bölümüdür. Kütle gram, hacim santimetreküp alındığında birim g/cm³ olur."
+  },
+  {
+    "id": "fen-6-5-e02",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saf su deniz seviyesinde kaç °C'de donar?",
+    "choices": [
+      "100 °C",
+      "0 °C",
+      "4 °C",
+      "−10 °C"
+    ],
+    "answer": 1,
+    "explanation": "Saf su deniz seviyesinde 0 °C'de donar, 100 °C'de kaynar. Bu değerler suyun ayırt edici özellikleridir."
+  },
+  {
+    "id": "fen-6-5-e03",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saf bir maddenin erime noktası ile donma noktası için hangisi doğrudur?",
+    "choices": [
+      "Erime noktası daha yüksektir",
+      "Donma noktası daha yüksektir",
+      "Aralarında bir ilişki yoktur",
+      "Birbirine eşittir"
+    ],
+    "answer": 3,
+    "explanation": "Saf bir madde hangi sıcaklıkta eriyorsa aynı sıcaklıkta donar. Örneğin saf su 0 °C'de hem erir hem donar."
+  },
+  {
+    "id": "fen-6-5-e04",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kütlesi 135 g olan bir metal parçasının hacmi 50 cm³'tür. Metalin yoğunluğu kaç g/cm³'tür?",
+    "choices": [
+      "0,37",
+      "185",
+      "2,7",
+      "85"
+    ],
+    "answer": 2,
+    "explanation": "Yoğunluk = kütle ÷ hacim = 135 ÷ 50 = 2,7 g/cm³. Bu değer alüminyumun yoğunluğuna eşittir."
+  },
+  {
+    "id": "fen-6-5-e05",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Düzgün bir geometrik şekli olmayan taşın hacmi nasıl ölçülür?",
+    "choices": [
+      "Suya batırıp su seviyesindeki artışı ölçerek",
+      "Eşit kollu terazide tartıp kütlesini bularak",
+      "Cetvelle bir kenarını ölçerek",
+      "Dinamometreye asıp ağırlığını okuyarak"
+    ],
+    "answer": 0,
+    "explanation": "Suya batırılan taş kendi hacmi kadar suyun yerini değiştirir. Dereceli silindirde su seviyesindeki artış taşın hacmini verir."
+  },
+  {
+    "id": "fen-6-5-e06",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dereceli silindirde 40 mL su varken içine 45 g'lık bir taş atılınca su seviyesi 55 mL oluyor. Taşın yoğunluğu kaç g/cm³'tür?",
+    "choices": [
+      "3",
+      "1,125",
+      "0,33",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Taşın hacmi 55 − 40 = 15 mL = 15 cm³'tür. Yoğunluk = 45 ÷ 15 = 3 g/cm³."
+  },
+  {
+    "id": "fen-6-5-e07",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir cismin kütlesini ölçmek için hangi araç kullanılır?",
+    "choices": [
+      "Dinamometre",
+      "Dereceli silindir",
+      "Eşit kollu terazi",
+      "Termometre"
+    ],
+    "answer": 2,
+    "explanation": "Kütle eşit kollu terazi ile ölçülür. Dinamometre ağırlığı, dereceli silindir sıvıların hacmini ölçer."
+  },
+  {
+    "id": "fen-6-5-e08",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yoğunluğu 1 g/cm³ olan suya yoğunluğu 1 g/cm³ olan bir cisim bırakılıyor. Cisim nasıl davranır?",
+    "choices": [
+      "Suyun yüzeyinde yüzer",
+      "Kabın dibine batar",
+      "Önce batar sonra yüzeye çıkar",
+      "Suyun içinde askıda kalır"
+    ],
+    "answer": 3,
+    "explanation": "Yoğunluğu sıvınınkine eşit olan cisimler sıvının içinde askıda kalır. Küçükse yüzer, büyükse batar."
+  },
+  {
+    "id": "fen-6-5-e09",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yoğunlukları 0,9 g/cm³, 1 g/cm³ ve 1,4 g/cm³ olan ve birbirine karışmayan X, Y ve Z sıvıları aynı kaba konuyor. Üstten alta sıralama nasıl olur?",
+    "choices": [
+      "Z - Y - X",
+      "Y - X - Z",
+      "X - Y - Z",
+      "X - Z - Y"
+    ],
+    "answer": 2,
+    "explanation": "Karışmayan sıvılarda yoğunluğu küçük olan üstte, büyük olan altta toplanır. Sıralama üstten alta X (0,9), Y (1), Z (1,4) olur."
+  },
+  {
+    "id": "fen-6-5-e10",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yüksek bir dağın tepesinde ısıtılan saf su nasıl kaynar?",
+    "choices": [
+      "100 °C'den daha düşük sıcaklıkta kaynar",
+      "100 °C'den daha yüksek sıcaklıkta kaynar",
+      "Yine 100 °C'de kaynar",
+      "Hiç kaynamaz"
+    ],
+    "answer": 0,
+    "explanation": "Yükseklere çıkıldıkça hava basıncı azalır. Basınç azalınca suyun kaynama noktası düşer; bu yüzden dağın tepesinde su 100 °C'nin altında kaynar."
+  },
+  {
+    "id": "fen-6-5-e11",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kışın buzlanmayı önlemek için yollara tuz dökülmesinin nedeni nedir?",
+    "choices": [
+      "Tuzun suyun donma noktasını yükseltmesi",
+      "Tuzun suyun donma noktasını düşürmesi",
+      "Tuzun güneş ışığını yansıtması",
+      "Tuzun suyu buharlaştırması"
+    ],
+    "answer": 1,
+    "explanation": "Suya karışan tuz, suyun donma noktasını 0 °C'nin altına düşürür. Böylece tuzlu su daha düşük sıcaklıklarda bile donmaz."
+  },
+  {
+    "id": "fen-6-5-e12",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saf bir sıvı kaynarken sıcaklığı nasıl değişir?",
+    "choices": [
+      "Sürekli artar",
+      "Sürekli azalır",
+      "Sabit kalır",
+      "Önce azalır sonra artar"
+    ],
+    "answer": 2,
+    "explanation": "Kaynama sırasında verilen ısı hâl değişimi için kullanılır. Bu yüzden saf sıvının sıcaklığı kaynama bitene kadar sabit kalır."
+  },
+  {
+    "id": "fen-6-5-e13",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Katı bir maddenin ısı alarak sıvı hâle geçmesine ne denir?",
+    "choices": [
+      "Erime",
+      "Donma",
+      "Yoğuşma",
+      "Buharlaşma"
+    ],
+    "answer": 0,
+    "explanation": "Isı alan katı tanecikler daha hızlı titreşir ve birbirinden uzaklaşır; madde sıvı hâle geçer. Bu olaya erime denir."
+  },
+  {
+    "id": "fen-6-5-e14",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Su buharının soğuk bir yüzeye çarparak su damlacıklarına dönüşmesine ne denir?",
+    "choices": [
+      "Buharlaşma",
+      "Yoğuşma",
+      "Erime",
+      "Süblimleşme"
+    ],
+    "answer": 1,
+    "explanation": "Gaz hâlindeki su buharı ısı vererek sıvı hâle geçer. Soğuk bardağın dışındaki su damlacıkları yoğuşma ile oluşur."
+  },
+  {
+    "id": "fen-6-5-e15",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Naftalinin katı hâlden sıvılaşmadan doğrudan gaz hâline geçmesine ne denir?",
+    "choices": [
+      "Kırağılaşma",
+      "Buharlaşma",
+      "Süblimleşme",
+      "Erime"
+    ],
+    "answer": 2,
+    "explanation": "Bazı katılar ısı alarak sıvı hâle geçmeden doğrudan gaz olur. Bu olaya süblimleşme denir; naftalin ve kuru buz buna örnektir."
+  },
+  {
+    "id": "fen-6-5-e16",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdaki hâl değişimlerinin hangisinde madde dışarıya ısı verir?",
+    "choices": [
+      "Erime",
+      "Donma",
+      "Buharlaşma",
+      "Kaynama"
+    ],
+    "answer": 1,
+    "explanation": "Donma ve yoğuşmada madde ısı verir. Erime, buharlaşma ve kaynamada ise madde ısı alır."
+  },
+  {
+    "id": "fen-6-5-e17",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eşit hacimli demir ve tahta küplerden demir olanın kütlesinin daha büyük olması neyi gösterir?",
+    "choices": [
+      "Demirin yoğunluğunun daha büyük olduğunu",
+      "Demirin hacminin daha büyük olduğunu",
+      "Tahtanın erime noktasının yüksek olduğunu",
+      "İkisinin yoğunluğunun eşit olduğunu"
+    ],
+    "answer": 0,
+    "explanation": "Hacimler eşitken kütlesi büyük olan maddenin yoğunluğu da büyüktür. Demirin yoğunluğu tahtanınkinden büyüktür."
+  },
+  {
+    "id": "fen-6-5-e18",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Erime noktası 660 °C olan alüminyum ile 1538 °C olan demir aynı fırında 1000 °C'ye kadar ısıtılıyor. Ne gözlenir?",
+    "choices": [
+      "Yalnızca demir erir",
+      "Yalnızca alüminyum erir",
+      "İkisi de erir",
+      "İkisi de katı kalır"
+    ],
+    "answer": 1,
+    "explanation": "1000 °C alüminyumun erime noktasından yüksek, demirin erime noktasından düşüktür. Bu yüzden yalnızca alüminyum sıvı hâle geçer."
+  },
+  {
+    "id": "fen-6-5-e19",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yoğunluğu 19,3 g/cm³ olan bir metal hangisi olabilir? (Yoğunluklar: altın 19,3; gümüş 10,5; bakır 8,9; demir 7,9 g/cm³)",
+    "choices": [
+      "Gümüş",
+      "Altın",
+      "Bakır",
+      "Demir"
+    ],
+    "answer": 1,
+    "explanation": "Yoğunluk maddeler için ayırt edici bir özelliktir. Yoğunluğu 19,3 g/cm³ olan metal, verilen değerlere göre altındır."
+  },
+  {
+    "id": "fen-6-5-e20",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Demirin yoğunluğu sudan büyük olduğu hâlde demirden yapılmış gemiler neden yüzer?",
+    "choices": [
+      "Demir suyun içinde yoğunluğunu kaybeder",
+      "Gemi suyu ısıtarak yoğunluğunu artırır",
+      "İçi boş olduğundan ortalama yoğunluğu sudan küçüktür",
+      "Gemiler hareket ettiği için batmaz"
+    ],
+    "answer": 2,
+    "explanation": "Geminin içinde büyük miktarda hava bulunur. Gemi ve içindeki havanın toplam kütlesinin toplam hacmine oranı suyun yoğunluğundan küçük olduğu için gemi yüzer."
+  },
+  {
+    "id": "fen-6-5-e21",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çoğu madde ısıtıldığında yoğunluğu nasıl değişir?",
+    "choices": [
+      "Artar",
+      "Değişmez",
+      "Azalır",
+      "Önce artar sonra azalır"
+    ],
+    "answer": 2,
+    "explanation": "Isıtılan maddelerin çoğu genleşir; kütle aynı kalırken hacim arttığı için yoğunluk azalır."
+  },
+  {
+    "id": "fen-6-5-e22",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir maddenin sıvı hâlden gaz hâline geçmesine ne denir?",
+    "choices": [
+      "Yoğuşma",
+      "Buharlaşma",
+      "Donma",
+      "Erime"
+    ],
+    "answer": 1,
+    "explanation": "Sıvı hâldeki tanecikler ısı alarak gaz hâline geçer. Bu olaya buharlaşma denir; çamaşırların kuruması buna örnektir."
+  },
+  {
+    "id": "fen-6-5-e23",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Buharlaşma için hangisi doğrudur?",
+    "choices": [
+      "Yalnızca kaynama noktasında olur",
+      "Her sıcaklıkta sıvının yüzeyinde gerçekleşir",
+      "Sıvının her yerinde aynı anda olur",
+      "Yalnızca katılarda görülür"
+    ],
+    "answer": 1,
+    "explanation": "Buharlaşma her sıcaklıkta ve yalnızca sıvının yüzeyinde olur. Kaynama ise belirli bir sıcaklıkta sıvının her yerinde gerçekleşir."
+  },
+  {
+    "id": "fen-6-5-e24",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kış sabahları havadaki su buharının doğrudan buz kristallerine dönüşmesiyle kırağı oluşur. Bu hâl değişimine ne denir?",
+    "choices": [
+      "Süblimleşme",
+      "Kırağılaşma",
+      "Donma",
+      "Yoğuşma"
+    ],
+    "answer": 1,
+    "explanation": "Gaz hâlindeki maddenin sıvılaşmadan doğrudan katı hâle geçmesine kırağılaşma denir. Süblimleşmenin tersidir."
+  },
+  {
+    "id": "fen-6-5-e25",
+    "unit": "fen-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kütlesi 80 g ve yoğunluğu 1,6 g/cm³ olan bir sıvının hacmi kaç cm³'tür?",
+    "choices": [
+      "128",
+      "50",
+      "81,6",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Hacim = kütle ÷ yoğunluk = 80 ÷ 1,6 = 50 cm³."
+  },
+  {
+    "id": "fen-6-6-e01",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrik akımını iletmeyen maddelere ne ad verilir?",
+    "choices": [
+      "İletken",
+      "Mıknatıs",
+      "Reosta",
+      "Yalıtkan"
+    ],
+    "answer": 3,
+    "explanation": "Plastik, cam, kauçuk ve kuru tahta gibi elektrik akımını iletmeyen maddelere yalıtkan denir."
+  },
+  {
+    "id": "fen-6-6-e02",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir maddenin elektrik akımının geçişine karşı gösterdiği zorluğa ne ad verilir?",
+    "choices": [
+      "Akım",
+      "Gerilim",
+      "Sigorta",
+      "Direnç"
+    ],
+    "answer": 3,
+    "explanation": "Elektriksel direnç, maddenin elektrik akımının geçişine karşı gösterdiği zorluktur ve ohm (Ω) birimiyle ifade edilir."
+  },
+  {
+    "id": "fen-6-6-e03",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aynı uzunluk ve kalınlıktaki bakır ve demir tellerin dirençleri farklıdır. Bu farkı oluşturan etken nedir?",
+    "choices": [
+      "Telin uzunluğu",
+      "Telin cinsi",
+      "Telin kalınlığı",
+      "Telin rengi"
+    ],
+    "answer": 1,
+    "explanation": "Uzunluk ve kalınlık aynı olduğuna göre fark maddenin cinsinden kaynaklanır. Bakırın direnci aynı boyutlardaki demirinkinden küçüktür."
+  },
+  {
+    "id": "fen-6-6-e04",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrik kablolarının iç kısmında genellikle bakır kullanılmasının nedeni nedir?",
+    "choices": [
+      "Bakırın yalıtkan olması",
+      "Bakırın mıknatıs tarafından çekilmesi",
+      "Bakırın elektriği iyi iletmesi",
+      "Bakırın kolayca paslanması"
+    ],
+    "answer": 2,
+    "explanation": "Bakır, direnci düşük ve iyi bir iletkendir; hem ucuzdur hem de kolay şekil alır. Bu yüzden kabloların iletken kısmında kullanılır."
+  },
+  {
+    "id": "fen-6-6-e05",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saf su ile tuzlu sudan hangisi elektriği daha iyi iletir?",
+    "choices": [
+      "Tuzlu su",
+      "Saf su",
+      "İkisi de hiç iletmez",
+      "İkisi eşit iletir"
+    ],
+    "answer": 0,
+    "explanation": "Saf su elektriği çok zayıf iletir. Suda çözünen tuz, akımı taşıyabilen yüklü tanecikler oluşturduğu için tuzlu su daha iyi iletir."
+  },
+  {
+    "id": "fen-6-6-e06",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Islak elle elektrikli araçlara ve prizlere dokunulmamasının nedeni nedir?",
+    "choices": [
+      "Suyun prizi yalıtkan yapması",
+      "Islak cildin elektriği daha kolay iletmesi",
+      "Islak elin prizi soğutması",
+      "Suyun akımı tamamen kesmesi"
+    ],
+    "answer": 1,
+    "explanation": "Musluk suyunda çözünmüş maddeler bulunur ve elektriği iletir. Islak ciltten akım daha kolay geçtiği için çarpılma tehlikesi artar."
+  },
+  {
+    "id": "fen-6-6-e07",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Metal olmadığı hâlde elektriği iletebilen madde hangisidir?",
+    "choices": [
+      "Grafit",
+      "Cam",
+      "Plastik",
+      "Kauçuk"
+    ],
+    "answer": 0,
+    "explanation": "Kurşun kalem ucunun yapıldığı grafit bir ametal olmasına rağmen elektriği iletir. Bu yüzden devrede ampulü yakabilir."
+  },
+  {
+    "id": "fen-6-6-e08",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İletkenlik testi için kurulan devreye bir madde bağlandığında ampul yanıyor. Bu madde için ne söylenebilir?",
+    "choices": [
+      "İletkendir",
+      "Yalıtkandır",
+      "Pildir",
+      "Mıknatıstır"
+    ],
+    "answer": 0,
+    "explanation": "Ampulün yanması, akımın maddenin üzerinden geçerek devreyi tamamladığını gösterir. Bu madde iletkendir."
+  },
+  {
+    "id": "fen-6-6-e09",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ses açma-kısma düğmelerinde ve ışık ayarlı lambalarda kullanılan, direnci değiştirilebilen devre elemanı hangisidir?",
+    "choices": [
+      "Sigorta",
+      "Anahtar",
+      "Pil",
+      "Reosta"
+    ],
+    "answer": 3,
+    "explanation": "Reosta, direnci istenildiği gibi değiştirilebilen bir devre elemanıdır. Direnç değiştikçe devredeki akım ve ampulün parlaklığı değişir."
+  },
+  {
+    "id": "fen-6-6-e10",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektrikli ısıtıcı ve ütü gibi araçlarda direnci yüksek tellerin kullanılmasının amacı nedir?",
+    "choices": [
+      "Akımın geçişini tamamen durdurmak",
+      "Elektrik enerjisini ısı enerjisine dönüştürmek",
+      "Elektrik enerjisini depolamak",
+      "Aracı daha hafif yapmak"
+    ],
+    "answer": 1,
+    "explanation": "Direnci yüksek tellerden akım geçerken elektrik enerjisinin bir kısmı ısıya dönüşür. Isıtıcı ve ütüler bu özellikten yararlanır."
+  },
+  {
+    "id": "fen-6-6-e11",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı maddeden yapılmış X (2 m, kalın) ve Y (2 m, ince) telleri aynı devreye ayrı ayrı bağlanıyor. Ampul hangi tel bağlıyken daha parlak yanar?",
+    "choices": [
+      "Y teli bağlıyken",
+      "İkisinde de eşit parlaklıkta",
+      "X teli bağlıyken",
+      "İkisinde de yanmaz"
+    ],
+    "answer": 2,
+    "explanation": "Uzunluk ve madde aynıyken kalın telin direnci daha küçüktür. Direnç küçük olunca devreden daha çok akım geçer ve ampul daha parlak yanar."
+  },
+  {
+    "id": "fen-6-6-e12",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Telin cinsinin dirence etkisini araştıran bir öğrenci hangi değişkenleri sabit tutmalıdır?",
+    "choices": [
+      "Telin cinsini ve uzunluğunu",
+      "Telin cinsini ve kalınlığını",
+      "Yalnızca telin rengini",
+      "Telin uzunluğunu ve kalınlığını"
+    ],
+    "answer": 3,
+    "explanation": "Bir deneyde yalnızca incelenen değişken (telin cinsi) değiştirilir. Sonucu etkileyebilecek uzunluk ve kalınlık sabit tutulmalıdır."
+  },
+  {
+    "id": "fen-6-6-e13",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir iletkenin direnci hangi araçla ölçülür?",
+    "choices": [
+      "Termometre",
+      "Barometre",
+      "Ohmmetre",
+      "Dinamometre"
+    ],
+    "answer": 2,
+    "explanation": "Direnç ohmmetre ile ölçülür. Günümüzde direnç, akım ve gerilimi ölçebilen multimetreler de kullanılır."
+  },
+  {
+    "id": "fen-6-6-e14",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektrik direklerinde tellerin cam ya da porselen parçalarla direğe bağlanmasının nedeni nedir?",
+    "choices": [
+      "Akımı artırmak",
+      "Telleri ısıtmak",
+      "Tellerin direncini düşürmek",
+      "Akımın direğe geçmesini önlemek"
+    ],
+    "answer": 3,
+    "explanation": "Cam ve porselen yalıtkandır. Teller bu parçalarla tutturulduğunda akım direğe ve toprağa geçemez."
+  },
+  {
+    "id": "fen-6-6-e15",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pilin iki ucunun direnci çok küçük bir iletken telle doğrudan birleştirilmesine ne denir?",
+    "choices": [
+      "Seri bağlama",
+      "Topraklama",
+      "Kısa devre",
+      "Açık devre"
+    ],
+    "answer": 2,
+    "explanation": "Kısa devrede akım dirençsiz bir yoldan geçer ve çok büyür. Tel ısınır, pil hızla biter; tesisatta yangına bile yol açabilir."
+  },
+  {
+    "id": "fen-6-6-e16",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aynı maddeden yapılmış teller arasında direnci en küçük olan hangisidir?",
+    "choices": [
+      "Uzun ve ince tel",
+      "Kısa ve ince tel",
+      "Kısa ve kalın tel",
+      "Uzun ve kalın tel"
+    ],
+    "answer": 2,
+    "explanation": "Telin direnci uzunluğu arttıkça artar, kalınlığı arttıkça azalır. Bu yüzden kısa ve kalın telin direnci en küçüktür."
+  },
+  {
+    "id": "fen-6-6-e17",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bilinen en iyi elektrik iletkeni olan metal hangisidir?",
+    "choices": [
+      "Demir",
+      "Kurşun",
+      "Alüminyum",
+      "Gümüş"
+    ],
+    "answer": 3,
+    "explanation": "Gümüş, metaller arasında elektriği en iyi ileten metaldir. Onu bakır, altın ve alüminyum izler."
+  },
+  {
+    "id": "fen-6-6-e18",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gümüş elektriği bakırdan daha iyi iletmesine rağmen kablolarda neden bakır kullanılır?",
+    "choices": [
+      "Gümüşün yalıtkan olması",
+      "Gümüşün bakırdan kötü iletmesi",
+      "Gümüşün mıknatısla çekilmesi",
+      "Gümüşün çok daha pahalı olması"
+    ],
+    "answer": 3,
+    "explanation": "Gümüş çok pahalı bir metaldir. Bakır hem iyi iletir hem de ucuz olduğundan kablolarda tercih edilir."
+  },
+  {
+    "id": "fen-6-6-e19",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrikli su ısıtıcısının ısıtıcı teli ile bağlantı kablosunun dirençleri karşılaştırıldığında hangisi doğrudur?",
+    "choices": [
+      "Bağlantı kablosunun direnci daha büyüktür",
+      "Isıtıcı telin direnci daha büyüktür",
+      "İkisinin direnci eşittir",
+      "İkisinin de direnci yoktur"
+    ],
+    "answer": 1,
+    "explanation": "Isıtıcı tel ısı üretmesi için yüksek dirençli, bağlantı kablosu ise ısınmadan akımı iletmesi için düşük dirençli yapılır."
+  },
+  {
+    "id": "fen-6-6-e20",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı maddeden, aynı kalınlıkta 1 m ve 3 m uzunluğunda iki tel var. 3 m'lik telin direnci 1 m'likinin kaç katıdır?",
+    "choices": [
+      "Üçte biri",
+      "9 katı",
+      "3 katı",
+      "Eşittir"
+    ],
+    "answer": 2,
+    "explanation": "Diğer özellikler aynıyken telin direnci uzunluğuyla doğru orantılıdır. Uzunluk 3 katına çıkınca direnç de 3 katına çıkar."
+  },
+  {
+    "id": "fen-6-6-e21",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Normal koşullardaki kuru hava için hangisi doğrudur?",
+    "choices": [
+      "İyi bir iletkendir",
+      "Metaller kadar iletkendir",
+      "Direnci yoktur",
+      "Yalıtkandır"
+    ],
+    "answer": 3,
+    "explanation": "Kuru hava normal koşullarda yalıtkandır. Bu sayede havai hatlardaki çıplak teller arasında akım geçmez."
+  },
+  {
+    "id": "fen-6-6-e22",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İnsanın elektrik çarpmasına uğrayabilmesinin nedeni nedir?",
+    "choices": [
+      "İnsan vücudunun yalıtkan olması",
+      "Vücudun mıknatıslanması",
+      "Vücut sıcaklığının düşük olması",
+      "İnsan vücudunun elektriği iletmesi"
+    ],
+    "answer": 3,
+    "explanation": "İnsan vücudu büyük ölçüde sudan ve tuzlardan oluştuğu için elektriği iletir. Akım vücuttan geçince çarpılma olur."
+  },
+  {
+    "id": "fen-6-6-e23",
+    "unit": "fen-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Akkor ampullerin filamanında, erime noktası çok yüksek olduğu için hangi metal kullanılır?",
+    "choices": [
+      "Bakır",
+      "Tungsten",
+      "Alüminyum",
+      "Kurşun"
+    ],
+    "answer": 1,
+    "explanation": "Filaman çok ısınarak ışık verir. Tungstenin erime noktası yaklaşık 3400 °C olduğundan bu sıcaklıklarda erimez."
+  },
+  {
+    "id": "fen-6-7-e01",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yalnızca bitkilerle beslenen canlılara ne ad verilir?",
+    "choices": [
+      "Etçil",
+      "Hepçil",
+      "Otçul",
+      "Ayrıştırıcı"
+    ],
+    "answer": 2,
+    "explanation": "Yalnızca bitkilerle beslenen canlılar otçuldur. İnek, koyun ve tavşan otçul hayvanlara örnektir."
+  },
+  {
+    "id": "fen-6-7-e02",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hem bitkisel hem hayvansal besinlerle beslenen canlılara ne ad verilir?",
+    "choices": [
+      "Otçul",
+      "Hepçil",
+      "Etçil",
+      "Üretici"
+    ],
+    "answer": 1,
+    "explanation": "Hem bitki hem hayvan yiyen canlılara hepçil denir. İnsan, ayı ve fare hepçillere örnektir."
+  },
+  {
+    "id": "fen-6-7-e03",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi etçil bir hayvandır?",
+    "choices": [
+      "Kurt",
+      "İnek",
+      "Tavşan",
+      "Koyun"
+    ],
+    "answer": 0,
+    "explanation": "Kurt başka hayvanları avlayarak beslenir; bu yüzden etçildir. İnek, tavşan ve koyun otçuldur."
+  },
+  {
+    "id": "fen-6-7-e04",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir besin zincirinin ilk halkasında her zaman hangi canlılar bulunur?",
+    "choices": [
+      "Etçiller",
+      "Ayrıştırıcılar",
+      "Hepçiller",
+      "Üreticiler"
+    ],
+    "answer": 3,
+    "explanation": "Besin zinciri, Güneş enerjisini kullanarak kendi besinini üreten üreticilerle başlar. Tüketiciler enerjiyi onlardan alır."
+  },
+  {
+    "id": "fen-6-7-e05",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Besin zincirlerindeki enerjinin asıl kaynağı nedir?",
+    "choices": [
+      "Güneş",
+      "Toprak",
+      "Su",
+      "Ayrıştırıcılar"
+    ],
+    "answer": 0,
+    "explanation": "Üreticiler Güneş ışığını kullanarak besin üretir. Bu enerji besin zinciri boyunca tüketicilere aktarılır."
+  },
+  {
+    "id": "fen-6-7-e06",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ekosistemde birbirine bağlı birden fazla besin zincirinin oluşturduğu yapıya ne ad verilir?",
+    "choices": [
+      "Besin ağı",
+      "Popülasyon",
+      "Ekosistem",
+      "Biyoçeşitlilik"
+    ],
+    "answer": 0,
+    "explanation": "Doğada bir canlı birden fazla canlıyla beslenebilir. Bu yüzden besin zincirleri birbirine bağlanarak besin ağını oluşturur."
+  },
+  {
+    "id": "fen-6-7-e07",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir bölgedeki canlılar ile cansız çevrenin oluşturduğu sisteme ne ad verilir?",
+    "choices": [
+      "Popülasyon",
+      "Tür",
+      "Ekosistem",
+      "Besin zinciri"
+    ],
+    "answer": 2,
+    "explanation": "Ekosistem; bitki, hayvan ve mikroorganizmalar ile su, toprak, hava, ışık gibi cansız etmenlerin etkileşimde olduğu sistemdir."
+  },
+  {
+    "id": "fen-6-7-e08",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi bir ekosistemin cansız bileşenidir?",
+    "choices": [
+      "Mantar",
+      "Bakteri",
+      "Yosun",
+      "Sıcaklık"
+    ],
+    "answer": 3,
+    "explanation": "Sıcaklık, ışık, su, toprak ve hava ekosistemin cansız bileşenleridir. Mantar, bakteri ve yosun ise canlı bileşenlerdir."
+  },
+  {
+    "id": "fen-6-7-e09",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Belirli bir bölgede yaşayan aynı türe ait bireylerin oluşturduğu topluluğa ne ad verilir?",
+    "choices": [
+      "Ekosistem",
+      "Popülasyon",
+      "Besin ağı",
+      "Biyoçeşitlilik"
+    ],
+    "answer": 1,
+    "explanation": "Aynı türden olup aynı bölgede yaşayan bireyler bir popülasyon oluşturur. Örneğin bir göldeki tüm sazan balıkları bir popülasyondur."
+  },
+  {
+    "id": "fen-6-7-e10",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir canlının doğal olarak yaşadığı, barınma ve beslenme ihtiyaçlarını karşıladığı yere ne ad verilir?",
+    "choices": [
+      "Popülasyon",
+      "Yaşam alanı (habitat)",
+      "Besin zinciri",
+      "Tür"
+    ],
+    "answer": 1,
+    "explanation": "Canlının doğal olarak yaşadığı ve ihtiyaçlarını karşıladığı ortama yaşam alanı (habitat) denir."
+  },
+  {
+    "id": "fen-6-7-e11",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yalnızca belirli bir bölgede doğal olarak yaşayan türlere ne ad verilir?",
+    "choices": [
+      "İstilacı tür",
+      "Nesli tükenmiş tür",
+      "Kültür bitkisi",
+      "Endemik tür"
+    ],
+    "answer": 3,
+    "explanation": "Dünyada yalnızca belirli bir bölgede doğal olarak bulunan türlere endemik tür denir. Türkiye endemik bitki türleri bakımından çok zengindir."
+  },
+  {
+    "id": "fen-6-7-e12",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yalnızca Van Gölü havzasında yaşayan endemik balık türü hangisidir?",
+    "choices": [
+      "Hamsi",
+      "Levrek",
+      "İnci kefali",
+      "Sazan"
+    ],
+    "answer": 2,
+    "explanation": "İnci kefali (Van balığı), Van Gölü'nün sodalı suyuna uyum sağlamış ve yalnızca bu havzada yaşayan endemik bir türdür."
+  },
+  {
+    "id": "fen-6-7-e13",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bitki türlerinin tohumlarının uzun süre saklanarak korunduğu merkezlere ne ad verilir?",
+    "choices": [
+      "Hayvanat bahçesi",
+      "Tohum gen bankası",
+      "Fidanlık",
+      "Sera"
+    ],
+    "answer": 1,
+    "explanation": "Tohum gen bankalarında tohumlar düşük sıcaklık ve nemde uzun yıllar saklanır. Böylece bitki türleri ve çeşitleri gelecek için korunur."
+  },
+  {
+    "id": "fen-6-7-e14",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Doğal güzellikleri, bitki ve hayvan türlerini korumak amacıyla koruma altına alınan geniş alanlara ne ad verilir?",
+    "choices": [
+      "Sanayi bölgesi",
+      "Millî park",
+      "Maden sahası",
+      "Toplu konut alanı"
+    ],
+    "answer": 1,
+    "explanation": "Millî parklar, doğal ve kültürel değerleri korumak için yasalarla koruma altına alınmış alanlardır."
+  },
+  {
+    "id": "fen-6-7-e15",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Arıların çiçeklerden besin alırken tozlaşmayı da sağlaması iki canlı arasında nasıl bir ilişkidir?",
+    "choices": [
+      "İki canlının da yarar gördüğü bir ilişki",
+      "Yalnızca arının zarar gördüğü bir ilişki",
+      "Av-avcı ilişkisi",
+      "Besin için yarışma ilişkisi"
+    ],
+    "answer": 0,
+    "explanation": "Arı nektar ve polenle beslenir, bitki ise tozlaşarak ürer. İki canlının da yarar gördüğü bu ilişkiye mutualizm (karşılıklı yarar) denir."
+  },
+  {
+    "id": "fen-6-7-e16",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı bölgede yaşayan aslan ve sırtlanların aynı hayvanları avlamak için mücadele etmesi hangi ilişkiye örnektir?",
+    "choices": [
+      "Av-avcı",
+      "Karşılıklı yarar",
+      "Asalaklık",
+      "Rekabet"
+    ],
+    "answer": 3,
+    "explanation": "Aynı kaynağı (besin, su, alan) kullanan canlılar arasında rekabet oluşur. Aslan ve sırtlan aynı avlar için yarışır."
+  },
+  {
+    "id": "fen-6-7-e17",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Köpeğin kanını emerek beslenen pire ile köpek arasındaki ilişki hangisidir?",
+    "choices": [
+      "Asalaklık (parazitlik)",
+      "Rekabet",
+      "Karşılıklı yarar",
+      "Av-avcı"
+    ],
+    "answer": 0,
+    "explanation": "Asalaklıkta bir canlı (pire) yarar görürken diğeri (köpek) zarar görür. Asalak, konağını genellikle öldürmeden onunla beslenir."
+  },
+  {
+    "id": "fen-6-7-e18",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Besin zincirinde bir basamaktan diğerine geçen enerji miktarı nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Önce artar sonra azalır"
+    ],
+    "answer": 0,
+    "explanation": "Her canlı aldığı enerjinin büyük kısmını yaşamsal faaliyetlerinde kullanır ve ısı olarak kaybeder. Bu yüzden üst basamaklara geçen enerji azalır."
+  },
+  {
+    "id": "fen-6-7-e19",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Ot → çekirge → kurbağa → yılan\" besin zincirinde enerjinin en az olduğu basamak hangisidir?",
+    "choices": [
+      "Ot",
+      "Yılan",
+      "Çekirge",
+      "Kurbağa"
+    ],
+    "answer": 1,
+    "explanation": "Enerji her basamakta azaldığı için zincirin son halkasındaki yılan en az enerjiye sahiptir. En fazla enerji üretici olan ottadır."
+  },
+  {
+    "id": "fen-6-7-e20",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ekosistemde ayrıştırıcılar tamamen ortadan kalkarsa ne olur?",
+    "choices": [
+      "Üreticilerin sayısı hızla artar",
+      "Güneş'ten gelen enerji azalır",
+      "Tüketiciler kendi besinini üretmeye başlar",
+      "Ölü kalıntılar birikir, toprağa mineral dönmez"
+    ],
+    "answer": 3,
+    "explanation": "Ayrıştırıcılar ölü canlıları parçalayarak mineralleri toprağa geri kazandırır. Onlar olmazsa kalıntılar birikir ve toprak verimsizleşir."
+  },
+  {
+    "id": "fen-6-7-e21",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangileri ayrıştırıcılara örnektir?",
+    "choices": [
+      "Otlar ve yosunlar",
+      "Mantarlar ve bakteriler",
+      "Tavşanlar ve geyikler",
+      "Kartallar ve şahinler"
+    ],
+    "answer": 1,
+    "explanation": "Bazı mantar ve bakteriler ölü bitki ve hayvanları parçalayarak beslenir. Bu canlılar ayrıştırıcıdır."
+  },
+  {
+    "id": "fen-6-7-e22",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Meyve ve sebze kabuğu gibi organik atıkların çürütülerek doğal gübreye dönüştürülmesine ne ad verilir?",
+    "choices": [
+      "Erozyon",
+      "Kompost",
+      "Ağaçlandırma",
+      "Fotosentez"
+    ],
+    "answer": 1,
+    "explanation": "Kompost, organik atıkların mikroorganizmalarca ayrıştırılarak toprağı besleyen doğal gübreye dönüştürülmesidir. Çöp miktarını da azaltır."
+  },
+  {
+    "id": "fen-6-7-e23",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kâğıt, cam, metal ve plastik atıkların işlenerek yeniden ham madde olarak kullanılmasına ne ad verilir?",
+    "choices": [
+      "Kompost",
+      "Geri dönüşüm",
+      "Erozyon",
+      "Ayrıştırma"
+    ],
+    "answer": 1,
+    "explanation": "Geri dönüşüm, atıkların işlenip yeni ürünlerin yapımında kullanılmasıdır. Doğal kaynakların ve enerjinin korunmasını sağlar."
+  },
+  {
+    "id": "fen-6-7-e24",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kişinin tükettiği kaynakları karşılamak ve atıklarını yok etmek için gereken doğal alan miktarına ne ad verilir?",
+    "choices": [
+      "Ekolojik ayak izi",
+      "Biyoçeşitlilik",
+      "Besin ağı",
+      "Yaşam alanı"
+    ],
+    "answer": 0,
+    "explanation": "Ekolojik ayak izi, bir kişinin ya da toplumun doğa üzerindeki yükünü alan olarak gösterir. Bilinçli tüketimle ayak izi küçültülebilir."
+  },
+  {
+    "id": "fen-6-7-e25",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi davranış su kaynaklarının sürdürülebilir kullanımına katkı sağlar?",
+    "choices": [
+      "Diş fırçalarken musluğu kapatmak",
+      "Bahçeyi öğle sıcağında sulamak",
+      "Bulaşıkları akan suyun altında yıkamak",
+      "Damlatan musluğu tamir ettirmemek"
+    ],
+    "answer": 0,
+    "explanation": "Dişleri fırçalarken musluğu kapatmak gereksiz su kullanımını önler. Diğer davranışlar su israfına yol açar."
+  },
+  {
+    "id": "fen-6-7-e26",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ekosisteme dışarıdan getirilen istilacı türler biyoçeşitliliği nasıl etkileyebilir?",
+    "choices": [
+      "Biyoçeşitliliği her zaman artırır",
+      "Ekosistemi hiç etkilemez",
+      "Yerli türlerin azalmasına yol açabilir",
+      "Güneş enerjisini azaltır"
+    ],
+    "answer": 2,
+    "explanation": "İstilacı türlerin yeni ortamda doğal düşmanı olmayabilir. Hızla çoğalıp yerli türlerle rekabet ederek onların azalmasına yol açabilirler."
+  },
+  {
+    "id": "fen-6-7-e27",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşırı ve kontrolsüz avlanma hangi sonuca yol açabilir?",
+    "choices": [
+      "Biyoçeşitliliğin artmasına",
+      "Türlerin neslinin tükenmesine",
+      "Besin zincirinin uzamasına",
+      "Üreticilerin azalmasına"
+    ],
+    "answer": 1,
+    "explanation": "Bir türün üreyebileceğinden daha hızlı avlanması nüfusunu azaltır ve neslinin tükenmesine yol açabilir."
+  },
+  {
+    "id": "fen-6-7-e28",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ekosistemde üreticilerin sayısı azalırsa ilk olarak hangi canlılar etkilenir?",
+    "choices": [
+      "Etçiller",
+      "Ayrıştırıcılar",
+      "Otçullar",
+      "Asalaklar"
+    ],
+    "answer": 2,
+    "explanation": "Otçullar besinlerini doğrudan üreticilerden alır. Üreticiler azalınca ilk olarak otçullar besin sıkıntısı çeker."
+  },
+  {
+    "id": "fen-6-7-e29",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Ot → fare → yılan → kartal\" besin zincirinde fare sayısı artarsa kısa sürede ne beklenir?",
+    "choices": [
+      "Ot artar, yılan sayısı azalır",
+      "Ot ve yılan sayısı artar",
+      "Ot ve yılan sayısı azalır",
+      "Ot azalır, yılan sayısı artar"
+    ],
+    "answer": 3,
+    "explanation": "Fareler çoğalınca daha çok ot yenir ve ot azalır. Yılanlar için besin arttığından yılan sayısı da artar."
+  },
+  {
+    "id": "fen-6-7-e30",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi hepçil bir hayvandır?",
+    "choices": [
+      "Koyun",
+      "Aslan",
+      "Zürafa",
+      "Ayı"
+    ],
+    "answer": 3,
+    "explanation": "Ayılar meyve, kök ve bal gibi bitkisel besinlerin yanında balık ve küçük hayvanlarla da beslenir; bu yüzden hepçildir."
+  },
+  {
+    "id": "fen-6-7-e31",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi bir üreticidir?",
+    "choices": [
+      "Şapkalı mantar",
+      "Kurbağa",
+      "Tavşan",
+      "Su yosunu"
+    ],
+    "answer": 3,
+    "explanation": "Su yosunları fotosentezle kendi besinini üretir. Mantarlar fotosentez yapamaz; ayrıştırıcı ya da asalak olarak beslenir."
+  },
+  {
+    "id": "fen-6-7-e32",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdaki tarım uygulamalarından hangisi sürdürülebilirdir?",
+    "choices": [
+      "Toprağa aşırı kimyasal gübre vermek",
+      "Zararlılarla biyolojik mücadele yapmak",
+      "Hasattan sonra anızı yakmak",
+      "Tarım arazilerine fabrika kurmak"
+    ],
+    "answer": 1,
+    "explanation": "Biyolojik mücadelede zararlılar, uğur böceği gibi doğal düşmanlarıyla kontrol edilir. Böylece toprak, su ve diğer canlılar kimyasallardan korunur."
+  },
+  {
+    "id": "fen-6-7-e33",
+    "unit": "fen-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Akdeniz kıyılarındaki kumsallara yumurta bırakan ve nesli tehlike altında olan caretta caretta hangi canlı grubundandır?",
+    "choices": [
+      "Fok",
+      "Yunus",
+      "Köpek balığı",
+      "Deniz kaplumbağası"
+    ],
+    "answer": 3,
+    "explanation": "Caretta caretta bir deniz kaplumbağasıdır. Yumurtalarını Dalyan, Patara gibi kumsallara bırakır; bu kumsallar yuvaların korunması için koruma altındadır."
+  }
+]

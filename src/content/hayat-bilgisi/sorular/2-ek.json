@@ -1,0 +1,2567 @@
+[
+  {
+    "id": "hb-2-1-e01",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sınıf başkanı seçiminde oy kullanmak kimin hakkıdır?",
+    "choices": [
+      "Yalnızca öğretmenin",
+      "Yalnızca adayların",
+      "Yalnızca kızların",
+      "Sınıftaki bütün öğrencilerin"
+    ],
+    "answer": 3,
+    "explanation": "Seçimde sınıftaki her öğrenci oy kullanabilir. Bu, herkesin eşit hakkıdır."
+  },
+  {
+    "id": "hb-2-1-e02",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıf başkanının görevi hangisidir?",
+    "choices": [
+      "Arkadaşlarına emir vermek",
+      "Ödevleri yapmak",
+      "Sınavları hazırlamak",
+      "Sınıfın düzenine yardım etmek"
+    ],
+    "answer": 3,
+    "explanation": "Sınıf başkanı, sınıfın düzenine yardım eder ve arkadaşlarını öğretmene iletir."
+  },
+  {
+    "id": "hb-2-1-e03",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıf kurallarını kim belirler?",
+    "choices": [
+      "Yalnızca bir öğrenci",
+      "Öğretmen ve öğrenciler birlikte",
+      "Okulun bekçisi",
+      "Veliler tek başına"
+    ],
+    "answer": 1,
+    "explanation": "Sınıf kuralları öğretmen ve öğrencilerin birlikte konuşmasıyla belirlenir."
+  },
+  {
+    "id": "hb-2-1-e04",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulda yemek yediğimiz bölüme ne denir?",
+    "choices": [
+      "Yemekhane",
+      "Kütüphane",
+      "Spor salonu",
+      "Laboratuvar"
+    ],
+    "answer": 0,
+    "explanation": "Okullardaki yemekhanede öğrenciler yemek yer."
+  },
+  {
+    "id": "hb-2-1-e05",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okul bahçesindeki çöp kutusu dolmuşsa ne yaparız?",
+    "choices": [
+      "Görevliye haber veririz",
+      "Çöpü yere atarız",
+      "Çöpü sıraya koyarız",
+      "Çöpü arkadaşımıza veririz"
+    ],
+    "answer": 0,
+    "explanation": "Çöp kutusu dolarsa çöpümüzü başka bir kutuya atar, görevliye haber veririz."
+  },
+  {
+    "id": "hb-2-1-e06",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Grup çalışmasında işleri nasıl paylaşırız?",
+    "choices": [
+      "Tek kişi her şeyi yapar",
+      "Herkes bir görev alır",
+      "Kimse görev almaz",
+      "En küçük olan her şeyi yapar"
+    ],
+    "answer": 1,
+    "explanation": "Grup çalışmasında işler paylaşılır. Herkes bir görev alınca iş kolay biter."
+  },
+  {
+    "id": "hb-2-1-e07",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okul kütüphanesinde nasıl davranırız?",
+    "choices": [
+      "Yüksek sesle konuşuruz",
+      "Sessiz oluruz",
+      "Koşarız",
+      "Kitapları yere atarız"
+    ],
+    "answer": 1,
+    "explanation": "Kütüphanede herkes okur. Sessiz olursak kimseyi rahatsız etmeyiz."
+  },
+  {
+    "id": "hb-2-1-e08",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulda ilk yardım ve sağlık hizmetinin verildiği yer neresidir?",
+    "choices": [
+      "Kantin",
+      "Kütüphane",
+      "Revir",
+      "Bahçe"
+    ],
+    "answer": 2,
+    "explanation": "Revir, okulda hastalanan ya da yaralanan öğrencilere ilk müdahalenin yapıldığı yerdir."
+  },
+  {
+    "id": "hb-2-1-e09",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıf panosu ne işe yarar?",
+    "choices": [
+      "Yemek yemeye",
+      "Uyumaya",
+      "Duyuruları ve çalışmaları sergilemeye",
+      "Top oynamaya"
+    ],
+    "answer": 2,
+    "explanation": "Sınıf panosuna duyurular, resimler ve öğrencilerin çalışmaları asılır."
+  },
+  {
+    "id": "hb-2-1-e10",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Okula geç kalmamak için ne yapmalıyız?",
+    "choices": [
+      "Gece geç saatte uyumalıyız",
+      "Akşam erken yatıp sabah erken kalkmalıyız",
+      "Kahvaltıyı uzun tutmalıyız",
+      "Sabah çizgi film izlemeliyiz"
+    ],
+    "answer": 1,
+    "explanation": "Erken yatıp erken kalkarsak okula zamanında hazırlanırız."
+  },
+  {
+    "id": "hb-2-1-e11",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Arkadaşımızın düşüncesi bizimkinden farklıysa ne yaparız?",
+    "choices": [
+      "Ona saygı duyarız",
+      "Onunla alay ederiz",
+      "Ona küseriz",
+      "Onu oyundan çıkarırız"
+    ],
+    "answer": 0,
+    "explanation": "Herkesin düşüncesi farklı olabilir. Farklı düşüncelere saygı duyarız."
+  },
+  {
+    "id": "hb-2-1-e12",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kitabımızın kapağını neden kaplarız?",
+    "choices": [
+      "Daha ağır olsun diye",
+      "Yıpranmasın diye",
+      "Okunmasın diye",
+      "Kaybolsun diye"
+    ],
+    "answer": 1,
+    "explanation": "Kap, kitabın kapağını yırtılmaktan ve kirlenmekten korur."
+  },
+  {
+    "id": "hb-2-1-e13",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir işi yapmadan önce plan yapmak bize ne kazandırır?",
+    "choices": [
+      "İşimiz uzar",
+      "İşi unuturuz",
+      "Zamanı iyi kullanırız",
+      "Hiç bitmez"
+    ],
+    "answer": 2,
+    "explanation": "Plan yaparsak ne zaman ne yapacağımızı biliriz. Zamanı iyi kullanırız."
+  },
+  {
+    "id": "hb-2-1-e14",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulda zil neden çalar?",
+    "choices": [
+      "Derslerin başladığını ve bittiğini bildirmek için",
+      "Yağmur yağacağını bildirmek için",
+      "Yemeğin piştiğini bildirmek için",
+      "Şarkı söyleneceğini bildirmek için"
+    ],
+    "answer": 0,
+    "explanation": "Zil, dersin ve teneffüsün başladığını bildirir."
+  },
+  {
+    "id": "hb-2-1-e15",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okuldaki sıralar ve masalar kimindir?",
+    "choices": [
+      "Hepimizin",
+      "Yalnızca müdürün",
+      "Yalnızca öğretmenin",
+      "Hiç kimsenin"
+    ],
+    "answer": 0,
+    "explanation": "Okul eşyaları ortak kullanılır. Hepimizin olduğu için onları korumalıyız."
+  },
+  {
+    "id": "hb-2-1-e16",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıfımızdaki çiçekleri sulamak hangi davranışa örnektir?",
+    "choices": [
+      "Tembellik",
+      "İsraf",
+      "Sorumluluk",
+      "Kabalık"
+    ],
+    "answer": 2,
+    "explanation": "Bize verilen görevi yerine getirmek sorumluluktur."
+  },
+  {
+    "id": "hb-2-1-e17",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yardıma ihtiyacı olan bir arkadaşımızın ödevini onun yerine yapmak doğru mudur?",
+    "choices": [
+      "Evet, her zaman yaparız",
+      "Hayır, ona nasıl yapılacağını anlatırız",
+      "Evet, para karşılığı yaparız",
+      "Hayır, ona hiç yardım etmeyiz"
+    ],
+    "answer": 1,
+    "explanation": "Ödevi onun yerine yaparsak öğrenemez. Nasıl yapılacağını anlatmak gerçek yardımdır."
+  },
+  {
+    "id": "hb-2-1-e18",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulda deney yapılan bölüme ne denir?",
+    "choices": [
+      "Kantin",
+      "Revir",
+      "Yemekhane",
+      "Laboratuvar"
+    ],
+    "answer": 3,
+    "explanation": "Laboratuvarda deneyler yapılır. Burada dikkatli ve kurallara uygun davranırız."
+  },
+  {
+    "id": "hb-2-1-e19",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okul servisini bekleyen öğrenci nerede durmalıdır?",
+    "choices": [
+      "Yolun ortasında",
+      "Arabaların arasında",
+      "Kaldırımın kenarında zıplayarak",
+      "Kaldırımda, yoldan uzakta"
+    ],
+    "answer": 3,
+    "explanation": "Servisi kaldırımda, taşıt yolundan uzakta bekleriz."
+  },
+  {
+    "id": "hb-2-1-e20",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sınıf başkanı adayları seçimden önce ne yapar?",
+    "choices": [
+      "Arkadaşlarına hediye verir",
+      "Neler yapacaklarını anlatır",
+      "Oy pusulalarını saklar",
+      "Öğretmene not verdirir"
+    ],
+    "answer": 1,
+    "explanation": "Adaylar, seçilirlerse neler yapacaklarını arkadaşlarına anlatır. Böylece herkes bilerek oy verir."
+  },
+  {
+    "id": "hb-2-1-e21",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Seçimde en çok oyu alan aday ne olur?",
+    "choices": [
+      "Seçimi kaybeder",
+      "Sınıftan çıkar",
+      "Tekrar aday olamaz",
+      "Seçimi kazanır"
+    ],
+    "answer": 3,
+    "explanation": "Seçimde en çok oyu alan aday seçilir."
+  },
+  {
+    "id": "hb-2-1-e22",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Arkadaşımızın yeteneği bizden farklıysa ne yaparız?",
+    "choices": [
+      "Onu kıskanırız",
+      "Onunla alay ederiz",
+      "Onu tebrik ederiz",
+      "Ona darılırız"
+    ],
+    "answer": 2,
+    "explanation": "Her insanın farklı yetenekleri vardır. Başkasının başarısını tebrik ederiz."
+  },
+  {
+    "id": "hb-2-1-e23",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sınıfta söz alan arkadaşımız konuşurken ne yaparız?",
+    "choices": [
+      "Sözünü keseriz",
+      "Sözünü bitirmesini bekleriz",
+      "Gülmeye başlarız",
+      "Sıramızı tıklatırız"
+    ],
+    "answer": 1,
+    "explanation": "Konuşan kişinin sözünü kesmeden dinlemek saygıdır."
+  },
+  {
+    "id": "hb-2-1-e24",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okul bahçesinde top oynarken hangisine dikkat ederiz?",
+    "choices": [
+      "Camlara doğru vurmaya",
+      "Küçükleri itmeye",
+      "Başkalarına çarpmamaya",
+      "Çiçek tarhına girmeye"
+    ],
+    "answer": 2,
+    "explanation": "Oynarken etrafımızdakilere dikkat ederiz. Böylece kimse incinmez."
+  },
+  {
+    "id": "hb-2-1-e25",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kütüphaneden aldığımız kitaba ne yapmamalıyız?",
+    "choices": [
+      "Dikkatle okumamalıyız",
+      "Sayfalarına yazı yazmamalıyız",
+      "Zamanında götürmemeliyiz",
+      "Temiz tutmamalıyız"
+    ],
+    "answer": 1,
+    "explanation": "Kütüphane kitabını başkaları da okuyacak. Sayfalarına yazı yazmaz, yırtmayız."
+  },
+  {
+    "id": "hb-2-1-e26",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okulda bir eşyamızı kaybedersek ne yaparız?",
+    "choices": [
+      "Öğretmenimize haber veririz",
+      "Arkadaşımızın eşyasını alırız",
+      "Ağlayıp bekleriz",
+      "Kimseye söylemeyiz"
+    ],
+    "answer": 0,
+    "explanation": "Kaybolan eşyamızı öğretmenimize söyleriz. Birlikte ararız."
+  },
+  {
+    "id": "hb-2-1-e27",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir yarışmada kaybettiğimizde nasıl davranırız?",
+    "choices": [
+      "Kazanana küseriz",
+      "Kazananı tebrik ederiz",
+      "Oyunu bozarız",
+      "Hakeme bağırırız"
+    ],
+    "answer": 1,
+    "explanation": "Kaybetmek de oyunun bir parçasıdır. Kazananı tebrik etmek centilmenliktir."
+  },
+  {
+    "id": "hb-2-1-e28",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okul bahçesinde gördüğümüz bir çöpü ne yaparız?",
+    "choices": [
+      "Üzerinden atlarız",
+      "Tekmeyle iteriz",
+      "Başka bir yere saklarız",
+      "Alıp çöp kutusuna atarız"
+    ],
+    "answer": 3,
+    "explanation": "Okulumuz hepimizin evidir. Gördüğümüz çöpü çöp kutusuna atarız."
+  },
+  {
+    "id": "hb-2-1-e29",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Teneffüste tuvalete gitmek neden iyidir?",
+    "choices": [
+      "Dersi kaçırmak için",
+      "Dersin bölünmemesi için",
+      "Teneffüsü uzatmak için",
+      "Zili çalmak için"
+    ],
+    "answer": 1,
+    "explanation": "İhtiyaçlarımızı teneffüste gidersek ders sırasında çıkmamız gerekmez."
+  },
+  {
+    "id": "hb-2-1-e30",
+    "unit": "hb-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okulda yangın alarmı çalarsa ne yaparız?",
+    "choices": [
+      "Sınıfta saklanırız",
+      "Öğretmenimizi izleyip sakince dışarı çıkarız",
+      "Çantamızı toplamaya başlarız",
+      "Koşup bağırırız"
+    ],
+    "answer": 1,
+    "explanation": "Alarm çalınca öğretmenimizin söylediklerini yapar, sakin ve sırayla binadan çıkarız."
+  },
+  {
+    "id": "hb-2-2-e01",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi protein bakımından zengin bir besindir?",
+    "choices": [
+      "Yumurta",
+      "Şeker",
+      "Tereyağı",
+      "Lokum"
+    ],
+    "answer": 0,
+    "explanation": "Yumurta, et, balık ve baklagiller protein yönünden zengindir. Protein büyümemize yardım eder."
+  },
+  {
+    "id": "hb-2-2-e02",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi baklagiller grubundandır?",
+    "choices": [
+      "Mercimek",
+      "Elma",
+      "Peynir",
+      "Pirinç"
+    ],
+    "answer": 0,
+    "explanation": "Mercimek, nohut ve fasulye baklagillerdir."
+  },
+  {
+    "id": "hb-2-2-e03",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Vücudumuza enerji veren ekmek ve makarna hangi gruptadır?",
+    "choices": [
+      "Baklagiller",
+      "Süt ürünleri",
+      "Tahıllar",
+      "Meyveler"
+    ],
+    "answer": 2,
+    "explanation": "Ekmek, makarna ve bulgur tahıllardan yapılır. Bize enerji verir."
+  },
+  {
+    "id": "hb-2-2-e04",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yemek yerken nasıl çiğneriz?",
+    "choices": [
+      "Ağzımız açık ve hızlı",
+      "Ağzımız kapalı ve yavaş",
+      "Konuşarak",
+      "Hiç çiğnemeden"
+    ],
+    "answer": 1,
+    "explanation": "Yemeği yavaş ve ağzımız kapalı çiğneriz. Bu hem sağlıklı hem de kibardır."
+  },
+  {
+    "id": "hb-2-2-e05",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hastalık yapan, gözle göremediğimiz küçük canlılara ne denir?",
+    "choices": [
+      "Mikrop",
+      "Vitamin",
+      "Böcek",
+      "Tohum"
+    ],
+    "answer": 0,
+    "explanation": "Mikroplar çok küçük canlılardır. Gözle görülmezler ama hastalık yapabilirler."
+  },
+  {
+    "id": "hb-2-2-e06",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Grip olan bir kişi okula giderse ne olabilir?",
+    "choices": [
+      "Hastalığı arkadaşlarına bulaşabilir",
+      "Hemen iyileşir",
+      "Arkadaşları güçlenir",
+      "Hiçbir şey olmaz"
+    ],
+    "answer": 0,
+    "explanation": "Grip bulaşıcıdır. Hasta kişi evde dinlenirse başkalarına bulaştırmaz."
+  },
+  {
+    "id": "hb-2-2-e07",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yolda okul geçidi işaretini gören sürücü ne yapmalıdır?",
+    "choices": [
+      "Hızlanmalıdır",
+      "Korna çalmalıdır",
+      "Yavaşlayıp dikkatli olmalıdır",
+      "Yolun ortasında durmalıdır"
+    ],
+    "answer": 2,
+    "explanation": "Okul geçidi işareti, yakında öğrencilerin karşıya geçtiği bir yer olduğunu bildirir."
+  },
+  {
+    "id": "hb-2-2-e08",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dur işareti hangi şekildedir?",
+    "choices": [
+      "Üçgen",
+      "Sekizgen",
+      "Daire",
+      "Kare"
+    ],
+    "answer": 1,
+    "explanation": "Dur işareti kırmızı renkli ve sekiz kenarlıdır. Sürücüler bu işarette durmak zorundadır."
+  },
+  {
+    "id": "hb-2-2-e09",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Deprem sırasında hangisini yaparız?",
+    "choices": [
+      "Asansöre bineriz",
+      "Merdivenden koşarız",
+      "Çök, kapan, tutun",
+      "Pencereden atlarız"
+    ],
+    "answer": 2,
+    "explanation": "Depremde çök, kapan, tutun hareketini yaparak kendimizi koruruz."
+  },
+  {
+    "id": "hb-2-2-e10",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Deprem anında hangisinden uzak durmalıyız?",
+    "choices": [
+      "Pencere ve camlardan",
+      "Sağlam masanın yanından",
+      "Bir büyüğümüzden",
+      "Koridorun ortasından"
+    ],
+    "answer": 0,
+    "explanation": "Depremde camlar kırılabilir. Pencerelerden uzak durarak yaralanmayı önleriz."
+  },
+  {
+    "id": "hb-2-2-e11",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yangın olduğunda hangi numarayı ararız?",
+    "choices": [
+      "112",
+      "155",
+      "110",
+      "123"
+    ],
+    "answer": 0,
+    "explanation": "Ülkemizde acil durumlarda tek numara kullanılır: 112."
+  },
+  {
+    "id": "hb-2-2-e12",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yangında neden asansöre binmeyiz?",
+    "choices": [
+      "Asansör çok hızlıdır",
+      "Asansör çok kalabalıktır",
+      "Elektrik kesilip asansör durabilir",
+      "Asansörde müzik çalar"
+    ],
+    "answer": 2,
+    "explanation": "Yangında elektrik kesilebilir. Asansörde mahsur kalmamak için merdiveni kullanırız."
+  },
+  {
+    "id": "hb-2-2-e13",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kemerini takmayan bir yolcu kazada ne olabilir?",
+    "choices": [
+      "Hiç etkilenmez",
+      "Daha güvende olur",
+      "Uykuya dalar",
+      "Daha çok yaralanabilir"
+    ],
+    "answer": 3,
+    "explanation": "Emniyet kemeri kazada bizi koltukta tutar ve yaralanmamızı azaltır."
+  },
+  {
+    "id": "hb-2-2-e14",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Paten kayarken hangisini takarız?",
+    "choices": [
+      "Bere ve atkı",
+      "Dizlik ve dirseklik",
+      "Terlik",
+      "Mayo"
+    ],
+    "answer": 1,
+    "explanation": "Dizlik, dirseklik ve kask düştüğümüzde bizi korur."
+  },
+  {
+    "id": "hb-2-2-e15",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneşli bir yaz gününde dışarıda uzun süre kalırsak ne yapmalıyız?",
+    "choices": [
+      "Şapka takıp bol su içmeliyiz",
+      "Kalın mont giymeliyiz",
+      "Hiç su içmemeliyiz",
+      "Öğle sıcağında koşmalıyız"
+    ],
+    "answer": 0,
+    "explanation": "Güneşin zararlı etkilerinden korunmak için şapka takar, gölgede kalır ve su içeriz."
+  },
+  {
+    "id": "hb-2-2-e16",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Taze sıkılmış portakal suyu hangi gruptadır?",
+    "choices": [
+      "Baklagiller",
+      "Tahıllar",
+      "Etler",
+      "Meyveler"
+    ],
+    "answer": 3,
+    "explanation": "Portakal bir meyvedir. Portakal suyu bize vitamin verir."
+  },
+  {
+    "id": "hb-2-2-e17",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yarayı temizledikten sonra üzerine ne yapıştırırız?",
+    "choices": [
+      "Bant kâğıdı",
+      "Çıkartma",
+      "Yara bandı",
+      "Etiket"
+    ],
+    "answer": 2,
+    "explanation": "Yara bandı küçük yaraları mikroplardan korur."
+  },
+  {
+    "id": "hb-2-2-e18",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ağır bir okul çantası neden zararlı olabilir?",
+    "choices": [
+      "Sırtımıza zarar verebilir",
+      "Gözlerimizi bozar",
+      "Dişlerimizi çürütür",
+      "Saçlarımızı döker"
+    ],
+    "answer": 0,
+    "explanation": "Çok ağır çanta sırtımızı ve omzumuzu yorar. Çantaya yalnızca o günün kitaplarını koyarız."
+  },
+  {
+    "id": "hb-2-2-e19",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Paketli bir gıdanın ne zamana kadar yenebileceğini nereden anlarız?",
+    "choices": [
+      "Paketin renginden",
+      "Fiyatından",
+      "Ağırlığından",
+      "Son kullanma tarihinden"
+    ],
+    "answer": 3,
+    "explanation": "Son kullanma tarihi geçmiş yiyecekler hasta edebilir."
+  },
+  {
+    "id": "hb-2-2-e20",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Oyun parkında salıncağa binen birinin önünden geçmek neden tehlikelidir?",
+    "choices": [
+      "Salıncak bize çarpabilir",
+      "Salıncak bozulur",
+      "Salıncak yavaşlar",
+      "Salıncak renk değiştirir"
+    ],
+    "answer": 0,
+    "explanation": "Sallanan salıncak bize çarparsa yaralanabiliriz. Salıncağın önünden ve arkasından geçmeyiz."
+  },
+  {
+    "id": "hb-2-2-e21",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gözlerimizin sağlığı için ekrana ne kadar uzaktan bakmalıyız?",
+    "choices": [
+      "Uygun bir uzaklıktan",
+      "Burnumuz değecek kadar yakından",
+      "Karanlık bir odada yakından",
+      "Yatarak çok yakından"
+    ],
+    "answer": 0,
+    "explanation": "Ekrana çok yakından bakmak gözlerimizi yorar. Uygun uzaklıkta ve aydınlık ortamda bakarız."
+  },
+  {
+    "id": "hb-2-2-e22",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi kişisel temizlik eşyasıdır?",
+    "choices": [
+      "Tabak",
+      "Tarak",
+      "Kitap",
+      "Top"
+    ],
+    "answer": 1,
+    "explanation": "Tarak, diş fırçası ve havlu kişisel eşyalardır. Başkalarıyla paylaşmayız."
+  },
+  {
+    "id": "hb-2-2-e23",
+    "unit": "hb-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bisiklet sürerken hangi kural doğrudur?",
+    "choices": [
+      "Bisiklet yolunu kullanmak",
+      "Yolun ortasında sürmek",
+      "Kask takmamak",
+      "İki elimizi de bırakmak"
+    ],
+    "answer": 0,
+    "explanation": "Bisikleti bisiklet yolunda, kask takarak ve iki elimizle tutarak süreriz."
+  },
+  {
+    "id": "hb-2-3-e01",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ailemizdeki kişilerin adlarını ve akrabalık bağlarını gösteren şemaya ne denir?",
+    "choices": [
+      "Soy ağacı",
+      "Harita",
+      "Takvim",
+      "Kroki"
+    ],
+    "answer": 0,
+    "explanation": "Soy ağacı, ailemizin büyüklerini ve akrabalarımızı gösteren bir şemadır."
+  },
+  {
+    "id": "hb-2-3-e02",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Babamızın annesine ne deriz?",
+    "choices": [
+      "Anneanne",
+      "Babaanne",
+      "Teyze",
+      "Hala"
+    ],
+    "answer": 1,
+    "explanation": "Babamızın annesine babaanne, annemizin annesine anneanne deriz."
+  },
+  {
+    "id": "hb-2-3-e03",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Halamızın kocasına ne deriz?",
+    "choices": [
+      "Dayı",
+      "Enişte",
+      "Yenge",
+      "Amca"
+    ],
+    "answer": 1,
+    "explanation": "Halamızın ve teyzemizin eşleri eniştemizdir."
+  },
+  {
+    "id": "hb-2-3-e04",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Amcamızın eşine ne deriz?",
+    "choices": [
+      "Teyze",
+      "Hala",
+      "Yenge",
+      "Abla"
+    ],
+    "answer": 2,
+    "explanation": "Amcamızın eşi de dayımızın eşi de yengemizdir."
+  },
+  {
+    "id": "hb-2-3-e05",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ağabeyimizin çocuğu bizim neyimiz olur?",
+    "choices": [
+      "Kuzenimiz",
+      "Yeğenimiz",
+      "Torunumuz",
+      "Amcamız"
+    ],
+    "answer": 1,
+    "explanation": "Kardeşlerimizin çocukları yeğenimizdir."
+  },
+  {
+    "id": "hb-2-3-e06",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dedemizin çocuğunun çocuğu dedemizin neyi olur?",
+    "choices": [
+      "Kuzeni",
+      "Yeğeni",
+      "Torunu",
+      "Amcası"
+    ],
+    "answer": 2,
+    "explanation": "Çocuğun çocuğuna torun denir. Biz de dedemizin torunuyuz."
+  },
+  {
+    "id": "hb-2-3-e07",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ailede herkesin uyduğu ortak kurallar neden önemlidir?",
+    "choices": [
+      "Ev daha kirli olur",
+      "Herkes kavga eder",
+      "Evde düzen ve huzur sağlar",
+      "Kimse konuşmaz"
+    ],
+    "answer": 2,
+    "explanation": "Ortak kurallar sayesinde evde herkes huzurla yaşar."
+  },
+  {
+    "id": "hb-2-3-e08",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aile içinde hangi davranış saygılıdır?",
+    "choices": [
+      "Kapıları çarpmak",
+      "Bağırarak konuşmak",
+      "Konuşanın sözünü kesmemek",
+      "Büyüklere cevap vermemek"
+    ],
+    "answer": 2,
+    "explanation": "Birbirimizi dinlemek ve sözünü kesmemek saygının göstergesidir."
+  },
+  {
+    "id": "hb-2-3-e09",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çocukların okula gitmesi neyin bir parçasıdır?",
+    "choices": [
+      "Oyun yasağının",
+      "Çalışma zorunluluğunun",
+      "Tatil hakkının",
+      "Eğitim hakkının"
+    ],
+    "answer": 3,
+    "explanation": "Her çocuğun eğitim alma hakkı vardır."
+  },
+  {
+    "id": "hb-2-3-e10",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çocukların oyun oynaması neyin bir parçasıdır?",
+    "choices": [
+      "Sorumsuzluğun",
+      "Çocuk haklarının",
+      "Tembelliğin",
+      "İsrafın"
+    ],
+    "answer": 1,
+    "explanation": "Oyun oynamak ve dinlenmek her çocuğun hakkıdır."
+  },
+  {
+    "id": "hb-2-3-e11",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okula gitmek çocuğun hakkıdır. Ödevini yapmak ise neyidir?",
+    "choices": [
+      "Sorumluluğu",
+      "Oyunu",
+      "Hediyesi",
+      "Cezası"
+    ],
+    "answer": 0,
+    "explanation": "Haklarımızın yanında sorumluluklarımız da vardır. Ödev yapmak bir sorumluluktur."
+  },
+  {
+    "id": "hb-2-3-e12",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Komşumuz tatile giderken çiçeklerini sulamak hangi davranışa örnektir?",
+    "choices": [
+      "İsraf",
+      "Kıskançlık",
+      "Komşuluk ve yardımlaşma",
+      "Bencillik"
+    ],
+    "answer": 2,
+    "explanation": "Komşular birbirine yardım eder. Bu güzel bir davranıştır."
+  },
+  {
+    "id": "hb-2-3-e13",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Apartmanda merdivenleri temiz tutmak kimin görevidir?",
+    "choices": [
+      "Yalnızca kapıcının",
+      "Bütün apartman sakinlerinin",
+      "Yalnızca çocukların",
+      "Hiç kimsenin"
+    ],
+    "answer": 1,
+    "explanation": "Ortak alanlar herkesindir. Temiz tutmak hepimizin görevidir."
+  },
+  {
+    "id": "hb-2-3-e14",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi bir istektir?",
+    "choices": [
+      "Yeni çıkan bir oyun konsolu",
+      "Kışlık mont",
+      "Ekmek",
+      "İçme suyu"
+    ],
+    "answer": 0,
+    "explanation": "Oyun konsolu olmadan da yaşayabiliriz. Bu yüzden istektir; mont, ekmek ve su ise ihtiyaçtır."
+  },
+  {
+    "id": "hb-2-3-e15",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Paramızı biriktirmek için ne kullanabiliriz?",
+    "choices": [
+      "Çöp kutusu",
+      "Saksı",
+      "Çanta cebi deliği",
+      "Kumbara"
+    ],
+    "answer": 3,
+    "explanation": "Kumbaraya attığımız paralar birikir. İhtiyaç olduğunda kullanırız."
+  },
+  {
+    "id": "hb-2-3-e16",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Harçlığımızın hepsini ilk gün şekere harcarsak ne olur?",
+    "choices": [
+      "Paramız çoğalır",
+      "Hafta boyunca paramız kalmaz",
+      "Harçlığımız ikiye katlanır",
+      "Daha çok biriktiririz"
+    ],
+    "answer": 1,
+    "explanation": "Paramızı planlı harcarsak gün boyu ihtiyacımızı karşılayabiliriz."
+  },
+  {
+    "id": "hb-2-3-e17",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bayramda büyüklerimizi neden ziyaret ederiz?",
+    "choices": [
+      "Saygı ve sevgimizi göstermek için",
+      "Onları üzmek için",
+      "Eşyalarını almak için",
+      "Ödev yapmak için"
+    ],
+    "answer": 0,
+    "explanation": "Bayram ziyaretleri aile bağlarını güçlendirir ve büyüklerimize saygı gösterir."
+  },
+  {
+    "id": "hb-2-3-e18",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ekmeği yapan fırıncı neden önemlidir?",
+    "choices": [
+      "Okulumuzu yönetir",
+      "Hastaları tedavi eder",
+      "Mektupları dağıtır",
+      "Temel bir ihtiyacımızı karşılar"
+    ],
+    "answer": 3,
+    "explanation": "Her meslek topluma katkı sağlar. Fırıncı, ekmek ihtiyacımızı karşılar."
+  },
+  {
+    "id": "hb-2-3-e19",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bina ve köprü planlarını çizen kişi kimdir?",
+    "choices": [
+      "Mimar",
+      "Aşçı",
+      "Terzi",
+      "Berber"
+    ],
+    "answer": 0,
+    "explanation": "Mimar binaların planını çizer. Mühendisler ve işçiler birlikte inşa ederler."
+  },
+  {
+    "id": "hb-2-3-e20",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pilotun görevi hangisidir?",
+    "choices": [
+      "Gemi kullanmak",
+      "Tren kullanmak",
+      "Otobüs kullanmak",
+      "Uçak kullanmak"
+    ],
+    "answer": 3,
+    "explanation": "Pilot uçağı kullanır. Gemiyi kaptan, treni makinist kullanır."
+  },
+  {
+    "id": "hb-2-3-e21",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Evde kardeşimizle anlaşamadığımızda ne yaparız?",
+    "choices": [
+      "Konuşarak çözeriz",
+      "Bağırırız",
+      "Eşyasını kırarız",
+      "Onu iteriz"
+    ],
+    "answer": 0,
+    "explanation": "Sorunları konuşarak çözmek en doğru yoldur."
+  },
+  {
+    "id": "hb-2-3-e22",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ailemizin bütçesine nasıl katkı sağlarız?",
+    "choices": [
+      "Gereksiz alışveriş isteriz",
+      "Işıkları açık bırakırız",
+      "Yiyecekleri israf ederiz",
+      "Su ve elektriği tasarruflu kullanırız"
+    ],
+    "answer": 3,
+    "explanation": "Tasarruf yaparak faturaları azaltır, aile bütçemize katkı sağlarız."
+  },
+  {
+    "id": "hb-2-3-e23",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mahallemizde yaşlı bir komşumuzun ekmeğini almak hangi değeri gösterir?",
+    "choices": [
+      "Bencillik",
+      "Yardımseverlik",
+      "Tembellik",
+      "Kıskançlık"
+    ],
+    "answer": 1,
+    "explanation": "Yaşlılara yardım etmek yardımseverliktir."
+  },
+  {
+    "id": "hb-2-3-e24",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ailemizle birlikte yaptığımız etkinliklere hangisi örnektir?",
+    "choices": [
+      "Hafta sonu piknik yapmak",
+      "Okulda sınav olmak",
+      "Sınıf başkanı seçmek",
+      "Teneffüste top oynamak"
+    ],
+    "answer": 0,
+    "explanation": "Ailece piknik yapmak, birlikte vakit geçirmemizi ve kaynaşmamızı sağlar."
+  },
+  {
+    "id": "hb-2-3-e25",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hıdırellez, nevruz ve aşure geleneği neye örnektir?",
+    "choices": [
+      "Trafik kurallarına",
+      "Kültürel geleneklerimize",
+      "Spor dallarına",
+      "Doğal afetlere"
+    ],
+    "answer": 1,
+    "explanation": "Bu gelenekler kuşaktan kuşağa aktarılan kültürümüzün parçalarıdır."
+  },
+  {
+    "id": "hb-2-3-e26",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Komşumuzdan ödünç aldığımız bir eşyayı ne yaparız?",
+    "choices": [
+      "Geri vermeyiz",
+      "Kırık olarak veririz",
+      "Başkasına veririz",
+      "Zamanında ve sağlam geri veririz"
+    ],
+    "answer": 3,
+    "explanation": "Ödünç alınan eşya özenle kullanılır ve zamanında geri verilir."
+  },
+  {
+    "id": "hb-2-3-e27",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evde yemek masasına oturduğumuzda ne söyleriz?",
+    "choices": [
+      "Geçmiş olsun",
+      "Afiyet olsun",
+      "Güle güle",
+      "İyi yolculuklar"
+    ],
+    "answer": 1,
+    "explanation": "Yemek yerken birbirimize afiyet olsun deriz."
+  },
+  {
+    "id": "hb-2-3-e28",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ailedeki en yaşlı kişiler genellikle kimlerdir?",
+    "choices": [
+      "Bebekler",
+      "Dede ve nineler",
+      "Kardeşler",
+      "Kuzenler"
+    ],
+    "answer": 1,
+    "explanation": "Dedelerimiz ve ninelerimiz ailenin en büyükleridir."
+  },
+  {
+    "id": "hb-2-3-e29",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gelecekte ne olmak istediğimizi seçerken neye dikkat ederiz?",
+    "choices": [
+      "İlgi ve yeteneklerimize",
+      "Arkadaşımızın ne seçtiğine",
+      "Hava durumuna",
+      "En kısa meslek adına"
+    ],
+    "answer": 0,
+    "explanation": "Meslek seçerken neyi sevdiğimize ve neyi iyi yaptığımıza bakarız."
+  },
+  {
+    "id": "hb-2-3-e30",
+    "unit": "hb-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Babamızın kardeşinin oğlu bizim neyimiz olur?",
+    "choices": [
+      "Yeğenimiz",
+      "Amcamız",
+      "Dayımız",
+      "Kuzenimiz"
+    ],
+    "answer": 3,
+    "explanation": "Amcamızın, halamızın, dayımızın ve teyzemizin çocukları kuzenimizdir."
+  },
+  {
+    "id": "hb-2-4-e01",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atatürk çocukken hangi şehirde yaşamıştır?",
+    "choices": [
+      "Ankara",
+      "Selanik",
+      "İzmir",
+      "Bursa"
+    ],
+    "answer": 1,
+    "explanation": "Mustafa, 1881'de Selanik'te doğdu ve çocukluğu orada geçti."
+  },
+  {
+    "id": "hb-2-4-e02",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk'ün çocukluk adı nedir?",
+    "choices": [
+      "Mustafa",
+      "Kemal",
+      "Ali",
+      "Ahmet"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk'ün çocukluk adı Mustafa'dır. Kemal adını öğretmeni vermiştir."
+  },
+  {
+    "id": "hb-2-4-e03",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mustafa'ya Kemal adını kim vermiştir?",
+    "choices": [
+      "Annesi",
+      "Matematik öğretmeni",
+      "Babası",
+      "Kız kardeşi"
+    ],
+    "answer": 1,
+    "explanation": "Matematik öğretmeni, Mustafa'nın başarısını görünce ona Kemal adını verdi."
+  },
+  {
+    "id": "hb-2-4-e04",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Babası Ali Rıza Efendi, Mustafa'nın hangi okula gitmesini istemiştir?",
+    "choices": [
+      "Şemsi Efendi Okulu",
+      "Mahalle mektebi",
+      "Harbiye",
+      "Askerî Rüştiye"
+    ],
+    "answer": 0,
+    "explanation": "Babası, yeni yöntemlerle eğitim veren Şemsi Efendi Okulunu istemişti. Mustafa önce mahalle mektebine başladı, sonra bu okula geçti."
+  },
+  {
+    "id": "hb-2-4-e05",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mustafa'nın annesi onun hangi okula gitmesini istemiştir?",
+    "choices": [
+      "Mahalle mektebi",
+      "Şemsi Efendi Okulu",
+      "Askerî okul",
+      "Ticaret okulu"
+    ],
+    "answer": 0,
+    "explanation": "Annesi Zübeyde Hanım mahalle mektebini, babası Ali Rıza Efendi ise Şemsi Efendi Okulunu istemişti."
+  },
+  {
+    "id": "hb-2-4-e06",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Cumhuriyet Bayramı hangi gün kutlanır?",
+    "choices": [
+      "23 Nisan",
+      "29 Ekim",
+      "19 Mayıs",
+      "30 Ağustos"
+    ],
+    "answer": 1,
+    "explanation": "Cumhuriyet 29 Ekim 1923'te ilan edildi. Bu günü bayram olarak kutlarız."
+  },
+  {
+    "id": "hb-2-4-e07",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk 19 Mayıs'ı kimlere armağan etmiştir?",
+    "choices": [
+      "Çocuklara",
+      "Öğretmenlere",
+      "Gençlere",
+      "Askerlere"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk 19 Mayıs'ı Türk gençliğine armağan etmiştir."
+  },
+  {
+    "id": "hb-2-4-e08",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zafer Bayramı hangi gün kutlanır?",
+    "choices": [
+      "29 Ekim",
+      "23 Nisan",
+      "30 Ağustos",
+      "10 Kasım"
+    ],
+    "answer": 2,
+    "explanation": "30 Ağustos 1922'de Büyük Taarruz zaferle sonuçlandı. Bu günü Zafer Bayramı olarak kutlarız."
+  },
+  {
+    "id": "hb-2-4-e09",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bayrağımız neyin sembolüdür?",
+    "choices": [
+      "Bir spor takımının",
+      "Bir mevsimin",
+      "Bir okulun",
+      "Bağımsızlığımızın"
+    ],
+    "answer": 3,
+    "explanation": "Bayrağımız bağımsızlığımızın ve birliğimizin sembolüdür."
+  },
+  {
+    "id": "hb-2-4-e10",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İstiklal Marşı kaç kıtadır?",
+    "choices": [
+      "10",
+      "2",
+      "5",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "İstiklal Marşı 10 kıtadır. Törenlerde ilk iki kıtası okunur."
+  },
+  {
+    "id": "hb-2-4-e11",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Törenlerde İstiklal Marşı'nın kaç kıtası okunur?",
+    "choices": [
+      "Yalnızca son kıtası",
+      "Bütün kıtaları",
+      "İlk beş kıtası",
+      "İlk iki kıtası"
+    ],
+    "answer": 3,
+    "explanation": "Resmî törenlerde İstiklal Marşı'nın ilk iki kıtası okunur."
+  },
+  {
+    "id": "hb-2-4-e12",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Evimizin bulunduğu ilçeyi, ili ve sokağı birlikte söylediğimizde neyi söylemiş oluruz?",
+    "choices": [
+      "Yaşımızı",
+      "Boyumuzu",
+      "Adresimizi",
+      "Ders programımızı"
+    ],
+    "answer": 2,
+    "explanation": "Adres; mahalle, sokak, kapı numarası, ilçe ve ilden oluşur."
+  },
+  {
+    "id": "hb-2-4-e13",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yerin kuşbakışı çizimine ne denir?",
+    "choices": [
+      "Resim",
+      "Fotoğraf",
+      "Kroki",
+      "Heykel"
+    ],
+    "answer": 2,
+    "explanation": "Kroki, bir yeri yukarıdan bakıyormuş gibi gösteren basit bir çizimdir."
+  },
+  {
+    "id": "hb-2-4-e14",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sağ elimiz Güneş'in doğduğu yönü gösteriyorsa sağ elimiz hangi yöndedir?",
+    "choices": [
+      "Batı",
+      "Kuzey",
+      "Güney",
+      "Doğu"
+    ],
+    "answer": 3,
+    "explanation": "Güneş doğudan doğar. Sağ elimiz o yönü gösteriyorsa doğuyu gösterir."
+  },
+  {
+    "id": "hb-2-4-e15",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okula giderken sağımızda kalan bina, dönüşte hangi tarafımızda kalır?",
+    "choices": [
+      "Sağımızda",
+      "Önümüzde",
+      "Solumuzda",
+      "Üstümüzde"
+    ],
+    "answer": 2,
+    "explanation": "Ters yönde yürüyünce sağımızdaki yer solumuza geçer."
+  },
+  {
+    "id": "hb-2-4-e16",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yaşadığımız ilin en büyük yöneticisi kimdir?",
+    "choices": [
+      "Muhtar",
+      "Vali",
+      "Öğretmen",
+      "Bakkal"
+    ],
+    "answer": 1,
+    "explanation": "İli vali yönetir. Mahalleyi ise muhtar yönetir."
+  },
+  {
+    "id": "hb-2-4-e17",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mahallemizde ikamet belgesi gibi işleri kim yapar?",
+    "choices": [
+      "Vali",
+      "Doktor",
+      "Postacı",
+      "Muhtar"
+    ],
+    "answer": 3,
+    "explanation": "Muhtar, mahallenin yöneticisidir. Mahalle halkının resmî işlerine yardım eder."
+  },
+  {
+    "id": "hb-2-4-e18",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kurtuluş Savaşı'nda cepheye cephane taşıyan kahraman kadınlarımızdan biri kimdir?",
+    "choices": [
+      "Zübeyde Hanım",
+      "Makbule Hanım",
+      "Latife Hanım",
+      "Şerife Bacı"
+    ],
+    "answer": 3,
+    "explanation": "Şerife Bacı, kış günü cepheye cephane taşırken şehit olmuştur."
+  },
+  {
+    "id": "hb-2-4-e19",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ülkemizin bayrağında kaç yıldız vardır?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Bayrağımızda bir ay ve bir yıldız vardır."
+  },
+  {
+    "id": "hb-2-4-e20",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk 23 Nisan 1920'de ne açmıştır?",
+    "choices": [
+      "Türkiye Büyük Millet Meclisini",
+      "İlk okulu",
+      "İlk hastaneyi",
+      "İlk fabrikayı"
+    ],
+    "answer": 0,
+    "explanation": "23 Nisan 1920'de Ankara'da Türkiye Büyük Millet Meclisi açıldı."
+  },
+  {
+    "id": "hb-2-4-e21",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yöremizin özel yemeklerini, oyunlarını ve kıyafetlerini neyin parçası olarak görürüz?",
+    "choices": [
+      "Teknolojinin",
+      "Trafiğin",
+      "İklimin",
+      "Kültürümüzün"
+    ],
+    "answer": 3,
+    "explanation": "Yöresel yemekler, oyunlar ve kıyafetler kültürümüzün parçalarıdır."
+  },
+  {
+    "id": "hb-2-4-e22",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gaziantep hangi yemeğiyle ünlüdür?",
+    "choices": [
+      "Mantı",
+      "Pide",
+      "Hamsi tava",
+      "Baklava"
+    ],
+    "answer": 3,
+    "explanation": "Gaziantep baklavası çok ünlüdür."
+  },
+  {
+    "id": "hb-2-4-e23",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Karadeniz'de çok yakalanan ve sevilen balık hangisidir?",
+    "choices": [
+      "Alabalık",
+      "Sazan",
+      "Somon",
+      "Hamsi"
+    ],
+    "answer": 3,
+    "explanation": "Hamsi, Karadeniz bölgesinin en bilinen balığıdır."
+  },
+  {
+    "id": "hb-2-4-e24",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Halk oyunu horon hangi bölgemizle bilinir?",
+    "choices": [
+      "Ege",
+      "Karadeniz",
+      "Akdeniz",
+      "İç Anadolu"
+    ],
+    "answer": 1,
+    "explanation": "Horon, Karadeniz bölgesine özgü hareketli bir halk oyunudur."
+  },
+  {
+    "id": "hb-2-4-e25",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Haritalarda deniz ve göller genellikle hangi renkle gösterilir?",
+    "choices": [
+      "Kahverengi",
+      "Mavi",
+      "Kırmızı",
+      "Sarı"
+    ],
+    "answer": 1,
+    "explanation": "Haritada su mavi renkle gösterilir."
+  },
+  {
+    "id": "hb-2-4-e26",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk 10 Kasım 1938'de hangi şehirde hayatını kaybetmiştir?",
+    "choices": [
+      "Ankara",
+      "Selanik",
+      "Samsun",
+      "İstanbul"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk, İstanbul'daki Dolmabahçe Sarayı'nda hayatını kaybetmiştir."
+  },
+  {
+    "id": "hb-2-4-e27",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atatürk'ün \"Hayatta en hakiki mürşit ilimdir.\" sözü neyin önemini anlatır?",
+    "choices": [
+      "Paranın",
+      "Gücün",
+      "Bilimin",
+      "Şansın"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk bu sözüyle hayatta bize en doğru yolu bilimin gösterdiğini anlatır."
+  },
+  {
+    "id": "hb-2-4-e28",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulumuzun adresi neden bilinmelidir?",
+    "choices": [
+      "Okula ulaşmak için",
+      "Yemek yapmak için",
+      "Uyumak için",
+      "Resim boyamak için"
+    ],
+    "answer": 0,
+    "explanation": "Okulumuzun adresini bilirsek kolayca ulaşabilir ve başkalarına tarif edebiliriz."
+  },
+  {
+    "id": "hb-2-4-e29",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atatürk'ün harf devrimiyle getirdiği yeni harflere ne denir?",
+    "choices": [
+      "Çin harfleri",
+      "Rus harfleri",
+      "Latin harfleri",
+      "Yunan harfleri"
+    ],
+    "answer": 2,
+    "explanation": "Atatürk 1928'de Latin harflerini kabul ettirdi. Okumayı herkes için kolaylaştırdı."
+  },
+  {
+    "id": "hb-2-4-e30",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atatürk yeni harfleri halka öğretirken ona ne unvanı verilmiştir?",
+    "choices": [
+      "Başhekim",
+      "Başöğretmen",
+      "Başkomutan",
+      "Başmimar"
+    ],
+    "answer": 1,
+    "explanation": "Atatürk, yeni harfleri halka bizzat öğrettiği için Başöğretmen olarak anılır."
+  },
+  {
+    "id": "hb-2-4-e31",
+    "unit": "hb-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ülkemizin yönetim şekli nedir?",
+    "choices": [
+      "Cumhuriyet",
+      "Krallık",
+      "Padişahlık",
+      "İmparatorluk"
+    ],
+    "answer": 0,
+    "explanation": "Türkiye Cumhuriyeti'nin yönetim şekli cumhuriyettir."
+  },
+  {
+    "id": "hb-2-5-e01",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ağaçlar hangi mevsimde yapraklarını döker?",
+    "choices": [
+      "Sonbahar",
+      "İlkbahar",
+      "Yaz",
+      "Kış"
+    ],
+    "answer": 0,
+    "explanation": "Sonbaharda yapraklar sararır ve ağaçlardan düşer."
+  },
+  {
+    "id": "hb-2-5-e02",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Günlerin en uzun olduğu mevsim hangisidir?",
+    "choices": [
+      "Kış",
+      "Yaz",
+      "Sonbahar",
+      "İlkbahar"
+    ],
+    "answer": 1,
+    "explanation": "Yaz mevsiminde gündüzler uzun, geceler kısadır."
+  },
+  {
+    "id": "hb-2-5-e03",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gecelerin en uzun olduğu mevsim hangisidir?",
+    "choices": [
+      "Yaz",
+      "İlkbahar",
+      "Sonbahar",
+      "Kış"
+    ],
+    "answer": 3,
+    "explanation": "Kış mevsiminde güneş geç doğar, erken batar. Geceler uzundur."
+  },
+  {
+    "id": "hb-2-5-e04",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir yılda kaç mevsim vardır?",
+    "choices": [
+      "4",
+      "2",
+      "3",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Bir yılda ilkbahar, yaz, sonbahar ve kış olmak üzere dört mevsim vardır."
+  },
+  {
+    "id": "hb-2-5-e05",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yılda kaç ay vardır?",
+    "choices": [
+      "4",
+      "7",
+      "12",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Bir yıl 12 aydan oluşur. Her mevsimde üç ay vardır."
+  },
+  {
+    "id": "hb-2-5-e06",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kışın yağan beyaz ve yumuşak taneciklere ne denir?",
+    "choices": [
+      "Dolu",
+      "Kar",
+      "Sis",
+      "Çiy"
+    ],
+    "answer": 1,
+    "explanation": "Kar, soğuk havada bulutlardaki suyun donmasıyla oluşur."
+  },
+  {
+    "id": "hb-2-5-e07",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gökten yağan buz parçalarına ne denir?",
+    "choices": [
+      "Kar",
+      "Yağmur",
+      "Dolu",
+      "Kırağı"
+    ],
+    "answer": 2,
+    "explanation": "Dolu, gökyüzünden yağan küçük buz parçalarıdır. Bitkilere zarar verebilir."
+  },
+  {
+    "id": "hb-2-5-e08",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fırtınada önce şimşeği görür, sonra gök gürültüsünü duyarız. Bunun nedeni nedir?",
+    "choices": [
+      "Ses ışıktan hızlıdır",
+      "Şimşek daha yakında oluşur",
+      "Gök gürültüsü daha sonra başlar",
+      "Işık sesten hızlıdır"
+    ],
+    "answer": 3,
+    "explanation": "Şimşeğin ışığı gök gürültüsünden önce görülür. Çünkü ışık sesten hızlıdır."
+  },
+  {
+    "id": "hb-2-5-e09",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Göç eden kuşlar sonbaharda nereye gider?",
+    "choices": [
+      "Kutuplara",
+      "Sıcak ülkelere",
+      "Denizin dibine",
+      "Mağaralara"
+    ],
+    "answer": 1,
+    "explanation": "Leylek ve kırlangıç gibi kuşlar sonbaharda sıcak yerlere göç eder."
+  },
+  {
+    "id": "hb-2-5-e10",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi göç eden bir kuştur?",
+    "choices": [
+      "Tavuk",
+      "Serçe",
+      "Güvercin",
+      "Leylek"
+    ],
+    "answer": 3,
+    "explanation": "Leylekler her yıl sıcak ülkelere göç eder, ilkbaharda geri gelir."
+  },
+  {
+    "id": "hb-2-5-e11",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bitkiyi saksıya diktikten sonra ne yapmalıyız?",
+    "choices": [
+      "Düzenli sulamalıyız",
+      "Karanlıkta bırakmalıyız",
+      "Yapraklarını koparmalıyız",
+      "Hiç su vermemeliyiz"
+    ],
+    "answer": 0,
+    "explanation": "Bitkiler su olmadan yaşayamaz. Düzenli suladığımız bitki büyür."
+  },
+  {
+    "id": "hb-2-5-e12",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kaktüs neden az su ister?",
+    "choices": [
+      "Hiç büyümez",
+      "Gövdesinde su depolar",
+      "Soğuk yerde yaşar",
+      "Yaprakları çok geniştir"
+    ],
+    "answer": 1,
+    "explanation": "Kaktüs çölde yaşar ve gövdesinde su depolar. Bu yüzden az sulanır."
+  },
+  {
+    "id": "hb-2-5-e13",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Arıların çiçeklerden topladığı tatlı özden ne yapılır?",
+    "choices": [
+      "Süt",
+      "Bal",
+      "Peynir",
+      "Yoğurt"
+    ],
+    "answer": 1,
+    "explanation": "Arılar çiçek özünü kovanlarında bala dönüştürür."
+  },
+  {
+    "id": "hb-2-5-e14",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi suda yaşayan bir hayvandır?",
+    "choices": [
+      "Tavşan",
+      "Sincap",
+      "Yunus",
+      "Kartal"
+    ],
+    "answer": 2,
+    "explanation": "Yunuslar denizde yaşar. Akciğerleriyle nefes almak için su yüzeyine çıkar."
+  },
+  {
+    "id": "hb-2-5-e15",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi yumurtlayarak çoğalan bir hayvandır?",
+    "choices": [
+      "Kedi",
+      "İnek",
+      "Kaplumbağa",
+      "Köpek"
+    ],
+    "answer": 2,
+    "explanation": "Kaplumbağa, kuşlar ve balıklar yumurtayla çoğalır. Kedi, inek ve köpek doğurur."
+  },
+  {
+    "id": "hb-2-5-e16",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tasarruf için suyu nasıl kullanırız?",
+    "choices": [
+      "Bol bol akıtarak",
+      "Musluğu açık bırakarak",
+      "Her şeyi suyla oynayarak",
+      "Gerektiği kadar"
+    ],
+    "answer": 3,
+    "explanation": "Su değerli bir kaynaktır. Gerektiği kadar kullanırız."
+  },
+  {
+    "id": "hb-2-5-e17",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pil gibi tehlikeli atıkları neden ayrı toplarız?",
+    "choices": [
+      "Daha uzun çalışsın diye",
+      "Toprağı ve suyu zehirlemesin diye",
+      "Rengi değişsin diye",
+      "Daha hafif olsun diye"
+    ],
+    "answer": 1,
+    "explanation": "Pillerin içinde zararlı maddeler vardır. Ayrı toplanmazsa toprağa ve suya karışır."
+  },
+  {
+    "id": "hb-2-5-e18",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kara bulutlar gökyüzünü kaplamışsa yağmur yağma olasılığı nasıldır?",
+    "choices": [
+      "Artar",
+      "Azalır",
+      "Hiç olmaz",
+      "Kar olur"
+    ],
+    "answer": 0,
+    "explanation": "Kara bulutlar genellikle yağmurun habercisidir."
+  },
+  {
+    "id": "hb-2-5-e19",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sisli havada araç sürücüleri neden yavaş gider?",
+    "choices": [
+      "Yol daralır",
+      "Görüş mesafesi azalır",
+      "Hava çok sıcaktır",
+      "Trafik ışıkları söner"
+    ],
+    "answer": 1,
+    "explanation": "Sisli havada uzağı göremeyiz. Bu yüzden sürücüler yavaş ve dikkatli gider."
+  },
+  {
+    "id": "hb-2-5-e20",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Erozyonu önlemek için ne yapılmalıdır?",
+    "choices": [
+      "Ağaç kesme",
+      "Ağaçlandırma",
+      "Toprağı sürekli kazma",
+      "Ormanı yakma"
+    ],
+    "answer": 1,
+    "explanation": "Ağaç kökleri toprağı tutar. Ağaç dikmek toprağın taşınmasını önler."
+  },
+  {
+    "id": "hb-2-5-e21",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mevsimler hangi sırayla gelir?",
+    "choices": [
+      "Yaz, kış, ilkbahar, sonbahar",
+      "İlkbahar, yaz, sonbahar, kış",
+      "Kış, yaz, sonbahar, ilkbahar",
+      "Sonbahar, ilkbahar, kış, yaz"
+    ],
+    "answer": 1,
+    "explanation": "Mevsimler ilkbahar, yaz, sonbahar ve kış sırasıyla birbirini izler."
+  },
+  {
+    "id": "hb-2-5-e22",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgârın yönünü gösteren alete ne denir?",
+    "choices": [
+      "Termometre",
+      "Rüzgâr gülü",
+      "Saat",
+      "Pusula"
+    ],
+    "answer": 1,
+    "explanation": "Rüzgâr gülü, rüzgârın hangi yönden estiğini gösterir."
+  },
+  {
+    "id": "hb-2-5-e23",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Doğal bir ortamda hangisi insan yapımıdır?",
+    "choices": [
+      "Dağ",
+      "Nehir",
+      "Göl",
+      "Köprü"
+    ],
+    "answer": 3,
+    "explanation": "Dağ, nehir ve göl doğaldır. Köprü ise insanlar tarafından yapılmıştır."
+  },
+  {
+    "id": "hb-2-5-e24",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ormanları korumak için ne yapmalıyız?",
+    "choices": [
+      "Ağaçlara çivi çakmalıyız",
+      "Çöplerimizi bırakmalıyız",
+      "Dalları kırmalıyız",
+      "Piknikten sonra ateşi iyice söndürmeliyiz"
+    ],
+    "answer": 3,
+    "explanation": "Söndürülmeyen ateş orman yangınına yol açar. Ormanı korumak hepimizin görevidir."
+  },
+  {
+    "id": "hb-2-5-e25",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Denizde yüzmek için en uygun mevsim hangisidir?",
+    "choices": [
+      "Yaz",
+      "Kış",
+      "Sonbahar",
+      "İlkbahar"
+    ],
+    "answer": 0,
+    "explanation": "Yazın hava ve deniz suyu sıcaktır. Bu yüzden denize yazın gireriz."
+  },
+  {
+    "id": "hb-2-5-e26",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kışın kuşlara yardım etmek için ne yapabiliriz?",
+    "choices": [
+      "Yuvalarını bozabiliriz",
+      "Yem ve su koyabiliriz",
+      "Onları kovalayabiliriz",
+      "Kafese kapatabiliriz"
+    ],
+    "answer": 1,
+    "explanation": "Kışın yiyecek bulmak zordur. Kuşlara yem ve su koyarak yardım edebiliriz."
+  },
+  {
+    "id": "hb-2-5-e27",
+    "unit": "hb-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gündüz Güneş gökyüzünde hareket ediyormuş gibi görünür. Bunun nedeni nedir?",
+    "choices": [
+      "Dünya'nın dönmesi",
+      "Güneş'in Dünya'nın çevresinde dönmesi",
+      "Bulutların hareketi",
+      "Ay'ın Güneş'i itmesi"
+    ],
+    "answer": 0,
+    "explanation": "Güneş hareket ediyormuş gibi görünür; aslında Dünya kendi etrafında döner."
+  },
+  {
+    "id": "hb-2-6-e01",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Eskiden haberleşmek için hangisi kullanılırdı?",
+    "choices": [
+      "Akıllı telefon",
+      "Bilgisayar",
+      "Mektup",
+      "Tablet"
+    ],
+    "answer": 2,
+    "explanation": "Eskiden insanlar mektup yazarak haberleşirdi. Mektuplar günlerce yolda kalırdı."
+  },
+  {
+    "id": "hb-2-6-e02",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektrik olmadan önce evler nasıl aydınlatılırdı?",
+    "choices": [
+      "Ampulle",
+      "El feneriyle",
+      "Televizyonla",
+      "Gaz lambası ve mumla"
+    ],
+    "answer": 3,
+    "explanation": "Eskiden evler mum ve gaz lambasıyla aydınlatılırdı."
+  },
+  {
+    "id": "hb-2-6-e03",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ampulü geliştiren bilim insanı kimdir?",
+    "choices": [
+      "Graham Bell",
+      "Isaac Newton",
+      "Thomas Edison",
+      "Albert Einstein"
+    ],
+    "answer": 2,
+    "explanation": "Thomas Edison, uzun süre yanan ampulü geliştirmiştir."
+  },
+  {
+    "id": "hb-2-6-e04",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yiyeceklerin bozulmasını önleyen ev aleti hangisidir?",
+    "choices": [
+      "Fırın",
+      "Ütü",
+      "Saç kurutma makinesi",
+      "Buzdolabı"
+    ],
+    "answer": 3,
+    "explanation": "Buzdolabı yiyecekleri soğuk tutar. Böylece yiyecekler bozulmaz."
+  },
+  {
+    "id": "hb-2-6-e05",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bulaşıkları yıkayan makine hangisidir?",
+    "choices": [
+      "Bulaşık makinesi",
+      "Çamaşır makinesi",
+      "Buzdolabı",
+      "Elektrik süpürgesi"
+    ],
+    "answer": 0,
+    "explanation": "Bulaşık makinesi tabak, bardak ve çatalları yıkar."
+  },
+  {
+    "id": "hb-2-6-e06",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnternette şifremizi kimle paylaşırız?",
+    "choices": [
+      "Herkesle",
+      "Tanımadığımız kişilerle",
+      "Yalnızca ailemizle",
+      "Oyun arkadaşlarımızla"
+    ],
+    "answer": 2,
+    "explanation": "Şifremiz gizlidir. Yalnızca ailemiz bilmelidir."
+  },
+  {
+    "id": "hb-2-6-e07",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İnternette bir oyun reklamına tıklamadan önce ne yapmalıyız?",
+    "choices": [
+      "Hemen tıklamalıyız",
+      "Kart bilgisi girmeliyiz",
+      "Büyüklerimize sormalıyız",
+      "Fotoğrafımızı göndermeliyiz"
+    ],
+    "answer": 2,
+    "explanation": "Reklamlar bizi zararlı sitelere götürebilir. Önce büyüklerimize danışırız."
+  },
+  {
+    "id": "hb-2-6-e08",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi el sanatlarımızdan biridir?",
+    "choices": [
+      "Futbol",
+      "Yüzme",
+      "Bilgisayar oyunu",
+      "Halı dokumacılığı"
+    ],
+    "answer": 3,
+    "explanation": "Halı dokumacılığı, yüzyıllardır süren el sanatlarımızdan biridir."
+  },
+  {
+    "id": "hb-2-6-e09",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Suyun üzerine boyalarla desen yapılıp kâğıda aktarılmasına ne denir?",
+    "choices": [
+      "Ebru",
+      "Hat",
+      "Çini",
+      "Kilim"
+    ],
+    "answer": 0,
+    "explanation": "Ebru, özel bir suyun üzerine boyalar serpilip kâğıda aktarılmasıyla yapılan sanattır."
+  },
+  {
+    "id": "hb-2-6-e10",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güzel yazı yazma sanatına ne denir?",
+    "choices": [
+      "Ebru",
+      "Minyatür",
+      "Hat",
+      "Çini"
+    ],
+    "answer": 2,
+    "explanation": "Hat, harflerin estetik bir şekilde yazılması sanatıdır."
+  },
+  {
+    "id": "hb-2-6-e11",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir tiyatro oyununu yazan kişiye ne denir?",
+    "choices": [
+      "Oyuncu",
+      "Yazar",
+      "Seyirci",
+      "Işıkçı"
+    ],
+    "answer": 1,
+    "explanation": "Tiyatro oyununu yazar yazar, oyuncular sahnede canlandırır."
+  },
+  {
+    "id": "hb-2-6-e12",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tiyatro izlerken nasıl davranırız?",
+    "choices": [
+      "Yüksek sesle konuşuruz",
+      "Sessizce izleriz",
+      "Telefonla oynarız",
+      "Sahneye çıkarız"
+    ],
+    "answer": 1,
+    "explanation": "Tiyatroda sessiz olursak hem oyuncular hem de diğer izleyiciler rahat eder."
+  },
+  {
+    "id": "hb-2-6-e13",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şarkıların müziğini yapan kişiye ne denir?",
+    "choices": [
+      "Ressam",
+      "Besteci",
+      "Heykeltıraş",
+      "Mimar"
+    ],
+    "answer": 1,
+    "explanation": "Besteci, şarkı ve müzik eserlerinin ezgisini yapar."
+  },
+  {
+    "id": "hb-2-6-e14",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ney nasıl çalınan bir müzik aletidir?",
+    "choices": [
+      "Üflenerek",
+      "Vurularak",
+      "Tellerine dokunarak",
+      "Tuşlarına basarak"
+    ],
+    "answer": 0,
+    "explanation": "Ney kamıştan yapılır ve üflenerek çalınır."
+  },
+  {
+    "id": "hb-2-6-e15",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kemanı çalmak için ne kullanılır?",
+    "choices": [
+      "Yay",
+      "Tokmak",
+      "Mızrap",
+      "Zil"
+    ],
+    "answer": 0,
+    "explanation": "Keman, yayın tellere sürtülmesiyle çalınır."
+  },
+  {
+    "id": "hb-2-6-e16",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Piyano nasıl çalınır?",
+    "choices": [
+      "Tuşlarına basarak",
+      "Üfleyerek",
+      "Sallayarak",
+      "Tokmakla vurarak"
+    ],
+    "answer": 0,
+    "explanation": "Piyanonun siyah ve beyaz tuşlarına basarak ses çıkarırız."
+  },
+  {
+    "id": "hb-2-6-e17",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulda çıktı almak için kullanılan alet hangisidir?",
+    "choices": [
+      "Buzdolabı",
+      "Mikser",
+      "Ütü",
+      "Yazıcı"
+    ],
+    "answer": 3,
+    "explanation": "Yazıcı, bilgisayardaki yazı ve resimleri kâğıda basar."
+  },
+  {
+    "id": "hb-2-6-e18",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Teknolojik ürünler hayatımızı nasıl etkiler?",
+    "choices": [
+      "İşlerimizi zorlaştırır",
+      "İşlerimizi kolaylaştırır",
+      "Zamanımızı hep boşa harcar",
+      "Hiç değiştirmez"
+    ],
+    "answer": 1,
+    "explanation": "Doğru kullanıldığında teknoloji işlerimizi kolaylaştırır ve zaman kazandırır."
+  },
+  {
+    "id": "hb-2-6-e19",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Teknolojiyi uzun süre ve hareketsiz kullanmak bize ne yapabilir?",
+    "choices": [
+      "Bizi daha güçlü yapar",
+      "Sağlığımızı olumsuz etkiler",
+      "Gözlerimizi dinlendirir",
+      "Boyumuzu uzatır"
+    ],
+    "answer": 1,
+    "explanation": "Ekran başında çok kalmak gözlerimizi ve vücudumuzu yorar. Hareket etmeyi unutmayız."
+  },
+  {
+    "id": "hb-2-6-e20",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eskiden ulaşımda en çok hangisi kullanılırdı?",
+    "choices": [
+      "Uçak",
+      "Metro",
+      "Elektrikli araba",
+      "At arabası"
+    ],
+    "answer": 3,
+    "explanation": "Eskiden insanlar at arabası ve yaya olarak yolculuk ederdi."
+  },
+  {
+    "id": "hb-2-6-e21",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Denizde yolcu ve yük taşıyan ulaşım aracı hangisidir?",
+    "choices": [
+      "Gemi",
+      "Tren",
+      "Otobüs",
+      "Uçak"
+    ],
+    "answer": 0,
+    "explanation": "Gemiler denizde yolcu ve yük taşır."
+  },
+  {
+    "id": "hb-2-6-e22",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektrikli bir aleti kullandıktan sonra ne yapmalıyız?",
+    "choices": [
+      "Kablosundan çekiştirmeliyiz",
+      "Islak bezle silmeliyiz",
+      "Açık bırakmalıyız",
+      "Fişini dikkatle prizden çekmeliyiz"
+    ],
+    "answer": 3,
+    "explanation": "Kullandığımız aletin fişini tutarak prizden çekeriz. Kablodan çekmek tehlikelidir."
+  },
+  {
+    "id": "hb-2-6-e23",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yeni bir buluş yapmak için hangisi gereklidir?",
+    "choices": [
+      "Hiç soru sormamak",
+      "Hemen vazgeçmek",
+      "Gözlem yapmamak",
+      "Merak ve deneme"
+    ],
+    "answer": 3,
+    "explanation": "Mucitler merak eder, dener ve vazgeçmez. Böylece yeni buluşlar ortaya çıkar."
+  },
+  {
+    "id": "hb-2-6-e24",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Fotoğraf çekmek için hangisi kullanılır?",
+    "choices": [
+      "Mikser",
+      "Dikiş makinesi",
+      "Ütü",
+      "Fotoğraf makinesi"
+    ],
+    "answer": 3,
+    "explanation": "Fotoğraf makinesi anılarımızı görüntü olarak saklar."
+  },
+  {
+    "id": "hb-2-6-e25",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çini sanatında desenler neyin üzerine yapılır?",
+    "choices": [
+      "Seramik ve karo",
+      "Kumaş",
+      "Kâğıt",
+      "Tahta"
+    ],
+    "answer": 0,
+    "explanation": "Çini, seramik ve karolar üzerine desenler yapılarak fırınlanan bir sanattır."
+  },
+  {
+    "id": "hb-2-6-e26",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Uçağı ilk kez başarıyla uçuran kardeşler kimlerdir?",
+    "choices": [
+      "Grimm kardeşler",
+      "Wright kardeşler",
+      "Lumière kardeşler",
+      "Barbaros kardeşler"
+    ],
+    "answer": 1,
+    "explanation": "Wright kardeşler 1903 yılında motorlu uçakla ilk uçuşu yapmıştır."
+  },
+  {
+    "id": "hb-2-6-e27",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrikli süpürge ne işe yarar?",
+    "choices": [
+      "Çamaşır yıkar",
+      "Yemek pişirir",
+      "Saç kurutur",
+      "Tozları temizler"
+    ],
+    "answer": 3,
+    "explanation": "Elektrikli süpürge, halı ve yerlerdeki tozu çekerek temizler."
+  },
+  {
+    "id": "hb-2-6-e28",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Resim sergisinde eserlere neden dokunmayız?",
+    "choices": [
+      "Renkleri artar",
+      "Daha güzel olurlar",
+      "Ses çıkarırlar",
+      "Zarar görebilirler"
+    ],
+    "answer": 3,
+    "explanation": "Sanat eserleri değerlidir. Dokunursak kirlenebilir ve zarar görebilir."
+  },
+  {
+    "id": "hb-2-6-e29",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Uzayı incelemek için kullanılan büyük alete ne denir?",
+    "choices": [
+      "Mikroskop",
+      "Teleskop",
+      "Termometre",
+      "Pusula"
+    ],
+    "answer": 1,
+    "explanation": "Teleskop, uzaktaki gök cisimlerini görmemizi sağlar."
+  },
+  {
+    "id": "hb-2-6-e30",
+    "unit": "hb-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çok küçük canlıları görmek için kullanılan alet hangisidir?",
+    "choices": [
+      "Teleskop",
+      "Mikroskop",
+      "Dürbün",
+      "Pusula"
+    ],
+    "answer": 1,
+    "explanation": "Mikroskop, gözle göremediğimiz küçük canlıları büyüterek gösterir."
+  }
+]

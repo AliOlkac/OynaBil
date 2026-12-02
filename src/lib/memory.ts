@@ -22,6 +22,14 @@ export function getSeen(scope: string): Readonly<Record<string, number>> {
   return store.get()[scope] ?? EMPTY;
 }
 
+/** Bir kapsamda son görülen soruların kimlikleri, en yeniden eskiye (en çok `max` tane). */
+export function recentSeen(scope: string, max = 400): string[] {
+  return Object.entries(getSeen(scope))
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, max)
+    .map(([id]) => id);
+}
+
 export function useSeen(scope: string): Readonly<Record<string, number>> {
   return store.use()[scope] ?? EMPTY;
 }

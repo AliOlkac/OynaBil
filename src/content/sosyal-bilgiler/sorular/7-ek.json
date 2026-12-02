@@ -1,0 +1,2357 @@
+[
+  {
+    "id": "sos-7-1-e01",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İletişim sürecinde mesajı ileten kişiye ne ad verilir?",
+    "choices": [
+      "Alıcı",
+      "Geri bildirim",
+      "Gönderici (kaynak)",
+      "Kanal"
+    ],
+    "answer": 2,
+    "explanation": "İletişim; gönderici, mesaj, kanal, alıcı ve geri bildirim ögelerinden oluşur. Mesajı oluşturup ileten kişi göndericidir."
+  },
+  {
+    "id": "sos-7-1-e02",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İletişim sürecinde aktarılmak istenen duygu, düşünce ya da bilgiye ne ad verilir?",
+    "choices": [
+      "Kanal",
+      "Gönderici",
+      "Alıcı",
+      "Mesaj (ileti)"
+    ],
+    "answer": 3,
+    "explanation": "Mesaj, göndericinin alıcıya ulaştırmak istediği duygu, düşünce ya da bilgidir."
+  },
+  {
+    "id": "sos-7-1-e03",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İletişimde mesajın alıcıya ulaştırıldığı yol ya da araca ne denir?",
+    "choices": [
+      "Kanal",
+      "Gönderici",
+      "Mesaj",
+      "Geri bildirim"
+    ],
+    "answer": 0,
+    "explanation": "Kanal, mesajın iletildiği yoldur. Ses, yazı, telefon ve internet birer iletişim kanalıdır."
+  },
+  {
+    "id": "sos-7-1-e04",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alıcının mesajı aldığını ve nasıl anladığını gösteren tepkisine ne ad verilir?",
+    "choices": [
+      "Gönderici",
+      "Kanal",
+      "Ön yargı",
+      "Geri bildirim"
+    ],
+    "answer": 3,
+    "explanation": "Geri bildirim (dönüt), alıcının mesaja verdiği cevaptır. Geri bildirim sayesinde mesajın doğru anlaşılıp anlaşılmadığı öğrenilir."
+  },
+  {
+    "id": "sos-7-1-e05",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi \"sen dili\" ile kurulmuş bir cümledir?",
+    "choices": [
+      "Bekletildiğimde kendimi kötü hissediyorum.",
+      "Gürültü olunca dersi dinleyemiyorum.",
+      "Sözüm kesildiğinde üzülüyorum.",
+      "Sen zaten beni hiç dinlemiyorsun!"
+    ],
+    "answer": 3,
+    "explanation": "Sen dili karşıdakini suçlar ve iletişimi zedeler. Ben dilinde ise kişi suçlamadan kendi duygularını anlatır."
+  },
+  {
+    "id": "sos-7-1-e06",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Konuşanı dikkatle, anlamaya çalışarak ve uygun geri bildirimler vererek dinlemeye ne denir?",
+    "choices": [
+      "Sen dili",
+      "Söz kesme",
+      "Etkin dinleme",
+      "Ön yargı"
+    ],
+    "answer": 2,
+    "explanation": "Etkin dinlemede göz teması kurulur, konuşanın sözü kesilmez ve anlaşıldığını gösteren geri bildirimler verilir."
+  },
+  {
+    "id": "sos-7-1-e07",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı Devleti'nde yayımlanan ilk resmî Türkçe gazete hangisidir?",
+    "choices": [
+      "Ceride-i Havadis",
+      "Tercüman-ı Ahval",
+      "Takvim-i Vekayi",
+      "Tasvir-i Efkâr"
+    ],
+    "answer": 2,
+    "explanation": "Takvim-i Vekayi 1831'de II. Mahmud döneminde yayımlanmıştır. Devletin kararlarını halka duyurmak amacıyla çıkarılmıştır."
+  },
+  {
+    "id": "sos-7-1-e08",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkler tarafından çıkarılan ilk özel gazete hangisidir?",
+    "choices": [
+      "Ceride-i Havadis",
+      "Takvim-i Vekayi",
+      "Tasvir-i Efkâr",
+      "Tercüman-ı Ahval"
+    ],
+    "answer": 3,
+    "explanation": "Tercüman-ı Ahval, 1860'ta Agah Efendi ve Şinasi tarafından çıkarılmıştır. Türklerin çıkardığı ilk özel gazetedir."
+  },
+  {
+    "id": "sos-7-1-e09",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti'nde haberleşmeyi hızlandıran telgraf ilk kez hangi savaş sırasında kullanılmıştır?",
+    "choices": [
+      "Preveze Deniz Savaşı",
+      "Çanakkale Savaşı",
+      "Mohaç Savaşı",
+      "Kırım Savaşı"
+    ],
+    "answer": 3,
+    "explanation": "Telgraf, Osmanlı Devleti'nde ilk kez 1855'te Kırım Savaşı sırasında kullanılmıştır."
+  },
+  {
+    "id": "sos-7-1-e10",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı'da devlet ulaklarının atlarını değiştirip dinlendiği konaklama yerlerine ne ad verilir?",
+    "choices": [
+      "Tophane",
+      "Tersane",
+      "Menzilhane",
+      "Darphane"
+    ],
+    "answer": 2,
+    "explanation": "Menzilhaneler belirli aralıklarla kurulurdu. Ulaklar burada yorgun atlarını değiştirerek haberleri hızla ulaştırırdı."
+  },
+  {
+    "id": "sos-7-1-e11",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'de ilk radyo yayını hangi yıl yapılmıştır?",
+    "choices": [
+      "1960",
+      "1945",
+      "1927",
+      "1968"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye'de ilk radyo yayını 1927'de İstanbul'dan yapılmıştır."
+  },
+  {
+    "id": "sos-7-1-e12",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Medyadaki mesajları sorgulayarak eleştirel bir gözle değerlendirebilme becerisine ne denir?",
+    "choices": [
+      "Reklamcılık",
+      "Dezenformasyon",
+      "Siber zorbalık",
+      "Medya okuryazarlığı"
+    ],
+    "answer": 3,
+    "explanation": "Medya okuryazarı kişi, haberin kaynağını ve amacını sorgular; doğru bilgi ile yanlış bilgiyi ayırt etmeye çalışır."
+  },
+  {
+    "id": "sos-7-1-e13",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kamuoyunu yanıltmak amacıyla kasıtlı olarak yanlış bilgi yayılmasına ne ad verilir?",
+    "choices": [
+      "Röportaj",
+      "Dezenformasyon",
+      "Geri bildirim",
+      "Teyit"
+    ],
+    "answer": 1,
+    "explanation": "Dezenformasyon, bilerek yanlış ya da çarpıtılmış bilgi yaymaktır. Haberleri güvenilir kaynaklardan doğrulamak bununla mücadelenin yoludur."
+  },
+  {
+    "id": "sos-7-1-e14",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye'de radyo ve televizyon yayınlarını denetleyen kurum hangisidir?",
+    "choices": [
+      "YSK",
+      "TÜBİTAK",
+      "TÜİK",
+      "RTÜK"
+    ],
+    "answer": 3,
+    "explanation": "RTÜK (Radyo ve Televizyon Üst Kurulu), yayınların kanunlara ve yayın ilkelerine uygun olup olmadığını denetler."
+  },
+  {
+    "id": "sos-7-1-e15",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Televizyon programlarının hangi yaş grubuna uygun olduğunu gösteren simgelere ne ad verilir?",
+    "choices": [
+      "Tescil işaretleri",
+      "Akıllı işaretler",
+      "Trafik işaretleri",
+      "Coğrafi işaretler"
+    ],
+    "answer": 1,
+    "explanation": "Akıllı işaretler, programın genel izleyiciye mi yoksa belirli yaşın üzerindekilere mi uygun olduğunu ve şiddet gibi içerikleri gösterir."
+  },
+  {
+    "id": "sos-7-1-e16",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Başkasının fotoğrafını izni olmadan sosyal medyada paylaşmak hangi hakkın ihlalidir?",
+    "choices": [
+      "Seçme hakkı",
+      "Özel hayatın gizliliği",
+      "Mülkiyet hakkı",
+      "Eğitim hakkı"
+    ],
+    "answer": 1,
+    "explanation": "Herkes özel hayatına saygı gösterilmesini isteme hakkına sahiptir. Başkasının fotoğrafı ya da bilgisi izinsiz paylaşılamaz."
+  },
+  {
+    "id": "sos-7-1-e17",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mektup ve telefon gibi yollarla yapılan görüşmelerin gizli tutulması Anayasamızda hangi hak ile güvence altına alınmıştır?",
+    "choices": [
+      "Seyahat hürriyeti",
+      "Mülkiyet hakkı",
+      "Dilekçe hakkı",
+      "Haberleşme hürriyeti"
+    ],
+    "answer": 3,
+    "explanation": "Anayasamıza göre herkes haberleşme hürriyetine sahiptir ve haberleşmenin gizliliği esastır. Bu gizlilik ancak hâkim kararıyla sınırlandırılabilir."
+  },
+  {
+    "id": "sos-7-1-e18",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi sözsüz iletişime örnektir?",
+    "choices": [
+      "Mektup yazmak",
+      "Sunum yapmak",
+      "Telefonda konuşmak",
+      "Başını sallayarak onaylamak"
+    ],
+    "answer": 3,
+    "explanation": "Sözsüz iletişimde jest, mimik, beden duruşu ve göz teması kullanılır. Başını sallamak sözsüz bir onay işaretidir."
+  },
+  {
+    "id": "sos-7-1-e19",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Medyada bir ürünü tanıtmak ve satın alınmasını sağlamak amacıyla hazırlanan iletilere ne denir?",
+    "choices": [
+      "Belgesel",
+      "Röportaj",
+      "Reklam",
+      "Haber"
+    ],
+    "answer": 2,
+    "explanation": "Reklamın amacı ürünü tanıtıp satışını artırmaktır. Bilinçli tüketici reklamdaki mesajı sorgulayarak değerlendirir."
+  },
+  {
+    "id": "sos-7-1-e20",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir haberin güvenilir olup olmadığını anlamak için öncelikle neye bakılmalıdır?",
+    "choices": [
+      "Görselin renklerine",
+      "Başlığın uzunluğuna",
+      "Haberin kaynağına",
+      "Paylaşım sayısına"
+    ],
+    "answer": 2,
+    "explanation": "Bir haberin güvenilirliği kaynağına bağlıdır. Kaynağı belirsiz haberler resmî ve güvenilir kaynaklardan kontrol edilmelidir."
+  },
+  {
+    "id": "sos-7-1-e21",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnternette yapılan hakaret ve tehditlerle ilgili hangisi doğrudur?",
+    "choices": [
+      "Takma ad kullanılırsa suç sayılmaz",
+      "Yalnızca yetişkinler için suçtur",
+      "Sanal ortamda olduğu için suç sayılmaz",
+      "Suçtur ve hukuki yaptırımı vardır"
+    ],
+    "answer": 3,
+    "explanation": "Gerçek hayatta suç olan hakaret ve tehdit internette de suçtur. Takma ad kullanılsa bile bu kişiler tespit edilip cezalandırılabilir."
+  },
+  {
+    "id": "sos-7-1-e22",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Anlaşmazlıkta tarafların tarafsız bir üçüncü kişinin yardımıyla uzlaşmaya varmasına ne denir?",
+    "choices": [
+      "Taraf tutma",
+      "Dedikodu",
+      "Arabuluculuk",
+      "Kalıp yargı"
+    ],
+    "answer": 2,
+    "explanation": "Arabulucu, taraflardan birinin yanında yer almadan iki tarafı da dinler ve ortak bir çözüm bulmalarına yardım eder."
+  },
+  {
+    "id": "sos-7-1-e23",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Anlaşmazlık yaşayan tarafların karşılıklı fedakârlık yaparak ortak bir noktada buluşmasına ne denir?",
+    "choices": [
+      "Uzlaşma",
+      "Ön yargı",
+      "Rekabet",
+      "Çatışma"
+    ],
+    "answer": 0,
+    "explanation": "Uzlaşmada iki taraf da isteklerinin bir kısmından vazgeçer ve herkesin kabul edebileceği bir çözümde anlaşır."
+  },
+  {
+    "id": "sos-7-1-e24",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Tatlı dil yılanı deliğinden çıkarır.\" atasözü neyin önemini vurgular?",
+    "choices": [
+      "Hızlı karar vermenin",
+      "Tasarruf etmenin",
+      "Çok çalışmanın",
+      "Nazik ve güzel konuşmanın"
+    ],
+    "answer": 3,
+    "explanation": "Bu atasözü, güzel ve nazik konuşmanın insanları ikna etmede ve sorunları çözmede etkili olduğunu anlatır."
+  },
+  {
+    "id": "sos-7-1-e25",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Medyanın yöneticileri halk adına izleyip eleştirmesi nedeniyle aldığı unvan hangisidir?",
+    "choices": [
+      "Yasama organı",
+      "Dördüncü kuvvet",
+      "Yargı organı",
+      "Yürütme organı"
+    ],
+    "answer": 1,
+    "explanation": "Medya; yasama, yürütme ve yargıdan sonra kamuoyunu etkileme gücü nedeniyle \"dördüncü kuvvet\" olarak adlandırılır."
+  },
+  {
+    "id": "sos-7-1-e26",
+    "unit": "sos-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı'da devletin duyurularını sokak sokak dolaşarak yüksek sesle halka ilan eden görevliye ne ad verilir?",
+    "choices": [
+      "Subaşı",
+      "Kadı",
+      "Tellal",
+      "Muhtesip"
+    ],
+    "answer": 2,
+    "explanation": "Tellallar (münadiler), gazete ve radyonun olmadığı dönemlerde devletin kararlarını ve önemli haberleri halka duyururdu."
+  },
+  {
+    "id": "sos-7-2-e01",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Cumhuriyet döneminde ilk nüfus sayımı hangi yıl yapılmıştır?",
+    "choices": [
+      "1927",
+      "1923",
+      "1950",
+      "1935"
+    ],
+    "answer": 0,
+    "explanation": "Cumhuriyet döneminin ilk nüfus sayımı 1927'de yapılmış ve Türkiye nüfusu yaklaşık 13,6 milyon olarak belirlenmiştir."
+  },
+  {
+    "id": "sos-7-2-e02",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti'nde ilk nüfus sayımı hangi padişah döneminde yapılmıştır?",
+    "choices": [
+      "Fatih Sultan Mehmed",
+      "II. Abdülhamid",
+      "Kanuni Sultan Süleyman",
+      "II. Mahmud"
+    ],
+    "answer": 3,
+    "explanation": "Osmanlı'da modern anlamda ilk nüfus sayımı 1831'de II. Mahmud döneminde, asker ve vergi kaynaklarını belirlemek amacıyla yapılmıştır."
+  },
+  {
+    "id": "sos-7-2-e03",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Devletin nüfus sayımı yapmasının temel amacı nedir?",
+    "choices": [
+      "Ülkenin ihtiyaçlarını belirleyip planlama yapmak",
+      "Seçim tarihlerini belirlemek",
+      "İklim özelliklerini öğrenmek",
+      "Haritaları yeniden çizmek"
+    ],
+    "answer": 0,
+    "explanation": "Nüfus bilgileri sayesinde devlet ne kadar okul, hastane, konut ve iş alanı gerektiğini belirleyerek plan yapar."
+  },
+  {
+    "id": "sos-7-2-e04",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'de 2007'den beri nüfus bilgileri hangi yöntemle belirlenmektedir?",
+    "choices": [
+      "Okullarda yapılan anketler",
+      "Ev ev dolaşılarak yapılan genel sayım",
+      "Uydu fotoğraflarından tahmin",
+      "Adrese Dayalı Nüfus Kayıt Sistemi"
+    ],
+    "answer": 3,
+    "explanation": "Adrese Dayalı Nüfus Kayıt Sistemi ile herkes yaşadığı adrese kaydedilir. Böylece sokağa çıkma yasağı gerekmeden nüfus bilgileri elde edilir."
+  },
+  {
+    "id": "sos-7-2-e05",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir yerde kilometrekareye düşen ortalama insan sayısına ne denir?",
+    "choices": [
+      "Nüfus artış hızı",
+      "Nüfus yoğunluğu",
+      "Göç",
+      "Doğum oranı"
+    ],
+    "answer": 1,
+    "explanation": "Nüfus yoğunluğu, nüfusun yüz ölçümüne bölünmesiyle bulunur ve bir yerin ne kadar kalabalık olduğunu gösterir."
+  },
+  {
+    "id": "sos-7-2-e06",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yüz ölçümü 2.000 km² ve nüfusu 100.000 olan bir ilçenin nüfus yoğunluğu kaçtır?",
+    "choices": [
+      "200 kişi/km²",
+      "20 kişi/km²",
+      "500 kişi/km²",
+      "50 kişi/km²"
+    ],
+    "answer": 3,
+    "explanation": "Nüfus yoğunluğu = nüfus ÷ yüz ölçümü. 100.000 ÷ 2.000 = 50 kişi/km² olur."
+  },
+  {
+    "id": "sos-7-2-e07",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'de nüfusu en kalabalık coğrafi bölge hangisidir?",
+    "choices": [
+      "Marmara Bölgesi",
+      "Akdeniz Bölgesi",
+      "İç Anadolu Bölgesi",
+      "Ege Bölgesi"
+    ],
+    "answer": 0,
+    "explanation": "Marmara, sanayi ve ticaretin gelişmiş olması nedeniyle en çok göç alan ve en kalabalık bölgemizdir."
+  },
+  {
+    "id": "sos-7-2-e08",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye'de nüfus yoğunluğu en az olan coğrafi bölge hangisidir?",
+    "choices": [
+      "Marmara Bölgesi",
+      "Ege Bölgesi",
+      "Doğu Anadolu Bölgesi",
+      "Akdeniz Bölgesi"
+    ],
+    "answer": 2,
+    "explanation": "Doğu Anadolu'da yükselti fazla, kışlar uzun ve sert, yer şekilleri engebelidir. Bu nedenle nüfus yoğunluğu en azdır."
+  },
+  {
+    "id": "sos-7-2-e09",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ülkenin sınırları içinde bir yerden başka bir yere yapılan göçe ne denir?",
+    "choices": [
+      "Beyin göçü",
+      "Dış göç",
+      "Mübadele",
+      "İç göç"
+    ],
+    "answer": 3,
+    "explanation": "İç göç ülke içinde, dış göç ise ülkeler arasında yapılır. Türkiye'de iç göç genellikle köyden kente doğrudur."
+  },
+  {
+    "id": "sos-7-2-e10",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tarım işçilerinin hasat zamanı başka illere gidip iş bitince geri dönmesi hangi tür göçtür?",
+    "choices": [
+      "Zorunlu göç",
+      "Beyin göçü",
+      "Mevsimlik göç",
+      "Mübadele"
+    ],
+    "answer": 2,
+    "explanation": "Mevsimlik göçte insanlar yılın belirli dönemlerinde çalışmak için başka yere gider, sonra geri döner. Fındık ve pamuk hasadı örnektir."
+  },
+  {
+    "id": "sos-7-2-e11",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1960'lı yıllarda yapılan iş gücü anlaşmasıyla Türkiye'den en çok işçi göçü alan Avrupa ülkesi hangisidir?",
+    "choices": [
+      "İspanya",
+      "Almanya",
+      "Portekiz",
+      "Yunanistan"
+    ],
+    "answer": 1,
+    "explanation": "1961'de Almanya ile yapılan iş gücü anlaşmasından sonra çok sayıda Türk işçi çalışmak için Almanya'ya gitmiştir."
+  },
+  {
+    "id": "sos-7-2-e12",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kurtuluş Savaşı'ndan sonra Türkiye ile Yunanistan arasında yapılan karşılıklı nüfus değişimine ne ad verilir?",
+    "choices": [
+      "Kentleşme",
+      "Mevsimlik göç",
+      "Beyin göçü",
+      "Mübadele"
+    ],
+    "answer": 3,
+    "explanation": "Lozan'da imzalanan sözleşmeyle Yunanistan'daki Türkler ile Türkiye'deki Rumlar karşılıklı olarak yer değiştirmiştir. Buna mübadele denir."
+  },
+  {
+    "id": "sos-7-2-e13",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hayvancılıkla geçinenlerin yaz aylarında sürüleriyle serin ve otlağı bol yüksek yerlere çıkmasına ne ad verilir?",
+    "choices": [
+      "Yaylacılık",
+      "Kentleşme",
+      "Mübadele",
+      "Beyin göçü"
+    ],
+    "answer": 0,
+    "explanation": "Yaylacılık, yazın yaylalara çıkıp sonbaharda köylere dönülen mevsimlik bir harekettir. Karadeniz ve Toroslarda yaygındır."
+  },
+  {
+    "id": "sos-7-2-e14",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kente plansız göç sonucunda şehir çevrelerinde izinsiz ve plansız yapılan konutlara ne ad verilir?",
+    "choices": [
+      "Köşk",
+      "Yayla evi",
+      "Gecekondu",
+      "Kervansaray"
+    ],
+    "answer": 2,
+    "explanation": "Hızlı ve plansız göç, kentlerde konut ihtiyacını artırır. Bu durum gecekondulaşma, altyapı ve trafik sorunlarına yol açar."
+  },
+  {
+    "id": "sos-7-2-e15",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kırsal alanlardan şehirlere göç sonucu şehirlerin büyümesine ve şehir nüfusunun artmasına ne ad verilir?",
+    "choices": [
+      "Göçebelik",
+      "Kentleşme",
+      "Mübadele",
+      "Yaylacılık"
+    ],
+    "answer": 1,
+    "explanation": "Kentleşme, şehir nüfusunun artmasıdır. Sanayileşme ve iş imkânları kentleşmeyi hızlandırır."
+  },
+  {
+    "id": "sos-7-2-e16",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İlk yerleşim yerleri genellikle hangi alanlarda kurulmuştur?",
+    "choices": [
+      "Buzullarla kaplı alanlarda",
+      "Akarsu kenarlarında",
+      "Yüksek dağ zirvelerinde",
+      "Çöllerin ortasında"
+    ],
+    "answer": 1,
+    "explanation": "Su, insanın temel ihtiyacıdır. Bu nedenle ilk yerleşmeler Nil, Fırat ve Dicle gibi akarsuların kenarlarında kurulmuştur."
+  },
+  {
+    "id": "sos-7-2-e17",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya nüfusu 2022 yılında kaç milyarı aşmıştır?",
+    "choices": [
+      "6",
+      "10",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Birleşmiş Milletler'in verilerine göre Dünya nüfusu Kasım 2022'de 8 milyarı aşmıştır."
+  },
+  {
+    "id": "sos-7-2-e18",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'da nüfusu en fazla olan kıta hangisidir?",
+    "choices": [
+      "Avrupa",
+      "Asya",
+      "Afrika",
+      "Güney Amerika"
+    ],
+    "answer": 1,
+    "explanation": "Dünya nüfusunun yarısından fazlası Asya kıtasında yaşar. Hindistan ve Çin bu kıtanın en kalabalık ülkeleridir."
+  },
+  {
+    "id": "sos-7-2-e19",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kutup bölgelerinde nüfusun çok seyrek olmasının temel nedeni nedir?",
+    "choices": [
+      "Yağışın çok fazla olması",
+      "Denizlere uzak olması",
+      "Sıcaklığın çok düşük olması",
+      "Akarsuların çok olması"
+    ],
+    "answer": 2,
+    "explanation": "Kutuplarda sıcaklık yıl boyunca çok düşüktür. Tarım yapılamaz ve yaşam koşulları zordur; bu yüzden nüfus çok seyrektir."
+  },
+  {
+    "id": "sos-7-2-e20",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zonguldak'ta nüfusun toplanmasında etkili olan başlıca ekonomik faaliyet hangisidir?",
+    "choices": [
+      "Kış turizmi",
+      "Taş kömürü madenciliği",
+      "Turunçgil tarımı",
+      "Pamuk tarımı"
+    ],
+    "answer": 1,
+    "explanation": "Zonguldak'taki taş kömürü yatakları iş imkânı oluşturmuş, bu da nüfusun şehirde toplanmasını sağlamıştır."
+  },
+  {
+    "id": "sos-7-2-e21",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tuz Gölü çevresinde nüfusun seyrek olmasının temel nedeni nedir?",
+    "choices": [
+      "Kışların ılık geçmesi",
+      "Yağışın az ve toprakların tuzlu olması",
+      "Ormanlarla kaplı olması",
+      "Yükseltinin çok fazla olması"
+    ],
+    "answer": 1,
+    "explanation": "Tuz Gölü çevresinde yağış azdır ve topraklar tuzludur. Tarıma elverişli olmayan bu alanda nüfus seyrektir."
+  },
+  {
+    "id": "sos-7-2-e22",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eğitim ve sağlık hizmetlerinden daha iyi yararlanmak amacıyla yapılan göçler hangi nedene dayanır?",
+    "choices": [
+      "Doğal",
+      "Siyasi",
+      "Sosyal",
+      "Askerî"
+    ],
+    "answer": 2,
+    "explanation": "Eğitim, sağlık ve kültürel imkânlar gibi sebeplerle yapılan göçler sosyal nedenli göçlerdir."
+  },
+  {
+    "id": "sos-7-2-e23",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Savaş ya da baskı nedeniyle ülkesini terk etmek zorunda kalıp başka bir ülkeye sığınan kişilere ne ad verilir?",
+    "choices": [
+      "Göçebe",
+      "Turist",
+      "Mevsimlik işçi",
+      "Mülteci"
+    ],
+    "answer": 3,
+    "explanation": "Mülteciler can güvenlikleri tehlikede olduğu için ülkelerinden ayrılmak zorunda kalan kişilerdir. Bu göç siyasi nedenli ve zorunludur."
+  },
+  {
+    "id": "sos-7-2-e24",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Turizm nedeniyle yaz aylarında nüfusu belirgin biçimde artan ilçelere örnek hangisidir?",
+    "choices": [
+      "Ceylanpınar",
+      "Polatlı",
+      "Oltu",
+      "Bodrum"
+    ],
+    "answer": 3,
+    "explanation": "Muğla'nın Bodrum ilçesi, deniz turizmi nedeniyle yaz aylarında kalıcı nüfusunun birkaç katı ziyaretçi ağırlar."
+  },
+  {
+    "id": "sos-7-2-e25",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Doğu Karadeniz'de dağların kıyıya paralel uzanması ve düz alanların az olması nedeniyle yerleşme nasıldır?",
+    "choices": [
+      "Yalnızca göl kıyılarında",
+      "Dağınık",
+      "Yalnızca ovalarda",
+      "Toplu"
+    ],
+    "answer": 1,
+    "explanation": "Doğu Karadeniz'de eğimli araziler ve bol su kaynakları nedeniyle evler birbirinden uzak, dağınık biçimde kurulmuştur."
+  },
+  {
+    "id": "sos-7-2-e26",
+    "unit": "sos-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İç Anadolu'da su kaynaklarının az olması nedeniyle köylerde yerleşme genellikle nasıldır?",
+    "choices": [
+      "Yalnızca yaylalarda",
+      "Dağınık",
+      "Göçebe",
+      "Toplu"
+    ],
+    "answer": 3,
+    "explanation": "Su kaynaklarının az olduğu İç Anadolu'da evler kaynakların çevresinde bir araya toplanır; bu nedenle toplu yerleşme görülür."
+  },
+  {
+    "id": "sos-7-3-e01",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı Devleti'nde ilk düzenli ordu olan Yaya ve Müsellemler hangi hükümdar döneminde kurulmuştur?",
+    "choices": [
+      "I. Murad",
+      "Osman Bey",
+      "Yıldırım Bayezid",
+      "Orhan Bey"
+    ],
+    "answer": 3,
+    "explanation": "Orhan Bey döneminde kurulan Yaya (piyade) ve Müsellem (atlı) birlikleri Osmanlı'nın ilk düzenli ordusudur."
+  },
+  {
+    "id": "sos-7-3-e02",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yeniçeri Ocağı hangi Osmanlı hükümdarı döneminde kurulmuştur?",
+    "choices": [
+      "Orhan Bey",
+      "I. Murad",
+      "II. Mehmed",
+      "Yavuz Sultan Selim"
+    ],
+    "answer": 1,
+    "explanation": "Yeniçeri Ocağı, I. Murad döneminde Kapıkulu Ocakları içinde kurulmuş ve padişaha bağlı sürekli bir ordu olmuştur."
+  },
+  {
+    "id": "sos-7-3-e03",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İlk Osmanlı medresesi hangi şehirde açılmıştır?",
+    "choices": [
+      "İznik",
+      "İstanbul",
+      "Edirne",
+      "Bursa"
+    ],
+    "answer": 0,
+    "explanation": "İlk Osmanlı medresesi 1331'de Orhan Bey döneminde İznik'te açılmıştır."
+  },
+  {
+    "id": "sos-7-3-e04",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fatih Sultan Mehmed'in 1473'te Otlukbeli Savaşı'nda yendiği Akkoyunlu hükümdarı kimdir?",
+    "choices": [
+      "Uzun Hasan",
+      "Kadı Burhaneddin",
+      "Timur",
+      "Şah İsmail"
+    ],
+    "answer": 0,
+    "explanation": "Otlukbeli Savaşı'nda Akkoyunlu hükümdarı Uzun Hasan yenilmiş, Doğu Anadolu'da Osmanlı üstünlüğü sağlanmıştır."
+  },
+  {
+    "id": "sos-7-3-e05",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Fatih Sultan Mehmed'in İstanbul kuşatmasından önce Boğaz'ı denetlemek için yaptırdığı hisar hangisidir?",
+    "choices": [
+      "Yedikule Hisarı",
+      "Anadolu Hisarı",
+      "Galata Kulesi",
+      "Rumeli Hisarı"
+    ],
+    "answer": 3,
+    "explanation": "Boğazkesen adıyla da bilinen Rumeli Hisarı, Karadeniz'den Bizans'a gelecek yardımı engellemek için yaptırılmıştır."
+  },
+  {
+    "id": "sos-7-3-e06",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İstanbul'un fethi sırasında Osmanlı gemileri karadan yürütülerek hangi koya indirilmiştir?",
+    "choices": [
+      "Karadeniz",
+      "Haliç",
+      "Çanakkale Boğazı",
+      "Marmara Denizi"
+    ],
+    "answer": 1,
+    "explanation": "Bizans, Haliç'in girişini zincirle kapatmıştı. Fatih, gemileri yağlanmış kızaklar üzerinde karadan yürüterek Haliç'e indirmiştir."
+  },
+  {
+    "id": "sos-7-3-e07",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mimar Sinan'ın \"ustalık eserim\" dediği cami hangisidir?",
+    "choices": [
+      "Şehzade Camii",
+      "Süleymaniye Camii",
+      "Sultanahmet Camii",
+      "Selimiye Camii"
+    ],
+    "answer": 3,
+    "explanation": "Mimar Sinan, Şehzade Camii'ni çıraklık, Süleymaniye Camii'ni kalfalık, Edirne'deki Selimiye Camii'ni ustalık eseri olarak görmüştür."
+  },
+  {
+    "id": "sos-7-3-e08",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Coğrafi Keşiflerde gemicilerin açık denizlerde yön bulmasını kolaylaştıran araç hangisidir?",
+    "choices": [
+      "Termometre",
+      "Mikroskop",
+      "Barometre",
+      "Pusula"
+    ],
+    "answer": 3,
+    "explanation": "Pusula, gemicilerin kıyıdan uzaklaşıp açık denizlerde yol bulabilmesini sağlamış ve keşifleri kolaylaştırmıştır."
+  },
+  {
+    "id": "sos-7-3-e09",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Coğrafi Keşiflere öncülük eden iki ülke hangileridir?",
+    "choices": [
+      "Rusya ve İsveç",
+      "Fransa ve Avusturya",
+      "Portekiz ve İspanya",
+      "İngiltere ve Almanya"
+    ],
+    "answer": 2,
+    "explanation": "Atlas Okyanusu'na kıyısı olan Portekiz ve İspanya, deniz yollarıyla Hindistan'a ulaşmak için keşiflere öncülük etmiştir."
+  },
+  {
+    "id": "sos-7-3-e10",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Coğrafi Keşiflerden sonra İpek Yolu ve Akdeniz limanlarının önemi nasıl değişmiştir?",
+    "choices": [
+      "Hiç değişmemiştir",
+      "Azalmıştır",
+      "Yalnızca İpek Yolu'nunki artmıştır",
+      "Artmıştır"
+    ],
+    "answer": 1,
+    "explanation": "Yeni deniz yollarının bulunmasıyla ticaret Atlas Okyanusu'na kaymış, İpek Yolu ve Akdeniz limanları önemini yitirmiştir."
+  },
+  {
+    "id": "sos-7-3-e11",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Rönesans döneminin ünlü sanatçılarından olan ve Mona Lisa tablosunu yapan kimdir?",
+    "choices": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Rafael",
+      "Galileo"
+    ],
+    "answer": 0,
+    "explanation": "Leonardo da Vinci hem ressam hem mucit olarak Rönesans'ın en tanınmış isimlerinden biridir."
+  },
+  {
+    "id": "sos-7-3-e12",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Osmanlı Devleti'nde devlet işlerinin görüşüldüğü meclise ne ad verilir?",
+    "choices": [
+      "Meclis-i Mebusan",
+      "Kurultay",
+      "Divan-ı Hümayun",
+      "Lonca"
+    ],
+    "answer": 2,
+    "explanation": "Divan-ı Hümayun; siyasi, askerî, mali ve hukuki işlerin görüşülüp karara bağlandığı Osmanlı meclisidir."
+  },
+  {
+    "id": "sos-7-3-e13",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fatih Sultan Mehmed'den sonra Divan-ı Hümayun'a padişah adına başkanlık eden görevli kimdir?",
+    "choices": [
+      "Nişancı",
+      "Defterdar",
+      "Sadrazam",
+      "Kazasker"
+    ],
+    "answer": 2,
+    "explanation": "Fatih döneminden sonra padişahlar divana katılmamış, divana padişahın vekili olan sadrazam (veziriazam) başkanlık etmiştir."
+  },
+  {
+    "id": "sos-7-3-e14",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Divan-ı Hümayun'da maliye işlerinden sorumlu üye kimdir?",
+    "choices": [
+      "Kaptan-ı Derya",
+      "Kazasker",
+      "Defterdar",
+      "Nişancı"
+    ],
+    "answer": 2,
+    "explanation": "Defterdar, devletin gelir ve giderlerinden sorumludur. Kazasker hukuk ve eğitim, nişancı ise yazışmalar ve tapu kayıtlarıyla ilgilenir."
+  },
+  {
+    "id": "sos-7-3-e15",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı şehzadelerinin yönetim tecrübesi kazanmak için gönderildiği yönetim birimlerine ne ad verilir?",
+    "choices": [
+      "Lonca",
+      "Medrese",
+      "Enderun",
+      "Sancak"
+    ],
+    "answer": 3,
+    "explanation": "Şehzadeler yanlarında lalalarıyla sancaklara gönderilir, burada devlet yönetimini öğrenirdi."
+  },
+  {
+    "id": "sos-7-3-e16",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Devşirme yoluyla alınan yetenekli çocukların devlet adamı olarak yetiştirildiği saray okulu hangisidir?",
+    "choices": [
+      "Nizamiye Medresesi",
+      "Sahn-ı Seman",
+      "Darülfünun",
+      "Enderun"
+    ],
+    "answer": 3,
+    "explanation": "Enderun, Topkapı Sarayı'ndaki saray okuludur. Burada yetişenler sadrazamlık gibi önemli görevlere gelebilirdi."
+  },
+  {
+    "id": "sos-7-3-e17",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlıların Rumeli'de ele geçirdiği ilk toprak parçası hangisidir?",
+    "choices": [
+      "Gelibolu",
+      "Edirne",
+      "Çimpe Kalesi",
+      "Belgrad"
+    ],
+    "answer": 2,
+    "explanation": "Orhan Bey döneminde 1353'te Çimpe Kalesi alınmış, Osmanlı'nın Rumeli'ye geçişi başlamıştır."
+  },
+  {
+    "id": "sos-7-3-e18",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti, hangi beyliğin topraklarının bir bölümünü evlilik yoluyla çeyiz olarak almıştır?",
+    "choices": [
+      "Karamanoğulları",
+      "Germiyanoğulları",
+      "Karesioğulları",
+      "Hamitoğulları"
+    ],
+    "answer": 1,
+    "explanation": "Yıldırım Bayezid'in Germiyan Beyi'nin kızıyla evlenmesiyle Kütahya çevresi çeyiz olarak alınmıştır. Hamitoğulları toprakları ise satın alınmıştır."
+  },
+  {
+    "id": "sos-7-3-e19",
+    "unit": "sos-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti'nin topraklarına kattığı ilk Türk beyliği hangisidir?",
+    "choices": [
+      "Germiyanoğulları",
+      "Karesioğulları",
+      "Candaroğulları",
+      "Karamanoğulları"
+    ],
+    "answer": 1,
+    "explanation": "Orhan Bey döneminde Balıkesir çevresindeki Karesioğulları Beyliği Osmanlı topraklarına katılmıştır. Böylece Osmanlı bir donanmaya da sahip olmuştur."
+  },
+  {
+    "id": "sos-7-4-e01",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1789'da gerçekleşen ve \"eşitlik, özgürlük, kardeşlik\" düşüncelerini yayan olay hangisidir?",
+    "choices": [
+      "Rönesans",
+      "Reform",
+      "Fransız İhtilali",
+      "Sanayi İnkılabı"
+    ],
+    "answer": 2,
+    "explanation": "Fransız İhtilali, krallığın mutlak yönetimine karşı yapılmış; eşitlik, özgürlük ve adalet düşüncelerini dünyaya yaymıştır."
+  },
+  {
+    "id": "sos-7-4-e02",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fransız İhtilali'nin yaydığı ve çok uluslu imparatorlukları en çok etkileyen düşünce akımı hangisidir?",
+    "choices": [
+      "Skolastik düşünce",
+      "Milliyetçilik",
+      "Feodalite",
+      "Mutlakiyet"
+    ],
+    "answer": 1,
+    "explanation": "Milliyetçilik akımı her milletin kendi devletini kurma isteğini güçlendirmiştir. Osmanlı gibi çok uluslu devletler bu akımdan çok etkilenmiştir."
+  },
+  {
+    "id": "sos-7-4-e03",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kanun-i Esasi'nin ilanıyla Osmanlı'da başlayan ve ilk kez meclisin açıldığı döneme ne ad verilir?",
+    "choices": [
+      "I. Meşrutiyet",
+      "Fetret Devri",
+      "Lale Devri",
+      "Tanzimat Dönemi"
+    ],
+    "answer": 0,
+    "explanation": "1876'da Kanun-i Esasi'nin ilanıyla I. Meşrutiyet başlamış, halk ilk kez seçtiği temsilcilerle yönetime katılmıştır."
+  },
+  {
+    "id": "sos-7-4-e04",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kanun-i Esasi'yi ilan eden Osmanlı padişahı kimdir?",
+    "choices": [
+      "II. Abdülhamid",
+      "Abdülmecid",
+      "III. Selim",
+      "II. Mahmud"
+    ],
+    "answer": 0,
+    "explanation": "Kanun-i Esasi 1876'da II. Abdülhamid tarafından ilan edilmiştir."
+  },
+  {
+    "id": "sos-7-4-e05",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tanzimat Fermanı hangi padişah döneminde ilan edilmiştir?",
+    "choices": [
+      "II. Mahmud",
+      "II. Abdülhamid",
+      "Abdülmecid",
+      "III. Selim"
+    ],
+    "answer": 2,
+    "explanation": "Tanzimat Fermanı 1839'da Abdülmecid döneminde ilan edilmiştir."
+  },
+  {
+    "id": "sos-7-4-e06",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sened-i İttifak hangi padişah döneminde imzalanmıştır?",
+    "choices": [
+      "II. Abdülhamid",
+      "Abdülmecid",
+      "III. Selim",
+      "II. Mahmud"
+    ],
+    "answer": 3,
+    "explanation": "Sened-i İttifak 1808'de II. Mahmud ile âyanlar arasında imzalanmıştır."
+  },
+  {
+    "id": "sos-7-4-e07",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "I. Meşrutiyet döneminde üyeleri seçimle belirlenen meclis hangisidir?",
+    "choices": [
+      "Meclis-i Âyan",
+      "Kurultay",
+      "Divan-ı Hümayun",
+      "Meclis-i Mebusan"
+    ],
+    "answer": 3,
+    "explanation": "Meclis-i Umumi iki bölümden oluşuyordu: Üyeleri seçimle gelen Meclis-i Mebusan ve üyelerini padişahın atadığı Meclis-i Âyan."
+  },
+  {
+    "id": "sos-7-4-e08",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "II. Meşrutiyet hangi yıl ilan edilmiştir?",
+    "choices": [
+      "1923",
+      "1908",
+      "1839",
+      "1876"
+    ],
+    "answer": 1,
+    "explanation": "II. Meşrutiyet 1908'de ilan edilmiş, Kanun-i Esasi yeniden yürürlüğe konmuş ve meclis tekrar açılmıştır."
+  },
+  {
+    "id": "sos-7-4-e09",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saltanat hangi tarihte kaldırılmıştır?",
+    "choices": [
+      "23 Nisan 1920",
+      "1 Kasım 1922",
+      "3 Mart 1924",
+      "29 Ekim 1923"
+    ],
+    "answer": 1,
+    "explanation": "Saltanat 1 Kasım 1922'de TBMM kararıyla kaldırılmıştır. Böylece millî egemenliğin önündeki önemli bir engel ortadan kalkmıştır."
+  },
+  {
+    "id": "sos-7-4-e10",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Halifelik hangi tarihte kaldırılmıştır?",
+    "choices": [
+      "5 Şubat 1937",
+      "3 Mart 1924",
+      "29 Ekim 1923",
+      "1 Kasım 1922"
+    ],
+    "answer": 1,
+    "explanation": "Halifelik 3 Mart 1924'te kaldırılmıştır. Bu karar laik devlet anlayışının yerleşmesinde önemli bir adımdır."
+  },
+  {
+    "id": "sos-7-4-e11",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Cumhuriyet döneminde kurulan ilk muhalefet partisi hangisidir?",
+    "choices": [
+      "Milli Kalkınma Partisi",
+      "Demokrat Parti",
+      "Terakkiperver Cumhuriyet Fırkası",
+      "Serbest Cumhuriyet Fırkası"
+    ],
+    "answer": 2,
+    "explanation": "Terakkiperver Cumhuriyet Fırkası 1924'te kurulmuştur. Çok partili hayata geçiş için yapılan ilk denemedir."
+  },
+  {
+    "id": "sos-7-4-e12",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1930'da kurulan Serbest Cumhuriyet Fırkası'nın kurucusu kimdir?",
+    "choices": [
+      "İsmet İnönü",
+      "Kâzım Karabekir",
+      "Celal Bayar",
+      "Ali Fethi Okyar"
+    ],
+    "answer": 3,
+    "explanation": "Serbest Cumhuriyet Fırkası, Atatürk'ün isteğiyle Ali Fethi Okyar tarafından kurulmuş, çok partili hayata geçiş için ikinci deneme olmuştur."
+  },
+  {
+    "id": "sos-7-4-e13",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'de çok partili ilk genel seçim hangi yıl yapılmıştır?",
+    "choices": [
+      "1935",
+      "1923",
+      "1946",
+      "1960"
+    ],
+    "answer": 2,
+    "explanation": "1946 seçimleriyle Türkiye'de çok partili döneme geçilmiştir."
+  },
+  {
+    "id": "sos-7-4-e14",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Seçimlerde \"gizli oy, açık sayım\" ilkesi ilk kez hangi yıl yapılan genel seçimde uygulanmıştır?",
+    "choices": [
+      "1923",
+      "1950",
+      "1935",
+      "1946"
+    ],
+    "answer": 1,
+    "explanation": "1946 seçimleri açık oy, gizli sayımla yapılmıştı. 1950 seçimlerinde gizli oy, açık sayım ilkesi uygulanmıştır."
+  },
+  {
+    "id": "sos-7-4-e15",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türk kadınları muhtarlık seçimlerinde seçme ve seçilme hakkını hangi yıl elde etmiştir?",
+    "choices": [
+      "1934",
+      "1930",
+      "1946",
+      "1933"
+    ],
+    "answer": 3,
+    "explanation": "Kadınlar 1930'da belediye, 1933'te muhtarlık, 1934'te milletvekili seçimlerinde seçme ve seçilme hakkı kazanmıştır."
+  },
+  {
+    "id": "sos-7-4-e16",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türk kadınları ilk kez hangi yıl yapılan seçimle milletvekili olarak TBMM'ye girmiştir?",
+    "choices": [
+      "1934",
+      "1935",
+      "1930",
+      "1946"
+    ],
+    "answer": 1,
+    "explanation": "1934'te tanınan hakla kadınlar 1935 seçimlerine katılmış ve 18 kadın milletvekili TBMM'ye girmiştir."
+  },
+  {
+    "id": "sos-7-4-e17",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi ülke kadınlara milletvekili seçme hakkını Türkiye'den daha sonra tanımıştır?",
+    "choices": [
+      "Norveç",
+      "Fransa",
+      "Finlandiya",
+      "Yeni Zelanda"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye bu hakkı 1934'te tanımıştır. Fransa ise kadınlara seçme hakkını ancak 1944'te vermiştir."
+  },
+  {
+    "id": "sos-7-4-e18",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi demokrasiyi tehdit eden unsurlardan biridir?",
+    "choices": [
+      "Özgür seçimler",
+      "Çoğulculuk",
+      "Hukukun üstünlüğü",
+      "Terör"
+    ],
+    "answer": 3,
+    "explanation": "Terör, şiddet ve korku yoluyla insanların temel hak ve özgürlüklerini tehdit eder; demokratik düzene zarar verir."
+  },
+  {
+    "id": "sos-7-4-e19",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kamu görevlilerinin yetkilerini kötüye kullanarak haksız kazanç elde etmesine ne denir?",
+    "choices": [
+      "Tasarruf",
+      "Yolsuzluk",
+      "Bağış",
+      "Yardımlaşma"
+    ],
+    "answer": 1,
+    "explanation": "Yolsuzluk, kamu kaynaklarının haksız yere kullanılmasıdır. Toplumun devlete güvenini sarsarak demokrasiye zarar verir."
+  },
+  {
+    "id": "sos-7-4-e20",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Demokrasi kelimesinin kökenindeki Yunanca \"demos\" sözcüğü ne anlama gelir?",
+    "choices": [
+      "Kral",
+      "Güç",
+      "Halk",
+      "Şehir"
+    ],
+    "answer": 2,
+    "explanation": "Demokrasi, Yunanca \"demos\" (halk) ve \"kratos\" (yönetim, güç) sözcüklerinden oluşur ve \"halkın yönetimi\" anlamına gelir."
+  },
+  {
+    "id": "sos-7-4-e21",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Demokrasinin ilk kez uygulandığı Antik Yunan şehir devleti hangisidir?",
+    "choices": [
+      "Sparta",
+      "Atina",
+      "Roma",
+      "Babil"
+    ],
+    "answer": 1,
+    "explanation": "Demokrasi ilk olarak Antik Çağ'da Atina'da uygulanmıştır. Ancak kadınlar, köleler ve yabancılar yönetime katılamazdı."
+  },
+  {
+    "id": "sos-7-4-e22",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Cumhuriyet'in ilanından sonra kabul edilen ilk anayasa hangi yıl yapılmıştır?",
+    "choices": [
+      "1921",
+      "1961",
+      "1924",
+      "1982"
+    ],
+    "answer": 2,
+    "explanation": "1924 Anayasası, Cumhuriyet'in ilanından sonra hazırlanan ilk anayasadır. 1921 Anayasası ise Cumhuriyet'ten önce kabul edilmiştir."
+  },
+  {
+    "id": "sos-7-4-e23",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Laiklik ilkesi hangi yıl anayasaya girmiştir?",
+    "choices": [
+      "1937",
+      "1924",
+      "1928",
+      "1946"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk ilkeleri 5 Şubat 1937'de anayasaya eklenmiş, laiklik böylece anayasal bir ilke olmuştur."
+  },
+  {
+    "id": "sos-7-4-e24",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Birleşmiş Milletler hangi yıl kurulmuştur?",
+    "choices": [
+      "1948",
+      "1923",
+      "1919",
+      "1945"
+    ],
+    "answer": 3,
+    "explanation": "Birleşmiş Milletler, II. Dünya Savaşı'ndan sonra 1945'te dünya barışını korumak amacıyla kurulmuştur."
+  },
+  {
+    "id": "sos-7-4-e25",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kanun-i Esasi'nin hazırlanmasında öncü rol oynayan devlet adamı kimdir?",
+    "choices": [
+      "Mustafa Reşit Paşa",
+      "Sokullu Mehmed Paşa",
+      "Midhat Paşa",
+      "Alemdar Mustafa Paşa"
+    ],
+    "answer": 2,
+    "explanation": "Midhat Paşa, Kanun-i Esasi'nin hazırlanmasında ve I. Meşrutiyet'in ilanında etkili olmuş bir devlet adamıdır."
+  },
+  {
+    "id": "sos-7-4-e26",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tanzimat Fermanı'nı Gülhane Parkı'nda okuyan devlet adamı kimdir?",
+    "choices": [
+      "Sokullu Mehmed Paşa",
+      "Mustafa Reşit Paşa",
+      "Midhat Paşa",
+      "Alemdar Mustafa Paşa"
+    ],
+    "answer": 1,
+    "explanation": "Tanzimat Fermanı 1839'da Hariciye Nazırı Mustafa Reşit Paşa tarafından Gülhane Parkı'nda okunmuştur."
+  },
+  {
+    "id": "sos-7-4-e27",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sened-i İttifak'ın imzalanmasında etkili olan, âyanların desteklediği sadrazam kimdir?",
+    "choices": [
+      "Mustafa Reşit Paşa",
+      "Sokullu Mehmed Paşa",
+      "Alemdar Mustafa Paşa",
+      "Midhat Paşa"
+    ],
+    "answer": 2,
+    "explanation": "Sened-i İttifak, Alemdar Mustafa Paşa'nın öncülüğünde padişah ile âyanlar arasında imzalanmıştır."
+  },
+  {
+    "id": "sos-7-4-e28",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tanzimat Fermanı'nın okunduğu yere göre verilen diğer adı nedir?",
+    "choices": [
+      "Kanun-i Esasi",
+      "Islahat Fermanı",
+      "Gülhane Hatt-ı Hümayunu",
+      "Sened-i İttifak"
+    ],
+    "answer": 2,
+    "explanation": "Tanzimat Fermanı, Topkapı Sarayı yakınındaki Gülhane Parkı'nda okunduğu için Gülhane Hatt-ı Hümayunu olarak da bilinir."
+  },
+  {
+    "id": "sos-7-4-e29",
+    "unit": "sos-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "II. Abdülhamid, meclisi hangi savaşı gerekçe göstererek kapatmıştır?",
+    "choices": [
+      "Kırım Savaşı",
+      "1877-1878 Osmanlı-Rus Savaşı",
+      "Trablusgarp Savaşı",
+      "Balkan Savaşları"
+    ],
+    "answer": 1,
+    "explanation": "II. Abdülhamid, 93 Harbi olarak da bilinen 1877-1878 Osmanlı-Rus Savaşı'nı gerekçe göstererek meclisi kapatmıştır."
+  },
+  {
+    "id": "sos-7-5-e01",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ahilikte kalfalıktan ustalığa geçen kişi için düzenlenen törene ne ad verilir?",
+    "choices": [
+      "Peştamal kuşanma",
+      "Kılıç kuşanma",
+      "Sürre alayı",
+      "Cülus"
+    ],
+    "answer": 0,
+    "explanation": "Ahilikte ustalığa yükselen kalfa için peştamal kuşanma töreni yapılır, ardından kendi dükkânını açmasına izin verilirdi."
+  },
+  {
+    "id": "sos-7-5-e02",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ahilikte meslekte yükselme basamakları hangi sıradadır?",
+    "choices": [
+      "Çırak, yamak, usta, kalfa",
+      "Yamak, çırak, kalfa, usta",
+      "Kalfa, çırak, yamak, usta",
+      "Usta, kalfa, çırak, yamak"
+    ],
+    "answer": 1,
+    "explanation": "Ahilikte mesleğe yamak olarak başlanır; çırak ve kalfa aşamalarından sonra ustalığa yükselinir."
+  },
+  {
+    "id": "sos-7-5-e03",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı şehirlerinde değerli malların satıldığı, üzeri kubbeli ve sağlam yapılı kapalı çarşılara ne ad verilir?",
+    "choices": [
+      "Kervansaray",
+      "Darphane",
+      "Bedesten",
+      "Arasta"
+    ],
+    "answer": 2,
+    "explanation": "Bedestenlerde kumaş, mücevher gibi değerli mallar satılırdı. Sağlam yapıları nedeniyle değerli eşyaların saklandığı yerler olarak da kullanılırdı."
+  },
+  {
+    "id": "sos-7-5-e04",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aynı meslekten esnafın dükkânlarının bir cami ya da külliye yakınında sıralandığı çarşıya ne denir?",
+    "choices": [
+      "Arasta",
+      "Darphane",
+      "Tersane",
+      "Bedesten"
+    ],
+    "answer": 0,
+    "explanation": "Arastalar genellikle bir caminin ya da külliyenin yanında kurulur, gelirleri de çoğu zaman o yapıya vakfedilirdi."
+  },
+  {
+    "id": "sos-7-5-e05",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Osmanlı Devleti'nde paranın basıldığı yere ne ad verilir?",
+    "choices": [
+      "Tersane",
+      "Darphane",
+      "Bedesten",
+      "Tophane"
+    ],
+    "answer": 1,
+    "explanation": "Darphane, madenî paraların basıldığı yerdir. Tophane top döküm yeri, tersane ise gemi yapım yeridir."
+  },
+  {
+    "id": "sos-7-5-e06",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı'da çarşı ve pazarlarda fiyatları, ölçü ve tartıları denetleyen görevliye ne ad verilir?",
+    "choices": [
+      "Muhtesip",
+      "Kadı",
+      "Subaşı",
+      "Defterdar"
+    ],
+    "answer": 0,
+    "explanation": "Muhtesip, esnafın doğru ölçü kullanıp kullanmadığını ve fiyatlara uyulup uyulmadığını denetlerdi."
+  },
+  {
+    "id": "sos-7-5-e07",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı'da devletin bir mal için belirlediği en yüksek satış fiyatına ne ad verilir?",
+    "choices": [
+      "Narh",
+      "İltizam",
+      "Öşür",
+      "Cizye"
+    ],
+    "answer": 0,
+    "explanation": "Narh, halkın korunması için devletin koyduğu fiyat sınırıdır. Narha uymayan esnaf cezalandırılırdı."
+  },
+  {
+    "id": "sos-7-5-e08",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tımar sahibi sipahilerin, gelirleri karşılığında yetiştirip savaşa götürdüğü atlı askerlere ne ad verilir?",
+    "choices": [
+      "Akıncı",
+      "Azap",
+      "Cebelü",
+      "Yeniçeri"
+    ],
+    "answer": 2,
+    "explanation": "Tımar sistemiyle sipahiler topladıkları vergiler karşılığında cebelü adı verilen atlı askerler yetiştirirdi. Böylece devlet hazineden para harcamadan ordu beslerdi."
+  },
+  {
+    "id": "sos-7-5-e09",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı'da topraktan elde edilen ürünün onda biri oranında alınan vergiye ne ad verilir?",
+    "choices": [
+      "Narh",
+      "Cizye",
+      "Öşür",
+      "Avarız"
+    ],
+    "answer": 2,
+    "explanation": "Öşür, Müslüman köylülerin ürünlerinden alınan onda bir oranındaki vergidir."
+  },
+  {
+    "id": "sos-7-5-e10",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı'da gayrimüslim erkeklerden askerlik yapmamaları karşılığında alınan vergiye ne ad verilir?",
+    "choices": [
+      "Cizye",
+      "Narh",
+      "Öşür",
+      "Avarız"
+    ],
+    "answer": 0,
+    "explanation": "Cizye, askerlik yapmayan gayrimüslim erkeklerden alınırdı. Kadınlar, çocuklar, yaşlılar ve din adamları cizyeden muaftı."
+  },
+  {
+    "id": "sos-7-5-e11",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çin'den başlayıp Orta Asya ve Anadolu üzerinden Avrupa'ya uzanan tarihî ticaret yolu hangisidir?",
+    "choices": [
+      "Kürk Yolu",
+      "İpek Yolu",
+      "Baharat Yolu",
+      "Kral Yolu"
+    ],
+    "answer": 1,
+    "explanation": "İpek Yolu, Çin'den Avrupa'ya uzanan en önemli kara ticaret yoludur. Bu yolla ipek, porselen ve baharat taşınmıştır."
+  },
+  {
+    "id": "sos-7-5-e12",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hindistan'dan başlayıp Kızıldeniz ve Basra Körfezi üzerinden Akdeniz'e ulaşan ticaret yolu hangisidir?",
+    "choices": [
+      "Baharat Yolu",
+      "Kürk Yolu",
+      "Kral Yolu",
+      "İpek Yolu"
+    ],
+    "answer": 0,
+    "explanation": "Baharat Yolu, Hindistan ve Uzak Doğu'nun baharatlarını Arabistan ve Mısır üzerinden Akdeniz'e taşıyan ticaret yoludur."
+  },
+  {
+    "id": "sos-7-5-e13",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Coğrafi Keşiflerden sonra Amerika'dan Avrupa'ya getirilen ürünlerden biri hangisidir?",
+    "choices": [
+      "Patates",
+      "Pirinç",
+      "İpek",
+      "Çay"
+    ],
+    "answer": 0,
+    "explanation": "Patates, mısır, domates ve tütün Amerika kıtasından Avrupa'ya getirilmiştir. Çay, pirinç ve ipek ise Asya kökenlidir."
+  },
+  {
+    "id": "sos-7-5-e14",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sanayi İnkılabı'nın başlamasında en etkili olan icat hangisidir?",
+    "choices": [
+      "Buhar makinesi",
+      "Barut",
+      "Matbaa",
+      "Pusula"
+    ],
+    "answer": 0,
+    "explanation": "Buhar makinesiyle fabrikalarda makineler çalıştırılmış, buharlı gemi ve trenler ulaşımı hızlandırmıştır."
+  },
+  {
+    "id": "sos-7-5-e15",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Buhar makinesini geliştirerek sanayide yaygın kullanılmasını sağlayan mucit kimdir?",
+    "choices": [
+      "Edison",
+      "Gutenberg",
+      "Graham Bell",
+      "James Watt"
+    ],
+    "answer": 3,
+    "explanation": "James Watt, 18. yüzyılda buhar makinesini geliştirerek verimli hâle getirmiş ve Sanayi İnkılabı'na öncülük etmiştir."
+  },
+  {
+    "id": "sos-7-5-e16",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sanayi İnkılabı'ndan sonra Avrupalı devletlerin ham madde ve pazar arayışı neye yol açmıştır?",
+    "choices": [
+      "Haçlı Seferleri'ne",
+      "Feodaliteye",
+      "Rönesans'a",
+      "Sömürgeciliğe"
+    ],
+    "answer": 3,
+    "explanation": "Fabrikalar için ucuz ham madde ve ürünleri satacak pazar arayan Avrupalı devletler Asya ve Afrika'da sömürgeler kurmuştur."
+  },
+  {
+    "id": "sos-7-5-e17",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi geçmişte yaygın olup günümüzde neredeyse kaybolmuş bir meslektir?",
+    "choices": [
+      "Veri analistliği",
+      "Kalaycılık",
+      "Siber güvenlik uzmanlığı",
+      "Mobil uygulama geliştiriciliği"
+    ],
+    "answer": 1,
+    "explanation": "Bakır kapların kalaylanması eskiden yaygın bir meslekti. Çelik ve teflon kapların kullanılmasıyla kalaycılık neredeyse kaybolmuştur."
+  },
+  {
+    "id": "sos-7-5-e18",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı'da bir vakfın kuruluş şartlarını ve gelirlerinin nasıl harcanacağını gösteren belgeye ne ad verilir?",
+    "choices": [
+      "Vakfiye",
+      "Kitabe",
+      "Ferman",
+      "Berat"
+    ],
+    "answer": 0,
+    "explanation": "Vakfiye, vakfı kuran kişinin isteklerini ve vakfın gelirlerinin nerelere harcanacağını gösteren belgedir."
+  },
+  {
+    "id": "sos-7-5-e19",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı külliyelerinde yoksullara, öğrencilere ve yolculara ücretsiz yemek verilen yere ne ad verilir?",
+    "choices": [
+      "Darphane",
+      "İmaret",
+      "Tersane",
+      "Bedesten"
+    ],
+    "answer": 1,
+    "explanation": "İmaretler (aşevleri) vakıflar tarafından işletilir ve ihtiyaç sahiplerine ücretsiz yemek dağıtırdı."
+  },
+  {
+    "id": "sos-7-5-e20",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Osmanlı'da vakıflar tarafından işletilen ve hastaların tedavi edildiği yerlere ne ad verilir?",
+    "choices": [
+      "Darphane",
+      "Darülkurra",
+      "Darüşşifa",
+      "Darülhadis"
+    ],
+    "answer": 2,
+    "explanation": "Darüşşifalar ücretsiz hizmet veren hastanelerdir. Bazılarında hastalar müzik ve su sesiyle de tedavi edilirdi."
+  },
+  {
+    "id": "sos-7-5-e21",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ahilik teşkilatının kadınlar kolu hangi adla bilinir?",
+    "choices": [
+      "Bacıyan-ı Rum",
+      "Gaziyan-ı Rum",
+      "Ahiyan-ı Rum",
+      "Abdalan-ı Rum"
+    ],
+    "answer": 0,
+    "explanation": "Bacıyan-ı Rum, Fatma Bacı'nın öncülüğünde kurulmuştur. Kadınlar dokumacılık gibi işlerde bu teşkilat içinde örgütlenmiştir."
+  },
+  {
+    "id": "sos-7-5-e22",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye Selçukluları'nda yolda malı çalınan tüccarın zararının devlet tarafından karşılanması hangi uygulamaya örnektir?",
+    "choices": [
+      "Müsadere",
+      "İltizam",
+      "Devlet sigortacılığı",
+      "Tımar"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye Selçukluları ticareti teşvik etmek için tüccarın zararını devlet hazinesinden karşılamıştır. Bu uygulama devlet sigortacılığının ilk örneklerindendir."
+  },
+  {
+    "id": "sos-7-5-e23",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı'da vergi toplama hakkının açık artırmayla belirli bir süre için kişilere verilmesine ne denir?",
+    "choices": [
+      "İltizam",
+      "Öşür",
+      "Narh",
+      "Tımar"
+    ],
+    "answer": 0,
+    "explanation": "İltizamda devlet, bir bölgenin vergisini toplama hakkını peşin para karşılığında mültezim denen kişilere verirdi."
+  },
+  {
+    "id": "sos-7-5-e24",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Günümüzde esnaf ve sanatkârlar hangi meslek kuruluşlarında örgütlenir?",
+    "choices": [
+      "Esnaf ve sanatkârlar odalarında",
+      "Valiliklerde",
+      "Belediyelerde",
+      "Muhtarlıklarda"
+    ],
+    "answer": 0,
+    "explanation": "Ahilik ve lonca geleneğinin günümüzdeki devamı olan esnaf ve sanatkârlar odaları, üyelerinin haklarını korur."
+  },
+  {
+    "id": "sos-7-5-e25",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aynı ürünün makinelerle kısa sürede çok sayıda üretilmesine ne denir?",
+    "choices": [
+      "Seri üretim",
+      "Takas",
+      "Nadas",
+      "El sanatları"
+    ],
+    "answer": 0,
+    "explanation": "Sanayi İnkılabı ile fabrikalarda seri üretime geçilmiş, ürünler daha hızlı ve ucuz üretilmiştir."
+  },
+  {
+    "id": "sos-7-5-e26",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Coğrafi Keşifler ve ticaretle zenginleşen Avrupalı tüccar sınıfına ne ad verilir?",
+    "choices": [
+      "Şövalye",
+      "Senyör",
+      "Burjuva",
+      "Serf"
+    ],
+    "answer": 2,
+    "explanation": "Burjuvalar, ticaretle zenginleşen şehirli orta sınıftır. Zamanla krallara karşı haklarını arayarak siyasi değişimlere öncülük etmişlerdir."
+  },
+  {
+    "id": "sos-7-5-e27",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı'da mülkiyeti devlete ait olan topraklara ne ad verilir?",
+    "choices": [
+      "Miri arazi",
+      "Vakıf arazisi",
+      "Ortak mera",
+      "Mülk arazi"
+    ],
+    "answer": 0,
+    "explanation": "Osmanlı topraklarının büyük bölümü miri araziydi. Bu topraklar tımar sistemiyle yönetilir, köylüler toprağı işleyerek vergi öderdi."
+  },
+  {
+    "id": "sos-7-5-e28",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir mesleği yaparken uyulması gereken ahlaki kurallara ne denir?",
+    "choices": [
+      "Meslek etiği",
+      "İş ilanı",
+      "Meslek kazası",
+      "Meslek hastalığı"
+    ],
+    "answer": 0,
+    "explanation": "Meslek etiği; dürüstlük, sorumluluk ve hizmet edilen kişilere saygı gibi ilkeleri kapsar."
+  },
+  {
+    "id": "sos-7-5-e29",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı Devleti'nde ilk kez basılan kâğıt paraya ne ad verilir?",
+    "choices": [
+      "Sikke",
+      "Akçe",
+      "Kaime",
+      "Kuruş"
+    ],
+    "answer": 2,
+    "explanation": "Kaime, Osmanlı Devleti'nin 1840'ta Abdülmecid döneminde bastırdığı ilk kâğıt paradır."
+  },
+  {
+    "id": "sos-7-5-e30",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Orhan Bey döneminde basılan ilk Osmanlı gümüş parası hangisidir?",
+    "choices": [
+      "Lira",
+      "Kaime",
+      "Mecidiye",
+      "Akçe"
+    ],
+    "answer": 3,
+    "explanation": "Akçe, Orhan Bey döneminde basılan gümüş paradır. Bağımsızlığın sembollerinden biri olan para basmak devletin gücünü gösterirdi."
+  },
+  {
+    "id": "sos-7-5-e31",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Coğrafi Keşiflerden sonra Amerika'dan Avrupa'ya büyük miktarda taşınan değerli madenler hangileridir?",
+    "choices": [
+      "Altın ve gümüş",
+      "Bakır ve kalay",
+      "Bor ve krom",
+      "Demir ve kömür"
+    ],
+    "answer": 0,
+    "explanation": "Amerika'dan getirilen altın ve gümüş Avrupa'da zenginliği artırmış, aynı zamanda fiyatların yükselmesine yol açmıştır."
+  },
+  {
+    "id": "sos-7-5-e32",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sanayi İnkılabı'ndan sonra dokuma fabrikalarında ham madde olarak ihtiyacı artan bitkisel ürün hangisidir?",
+    "choices": [
+      "Pamuk",
+      "Zeytin",
+      "Çay",
+      "Fındık"
+    ],
+    "answer": 0,
+    "explanation": "Dokuma sanayisi Sanayi İnkılabı'nın ilk geliştiği alandır. Bu nedenle kumaş yapımında kullanılan pamuğa ihtiyaç artmıştır."
+  },
+  {
+    "id": "sos-7-5-e33",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ahilikte kurallara uymayan esnafın ayakkabısının dama atılması günümüze hangi deyimle ulaşmıştır?",
+    "choices": [
+      "Pabucu dama atılmak",
+      "Burnu havada olmak",
+      "Ağzı kulaklarına varmak",
+      "Kulak kabartmak"
+    ],
+    "answer": 0,
+    "explanation": "Ahilikte hile yapan esnafın pabucu herkesin göreceği şekilde dama atılırdı. Bu deyim bugün \"gözden düşmek\" anlamında kullanılır."
+  },
+  {
+    "id": "sos-7-5-e34",
+    "unit": "sos-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Selçuklu ve Osmanlı dönemlerinde yollar üzerine yapılan kervansaraylar en çok hangi ekonomik faaliyeti desteklemiştir?",
+    "choices": [
+      "Balıkçılık",
+      "Ormancılık",
+      "Madencilik",
+      "Ticaret"
+    ],
+    "answer": 3,
+    "explanation": "Kervansaraylar tüccarlara güvenli konaklama sağlayarak ticaretin gelişmesine katkıda bulunmuştur."
+  },
+  {
+    "id": "sos-7-6-e01",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Abbasiler döneminde Bağdat'ta kurulan, eserlerin tercüme edildiği ünlü bilim merkezi hangisidir?",
+    "choices": [
+      "Nizamiye Medresesi",
+      "Beytü'l-Hikme",
+      "Sahn-ı Seman",
+      "Enderun"
+    ],
+    "answer": 1,
+    "explanation": "Beytü'l-Hikme'de Yunanca, Farsça ve Hintçe eserler Arapçaya çevrilmiş, birçok bilim insanı burada çalışmıştır."
+  },
+  {
+    "id": "sos-7-6-e02",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fatih Sultan Mehmed'in İstanbul'da kurduğu medreseler hangi adla bilinir?",
+    "choices": [
+      "Nizamiye Medreseleri",
+      "Darülfünun",
+      "Sahn-ı Seman",
+      "Beytü'l-Hikme"
+    ],
+    "answer": 2,
+    "explanation": "Fatih Camii çevresinde kurulan Sahn-ı Seman medreseleri, Osmanlı'nın en önemli eğitim kurumlarından biri olmuştur."
+  },
+  {
+    "id": "sos-7-6-e03",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "III. Murad döneminde İstanbul'da rasathane kuran Osmanlı astronomu kimdir?",
+    "choices": [
+      "Takiyüddin",
+      "Uluğ Bey",
+      "Piri Reis",
+      "Ali Kuşçu"
+    ],
+    "answer": 0,
+    "explanation": "Takiyüddin, 1577'de İstanbul'da bir rasathane kurmuş ve gök cisimlerini gözlemlemiştir."
+  },
+  {
+    "id": "sos-7-6-e04",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Amerika kıtasını da gösteren 1513 tarihli ünlü dünya haritasını çizen Osmanlı denizcisi kimdir?",
+    "choices": [
+      "Seydi Ali Reis",
+      "Piri Reis",
+      "Barbaros Hayrettin Paşa",
+      "Kâtip Çelebi"
+    ],
+    "answer": 1,
+    "explanation": "Piri Reis'in 1513'te çizdiği dünya haritası, Amerika kıyılarını gösteren en eski haritalardan biridir ve Topkapı Sarayı'nda korunur."
+  },
+  {
+    "id": "sos-7-6-e05",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya'nın yarıçapını hesaplayan Türk-İslam bilgini kimdir?",
+    "choices": [
+      "Akşemseddin",
+      "Biruni",
+      "İbn-i Sina",
+      "Farabi"
+    ],
+    "answer": 1,
+    "explanation": "Biruni, astronomi, matematik ve coğrafya alanlarında çalışmış ve Dünya'nın yarıçapını büyük bir doğrulukla hesaplamıştır."
+  },
+  {
+    "id": "sos-7-6-e06",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Teleskopla gök cisimlerini gözlemleyerek Kopernik'in Güneş merkezli evren görüşünü destekleyen bilim insanı kimdir?",
+    "choices": [
+      "Galileo",
+      "Newton",
+      "Kolomb",
+      "Gutenberg"
+    ],
+    "answer": 0,
+    "explanation": "Galileo, geliştirdiği teleskopla Jüpiter'in uydularını gözlemlemiş ve Dünya'nın evrenin merkezi olmadığı görüşünü desteklemiştir."
+  },
+  {
+    "id": "sos-7-6-e07",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Matbaanın Avrupa'da yaygınlaşmasının sonuçlarından biri hangisidir?",
+    "choices": [
+      "Kâğıt kullanımının sona ermesi",
+      "Kitap sayısının azalması",
+      "Kitapların ucuzlayıp bilginin hızla yayılması",
+      "Okuma yazma oranının düşmesi"
+    ],
+    "answer": 2,
+    "explanation": "Matbaa sayesinde kitaplar hızla ve ucuza çoğaltılmış, bilgi geniş kitlelere ulaşmış ve Rönesans ile Reform hareketleri hızlanmıştır."
+  },
+  {
+    "id": "sos-7-6-e08",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evliya Çelebi'nin anlattığına göre, kanatlar takarak Galata Kulesi'nden Üsküdar'a uçan Osmanlı bilgini kimdir?",
+    "choices": [
+      "Takiyüddin",
+      "Lagari Hasan Çelebi",
+      "Kâtip Çelebi",
+      "Hezarfen Ahmed Çelebi"
+    ],
+    "answer": 3,
+    "explanation": "Evliya Çelebi'nin Seyahatname'sine göre Hezarfen Ahmed Çelebi, kartal kanatlarından esinlenerek yaptığı kanatlarla Boğaz'ı geçmiştir."
+  },
+  {
+    "id": "sos-7-6-e09",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Evliya Çelebi'nin anlattığına göre, barutla çalışan bir roketle havalanan Osmanlı bilgini kimdir?",
+    "choices": [
+      "Lagari Hasan Çelebi",
+      "Hezarfen Ahmed Çelebi",
+      "Piri Reis",
+      "Ali Kuşçu"
+    ],
+    "answer": 0,
+    "explanation": "Lagari Hasan Çelebi, Seyahatname'ye göre IV. Murad döneminde barutlu bir roketle havalanıp denize inmiştir."
+  },
+  {
+    "id": "sos-7-6-e10",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "III. Mustafa döneminde 1773'te açılan, Osmanlı'nın ilk teknik eğitim okulu hangisidir?",
+    "choices": [
+      "Mekteb-i Harbiye",
+      "Mühendishane-i Bahri-i Hümayun",
+      "Darülfünun",
+      "Enderun"
+    ],
+    "answer": 1,
+    "explanation": "Mühendishane-i Bahri-i Hümayun, deniz subayı ve mühendis yetiştirmek amacıyla açılmıştır. Bugünkü İstanbul Teknik Üniversitesi'nin temelidir."
+  },
+  {
+    "id": "sos-7-6-e11",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İstanbul Üniversitesi'nin temeli sayılan, Osmanlı'da açılan modern üniversitenin adı nedir?",
+    "choices": [
+      "Darülfünun",
+      "Beytü'l-Hikme",
+      "Enderun",
+      "Sahn-ı Seman"
+    ],
+    "answer": 0,
+    "explanation": "Darülfünun, Osmanlı'da modern bilimlerin okutulduğu ilk üniversitedir ve İstanbul Üniversitesi'nin temelini oluşturur."
+  },
+  {
+    "id": "sos-7-6-e12",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Akşemseddin'in hastalıkların gözle görülmeyen canlılarla bulaştığı görüşü yüzyıllar sonra hangi bilim insanının çalışmalarıyla kanıtlanmıştır?",
+    "choices": [
+      "Kopernik",
+      "Galileo",
+      "Louis Pasteur",
+      "Isaac Newton"
+    ],
+    "answer": 2,
+    "explanation": "Akşemseddin 15. yüzyılda mikrop fikrini ortaya atmıştır. Bu görüş 19. yüzyılda Louis Pasteur'ün çalışmalarıyla kanıtlanmıştır."
+  },
+  {
+    "id": "sos-7-6-e13",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yazının icadından önceki döneme ne ad verilir?",
+    "choices": [
+      "İlk Çağ",
+      "Tarih öncesi çağlar",
+      "Orta Çağ",
+      "Yeni Çağ"
+    ],
+    "answer": 1,
+    "explanation": "Yazının icadı tarih çağlarını başlatmıştır. Yazıdan önceki döneme tarih öncesi çağlar denir."
+  },
+  {
+    "id": "sos-7-6-e14",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sümerlerin kil tabletler üzerine yazdığı yazıya ne ad verilir?",
+    "choices": [
+      "Çivi yazısı",
+      "Hiyeroglif",
+      "Latin alfabesi",
+      "Göktürk yazısı"
+    ],
+    "answer": 0,
+    "explanation": "Sümerler sivri uçlu kalemlerle yaş kil tabletlere çivi biçiminde işaretler çizmiştir; bu yüzden yazılarına çivi yazısı denir."
+  },
+  {
+    "id": "sos-7-6-e15",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Eski Mısırlıların resimlerden oluşan yazısına ne ad verilir?",
+    "choices": [
+      "Hiyeroglif",
+      "Göktürk yazısı",
+      "Uygur alfabesi",
+      "Çivi yazısı"
+    ],
+    "answer": 0,
+    "explanation": "Hiyeroglif, Mısırlıların resim ve sembollerden oluşan yazısıdır. Papirüs, tapınak ve mezar duvarlarına yazılmıştır."
+  },
+  {
+    "id": "sos-7-6-e16",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "22 harfli alfabeyi geliştirerek günümüzdeki birçok alfabeye temel oluşturan uygarlık hangisidir?",
+    "choices": [
+      "Fenikeliler",
+      "Sümerler",
+      "Hititler",
+      "Mısırlılar"
+    ],
+    "answer": 0,
+    "explanation": "Fenikelilerin geliştirdiği harf yazısı Yunan ve Latin alfabelerinin temelini oluşturmuştur."
+  },
+  {
+    "id": "sos-7-6-e17",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İstanbul'un fethiyle hangi çağ başlamıştır?",
+    "choices": [
+      "Orta Çağ",
+      "Yakın Çağ",
+      "İlk Çağ",
+      "Yeni Çağ"
+    ],
+    "answer": 3,
+    "explanation": "1453'te İstanbul'un fethiyle Orta Çağ sona ermiş, Yeni Çağ başlamıştır."
+  },
+  {
+    "id": "sos-7-6-e18",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yakın Çağ'ın başlangıcı olarak kabul edilen olay hangisidir?",
+    "choices": [
+      "Fransız İhtilali",
+      "Kavimler Göçü",
+      "Coğrafi Keşifler",
+      "İstanbul'un Fethi"
+    ],
+    "answer": 0,
+    "explanation": "1789 Fransız İhtilali Yeni Çağ'ı sona erdirmiş ve Yakın Çağ'ı başlatmıştır."
+  },
+  {
+    "id": "sos-7-6-e19",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İbrahim Müteferrika'nın matbaasında basılan ilk kitap hangisidir?",
+    "choices": [
+      "Kitab-ı Bahriye",
+      "Cihannüma",
+      "Vankulu Lügati",
+      "Seyahatname"
+    ],
+    "answer": 2,
+    "explanation": "Müteferrika matbaasında basılan ilk kitap 1729'da yayımlanan Vankulu Lügati adlı Arapça-Türkçe sözlüktür."
+  },
+  {
+    "id": "sos-7-6-e20",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bilimsel bilgilerle ilgili hangisi doğrudur?",
+    "choices": [
+      "Yeni bulgularla değişebilir",
+      "Kanıt gerektirmez",
+      "Hiçbir zaman değişmez",
+      "Tek bir kişinin görüşüne dayanır"
+    ],
+    "answer": 0,
+    "explanation": "Bilimsel bilgi kanıta dayanır ve sorgulanabilir. Yeni bulgular ortaya çıktığında bilimsel bilgi değişebilir ya da gelişebilir."
+  },
+  {
+    "id": "sos-7-6-e21",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Osmanlı'da 1851'de kurulan ilk bilim akademisi hangisidir?",
+    "choices": [
+      "Encümen-i Daniş",
+      "Mühendishane",
+      "Darülfünun",
+      "Enderun"
+    ],
+    "answer": 0,
+    "explanation": "Encümen-i Daniş, bilimsel eserlerin yazılması ve çevrilmesi amacıyla kurulan ilk Osmanlı bilim akademisidir."
+  },
+  {
+    "id": "sos-7-6-e22",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Türkiye'nin uzaya giden ilk astronotu kimdir?",
+    "choices": [
+      "Cahit Arf",
+      "Aziz Sancar",
+      "Ali Kuşçu",
+      "Alper Gezeravcı"
+    ],
+    "answer": 3,
+    "explanation": "Alper Gezeravcı, Ocak 2024'te Uluslararası Uzay İstasyonu'na giderek Türkiye'nin ilk astronotu olmuştur."
+  },
+  {
+    "id": "sos-7-6-e23",
+    "unit": "sos-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2015 yılında Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?",
+    "choices": [
+      "Oktay Sinanoğlu",
+      "Aziz Sancar",
+      "Cahit Arf",
+      "Alper Gezeravcı"
+    ],
+    "answer": 1,
+    "explanation": "Aziz Sancar, DNA onarımı üzerine yaptığı çalışmalarla 2015 yılında Nobel Kimya Ödülü'nü kazanmıştır."
+  }
+]

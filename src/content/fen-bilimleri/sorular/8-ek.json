@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "fen-8-1-e01",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya'nın dönme ekseni, yörünge düzlemine dik olan doğrultuya göre kaç derece eğiktir?",
+    "choices": [
+      "45°",
+      "66° 33'",
+      "90°",
+      "23° 27'"
+    ],
+    "answer": 3,
+    "explanation": "Dünya'nın dönme ekseni yörünge düzleminin dikine göre 23° 27' eğiktir. Bu eğiklik mevsimlerin oluşmasının temel nedenlerinden biridir."
+  },
+  {
+    "id": "fen-8-1-e02",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "21 Haziran'da öğle vakti Güneş ışınları hangi yere dik açıyla gelir?",
+    "choices": [
+      "Oğlak Dönencesi'ne",
+      "Ekvator'a",
+      "Kuzey Kutup Noktası'na",
+      "Yengeç Dönencesi'ne"
+    ],
+    "answer": 3,
+    "explanation": "21 Haziran'da Kuzey Yarım Küre Güneş'e yönelmiştir ve ışınlar öğle vakti Yengeç Dönencesi'ne dik gelir. Kuzey Yarım Küre'de yaz başlar."
+  },
+  {
+    "id": "fen-8-1-e03",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "21 Aralık'ta öğle vakti Güneş ışınları hangi yere dik açıyla gelir?",
+    "choices": [
+      "Yengeç Dönencesi'ne",
+      "Ekvator'a",
+      "Güney Kutup Noktası'na",
+      "Oğlak Dönencesi'ne"
+    ],
+    "answer": 3,
+    "explanation": "21 Aralık'ta Güney Yarım Küre Güneş'e yönelmiştir ve ışınlar Oğlak Dönencesi'ne dik gelir. Güney Yarım Küre'de yaz, Kuzey Yarım Küre'de kış başlar."
+  },
+  {
+    "id": "fen-8-1-e04",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "21 Mart ve 23 Eylül tarihlerinde öğle vakti Güneş ışınları hangi yere dik açıyla gelir?",
+    "choices": [
+      "Ekvator'a",
+      "Yengeç Dönencesi'ne",
+      "Oğlak Dönencesi'ne",
+      "Kutup noktalarına"
+    ],
+    "answer": 0,
+    "explanation": "Bu tarihlerde Güneş ışınları Ekvator'a dik gelir. Aydınlanma çizgisi kutuplardan geçtiği için her yerde gece ve gündüz eşittir."
+  },
+  {
+    "id": "fen-8-1-e05",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'de yıl içinde hiçbir gün Güneş ışınları yere dik açıyla gelmez. Bunun nedeni nedir?",
+    "choices": [
+      "Türkiye'nin Yengeç Dönencesi'nin kuzeyinde yer alması",
+      "Türkiye'nin Ekvator'a çok yakın olması",
+      "Türkiye'nin Güney Yarım Küre'de bulunması",
+      "Türkiye'de dağların çok yüksek olması"
+    ],
+    "answer": 0,
+    "explanation": "Güneş ışınları yalnızca iki dönence arasındaki bölgeye dik gelebilir. Türkiye Yengeç Dönencesi'nin kuzeyinde olduğundan ışınlar hep eğik gelir."
+  },
+  {
+    "id": "fen-8-1-e06",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya Güneş'e en yakın konumdayken (ocak başı) Kuzey Yarım Küre'de kış yaşanır. Bu bilgi neyi gösterir?",
+    "choices": [
+      "Güneş'in ocakta daha az ışık yaydığını",
+      "Dünya'nın ocakta daha hızlı döndüğünü",
+      "Mevsimlerin Güneş'e uzaklıktan kaynaklanmadığını",
+      "Kışın Güneş ışınlarının daha dik geldiğini"
+    ],
+    "answer": 2,
+    "explanation": "Dünya Güneş'e en yakınken Kuzey Yarım Küre'de kış yaşanması, mevsimlerin uzaklıktan değil eksen eğikliği ve ışınların geliş açısından kaynaklandığını gösterir."
+  },
+  {
+    "id": "fen-8-1-e07",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "21 Haziran'da Güney Yarım Küre'de ne yaşanır?",
+    "choices": [
+      "Yılın en uzun gecesi",
+      "Yılın en uzun gündüzü",
+      "Gece ile gündüzün eşitliği",
+      "Yaz mevsiminin başlangıcı"
+    ],
+    "answer": 0,
+    "explanation": "21 Haziran'da Güney Yarım Küre Güneş'ten uzaklaşacak şekilde eğiktir. Bu yarım kürede yılın en uzun gecesi yaşanır ve kış başlar."
+  },
+  {
+    "id": "fen-8-1-e08",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "21 Aralık'tan sonra Kuzey Yarım Küre'de gündüz süreleri nasıl değişir?",
+    "choices": [
+      "Uzamaya başlar",
+      "Kısalmaya başlar",
+      "Değişmez",
+      "Hemen geceye eşitlenir"
+    ],
+    "answer": 0,
+    "explanation": "21 Aralık Kuzey Yarım Küre'de en kısa gündüzün yaşandığı gündür. Bu tarihten sonra gündüzler uzamaya, geceler kısalmaya başlar."
+  },
+  {
+    "id": "fen-8-1-e09",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ekvator'da gece ve gündüz süreleri yıl boyunca nasıldır?",
+    "choices": [
+      "Yazın gündüz çok uzundur",
+      "Kışın gece 24 saat sürer",
+      "Aydan aya büyük farklar gösterir",
+      "Yaklaşık eşittir"
+    ],
+    "answer": 3,
+    "explanation": "Aydınlanma çizgisi Ekvator'u her zaman ortadan böler. Bu yüzden Ekvator'da yıl boyunca gece ve gündüz yaklaşık 12'şer saattir."
+  },
+  {
+    "id": "fen-8-1-e10",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "23 Eylül'de Kuzey Yarım Küre'de hangi mevsim başlar?",
+    "choices": [
+      "İlkbahar",
+      "Yaz",
+      "Sonbahar",
+      "Kış"
+    ],
+    "answer": 2,
+    "explanation": "23 Eylül'de Kuzey Yarım Küre'de sonbahar, Güney Yarım Küre'de ilkbahar başlar."
+  },
+  {
+    "id": "fen-8-1-e11",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "21 Mart'ta Güney Yarım Küre'de hangi mevsim başlar?",
+    "choices": [
+      "İlkbahar",
+      "Sonbahar",
+      "Yaz",
+      "Kış"
+    ],
+    "answer": 1,
+    "explanation": "21 Mart'ta Kuzey Yarım Küre'de ilkbahar başlarken iki yarım küre arasında mevsimler zıt olduğu için Güney Yarım Küre'de sonbahar başlar."
+  },
+  {
+    "id": "fen-8-1-e12",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ankara'da öğle vakti bir bayrak direğinin gölgesi yıl içinde en kısa hangi tarihte olur?",
+    "choices": [
+      "21 Aralık",
+      "21 Mart",
+      "23 Eylül",
+      "21 Haziran"
+    ],
+    "answer": 3,
+    "explanation": "21 Haziran'da Güneş ışınları Kuzey Yarım Küre'ye yıl içindeki en büyük açıyla gelir. Işınlar ne kadar dik gelirse gölge o kadar kısa olur."
+  },
+  {
+    "id": "fen-8-1-e13",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya Güneş çevresindeki bir tam dolanımını yaklaşık ne kadar sürede tamamlar?",
+    "choices": [
+      "365 gün 6 saat",
+      "24 saat",
+      "30 gün",
+      "29,5 gün"
+    ],
+    "answer": 0,
+    "explanation": "Dünya Güneş çevresinde bir turunu yaklaşık 365 gün 6 saatte tamamlar. Artan saatler dört yılda bir şubat ayına bir gün eklenerek düzenlenir."
+  },
+  {
+    "id": "fen-8-1-e14",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya kendi ekseni çevresindeki bir tam dönüşünü yaklaşık ne kadar sürede tamamlar?",
+    "choices": [
+      "365 gün",
+      "24 saat",
+      "12 saat",
+      "1 ay"
+    ],
+    "answer": 1,
+    "explanation": "Dünya kendi ekseni çevresinde yaklaşık 24 saatte bir tur döner. Bu hareket gece ve gündüzün oluşmasını sağlar."
+  },
+  {
+    "id": "fen-8-1-e15",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Geniş bir bölgede uzun yıllar boyunca görülen hava olaylarının ortalamasına ne ad verilir?",
+    "choices": [
+      "Hava durumu",
+      "Mevsim",
+      "Rüzgâr",
+      "İklim"
+    ],
+    "answer": 3,
+    "explanation": "İklim, geniş bir bölgede uzun yıllar (en az 30-35 yıl) boyunca gözlenen hava olaylarının ortalamasıdır. Hava durumu ise kısa süreli ve dar alanlıdır."
+  },
+  {
+    "id": "fen-8-1-e16",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hava olaylarını inceleyen bilim dalı hangisidir?",
+    "choices": [
+      "Jeoloji",
+      "Astronomi",
+      "Ekoloji",
+      "Meteoroloji"
+    ],
+    "answer": 3,
+    "explanation": "Meteoroloji hava olaylarını inceler ve hava tahminleri yapar. Bu alanda çalışan uzmanlara meteorolog denir."
+  },
+  {
+    "id": "fen-8-1-e17",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aşağıdaki ifadelerden hangisi iklimle ilgilidir?",
+    "choices": [
+      "Yarın İzmir'de sağanak yağış bekleniyor.",
+      "Akdeniz kıyılarında yazlar sıcak ve kurak geçer.",
+      "Bu sabah Erzurum'da sıcaklık −15 °C ölçüldü.",
+      "Hafta sonu Marmara'da rüzgâr kuvvetli esecek."
+    ],
+    "answer": 1,
+    "explanation": "Uzun yıllar boyunca değişmeyen genel özellikleri anlatan ifade iklimle ilgilidir. Belirli bir gün ya da kısa süreyle ilgili ifadeler hava durumunu anlatır."
+  },
+  {
+    "id": "fen-8-1-e18",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgârın hızını ölçmek için kullanılan araç hangisidir?",
+    "choices": [
+      "Barometre",
+      "Termometre",
+      "Anemometre",
+      "Higrometre"
+    ],
+    "answer": 2,
+    "explanation": "Anemometre rüzgâr hızını ölçer. Barometre basıncı, termometre sıcaklığı, higrometre ise nemi ölçer."
+  },
+  {
+    "id": "fen-8-1-e19",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Havadaki nem miktarını ölçmek için kullanılan araç hangisidir?",
+    "choices": [
+      "Anemometre",
+      "Barometre",
+      "Dinamometre",
+      "Higrometre"
+    ],
+    "answer": 3,
+    "explanation": "Higrometre havadaki su buharı miktarını, yani nemi ölçer. Nem, yağış oluşumunda önemli bir etkendir."
+  },
+  {
+    "id": "fen-8-1-e20",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgârın oluşmasının temel nedeni nedir?",
+    "choices": [
+      "Dünya'nın Güneş çevresinde dolanması",
+      "İki bölge arasındaki hava basıncı farkı",
+      "Ay'ın Dünya'yı çekmesi",
+      "Denizlerin tuzlu olması"
+    ],
+    "answer": 1,
+    "explanation": "Farklı ısınan yerlerde hava basıncı farklı olur. Hava, basınç farkı nedeniyle bir yerden başka bir yere hareket eder ve rüzgâr oluşur."
+  },
+  {
+    "id": "fen-8-1-e21",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yeryüzüne yakın hava ısındığında genleşip yükselir. Bu bölgede hangi basınç alanı oluşur?",
+    "choices": [
+      "Yüksek basınç alanı",
+      "Basıncın değişmediği bir alan",
+      "Basıncın sıfır olduğu bir alan",
+      "Alçak basınç alanı"
+    ],
+    "answer": 3,
+    "explanation": "Isınan hava hafifler ve yükselir; yere yapılan hava basıncı azalır. Böylece alçak basınç alanı oluşur."
+  },
+  {
+    "id": "fen-8-1-e22",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yüksek basınç alanlarında hava genellikle nasıldır?",
+    "choices": [
+      "Bulutlu ve yağışlı",
+      "Fırtınalı ve yağmurlu",
+      "Sisli ve nemli",
+      "Açık ve yağışsız"
+    ],
+    "answer": 3,
+    "explanation": "Yüksek basınç alanlarında hava yukarıdan aşağı doğru çöker ve ısınır; bulut oluşumu zorlaşır. Bu yüzden hava genellikle açık ve kurudur."
+  },
+  {
+    "id": "fen-8-1-e23",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Küresel iklim değişikliğinin sonuçlarından biri hangisidir?",
+    "choices": [
+      "Ozon tabakasının kalınlaşması",
+      "Buzulların erimesi ve deniz seviyesinin yükselmesi",
+      "Kutuplardaki buzulların genişlemesi",
+      "Yeryüzü sıcaklığının düşmesi"
+    ],
+    "answer": 1,
+    "explanation": "Sera gazlarının artmasıyla yeryüzü ısınır. Bunun sonucunda buzullar erir, deniz seviyesi yükselir, kuraklık ve aşırı hava olayları artar."
+  },
+  {
+    "id": "fen-8-1-e24",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Küresel iklim değişikliğini yavaşlatmak için hangisi yapılmalıdır?",
+    "choices": [
+      "Fosil yakıt kullanımını azaltmak",
+      "Ormanları kesmek",
+      "Kömürle ısınmayı artırmak",
+      "Daha çok özel araç kullanmak"
+    ],
+    "answer": 0,
+    "explanation": "Fosil yakıtlar yanınca açığa çıkan karbondioksit sera etkisini artırır. Bu yakıtların kullanımını azaltmak iklim değişikliğini yavaşlatır."
+  },
+  {
+    "id": "fen-8-1-e25",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hava tahmininde bulut hareketlerini uzaydan izlemek için ne kullanılır?",
+    "choices": [
+      "Mikroskoplar",
+      "Periskoplar",
+      "Dinamometreler",
+      "Meteoroloji uyduları"
+    ],
+    "answer": 3,
+    "explanation": "Meteoroloji uyduları bulutları, fırtınaları ve sıcaklık dağılımını uzaydan görüntüler. Bu veriler hava tahminlerinde kullanılır."
+  },
+  {
+    "id": "fen-8-1-e26",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir şehirde 21 Haziran'da gündüz 15 saat sürmüştür. Aynı gün gece kaç saat sürmüştür?",
+    "choices": [
+      "15 saat",
+      "9 saat",
+      "12 saat",
+      "6 saat"
+    ],
+    "answer": 1,
+    "explanation": "Bir gün yaklaşık 24 saattir. Gündüz 15 saat sürdüyse gece 24 − 15 = 9 saat sürer."
+  },
+  {
+    "id": "fen-8-1-e27",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuzey Yarım Küre'de 21 Mart ile 21 Haziran arasında gece ve gündüz süreleri nasıl değişir?",
+    "choices": [
+      "Gündüzler kısalır, geceler uzar",
+      "Gündüzler uzar, geceler kısalır",
+      "Gece ve gündüz eşit kalır",
+      "Her gün 24 saat gündüz yaşanır"
+    ],
+    "answer": 1,
+    "explanation": "21 Mart'ta gece ve gündüz eşittir. 21 Haziran'a kadar Kuzey Yarım Küre Güneş'e giderek daha çok yöneldiği için gündüzler uzar."
+  },
+  {
+    "id": "fen-8-1-e28",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya'nın dönme ekseni eğik olmasaydı Güneş ışınları yıl boyunca öğle vakti hep hangi yere dik gelirdi?",
+    "choices": [
+      "Yengeç Dönencesi'ne",
+      "Oğlak Dönencesi'ne",
+      "Ekvator'a",
+      "Kutup noktalarına"
+    ],
+    "answer": 2,
+    "explanation": "Eksen eğikliği olmasaydı Dünya'nın Güneş'e göre durumu yıl boyunca değişmezdi. Işınlar hep Ekvator'a dik gelir ve mevsimler oluşmazdı."
+  },
+  {
+    "id": "fen-8-1-e29",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ekvator'dan kutuplara doğru gidildikçe yıllık ortalama sıcaklık nasıl değişir?",
+    "choices": [
+      "Artar",
+      "Değişmez",
+      "Azalır",
+      "Önce artar sonra azalır"
+    ],
+    "answer": 2,
+    "explanation": "Kutuplara doğru Güneş ışınlarının geliş açısı küçülür ve birim alana düşen enerji azalır. Bu yüzden ortalama sıcaklık düşer."
+  },
+  {
+    "id": "fen-8-1-e30",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuzey Yarım Küre'de 21 Haziran'dan 23 Eylül'e kadar geçen sürede hangisi doğrudur?",
+    "choices": [
+      "Gündüzler kısalır ama gecelerden uzun kalır",
+      "Gündüzler giderek uzar",
+      "Geceler gündüzlerden uzundur",
+      "Gece ve gündüz sürekli eşittir"
+    ],
+    "answer": 0,
+    "explanation": "21 Haziran'dan sonra gündüzler kısalmaya başlar; ancak 23 Eylül'e kadar gündüzler gecelerden uzun olmaya devam eder. 23 Eylül'de eşitlenirler."
+  },
+  {
+    "id": "fen-8-1-e31",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye'de farklı iklim tiplerinin görülmesinin nedenlerinden biri hangisidir?",
+    "choices": [
+      "Yer şekillerinin ve denize uzaklığın bölgeden bölgeye değişmesi",
+      "Türkiye'nin Ekvator üzerinde olması",
+      "Türkiye'nin Güney Yarım Küre'de olması",
+      "Türkiye'de yalnızca bir mevsim yaşanması"
+    ],
+    "answer": 0,
+    "explanation": "Dağların uzanışı, yükselti ve denize uzaklık bölgelere göre değişir. Bu yüzden Türkiye'de Akdeniz, Karadeniz ve karasal iklim gibi farklı iklimler görülür."
+  },
+  {
+    "id": "fen-8-1-e32",
+    "unit": "fen-8-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kutup noktalarında bir yıl içinde gece ve gündüz nasıl yaşanır?",
+    "choices": [
+      "Yaklaşık 6 ay gündüz, 6 ay gece",
+      "Her gün 12 saat gündüz, 12 saat gece",
+      "Yıl boyunca hep gündüz",
+      "Yıl boyunca hep gece"
+    ],
+    "answer": 0,
+    "explanation": "Eksen eğikliği nedeniyle kutup noktaları yılın yaklaşık yarısında sürekli aydınlık, diğer yarısında sürekli karanlık kalır."
+  },
+  {
+    "id": "fen-8-2-e01",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi bir nükleotidin yapısında bulunmaz?",
+    "choices": [
+      "Fosfat",
+      "Şeker",
+      "Amino asit",
+      "Organik baz"
+    ],
+    "answer": 2,
+    "explanation": "Bir nükleotit fosfat, beş karbonlu şeker ve organik bazdan oluşur. Amino asitler proteinlerin yapı birimidir."
+  },
+  {
+    "id": "fen-8-2-e02",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "DNA nükleotitlerinin yapısındaki şeker hangisidir?",
+    "choices": [
+      "Glikoz",
+      "Riboz",
+      "Deoksiriboz",
+      "Sakkaroz"
+    ],
+    "answer": 2,
+    "explanation": "DNA'nın adı deoksiribonükleik asittir; yapısındaki şeker deoksiribozdur. Riboz ise RNA'nın yapısında bulunur."
+  },
+  {
+    "id": "fen-8-2-e03",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "DNA'nın çift sarmal yapısını modelleyen bilim insanları kimlerdir?",
+    "choices": [
+      "Watson ve Crick",
+      "Mendel ve Darwin",
+      "Newton ve Galileo",
+      "Pasteur ve Koch"
+    ],
+    "answer": 0,
+    "explanation": "James Watson ve Francis Crick, 1953 yılında DNA'nın birbirine sarılmış iki zincirden oluşan çift sarmal modelini ortaya koymuştur."
+  },
+  {
+    "id": "fen-8-2-e04",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bezelyelerle yaptığı çalışmalarla kalıtımın temel ilkelerini ortaya koyan bilim insanı kimdir?",
+    "choices": [
+      "Darwin",
+      "Mendel",
+      "Pasteur",
+      "Newton"
+    ],
+    "answer": 1,
+    "explanation": "Gregor Mendel, bezelyelerle yaptığı çaprazlama deneyleriyle özelliklerin nesilden nesle nasıl aktarıldığını açıklamış ve genetiğin babası sayılmıştır."
+  },
+  {
+    "id": "fen-8-2-e05",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hayvan hücresinde DNA'nın büyük kısmı nerede bulunur?",
+    "choices": [
+      "Hücre zarında",
+      "Kofulda",
+      "Ribozomda",
+      "Çekirdekte"
+    ],
+    "answer": 3,
+    "explanation": "DNA'nın büyük kısmı hücrenin yönetim merkezi olan çekirdekte bulunur ve kromozomları oluşturur."
+  },
+  {
+    "id": "fen-8-2-e06",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "DNA'nın kendini eşlemesi ne zaman gerçekleşir?",
+    "choices": [
+      "Hücre öldükten sonra",
+      "Hücre bölünmesinden önce",
+      "Yalnızca sindirim sırasında",
+      "Yalnızca canlı uyurken"
+    ],
+    "answer": 1,
+    "explanation": "Hücre bölünmeden önce DNA kendini eşler. Böylece oluşan yeni hücrelerin her birine aynı kalıtsal bilgi aktarılır."
+  },
+  {
+    "id": "fen-8-2-e07",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir DNA molekülündeki nükleotitlerin %30'u adenin içeriyor. Bu DNA'da guanin içeren nükleotitlerin oranı yüzde kaçtır?",
+    "choices": [
+      "%30",
+      "%20",
+      "%40",
+      "%70"
+    ],
+    "answer": 1,
+    "explanation": "Adenin timinle eşleştiği için timin de %30'dur. A + T = %60 olduğundan G + S = %40'tır; guanin sitozine eşit olduğu için %20'dir."
+  },
+  {
+    "id": "fen-8-2-e08",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir DNA molekülünde 120 sitozin ve 80 timin nükleotidi bulunuyor. Bu DNA'daki toplam nükleotit sayısı kaçtır?",
+    "choices": [
+      "200",
+      "240",
+      "160",
+      "400"
+    ],
+    "answer": 3,
+    "explanation": "Guanin sitozine (120), adenin timine (80) eşittir. Toplam: 120 + 120 + 80 + 80 = 400 nükleotit."
+  },
+  {
+    "id": "fen-8-2-e09",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çekinik bir özelliğin fenotipte ortaya çıkması için hangisi gerekir?",
+    "choices": [
+      "İki çekinik genin bir arada bulunması",
+      "Bir baskın genin bulunması",
+      "Bir baskın ve bir çekinik genin bulunması",
+      "Hiç gen bulunmaması"
+    ],
+    "answer": 0,
+    "explanation": "Baskın gen varsa çekinik gen etkisini gösteremez. Çekinik özellik yalnızca birey iki çekinik geni birlikte taşıdığında (örneğin uu) görülür."
+  },
+  {
+    "id": "fen-8-2-e10",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdaki genotiplerden hangisi melezdir (heterozigottur)?",
+    "choices": [
+      "Ss",
+      "UU",
+      "kk",
+      "YY"
+    ],
+    "answer": 0,
+    "explanation": "Bir özellik için farklı iki gen taşıyan bireyler melezdir (Ss gibi). UU, kk ve YY ise aynı iki geni taşıyan saf döllerdir."
+  },
+  {
+    "id": "fen-8-2-e11",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Melez uzun boylu (Uu) bir bezelye ile kısa boylu (uu) bir bezelye çaprazlanıyor. Kısa boylu yavru oluşma olasılığı yüzde kaçtır?",
+    "choices": [
+      "%25",
+      "%50",
+      "%75",
+      "%100"
+    ],
+    "answer": 1,
+    "explanation": "Uu × uu çaprazlamasında olası genotipler Uu, Uu, uu, uu'dur. Dört olasılığın ikisi kısa boylu (uu) olduğundan olasılık %50'dir."
+  },
+  {
+    "id": "fen-8-2-e12",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Saf döl uzun boylu (UU) bir bezelye ile melez uzun boylu (Uu) bir bezelye çaprazlanıyor. Uzun boylu yavru oluşma olasılığı yüzde kaçtır?",
+    "choices": [
+      "%100",
+      "%75",
+      "%50",
+      "%25"
+    ],
+    "answer": 0,
+    "explanation": "UU × Uu çaprazlamasında genotipler UU, UU, Uu, Uu olur. Hepsinde baskın U geni bulunduğu için yavruların tamamı uzun boyludur."
+  },
+  {
+    "id": "fen-8-2-e13",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnsanda yumurta hücresinde bulunan eşey kromozomu hangisidir?",
+    "choices": [
+      "Y",
+      "X",
+      "XY",
+      "XX"
+    ],
+    "answer": 1,
+    "explanation": "Kadınların eşey kromozomları XX olduğundan yumurta hücreleri her zaman bir X kromozomu taşır. Spermler ise X ya da Y taşıyabilir."
+  },
+  {
+    "id": "fen-8-2-e14",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ailede doğacak bir çocuğun kız olma olasılığı yüzde kaçtır?",
+    "choices": [
+      "%50",
+      "%25",
+      "%75",
+      "%100"
+    ],
+    "answer": 0,
+    "explanation": "Yumurta hep X taşır; sperm yarı olasılıkla X, yarı olasılıkla Y taşır. Bu yüzden her doğumda kız ya da erkek olma olasılığı %50'dir."
+  },
+  {
+    "id": "fen-8-2-e15",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnsanın üreme hücrelerinde kaç kromozom bulunur?",
+    "choices": [
+      "46",
+      "44",
+      "22",
+      "23"
+    ],
+    "answer": 3,
+    "explanation": "Vücut hücrelerinde 46 kromozom varken üreme hücrelerinde bunun yarısı, yani 23 kromozom bulunur. Döllenmede sayı yeniden 46'ya çıkar."
+  },
+  {
+    "id": "fen-8-2-e16",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi mutasyona yol açabilen etkenlerden biridir?",
+    "choices": [
+      "Düzenli spor",
+      "Radyasyon",
+      "Dengeli beslenme",
+      "Yeterli uyku"
+    ],
+    "answer": 1,
+    "explanation": "Radyasyon (X ışınları, morötesi ışınlar), bazı kimyasal maddeler ve yüksek sıcaklık DNA'nın yapısını bozarak mutasyonlara yol açabilir."
+  },
+  {
+    "id": "fen-8-2-e17",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi bir adaptasyon örneğidir?",
+    "choices": [
+      "Güneşte kalan tenin bronzlaşması",
+      "Spor yapanın kaslarının gelişmesi",
+      "Yaralanan derinin iz bırakması",
+      "Çöl tilkisinin büyük kulaklarıyla ısı kaybetmesi"
+    ],
+    "answer": 3,
+    "explanation": "Çöl tilkisinin büyük kulakları, sıcak ortamda yaşamasını kolaylaştıran kalıtsal bir özelliktir. Diğerleri çevre etkisiyle oluşan, kalıtsal olmayan değişimlerdir."
+  },
+  {
+    "id": "fen-8-2-e18",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ortama uyum sağlayan bireylerin hayatta kalıp üreyerek özelliklerini sonraki nesillere aktarmasına ne ad verilir?",
+    "choices": [
+      "Yapay seçilim",
+      "Modifikasyon",
+      "Doğal seçilim",
+      "Replikasyon"
+    ],
+    "answer": 2,
+    "explanation": "Doğal seçilimde ortama uygun özellikteki bireyler daha çok hayatta kalır ve ürer. Böylece bu özellikler popülasyonda zamanla artar."
+  },
+  {
+    "id": "fen-8-2-e19",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Başka bir canlıdan gen aktarılarak yeni bir özellik kazandırılan canlılara ne ad verilir?",
+    "choices": [
+      "Genetiği değiştirilmiş organizma (GDO)",
+      "Klon",
+      "Fosil",
+      "Saf döl"
+    ],
+    "answer": 0,
+    "explanation": "Gen aktarımıyla DNA'sı değiştirilen canlılara GDO denir. Örneğin zararlılara dayanıklı bitkiler bu yolla geliştirilebilir."
+  },
+  {
+    "id": "fen-8-2-e20",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir canlının kalıtsal olarak tıpatıp aynısının üretilmesine ne ad verilir?",
+    "choices": [
+      "Çaprazlama",
+      "Mutasyon",
+      "Klonlama",
+      "Adaptasyon"
+    ],
+    "answer": 2,
+    "explanation": "Klonlamada bir canlının vücut hücresinden onunla aynı kalıtsal yapıya sahip yeni bir birey elde edilir. Dolly koyunu ilk klonlanan memelidir."
+  },
+  {
+    "id": "fen-8-2-e21",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Melez (heterozigot) bir bireyde hangi genin taşıdığı özellik fenotipte görülür?",
+    "choices": [
+      "Baskın genin",
+      "Çekinik genin",
+      "İki genin karışımı",
+      "Hiçbirinin"
+    ],
+    "answer": 0,
+    "explanation": "Melez bireyde baskın gen, çekinik genin etkisini örter. Bu yüzden fenotipte baskın özellik görülür; örneğin Uu bezelye uzun boyludur."
+  },
+  {
+    "id": "fen-8-2-e22",
+    "unit": "fen-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aynı türün bireyleri arasında görülen kalıtsal farklılıklara ne ad verilir?",
+    "choices": [
+      "Modifikasyon",
+      "Varyasyon",
+      "Replikasyon",
+      "Klonlama"
+    ],
+    "answer": 1,
+    "explanation": "Aynı türün bireyleri arasındaki göz rengi, boy gibi kalıtsal farklılıklara varyasyon denir. Varyasyonlar doğal seçilimin temelini oluşturur."
+  },
+  {
+    "id": "fen-8-3-e01",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Katıların yaptığı basınç hangi iki etkene bağlıdır?",
+    "choices": [
+      "Ağırlık ve yüzey alanı",
+      "Ağırlık ve sıcaklık",
+      "Hacim ve renk",
+      "Yoğunluk ve derinlik"
+    ],
+    "answer": 0,
+    "explanation": "Katı basıncı, cismin ağırlığı arttıkça artar, temas yüzeyinin alanı arttıkça azalır: basınç = ağırlık ÷ yüzey alanı."
+  },
+  {
+    "id": "fen-8-3-e02",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ağırlığı 500 N olan bir öğrencinin iki ayağının yere temas alanı toplam 0,025 m²'dir. Öğrencinin yere yaptığı basınç kaç Pa'dır?",
+    "choices": [
+      "20 000 Pa",
+      "2000 Pa",
+      "12,5 Pa",
+      "200 000 Pa"
+    ],
+    "answer": 0,
+    "explanation": "Basınç = ağırlık ÷ yüzey alanı = 500 ÷ 0,025 = 20 000 Pa."
+  },
+  {
+    "id": "fen-8-3-e03",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İki ayağı üzerinde duran bir öğrenci tek ayağını kaldırırsa yere yaptığı basınç nasıl değişir?",
+    "choices": [
+      "Yarıya iner",
+      "Değişmez",
+      "Dört katına çıkar",
+      "İki katına çıkar"
+    ],
+    "answer": 3,
+    "explanation": "Ağırlık aynı kalır, yere temas eden alan yarıya iner. Alan yarıya inince basınç iki katına çıkar."
+  },
+  {
+    "id": "fen-8-3-e04",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kutunun zemine yaptığı basınç 400 Pa, zemine temas eden yüzey alanı 0,5 m²'dir. Kutunun ağırlığı kaç N'dir?",
+    "choices": [
+      "800 N",
+      "400 N",
+      "200 N",
+      "1,25 N"
+    ],
+    "answer": 2,
+    "explanation": "Ağırlık = basınç × yüzey alanı = 400 × 0,5 = 200 N."
+  },
+  {
+    "id": "fen-8-3-e05",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yerde duran bir sandığın üzerine özdeş ikinci bir sandık konuluyor. Alttaki sandığın zemine yaptığı basınç nasıl değişir?",
+    "choices": [
+      "Yarıya iner",
+      "Değişmez",
+      "İki katına çıkar",
+      "Dört katına çıkar"
+    ],
+    "answer": 2,
+    "explanation": "Temas alanı aynı kalırken zemine etki eden ağırlık iki katına çıkar. Bu yüzden basınç da iki katına çıkar."
+  },
+  {
+    "id": "fen-8-3-e06",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Katılar kendilerine uygulanan kuvveti nasıl iletir?",
+    "choices": [
+      "Her yönde eşit olarak",
+      "Yalnızca yukarı doğru",
+      "Hiçbir yönde iletmez",
+      "Yalnızca kuvvetin uygulandığı doğrultuda"
+    ],
+    "answer": 3,
+    "explanation": "Katı tanecikleri birbirine sıkıca bağlı olduğu için katılar kuvveti yalnızca uygulandığı doğrultuda iletir. Sıvılar ise basıncı her yöne iletir."
+  },
+  {
+    "id": "fen-8-3-e07",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kapalı bir kaptaki sıvıya uygulanan basınç nasıl iletilir?",
+    "choices": [
+      "Yalnızca aşağı doğru",
+      "Her yönde eşit büyüklükte",
+      "Yalnızca kuvvet doğrultusunda",
+      "Yalnızca yukarı doğru"
+    ],
+    "answer": 1,
+    "explanation": "Sıvılar üzerlerine uygulanan basıncı her yöne ve aynı büyüklükte iletir. Bu ilke Pascal ilkesi olarak bilinir ve hidrolik sistemlerde kullanılır."
+  },
+  {
+    "id": "fen-8-3-e08",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Su dolu bir pet şişenin yan yüzeyinde farklı yüksekliklerde üç delik açılıyor. Su en uzağa hangi delikten fışkırır?",
+    "choices": [
+      "En alttaki delikten",
+      "En üstteki delikten",
+      "Ortadaki delikten",
+      "Hepsinden eşit uzaklığa"
+    ],
+    "answer": 0,
+    "explanation": "Sıvı basıncı derinlik arttıkça artar. En alttaki delik en derinde olduğu için buradaki basınç en büyüktür ve su en uzağa fışkırır."
+  },
+  {
+    "id": "fen-8-3-e09",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hidrolik bir sistemde küçük pistona uygulanan kuvvet, büyük pistonda nasıl bir etki oluşturur?",
+    "choices": [
+      "Daha büyük bir kuvvete dönüşür",
+      "Daha küçük bir kuvvete dönüşür",
+      "Aynı büyüklükte kalır",
+      "Tamamen kaybolur"
+    ],
+    "answer": 0,
+    "explanation": "Basınç sıvı aracılığıyla her yere eşit iletilir. Büyük pistonun alanı büyük olduğu için aynı basınç orada daha büyük bir kuvvet oluşturur."
+  },
+  {
+    "id": "fen-8-3-e10",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Açık hava basıncını cıvalı bir düzenekle ilk kez ölçen bilim insanı kimdir?",
+    "choices": [
+      "Pascal",
+      "Newton",
+      "Arşimet",
+      "Torricelli"
+    ],
+    "answer": 3,
+    "explanation": "Evangelista Torricelli, cıva dolu bir tüpü cıva dolu kaba ters çevirerek açık hava basıncını ölçmüştür. Bu deney ilk barometrenin temelidir."
+  },
+  {
+    "id": "fen-8-3-e11",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Deniz seviyesinde açık hava basıncı kaç cm yüksekliğindeki cıva sütununun basıncına eşittir?",
+    "choices": [
+      "100 cm",
+      "10 cm",
+      "1 cm",
+      "76 cm"
+    ],
+    "answer": 3,
+    "explanation": "Torricelli deneyinde deniz seviyesinde açık hava basıncı tüpteki cıvayı yaklaşık 76 cm yükseklikte tutar."
+  },
+  {
+    "id": "fen-8-3-e12",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pipetle meyve suyu içebilmemizi sağlayan etken hangisidir?",
+    "choices": [
+      "Meyve suyunun yoğunluğu",
+      "Sürtünme kuvveti",
+      "Mıknatıs kuvveti",
+      "Açık hava basıncı"
+    ],
+    "answer": 3,
+    "explanation": "Pipetten havayı çekince pipet içindeki basınç azalır. Bardaktaki sıvının yüzeyine etki eden açık hava basıncı sıvıyı pipetten yukarı iter."
+  },
+  {
+    "id": "fen-8-3-e13",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kapalı bir kaptaki gaz basıncı için hangisi doğrudur?",
+    "choices": [
+      "Kabın her noktasına etki eder",
+      "Yalnızca kabın tabanına etki eder",
+      "Yalnızca kabın kapağına etki eder",
+      "Kaba hiç etki etmez"
+    ],
+    "answer": 0,
+    "explanation": "Gaz tanecikleri her yöne rastgele hareket eder ve kabın bütün çeperlerine çarpar. Bu yüzden gaz basıncı kabın her noktasına etki eder."
+  },
+  {
+    "id": "fen-8-3-e14",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kapalı bir kaptaki gaz ısıtılırsa gazın basıncı nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Sıfır olur"
+    ],
+    "answer": 1,
+    "explanation": "Isınan gaz tanecikleri daha hızlı hareket eder ve kabın çeperlerine daha sık ve şiddetli çarpar. Bu yüzden basınç artar."
+  },
+  {
+    "id": "fen-8-3-e15",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bisiklet lastiğine pompayla hava basıldıkça lastikteki hava basıncı nasıl değişir?",
+    "choices": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Önce artar sonra azalır"
+    ],
+    "answer": 0,
+    "explanation": "Lastiğe basılan hava tanecik sayısını artırır. Daha çok tanecik çeperlere daha sık çarptığı için gaz basıncı artar."
+  },
+  {
+    "id": "fen-8-3-e16",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gaz basıncı nasıl oluşur?",
+    "choices": [
+      "Gaz taneciklerinin kabın çeperlerine çarpmasıyla",
+      "Gaz taneciklerinin birbirine yapışmasıyla",
+      "Gazın kabın dibinde toplanmasıyla",
+      "Gazın ışık yaymasıyla"
+    ],
+    "answer": 0,
+    "explanation": "Sürekli hareket eden gaz tanecikleri kabın çeperlerine çarparak kuvvet uygular. Birim yüzeye düşen bu kuvvet gaz basıncını oluşturur."
+  },
+  {
+    "id": "fen-8-3-e17",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Düdüklü tencerede yemeklerin daha çabuk pişmesinin nedeni nedir?",
+    "choices": [
+      "Tencerenin dışarıya hiç ısı vermemesi",
+      "Artan basıncın suyun kaynama noktasını yükseltmesi",
+      "Suyun 100 °C'den düşük sıcaklıkta kaynaması",
+      "Biriken buharın yemeği soğutması"
+    ],
+    "answer": 1,
+    "explanation": "Kapalı tencerede buhar birikir ve basınç artar. Artan basınç suyun kaynama noktasını 100 °C'nin üstüne çıkarır, yemek daha yüksek sıcaklıkta pişer."
+  },
+  {
+    "id": "fen-8-3-e18",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Araç lastiklerindeki hava basıncını ölçmek için kullanılan araç hangisidir?",
+    "choices": [
+      "Barometre",
+      "Manometre",
+      "Termometre",
+      "Dinamometre"
+    ],
+    "answer": 1,
+    "explanation": "Kapalı kaplardaki gazların basıncı manometre ile ölçülür. Barometre ise açık hava basıncını ölçer."
+  },
+  {
+    "id": "fen-8-3-e19",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1 pascal (Pa) hangi büyüklüğe eşittir?",
+    "choices": [
+      "1 N·m",
+      "1 N/m²",
+      "1 kg/m³",
+      "1 J/s"
+    ],
+    "answer": 1,
+    "explanation": "Basınç, birim yüzeye etki eden dik kuvvettir. 1 m² yüzeye 1 N kuvvet dik etki ettiğinde basınç 1 pascal olur."
+  },
+  {
+    "id": "fen-8-3-e20",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Özdeş tuğlalardan K'de tek tuğla, L'de aynı yüzeyleri üzerine üst üste iki tuğla, M'de aynı yüzeyleri üzerine yan yana iki tuğla vardır. Zemine yapılan basınçlar nasıldır?",
+    "choices": [
+      "K = L = M",
+      "M > L > K",
+      "L > K = M",
+      "K > L = M"
+    ],
+    "answer": 2,
+    "explanation": "K'de basınç P ise L'de ağırlık iki katına çıkıp alan aynı kaldığından 2P olur. M'de hem ağırlık hem alan iki katına çıktığından basınç P kalır."
+  },
+  {
+    "id": "fen-8-3-e21",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kalem iki işaret parmağı arasında bastırılıyor. Sivri uca değen parmağın daha çok acımasının nedeni nedir?",
+    "choices": [
+      "Aynı kuvvetin daha küçük yüzeye etki etmesi",
+      "Sivri uçtaki kuvvetin daha büyük olması",
+      "Kalemin ağırlığının sivri uçta toplanması",
+      "Sivri ucun daha sıcak olması"
+    ],
+    "answer": 0,
+    "explanation": "İki parmağa etki eden kuvvetler eşittir. Sivri uçta temas alanı çok küçük olduğundan basınç daha büyüktür ve parmak daha çok acır."
+  },
+  {
+    "id": "fen-8-3-e22",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Su yüksekliği 1 m olan büyük bir havuzun tabanı ile su yüksekliği 1 m olan bir kovanın tabanındaki su basınçları için hangisi doğrudur?",
+    "choices": [
+      "Havuzda daha büyüktür",
+      "Eşittir",
+      "Kovada daha büyüktür",
+      "Havuzda sıfırdır"
+    ],
+    "answer": 1,
+    "explanation": "Sıvı basıncı sıvının miktarına değil derinliğine ve yoğunluğuna bağlıdır. Derinlik ve sıvı aynı olduğu için basınçlar eşittir."
+  },
+  {
+    "id": "fen-8-3-e23",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tabanları birbirine bağlı, farklı şekillerdeki kollardan oluşan bir kaba su dökülüyor. Su seviyeleri için hangisi doğrudur?",
+    "choices": [
+      "Bütün kollarda aynı seviyede durur",
+      "En geniş kolda daha yüksek olur",
+      "En dar kolda daha yüksek olur",
+      "Yalnızca bir kolda toplanır"
+    ],
+    "answer": 0,
+    "explanation": "Bileşik kaplarda aynı sıvının basıncı aynı derinlikte her yerde eşittir. Bu yüzden sıvı kolların şeklinden bağımsız olarak hepsinde aynı seviyede durur."
+  },
+  {
+    "id": "fen-8-3-e24",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ağzına kadar su dolu bir bardağın ağzına kâğıt kapatılıp bardak ters çevrildiğinde su dökülmez. Bunun nedeni nedir?",
+    "choices": [
+      "Suyun kâğıdı yapıştırıcı gibi tutması",
+      "Açık hava basıncının kâğıdı yukarı doğru itmesi",
+      "Kâğıdın sudan daha ağır olması",
+      "Bardaktaki suyun donup katılaşması"
+    ],
+    "answer": 1,
+    "explanation": "Açık hava basıncı her yönde etki eder. Kâğıda aşağıdan etki eden hava basıncı, suyun kâğıda yaptığı basınçtan büyük olduğu için su dökülmez."
+  },
+  {
+    "id": "fen-8-3-e25",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir tuğla farklı yüzeyleri üzerine konduğunda aşağıdakilerden hangisi değişmez?",
+    "choices": [
+      "Zemine yaptığı basınç",
+      "Zemine temas eden yüzey alanı",
+      "Yumuşak zemine gömülme miktarı",
+      "Zemine uyguladığı kuvvet"
+    ],
+    "answer": 3,
+    "explanation": "Tuğlanın zemine uyguladığı kuvvet ağırlığına eşittir ve değişmez. Temas alanı değiştiği için basınç ve gömülme miktarı değişir."
+  },
+  {
+    "id": "fen-8-3-e26",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yükseklere çıkıldıkça açık hava basıncının azalmasının nedeni nedir?",
+    "choices": [
+      "Güneş'e yaklaşıldıkça havanın ısınması",
+      "Üstte kalan hava sütununun kısalması ve havanın seyrelmesi",
+      "Yer çekiminin tamamen ortadan kalkması",
+      "Havanın yükseklerde daha ağır olması"
+    ],
+    "answer": 1,
+    "explanation": "Açık hava basıncı, üstteki havanın ağırlığından kaynaklanır. Yükseldikçe üstte kalan hava azalır ve hava seyrelir; bu yüzden basınç düşer."
+  },
+  {
+    "id": "fen-8-3-e27",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hastaya takılan serum şişesinin hastadan daha yüksekte asılmasının amacı nedir?",
+    "choices": [
+      "Serumun oda sıcaklığında soğumasını önlemek",
+      "Serumun yoğunluğunu artırıp koyulaştırmak",
+      "Sıvı basıncını artırıp serumun damara akmasını sağlamak",
+      "Hastanın serumu rahatça görmesini sağlamak"
+    ],
+    "answer": 2,
+    "explanation": "Serum şişesi yükseğe asılınca damara giren noktadaki sıvı derinliği, dolayısıyla basınç artar. Bu basınç serumun damar içine akmasını sağlar."
+  },
+  {
+    "id": "fen-8-3-e28",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıvıların üzerlerine uygulanan basıncı her yöne aynı büyüklükte ilettiğini ortaya koyan bilim insanı kimdir?",
+    "choices": [
+      "Blaise Pascal",
+      "Torricelli",
+      "Isaac Newton",
+      "Arşimet"
+    ],
+    "answer": 0,
+    "explanation": "Blaise Pascal, kapalı kaptaki sıvıya uygulanan basıncın her noktaya aynen iletildiğini göstermiştir. Basınç birimine onun adı verilmiştir."
+  },
+  {
+    "id": "fen-8-3-e29",
+    "unit": "fen-8-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "K cisminin zemine temas alanı L'ninkinin 2 katı, ağırlığı ise L'ninkinin 4 katıdır. K'nin zemine yaptığı basınç L'ninkinin kaç katıdır?",
+    "choices": [
+      "4",
+      "2",
+      "8",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "Basınç = ağırlık ÷ alan. K için (4G) ÷ (2A) = 2 × (G ÷ A) olduğundan K'nin basıncı L'ninkinin 2 katıdır."
+  },
+  {
+    "id": "fen-8-5-e01",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuvvetten kazanç sağlayan bir basit makinede yol için ne söylenebilir?",
+    "choices": [
+      "Yoldan da kazanç olur",
+      "Yoldan kayıp olur",
+      "Yol değişmez",
+      "İşten kazanç sağlanır"
+    ],
+    "answer": 1,
+    "explanation": "Basit makineler işten kazanç sağlamaz. Kuvvetten kazanç sağlanırsa daha uzun yol boyunca kuvvet uygulanması gerekir, yani yoldan kayıp olur."
+  },
+  {
+    "id": "fen-8-5-e02",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kaldıraçta çubuğun etrafında döndüğü sabit noktaya ne ad verilir?",
+    "choices": [
+      "Yük noktası",
+      "Kuvvet noktası",
+      "Odak noktası",
+      "Destek noktası"
+    ],
+    "answer": 3,
+    "explanation": "Kaldıraç, bir destek noktası etrafında dönebilen sert bir çubuktur. Desteğin yüke ve kuvvete uzaklıkları kaldıracın sağladığı kolaylığı belirler."
+  },
+  {
+    "id": "fen-8-5-e03",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuvvet kolu yük kolundan uzun olan bir kaldıraçta hangisi sağlanır?",
+    "choices": [
+      "İşten kazanç",
+      "Kuvvetten kazanç",
+      "Kuvvetten kayıp",
+      "Enerjiden kazanç"
+    ],
+    "answer": 1,
+    "explanation": "Kuvvetin desteğe uzaklığı yükün desteğe uzaklığından büyükse yükü dengelemek için yükten daha küçük kuvvet yeterlidir."
+  },
+  {
+    "id": "fen-8-5-e04",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir el arabasında 300 N'lik yük tekerlekten (destekten) 0,5 m, kollar ise 1,5 m uzaklıktadır. Yükü kaldırmak için kollara en az kaç N kuvvet uygulanmalıdır?",
+    "choices": [
+      "900 N",
+      "100 N",
+      "150 N",
+      "450 N"
+    ],
+    "answer": 1,
+    "explanation": "Denge için yük × yük kolu = kuvvet × kuvvet kolu: 300 × 0,5 = F × 1,5. Buradan F = 150 ÷ 1,5 = 100 N bulunur."
+  },
+  {
+    "id": "fen-8-5-e05",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuvvetin ortada olduğu bir kaldıraçta 20 N'lik yük destekten 30 cm, kuvvet ise destekten 10 cm uzaklıktadır. Dengeyi sağlayan kuvvet kaç N'dir?",
+    "choices": [
+      "20 N",
+      "30 N",
+      "60 N",
+      "200 N"
+    ],
+    "answer": 2,
+    "explanation": "Denge şartı: 20 × 30 = F × 10, buradan F = 600 ÷ 10 = 60 N. Bu kaldıraçta kuvvetten kayıp, yoldan kazanç vardır."
+  },
+  {
+    "id": "fen-8-5-e06",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tahterevallide ağırlıkları farklı iki çocuğun dengede kalması için ağır olan çocuk nereye oturmalıdır?",
+    "choices": [
+      "Desteğe daha uzak bir yere",
+      "Desteğe daha yakın bir yere",
+      "Tam desteğin üzerine",
+      "Hafif çocukla aynı uzaklığa"
+    ],
+    "answer": 1,
+    "explanation": "Dengede ağırlık × uzaklık değerleri eşit olmalıdır. Ağırlığı büyük olan çocuk desteğe daha yakın oturarak dengeyi sağlar."
+  },
+  {
+    "id": "fen-8-5-e07",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tahterevallide 300 N ağırlığındaki çocuk destekten 2 m uzakta oturuyor. Dengenin sağlanması için 400 N ağırlığındaki çocuk destekten kaç m uzağa oturmalıdır?",
+    "choices": [
+      "1,5 m",
+      "2 m",
+      "3 m",
+      "2,5 m"
+    ],
+    "answer": 0,
+    "explanation": "Denge şartı: 300 × 2 = 400 × x, buradan x = 600 ÷ 400 = 1,5 m."
+  },
+  {
+    "id": "fen-8-5-e08",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sürtünmesiz bir eğik düzlemin yüksekliği 1,5 m'dir. 600 N'lik yük bu eğik düzlemde 150 N'lik kuvvetle çıkarılabildiğine göre eğik düzlemin uzunluğu kaç m'dir?",
+    "choices": [
+      "6 m",
+      "4 m",
+      "9 m",
+      "3 m"
+    ],
+    "answer": 0,
+    "explanation": "Sürtünmesiz eğik düzlemde kuvvet × uzunluk = yük × yükseklik: 150 × L = 600 × 1,5 = 900. Buradan L = 6 m."
+  },
+  {
+    "id": "fen-8-5-e09",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Vida hangi basit makinenin özel bir şeklidir?",
+    "choices": [
+      "Makara",
+      "Çıkrık",
+      "Dişli çark",
+      "Eğik düzlem"
+    ],
+    "answer": 3,
+    "explanation": "Vidanın dişleri, bir silindirin çevresine sarılmış eğik düzlem gibidir. Bu yüzden vida eğik düzlemin özel bir şeklidir."
+  },
+  {
+    "id": "fen-8-5-e10",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Vidanın diş aralığı (iki diş arası uzaklık) küçüldükçe vidayı çevirmek için gereken kuvvet nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Önce artar sonra azalır"
+    ],
+    "answer": 0,
+    "explanation": "Diş aralığı küçülünce vida bir turda daha az ilerler; sarılmış eğik düzlemin eğimi azalmış olur. Bu yüzden daha az kuvvet gerekir."
+  },
+  {
+    "id": "fen-8-5-e11",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Baltanın ve bıçağın keskin ağzı hangi basit makineye örnektir?",
+    "choices": [
+      "Kama",
+      "Makara",
+      "Çıkrık",
+      "Dişli çark"
+    ],
+    "answer": 0,
+    "explanation": "Kama, iki eğik düzlemin sırt sırta birleşmesiyle oluşur. Balta ve bıçak ağzı uygulanan kuvveti yanlara doğru büyüterek cismi yarar."
+  },
+  {
+    "id": "fen-8-5-e12",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kayışla çaprazlanmadan birbirine bağlanan iki kasnak nasıl döner?",
+    "choices": [
+      "Zıt yönde",
+      "Biri döner, diğeri durur",
+      "Aynı yönde",
+      "Sırayla bir sağa bir sola"
+    ],
+    "answer": 2,
+    "explanation": "Kayış çaprazlanmadan takılırsa kasnaklar aynı yönde döner. Bisikletin zincirle bağlı dişlileri de aynı yönde döner."
+  },
+  {
+    "id": "fen-8-5-e13",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir kayışla çapraz (X şeklinde) bağlanan iki kasnak nasıl döner?",
+    "choices": [
+      "Zıt yönde",
+      "Aynı yönde",
+      "Biri döner, diğeri durur",
+      "İkisi de durur"
+    ],
+    "answer": 0,
+    "explanation": "Kayış çapraz takıldığında kasnakların dönme yönleri birbirinin tersi olur."
+  },
+  {
+    "id": "fen-8-5-e14",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir bisiklette 48 dişli pedal dişlisi, zincirle 16 dişli arka dişliye bağlıdır. Pedal 1 tur döndüğünde arka dişli kaç tur döner?",
+    "choices": [
+      "1",
+      "3",
+      "16",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "Zincirle bağlı dişlilerde diş sayısı × tur sayısı eşittir: 48 × 1 = 16 × n, buradan n = 3 tur."
+  },
+  {
+    "id": "fen-8-5-e15",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çıkrıkta kuvvetten kazanç sağlanması için kolun (kuvvetin uygulandığı kısmın) yarıçapı nasıl olmalıdır?",
+    "choices": [
+      "Silindirin yarıçapından büyük",
+      "Silindirin yarıçapından küçük",
+      "Silindirin yarıçapına eşit",
+      "Sıfır"
+    ],
+    "answer": 0,
+    "explanation": "Çıkrıkta kuvvet × kol yarıçapı = yük × silindir yarıçapıdır. Kol yarıçapı büyüdükçe daha az kuvvet gerekir."
+  },
+  {
+    "id": "fen-8-5-e16",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir palangada yükü taşıyan hareketli makara sayısı artırılırsa yükü kaldırmak için gereken kuvvet nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Sıfır olur"
+    ],
+    "answer": 0,
+    "explanation": "Hareketli makara sayısı arttıkça yükü taşıyan ip sayısı artar ve yük bu ipler arasında paylaşılır. Bu yüzden gereken kuvvet azalır."
+  },
+  {
+    "id": "fen-8-5-e17",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Makara ağırlıkları ve sürtünmelerin önemsiz olduğu bir palangada 400 N'lik yükü 4 ip parçası taşımaktadır. Yükü dengelemek için kaç N kuvvet gerekir?",
+    "choices": [
+      "200 N",
+      "400 N",
+      "1600 N",
+      "100 N"
+    ],
+    "answer": 3,
+    "explanation": "Yük, onu taşıyan ip parçalarına eşit paylaşılır. Kuvvet = 400 ÷ 4 = 100 N olur."
+  },
+  {
+    "id": "fen-8-5-e18",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aşağıdakilerden hangisi hem kuvvetten kazanç sağlar hem de kuvvetin yönünü değiştirir?",
+    "choices": [
+      "Tek bir sabit makara",
+      "Tek bir hareketli makara",
+      "Sabit ve hareketli makaradan oluşan palanga",
+      "Kuvvetin ortada olduğu kaldıraç"
+    ],
+    "answer": 2,
+    "explanation": "Hareketli makara kuvvetten kazanç sağlar, sabit makara kuvvetin yönünü değiştirir. İkisinden oluşan palanga her iki kolaylığı birlikte sağlar."
+  },
+  {
+    "id": "fen-8-5-e19",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Basit makinelerde kuvvetten kazanç sağlanması ne anlama gelir?",
+    "choices": [
+      "Yükten daha büyük bir kuvvet uygulanması",
+      "Yükten daha küçük bir kuvvetle iş yapılması",
+      "Yapılan işin azalması",
+      "Yükün ağırlığının azalması"
+    ],
+    "answer": 1,
+    "explanation": "Kuvvetten kazanç, yükü yükün ağırlığından daha küçük bir kuvvetle kaldırabilmek ya da dengeleyebilmek demektir."
+  },
+  {
+    "id": "fen-8-5-e20",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuvvetin ortada olduğu kaldıraçların (cımbız, maşa gibi) sağladığı kolaylık nedir?",
+    "choices": [
+      "Kuvvetten kazanç sağlamaları",
+      "İşten kazanç sağlamaları",
+      "Enerjiden kazanç sağlamaları",
+      "Yoldan kazanç sağlamaları"
+    ],
+    "answer": 3,
+    "explanation": "Bu kaldıraçlarda kuvvet kolu yük kolundan kısadır; kuvvetten kayıp vardır. Buna karşılık kuvvetin küçük hareketi yükün ucunda daha büyük hareket oluşturur."
+  },
+  {
+    "id": "fen-8-5-e21",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Birbirine temas eden büyük ve küçük iki dişli çarktan büyük olan döndürülüyor. Küçük dişli için hangisi doğrudur?",
+    "choices": [
+      "Daha çok tur atar ve zıt yönde döner",
+      "Daha az tur atar ve aynı yönde döner",
+      "Aynı sayıda tur atar ve zıt yönde döner",
+      "Daha çok tur atar ve aynı yönde döner"
+    ],
+    "answer": 0,
+    "explanation": "Birbirine değen dişliler zıt yönde döner. Diş sayısı az olan küçük dişli, büyük dişlinin bir turunda daha çok tur atar."
+  },
+  {
+    "id": "fen-8-5-e22",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dağ yollarının dik yokuş yerine kıvrımlı (zikzak) yapılmasının nedeni nedir?",
+    "choices": [
+      "Yolu kısaltarak zamandan kazanmak",
+      "Yapılan işi azaltmak",
+      "Araçların ağırlığını azaltmak",
+      "Yolu uzatarak çıkış için gereken kuvveti azaltmak"
+    ],
+    "answer": 3,
+    "explanation": "Zikzak yollar uzun ve eğimi az eğik düzlemler gibidir. Yol uzadıkça yokuşu çıkmak için gereken kuvvet azalır."
+  },
+  {
+    "id": "fen-8-5-e23",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sürtünmenin olduğu bir basit makinede uygulanan kuvvetin yaptığı iş, yükün kazandığı enerjiye göre nasıldır?",
+    "choices": [
+      "Daha azdır",
+      "Her zaman eşittir",
+      "Daha fazladır",
+      "Sıfırdır"
+    ],
+    "answer": 2,
+    "explanation": "Sürtünme varsa yapılan işin bir kısmı ısıya dönüşür. Bu yüzden harcanan iş, yükün kazandığı enerjiden daha fazla olur."
+  },
+  {
+    "id": "fen-8-5-e24",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yükü sabit makarayla 3 m yükseltmek için ipin ucu kaç m çekilmelidir?",
+    "choices": [
+      "3 m",
+      "1,5 m",
+      "6 m",
+      "9 m"
+    ],
+    "answer": 0,
+    "explanation": "Sabit makarada kuvvetten ve yoldan kazanç yoktur. İp ne kadar çekilirse yük o kadar yükselir; bu yüzden ip 3 m çekilir."
+  },
+  {
+    "id": "fen-8-5-e25",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir çıkrıkta kol yarıçapı 30 cm, silindir yarıçapı 6 cm'dir. Kola 40 N kuvvet uygulanırsa en fazla kaç N'lik yük kaldırılabilir?",
+    "choices": [
+      "200 N",
+      "8 N",
+      "80 N",
+      "1200 N"
+    ],
+    "answer": 0,
+    "explanation": "Çıkrıkta kuvvet × kol yarıçapı = yük × silindir yarıçapı: 40 × 30 = Y × 6. Buradan Y = 1200 ÷ 6 = 200 N."
+  },
+  {
+    "id": "fen-8-5-e26",
+    "unit": "fen-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hareketli makara için hangisi doğrudur?",
+    "choices": [
+      "Tavana sabitlenmiştir",
+      "Yalnızca kuvvetin yönünü değiştirir",
+      "Yükten büyük kuvvet gerektirir",
+      "Yükle birlikte hareket eder"
+    ],
+    "answer": 3,
+    "explanation": "Hareketli makara yükle birlikte yükselir ve yük iki ip tarafından taşınır. Bu yüzden ağırlığı önemsizken yükün yarısı kadar kuvvet yeterlidir."
+  },
+  {
+    "id": "fen-8-6-e01",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Fotosentez için bitkinin dışarıdan aldığı maddeler hangileridir?",
+    "choices": [
+      "Oksijen ve besin",
+      "Azot ve oksijen",
+      "Karbondioksit ve oksijen",
+      "Karbondioksit ve su"
+    ],
+    "answer": 3,
+    "explanation": "Bitkiler havadan karbondioksit, topraktan su alır. Işık ve klorofil yardımıyla bunlardan besin (glikoz) ve oksijen üretir."
+  },
+  {
+    "id": "fen-8-6-e02",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fotosentezde ışık enerjisini soğuran yeşil renkli madde hangisidir?",
+    "choices": [
+      "Glikoz",
+      "Klorofil",
+      "Nişasta",
+      "Selüloz"
+    ],
+    "answer": 1,
+    "explanation": "Kloroplastlarda bulunan klorofil ışık enerjisini soğurur. Bitkilere yeşil rengini de bu madde verir."
+  },
+  {
+    "id": "fen-8-6-e03",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fotosentezde hangi enerji dönüşümü gerçekleşir?",
+    "choices": [
+      "Kimyasal enerji → ışık enerjisi",
+      "Isı enerjisi → elektrik enerjisi",
+      "Işık enerjisi → kimyasal enerji",
+      "Kimyasal enerji → hareket enerjisi"
+    ],
+    "answer": 2,
+    "explanation": "Fotosentezde Güneş'in ışık enerjisi, üretilen besinin yapısında kimyasal enerji olarak depolanır."
+  },
+  {
+    "id": "fen-8-6-e04",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Oksijenli solunumda besinlerin parçalanması için kullanılan gaz hangisidir?",
+    "choices": [
+      "Karbondioksit",
+      "Azot",
+      "Hidrojen",
+      "Oksijen"
+    ],
+    "answer": 3,
+    "explanation": "Oksijenli solunumda besinler oksijen kullanılarak parçalanır; enerji, karbondioksit ve su açığa çıkar."
+  },
+  {
+    "id": "fen-8-6-e05",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fotosentez ile oksijenli solunum arasındaki ilişki için hangisi doğrudur?",
+    "choices": [
+      "Birinin ürünleri diğerinin kullandığı maddelerdir",
+      "İkisi de yalnızca gündüz gerçekleşir",
+      "İkisi de karbondioksit üretir",
+      "İkisi de yalnızca hayvanlarda görülür"
+    ],
+    "answer": 0,
+    "explanation": "Fotosentez besin ve oksijen üretir; solunum bunları kullanır. Solunumun ürünleri olan karbondioksit ve su ise fotosentezde kullanılır."
+  },
+  {
+    "id": "fen-8-6-e06",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Uzun süre koşan bir sporcunun kaslarında yorgunluk ve kramp oluşmasının nedeni nedir?",
+    "choices": [
+      "Kaslarda fotosentez yapılması",
+      "Kaslarda karbondioksit depolanması",
+      "Kaslarda nişasta birikmesi",
+      "Oksijensiz solunumla laktik asit birikmesi"
+    ],
+    "answer": 3,
+    "explanation": "Oksijen yetersiz kalınca kas hücreleri oksijensiz solunum yapar. Bu sırada oluşan laktik asit kaslarda birikerek yorgunluk ve kramp yapar."
+  },
+  {
+    "id": "fen-8-6-e07",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aynı miktar besinden oksijenli ve oksijensiz solunumla elde edilen enerji karşılaştırıldığında hangisi doğrudur?",
+    "choices": [
+      "Oksijensiz solunumda daha çok enerji elde edilir",
+      "İkisinde eşit enerji elde edilir",
+      "Oksijensiz solunumda hiç enerji elde edilmez",
+      "Oksijenli solunumda daha çok enerji elde edilir"
+    ],
+    "answer": 3,
+    "explanation": "Oksijenli solunumda besin tamamen parçalanır ve çok enerji açığa çıkar. Oksijensiz solunumda ise besin tam parçalanmaz, daha az enerji elde edilir."
+  },
+  {
+    "id": "fen-8-6-e08",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdaki canlılardan hangisi hem fotosentez hem de solunum yapar?",
+    "choices": [
+      "Şapkalı mantarlar",
+      "Kediler",
+      "Maya mantarları",
+      "Yeşil bitkiler"
+    ],
+    "answer": 3,
+    "explanation": "Yeşil bitkiler gündüz fotosentez yapar; solunumu ise gece gündüz sürdürür. Mantarlar ve hayvanlar fotosentez yapamaz."
+  },
+  {
+    "id": "fen-8-6-e09",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Enerji piramidinin tabanında hangi canlılar yer alır?",
+    "choices": [
+      "Etçiller",
+      "Otçullar",
+      "Hepçiller",
+      "Üreticiler"
+    ],
+    "answer": 3,
+    "explanation": "Enerji piramidinin tabanında en çok enerjiye sahip üreticiler bulunur. Üst basamaklara çıkıldıkça aktarılan enerji azalır."
+  },
+  {
+    "id": "fen-8-6-e10",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Su döngüsünde suyun atmosfere geçmesini sağlayan olaylar hangileridir?",
+    "choices": [
+      "Buharlaşma ve terleme",
+      "Yoğuşma ve yağış",
+      "Donma ve erime",
+      "Süzülme ve akış"
+    ],
+    "answer": 0,
+    "explanation": "Denizlerden, göllerden ve topraktan buharlaşan su ile bitkilerin terlemesiyle çıkan su buharı atmosfere geçer."
+  },
+  {
+    "id": "fen-8-6-e11",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bitkilerin yapraklarındaki gözeneklerden su buharı atmasına ne ad verilir?",
+    "choices": [
+      "Terleme",
+      "Yoğuşma",
+      "Fotosentez",
+      "Süzülme"
+    ],
+    "answer": 0,
+    "explanation": "Bitkiler kökleriyle aldıkları suyun bir kısmını yapraklarındaki gözeneklerden su buharı olarak atar. Bu olaya terleme denir."
+  },
+  {
+    "id": "fen-8-6-e12",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi atmosferdeki oksijen miktarını azaltan bir olaydır?",
+    "choices": [
+      "Fotosentez",
+      "Ağaçlandırma",
+      "Su yosunlarının çoğalması",
+      "Fosil yakıtların yanması"
+    ],
+    "answer": 3,
+    "explanation": "Yanma olayında oksijen kullanılır ve karbondioksit açığa çıkar. Fotosentez ise atmosfere oksijen kazandırır."
+  },
+  {
+    "id": "fen-8-6-e13",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bitkiler azotu hangi yolla alır?",
+    "choices": [
+      "Havadan doğrudan yapraklarıyla",
+      "Güneş ışığından",
+      "Topraktan azotlu tuzlar hâlinde kökleriyle",
+      "Fotosentez sırasında sudan"
+    ],
+    "answer": 2,
+    "explanation": "Havadaki serbest azotu bitkiler doğrudan kullanamaz. Bakterilerin toprağa kazandırdığı azotlu tuzları kökleriyle alırlar."
+  },
+  {
+    "id": "fen-8-6-e14",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Canlılar azotu hangi amaçla kullanır?",
+    "choices": [
+      "Protein ve DNA gibi maddelerin yapımında",
+      "Fotosentezde ışığı soğurmak için",
+      "Vücut sıcaklığını düzenlemek için",
+      "Solunumda besinleri yakmak için"
+    ],
+    "answer": 0,
+    "explanation": "Azot, proteinlerin ve DNA gibi nükleik asitlerin yapısında bulunur. Bu yüzden canlılar için vazgeçilmezdir."
+  },
+  {
+    "id": "fen-8-6-e15",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ozon tabakasının canlılar için önemi nedir?",
+    "choices": [
+      "Güneş'ten gelen zararlı morötesi ışınları tutması",
+      "Yağmur oluşmasını sağlaması",
+      "Fotosentez için oksijen üretmesi",
+      "Rüzgârların oluşmasını sağlaması"
+    ],
+    "answer": 0,
+    "explanation": "Atmosferin üst katmanlarındaki ozon tabakası, Güneş'ten gelen zararlı morötesi (UV) ışınların büyük kısmını tutarak canlıları korur."
+  },
+  {
+    "id": "fen-8-6-e16",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ozon tabakasının incelmesine yol açan gazlar hangileridir?",
+    "choices": [
+      "Kloroflorokarbon (CFC) gazları",
+      "Fotosentezle açığa çıkan oksijen",
+      "Okyanuslardan buharlaşan su",
+      "Havada bol bulunan azot"
+    ],
+    "answer": 0,
+    "explanation": "Eskiden sprey ve soğutucularda kullanılan CFC gazları ozon moleküllerini parçalar. Bu gazların kullanımı uluslararası anlaşmalarla sınırlandırılmıştır."
+  },
+  {
+    "id": "fen-8-6-e17",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ozon tabakasının incelmesinin insan sağlığına olası etkisi hangisidir?",
+    "choices": [
+      "Kemiklerin daha hızlı güçlenmesi",
+      "Cilt kanseri ve göz hastalıklarının artması",
+      "Vücudun bağışıklığının artması",
+      "Kandaki şeker miktarının düşmesi"
+    ],
+    "answer": 1,
+    "explanation": "Ozon tabakası inceldiğinde yeryüzüne daha çok morötesi ışın ulaşır. Bu da cilt kanseri ve katarakt gibi göz hastalıklarının riskini artırır."
+  },
+  {
+    "id": "fen-8-6-e18",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sera etkisi nedir?",
+    "choices": [
+      "Seralarda bitkilerin hızlı büyümesi",
+      "Ozon tabakasının güneş ışığını yansıtması",
+      "Atmosferdeki bazı gazların yeryüzünden yayılan ısıyı tutması",
+      "Okyanusların ısıyı yansıtması"
+    ],
+    "answer": 2,
+    "explanation": "Karbondioksit, metan ve su buharı gibi gazlar yeryüzünün yaydığı ısının uzaya kaçmasını engeller. Bu doğal olay Dünya'yı yaşanabilir sıcaklıkta tutar; gazlar artınca ısınma artar."
+  },
+  {
+    "id": "fen-8-6-e19",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Asit yağmurlarının çevreye etkisi hangisidir?",
+    "choices": [
+      "Ormanlara ve tarihî yapılara zarar vermesi",
+      "Toprağın verimini artırması",
+      "Göllerdeki canlı çeşitliliğini artırması",
+      "Ozon tabakasını onarması"
+    ],
+    "answer": 0,
+    "explanation": "Asit yağmurları ağaçların yapraklarına ve köklerine zarar verir, göllerin suyunu asitleştirir, mermer ve taş yapıları aşındırır."
+  },
+  {
+    "id": "fen-8-6-e20",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürdürülebilir kalkınma ne anlama gelir?",
+    "choices": [
+      "Doğal kaynakları olabildiğince hızlı tüketmek",
+      "Bugünün ihtiyaçlarını gelecek nesillerinkini tehlikeye atmadan karşılamak",
+      "Çevreyi gözetmeden yalnızca sanayiyi büyütmek",
+      "Doğayı korumak için bütün üretimi durdurmak"
+    ],
+    "answer": 1,
+    "explanation": "Sürdürülebilir kalkınma; ekonomik gelişme, toplumsal ihtiyaçlar ve çevrenin korunmasını birlikte gözeterek kaynakları gelecek nesillere de bırakmaktır."
+  },
+  {
+    "id": "fen-8-6-e21",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdaki atıklardan hangisi geri dönüştürülebilir?",
+    "choices": [
+      "Kullanılmış yara bandı",
+      "Kirli peçete",
+      "Kullanılmış diş ipi",
+      "Cam şişe"
+    ],
+    "answer": 3,
+    "explanation": "Cam defalarca eritilip yeniden şekillendirilebilir. Hijyenik atıklar ise geri dönüştürülemez."
+  },
+  {
+    "id": "fen-8-6-e22",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atık pillerin sıradan çöpe atılmaması gerekir. Bunun nedeni nedir?",
+    "choices": [
+      "Pillerin çöpte yeniden şarj olması",
+      "Pillerin çöpü hafifletmesi",
+      "İçlerindeki ağır metallerin toprağı ve suyu kirletmesi",
+      "Pillerin bitki gelişimini hızlandırması"
+    ],
+    "answer": 2,
+    "explanation": "Pillerde cıva, kurşun ve kadmiyum gibi ağır metaller bulunur. Bunlar toprağa ve yeraltı sularına karışarak canlılara zarar verir; atık piller toplama kutularına atılmalıdır."
+  },
+  {
+    "id": "fen-8-6-e23",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kâğıdın geri dönüştürülmesinin doğaya en önemli katkısı nedir?",
+    "choices": [
+      "Ağaç kesiminin azalması",
+      "Plastik üretiminin artması",
+      "Fosil yakıt tüketiminin artması",
+      "Ozon tabakasının incelmesi"
+    ],
+    "answer": 0,
+    "explanation": "Kâğıt ağaçlardan elde edilir. Atık kâğıt geri dönüştürülünce yeni kâğıt için kesilen ağaç sayısı, harcanan su ve enerji azalır."
+  },
+  {
+    "id": "fen-8-6-e24",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Toprak erozyonunu önlemek için hangisi yapılmalıdır?",
+    "choices": [
+      "Anız yakma",
+      "Ağaçlandırma",
+      "Meraları aşırı otlatma",
+      "Ormanları kesme"
+    ],
+    "answer": 1,
+    "explanation": "Bitki kökleri toprağı tutar ve yağmur suyunun toprağı taşımasını engeller. Ağaçlandırma erozyonla mücadelenin en etkili yoludur."
+  },
+  {
+    "id": "fen-8-6-e25",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi hava kirliliğinin nedenlerinden biridir?",
+    "choices": [
+      "Ağaç dikme",
+      "Bisiklet kullanma",
+      "Güneş enerjisiyle su ısıtma",
+      "Kalitesiz kömürle ısınma"
+    ],
+    "answer": 3,
+    "explanation": "Kalitesiz kömür yanınca havaya kükürt dioksit ve is karışır. Bu da özellikle kış aylarında hava kirliliğine yol açar."
+  },
+  {
+    "id": "fen-8-6-e26",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi su kirliliğine yol açar?",
+    "choices": [
+      "Fabrika atıklarının arıtılmadan nehirlere verilmesi",
+      "Atık suların arıtma tesisinde temizlenmesi",
+      "Yağmur suyunun biriktirilmesi",
+      "Damla sulama yapılması"
+    ],
+    "answer": 0,
+    "explanation": "Arıtılmadan nehirlere verilen fabrika atıkları sudaki canlıları zehirler ve suyu kullanılamaz hâle getirir."
+  },
+  {
+    "id": "fen-8-6-e27",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kapalı bir fanusta yalnız bırakılan fare kısa sürede ölürken, yanına yeşil bir bitki konan ve ışık alan fanustaki fare daha uzun yaşar. Bunun nedeni nedir?",
+    "choices": [
+      "Bitkinin fareye besin olması",
+      "Bitkinin karbondioksit üretmesi",
+      "Bitkinin fotosentezle oksijen üretmesi",
+      "Bitkinin fanusu ısıtması"
+    ],
+    "answer": 2,
+    "explanation": "Işık alan bitki fotosentez yaparak fanustaki havaya oksijen verir ve farenin solunumla çıkardığı karbondioksiti kullanır."
+  },
+  {
+    "id": "fen-8-6-e28",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tamamen karanlık bir ortamda bırakılan bir bitki için hangisi doğrudur?",
+    "choices": [
+      "Fotosentez yapar ama solunum yapamaz",
+      "İkisini de yapar",
+      "Solunum yapar ama fotosentez yapamaz",
+      "İkisini de yapamaz"
+    ],
+    "answer": 2,
+    "explanation": "Fotosentez için ışık gerekir; karanlıkta gerçekleşmez. Solunum ise canlılık sürdükçe ışıklı ya da karanlık her ortamda devam eder."
+  },
+  {
+    "id": "fen-8-6-e29",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Madde döngülerinde ayrıştırıcıların görevi nedir?",
+    "choices": [
+      "Ölü canlılardaki maddeleri toprağa geri kazandırmak",
+      "Güneş enerjisini besine dönüştürmek",
+      "Atmosfere ozon eklemek",
+      "Etçil hayvanlara besin üretmek"
+    ],
+    "answer": 0,
+    "explanation": "Bakteri ve mantarlar ölü canlıları ve atıkları parçalar. Böylece karbon, azot gibi elementler yeniden toprağa ve atmosfere döner."
+  },
+  {
+    "id": "fen-8-6-e30",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi yeniden kullanmaya örnektir?",
+    "choices": [
+      "Plastik şişeleri çöpe atmak",
+      "Tek kullanımlık tabak almak",
+      "Kâğıdın tek yüzünü kullanıp atmak",
+      "Boş cam kavanozu saklama kabı olarak kullanmak"
+    ],
+    "answer": 3,
+    "explanation": "Yeniden kullanmada bir eşya işlenmeden, aynı ya da farklı amaçla tekrar kullanılır. Böylece atık miktarı ve kaynak tüketimi azalır."
+  },
+  {
+    "id": "fen-8-6-e31",
+    "unit": "fen-8-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Maya mantarlarının ekmek hamurunu kabartmasını sağlayan gaz hangisidir?",
+    "choices": [
+      "Oksijen",
+      "Azot",
+      "Karbondioksit",
+      "Hidrojen"
+    ],
+    "answer": 2,
+    "explanation": "Maya mantarları hamurdaki şekeri oksijensiz solunumla parçalar. Açığa çıkan karbondioksit gazı hamurda kabarcıklar oluşturarak onu kabartır."
+  },
+  {
+    "id": "fen-8-7-e01",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yüklü bir elektroskobun yapraklarının açılma miktarı neyle ilgili bilgi verir?",
+    "choices": [
+      "Elektroskobun sıcaklığıyla",
+      "Ortamın aydınlığıyla",
+      "Yaprakların kütlesiyle",
+      "Elektroskoptaki yük miktarıyla"
+    ],
+    "answer": 3,
+    "explanation": "Elektroskoptaki yük miktarı arttıkça yapraklar arasındaki itme kuvveti artar ve yapraklar daha çok açılır."
+  },
+  {
+    "id": "fen-8-7-e02",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pozitif yüklü bir elektroskoba yüklü bir cisim dokundurulmadan yaklaştırılınca yapraklar daha çok açılıyor. Cismin yükü nedir?",
+    "choices": [
+      "Negatif",
+      "Pozitif",
+      "Nötr",
+      "Belirlenemez"
+    ],
+    "answer": 1,
+    "explanation": "Pozitif cisim topuzdaki elektronları kendine çeker; yapraklarda pozitif yük artar ve yapraklar daha çok açılır. Negatif cisim yapraklara elektron iterek onları kapatırdı."
+  },
+  {
+    "id": "fen-8-7-e03",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yükü −6 birim olan iletken küre, özdeş ve nötr bir iletken küreye dokundurulup ayrılıyor. Nötr kürenin son yükü kaç birimdir?",
+    "choices": [
+      "−3",
+      "−6",
+      "+3",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Özdeş iletken küreler toplam yükü eşit paylaşır: (−6 + 0) ÷ 2 = −3 birim."
+  },
+  {
+    "id": "fen-8-7-e04",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrik santrallerinin çoğunda elektrik üretiminin ortak yolu hangisidir?",
+    "choices": [
+      "Elektriğin büyük pillerde kendiliğinden oluşması",
+      "Güneş ışığının doğrudan ısıya dönüşmesi",
+      "Bir türbinin döndürülerek jeneratörde elektrik üretilmesi",
+      "Yakıtın doğrudan elektriğe dönüşmesi"
+    ],
+    "answer": 2,
+    "explanation": "Termik, hidroelektrik, rüzgâr, jeotermal ve nükleer santrallerde türbin buhar, su ya da rüzgârla döndürülür; türbine bağlı jeneratör elektrik üretir."
+  },
+  {
+    "id": "fen-8-7-e05",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Nükleer santrallerin çevre açısından en önemli sorunu hangisidir?",
+    "choices": [
+      "Çok miktarda kükürt dioksit salması",
+      "Asit yağmurlarına yol açması",
+      "Radyoaktif atıkların güvenle saklanmasının zorluğu",
+      "Baraj gölü oluşturması"
+    ],
+    "answer": 2,
+    "explanation": "Nükleer santraller çalışırken sera gazı salmaz; ancak ürettikleri radyoaktif atıklar binlerce yıl tehlikeli kalır ve güvenle saklanmaları gerekir."
+  },
+  {
+    "id": "fen-8-7-e06",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir elektrikli aracın birim zamanda tükettiği elektrik enerjisine ne ad verilir?",
+    "choices": [
+      "Direnç",
+      "Yük",
+      "Güç",
+      "Basınç"
+    ],
+    "answer": 2,
+    "explanation": "Güç, birim zamanda tüketilen enerjidir ve watt (W) ile ölçülür. Gücü büyük olan araç aynı sürede daha çok enerji tüketir."
+  },
+  {
+    "id": "fen-8-7-e07",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gücü 2000 W olan bir elektrikli ısıtıcı 3 saat çalışırsa kaç kWh elektrik enerjisi tüketir?",
+    "choices": [
+      "600 kWh",
+      "6000 kWh",
+      "0,6 kWh",
+      "6 kWh"
+    ],
+    "answer": 3,
+    "explanation": "2000 W = 2 kW'tır. Tüketilen enerji = güç × süre = 2 kW × 3 h = 6 kWh."
+  },
+  {
+    "id": "fen-8-7-e08",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1000 W gücündeki ütü ile 100 W gücündeki lamba aynı süre çalışıyor. Tüketilen enerjiler için hangisi doğrudur?",
+    "choices": [
+      "Lamba, ütünün 10 katı enerji tüketir",
+      "İkisi eşit enerji tüketir",
+      "Ütü, lambanın 10 katı enerji tüketir",
+      "Ütü, lambanın 2 katı enerji tüketir"
+    ],
+    "answer": 2,
+    "explanation": "Aynı sürede tüketilen enerji güçle doğru orantılıdır. 1000 W ütü, 100 W lambanın 10 katı enerji harcar."
+  },
+  {
+    "id": "fen-8-7-e09",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrik çarpmasına uğrayan birine yardım ederken ilk olarak ne yapılmalıdır?",
+    "choices": [
+      "Kişiyi hemen çıplak elle çekmek",
+      "Sigortayı kapatıp elektriği kesmek",
+      "Kişinin üzerine su dökmek",
+      "Metal bir çubukla kişiyi itmek"
+    ],
+    "answer": 1,
+    "explanation": "Elektrik kesilmeden kişiye dokunan da çarpılabilir. Önce elektrik kesilmeli ya da kuru tahta gibi yalıtkan bir cisimle kişi uzaklaştırılmalıdır."
+  },
+  {
+    "id": "fen-8-7-e10",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bilgisayarların içinde fan bulunmasının nedeni nedir?",
+    "choices": [
+      "Bilgisayara gereken elektriği üretmek",
+      "Hoparlörün sesini yükseltmek",
+      "Çalışırken açığa çıkan ısıyı dışarı atmak",
+      "Ekranın parlaklığını artırmak"
+    ],
+    "answer": 2,
+    "explanation": "Devre elemanlarından akım geçerken elektrik enerjisinin bir kısmı istenmeden ısıya dönüşür. Fan bu ısıyı dışarı atarak parçaların zarar görmesini önler."
+  },
+  {
+    "id": "fen-8-7-e11",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İki yüklü cisim arasındaki elektriksel kuvvet hangi durumda artar?",
+    "choices": [
+      "Yük miktarları azaltılıp uzaklık artırılırsa",
+      "Yükler aynı kalıp uzaklık artırılırsa",
+      "Yük miktarları artırılıp aralarındaki uzaklık azaltılırsa",
+      "Yükler azaltılıp uzaklık aynı kalırsa"
+    ],
+    "answer": 2,
+    "explanation": "Elektriksel kuvvet, yük miktarları arttıkça artar ve cisimler arasındaki uzaklık arttıkça azalır."
+  },
+  {
+    "id": "fen-8-7-e12",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yüklü bir iletken cisim toprağa bağlanırsa ne olur?",
+    "choices": [
+      "Yükü iki katına çıkar",
+      "Yük cinsi değişir",
+      "Mıknatıslanır",
+      "Nötr hâle gelir"
+    ],
+    "answer": 3,
+    "explanation": "Toprak çok büyük bir yük deposu gibidir. Yüklü iletken toprağa bağlanınca yük alışverişi olur ve cisim nötrlenir."
+  },
+  {
+    "id": "fen-8-7-e13",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Negatif yüklü bir metal küre topraklandığında elektron akışı nasıl olur?",
+    "choices": [
+      "Topraktan küreye elektron akar",
+      "Topraktan küreye proton akar",
+      "Küreden toprağa proton akar",
+      "Küreden toprağa elektron akar"
+    ],
+    "answer": 3,
+    "explanation": "Negatif kürede fazla elektron vardır. Topraklama ile bu fazla elektronlar toprağa akar ve küre nötrlenir; protonlar yer değiştirmez."
+  },
+  {
+    "id": "fen-8-7-e14",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrikli bir otomobilin aküsü şarj edilirken hangi enerji dönüşümü gerçekleşir?",
+    "choices": [
+      "Kimyasal enerji → elektrik enerjisi",
+      "Elektrik enerjisi → kimyasal enerji",
+      "Hareket enerjisi → ısı enerjisi",
+      "Işık enerjisi → elektrik enerjisi"
+    ],
+    "answer": 1,
+    "explanation": "Şarj sırasında elektrik enerjisi akünün içinde kimyasal enerji olarak depolanır. Araç çalışırken bu kimyasal enerji yeniden elektriğe dönüşür."
+  },
+  {
+    "id": "fen-8-7-e15",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdaki araçlardan hangisi elektrik enerjisini kullanım amacına uygun olarak ışık enerjisine dönüştürür?",
+    "choices": [
+      "Ütü",
+      "Mikser",
+      "LED lamba",
+      "Elektrikli süpürge"
+    ],
+    "answer": 2,
+    "explanation": "LED lamba elektrik enerjisini ışığa dönüştürür. Ütü ısıya, mikser ve elektrikli süpürge ise hareket enerjisine dönüştürür."
+  },
+  {
+    "id": "fen-8-7-e16",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdaki araçlardan hangisi elektrik enerjisini kullanım amacına uygun olarak ses enerjisine dönüştürür?",
+    "choices": [
+      "Tost makinesi",
+      "Saç kurutma makinesi",
+      "Hoparlör",
+      "Masa lambası"
+    ],
+    "answer": 2,
+    "explanation": "Hoparlörde elektrik enerjisi zarın titreşmesini sağlar ve ses enerjisine dönüşür."
+  },
+  {
+    "id": "fen-8-7-e17",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi evde elektrik tasarrufu sağlar?",
+    "choices": [
+      "Buzdolabının kapağını uzun süre açık tutmak",
+      "Boş odalarda ışıkları açık bırakmak",
+      "Çamaşırları kurutma makinesi yerine açık havada kurutmak",
+      "Şarj aletlerini prizde bırakmak"
+    ],
+    "answer": 2,
+    "explanation": "Çamaşırları açık havada kurutmak, çok elektrik harcayan kurutma makinesinin kullanılmasını önler."
+  },
+  {
+    "id": "fen-8-7-e18",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgâr ve güneş santrallerinin termik santrallere göre çevre açısından üstünlüğü nedir?",
+    "choices": [
+      "Her koşulda kesintisiz üretim yapmaları",
+      "Daha çok fosil yakıt kullanmaları",
+      "Gece daha çok elektrik üretmeleri",
+      "Elektrik üretirken sera gazı salmamaları"
+    ],
+    "answer": 3,
+    "explanation": "Rüzgâr ve güneş santralleri yakıt yakmadığı için çalışırken karbondioksit ve zararlı gaz salmaz. Ancak üretimleri hava koşullarına bağlıdır."
+  },
+  {
+    "id": "fen-8-7-e19",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir evde bir ayda 150 kWh elektrik tüketiliyor. 1 kWh elektriğin fiyatı 3 TL kabul edilirse aylık elektrik bedeli kaç TL olur?",
+    "choices": [
+      "50 TL",
+      "153 TL",
+      "4500 TL",
+      "450 TL"
+    ],
+    "answer": 3,
+    "explanation": "Elektrik bedeli = tüketilen enerji × birim fiyat = 150 × 3 = 450 TL."
+  },
+  {
+    "id": "fen-8-7-e20",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "100 W gücündeki bir lamba 30 gün boyunca her gün 5 saat yakılıyor. Lambanın tükettiği toplam enerji kaç kWh'tir?",
+    "choices": [
+      "150 kWh",
+      "1,5 kWh",
+      "15 000 kWh",
+      "15 kWh"
+    ],
+    "answer": 3,
+    "explanation": "Toplam süre 30 × 5 = 150 saattir. 100 W = 0,1 kW olduğundan enerji = 0,1 × 150 = 15 kWh."
+  },
+  {
+    "id": "fen-8-7-e21",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evlerde elektrik kaçağı olduğunda akımı otomatik olarak keserek insanları çarpılmaya karşı koruyan düzenek hangisidir?",
+    "choices": [
+      "Elektrik sayacı",
+      "Priz",
+      "Kaçak akım rölesi",
+      "Uzatma kablosu"
+    ],
+    "answer": 2,
+    "explanation": "Kaçak akım rölesi, devreden toprağa ya da insan vücuduna akım kaçtığını algılar ve elektriği çok kısa sürede keserek çarpılmayı önler."
+  },
+  {
+    "id": "fen-8-7-e22",
+    "unit": "fen-8-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Başlangıçta nötr olan iki cisim birbirine sürtülerek elektrikleniyor. İki cismin toplam yükü için hangisi doğrudur?",
+    "choices": [
+      "Toplam yük pozitiftir",
+      "Toplam yük sıfırdır",
+      "Toplam yük negatiftir",
+      "Toplam yük iki katına çıkar"
+    ],
+    "answer": 1,
+    "explanation": "Sürtünmede yük yoktan var edilmez; elektronlar yalnızca yer değiştirir. Bir cisim ne kadar negatif yüklenirse diğeri o kadar pozitif yüklenir; toplam yük sıfır kalır."
+  }
+]

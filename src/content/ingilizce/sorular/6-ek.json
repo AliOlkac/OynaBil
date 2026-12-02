@@ -1,0 +1,3482 @@
+[
+  {
+    "id": "ing-6-1-e01",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "You _____ run in the corridors. It's dangerous.",
+    "choices": [
+      "must",
+      "mustn't",
+      "should",
+      "can"
+    ],
+    "answer": 1,
+    "explanation": "Yasak bildirirken \"mustn't\" kullanılır. Koridorda koşmak tehlikeli olduğu için yasaktır."
+  },
+  {
+    "id": "ing-6-1-e02",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We _____ listen to our teacher carefully.",
+    "choices": [
+      "mustn't",
+      "don't",
+      "aren't",
+      "must"
+    ],
+    "answer": 3,
+    "explanation": "Zorunluluk ya da kural bildirirken \"must\" kullanılır: We must listen to our teacher."
+  },
+  {
+    "id": "ing-6-1-e03",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"You mustn't eat in the classroom.\" What does it mean?",
+    "choices": [
+      "Sınıfta yemek yiyebilirsin.",
+      "Sınıfta yemek yemelisin.",
+      "Sınıfta yemek yemek yasaktır.",
+      "Sınıfta yemek yemek zorunda değilsin."
+    ],
+    "answer": 2,
+    "explanation": "\"Mustn't\" yasak bildirir. Cümle sınıfta yemek yemenin yasak olduğunu söyler."
+  },
+  {
+    "id": "ing-6-1-e04",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The library is closed on Sundays, so I _____ go there on Sundays.",
+    "choices": [
+      "never",
+      "always",
+      "usually",
+      "often"
+    ],
+    "answer": 0,
+    "explanation": "Kütüphane pazar günleri kapalı olduğu için oraya pazar günü hiç gitmem: never."
+  },
+  {
+    "id": "ing-6-1-e05",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mert plays chess every day after school. He _____ plays chess.",
+    "choices": [
+      "always",
+      "never",
+      "rarely",
+      "sometimes"
+    ],
+    "answer": 0,
+    "explanation": "Her gün yapılan bir şey için \"always\" (her zaman) kullanılır."
+  },
+  {
+    "id": "ing-6-1-e06",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Choose the correct sentence.",
+    "choices": [
+      "She walks usually to school.",
+      "Usually she walk to school.",
+      "She usually walks to school.",
+      "She usually walk to school."
+    ],
+    "answer": 2,
+    "explanation": "Sıklık zarfı (usually) ana fiilden önce gelir; \"she\" ile fiil -s alır: She usually walks."
+  },
+  {
+    "id": "ing-6-1-e07",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Where does \"often\" go in \"Ali is tired on Mondays\"?",
+    "choices": [
+      "Ali often is tired on Mondays.",
+      "Ali is often tired on Mondays.",
+      "Ali is tired often on Mondays.",
+      "Often Ali tired is on Mondays."
+    ],
+    "answer": 1,
+    "explanation": "Sıklık zarfları \"am/is/are\" fiilinden sonra gelir: Ali is often tired."
+  },
+  {
+    "id": "ing-6-1-e08",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "In Türkiye, Teachers' Day is on _____.",
+    "choices": [
+      "23rd April",
+      "19th May",
+      "29th October",
+      "24th November"
+    ],
+    "answer": 3,
+    "explanation": "Öğretmenler Günü (Teachers' Day) Türkiye'de her yıl 24 Kasım'da kutlanır."
+  },
+  {
+    "id": "ing-6-1-e09",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "19th May is the Commemoration of Atatürk, Youth and _____ Day.",
+    "choices": [
+      "Sports",
+      "Children",
+      "Teachers",
+      "Victory"
+    ],
+    "answer": 0,
+    "explanation": "19 Mayıs, Atatürk'ü Anma, Gençlik ve Spor Bayramı'dır: Youth and Sports Day."
+  },
+  {
+    "id": "ing-6-1-e10",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "In Türkiye, schools close for the summer holiday in _____.",
+    "choices": [
+      "January",
+      "March",
+      "June",
+      "October"
+    ],
+    "answer": 2,
+    "explanation": "Türkiye'de ders yılı haziran (June) ayında biter ve yaz tatili başlar."
+  },
+  {
+    "id": "ing-6-1-e11",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The first lesson starts at 8:30 and lasts 40 minutes. When does it finish?",
+    "choices": [
+      "At 9:00",
+      "At 9:10",
+      "At 9:30",
+      "At 9:40"
+    ],
+    "answer": 1,
+    "explanation": "8:30'a 40 dakika eklenince 9:10 olur."
+  },
+  {
+    "id": "ing-6-1-e12",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Burak: How often do you have English lessons? Ela: _____",
+    "choices": [
+      "At nine o'clock.",
+      "In Room 6-A.",
+      "With Ms. Demir.",
+      "Three times a week."
+    ],
+    "answer": 3,
+    "explanation": "\"How often\" ne sıklıkla olduğunu sorar. Cevap sıklık bildirir: Three times a week."
+  },
+  {
+    "id": "ing-6-1-e13",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What does \"twice a week\" mean?",
+    "choices": [
+      "Haftada bir kez",
+      "İki haftada bir",
+      "Günde iki kez",
+      "Haftada iki kez"
+    ],
+    "answer": 3,
+    "explanation": "\"Twice\" iki kez, \"a week\" haftada demektir: haftada iki kez."
+  },
+  {
+    "id": "ing-6-1-e14",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Deniz: What do you usually do at break time? Kaan: _____",
+    "choices": [
+      "I chat with my friends.",
+      "I'm in the sixth grade.",
+      "It's at ten o'clock.",
+      "It lasts ten minutes."
+    ],
+    "answer": 0,
+    "explanation": "Soru teneffüste ne yaptığını sorar. Cevap bir etkinlik söyler: I chat with my friends."
+  },
+  {
+    "id": "ing-6-1-e15",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Our school is having a science _____ next week. Students will show their projects.",
+    "choices": [
+      "match",
+      "fair",
+      "trip",
+      "break"
+    ],
+    "answer": 1,
+    "explanation": "Öğrencilerin projelerini sergilediği etkinliğe bilim fuarı (science fair) denir."
+  },
+  {
+    "id": "ing-6-1-e16",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We are going on a school _____ to the museum on Friday.",
+    "choices": [
+      "fair",
+      "club",
+      "trip",
+      "report"
+    ],
+    "answer": 2,
+    "explanation": "Okulca bir yere gezmeye gitmek \"school trip\" (okul gezisi) diye söylenir."
+  },
+  {
+    "id": "ing-6-1-e17",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "At the beginning of the year, students vote for a class _____.",
+    "choices": [
+      "principal",
+      "nurse",
+      "president",
+      "guard"
+    ],
+    "answer": 2,
+    "explanation": "Öğrencilerin seçtiği sınıf başkanına \"class president\" denir. Principal okul müdürüdür."
+  },
+  {
+    "id": "ing-6-1-e18",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Leyla: _____ do you go to the school library? Mete: Once a week.",
+    "choices": [
+      "How long",
+      "What time",
+      "How many",
+      "How often"
+    ],
+    "answer": 3,
+    "explanation": "\"Once a week\" (haftada bir) sıklık bildirir. Sıklık sorusu \"How often\" ile kurulur."
+  },
+  {
+    "id": "ing-6-1-e19",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Students _____ go to school on Sundays.",
+    "choices": [
+      "doesn't",
+      "don't",
+      "aren't",
+      "isn't"
+    ],
+    "answer": 1,
+    "explanation": "\"Students\" çoğuldur; geniş zamanda olumsuz \"don't\" ile yapılır: Students don't go."
+  },
+  {
+    "id": "ing-6-1-e20",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My best friend _____ to school on foot.",
+    "choices": [
+      "goes",
+      "go",
+      "going",
+      "is go"
+    ],
+    "answer": 0,
+    "explanation": "\"My best friend\" tekildir (he/she); \"go\" fiili -es alır: goes."
+  },
+  {
+    "id": "ing-6-1-e21",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We have a ten-minute _____ between lessons.",
+    "choices": [
+      "exam",
+      "subject",
+      "club",
+      "break"
+    ],
+    "answer": 3,
+    "explanation": "Dersler arasındaki kısa dinlenme zamanına teneffüs (break) denir."
+  },
+  {
+    "id": "ing-6-1-e22",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "What does \"Be on time\" mean?",
+    "choices": [
+      "Erken git.",
+      "Geç kal.",
+      "Zamanında gel.",
+      "Acele etme."
+    ],
+    "answer": 2,
+    "explanation": "\"On time\" zamanında demektir. \"Be on time\" zamanında ol / gel anlamına gelir."
+  },
+  {
+    "id": "ing-6-1-e23",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Students should _____ their classroom clean.",
+    "choices": [
+      "take",
+      "keep",
+      "give",
+      "put"
+    ],
+    "answer": 1,
+    "explanation": "Bir yeri temiz tutmak \"keep ... clean\" diye söylenir."
+  },
+  {
+    "id": "ing-6-1-e24",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which one is a rule for the school bus?",
+    "choices": [
+      "Wear your seatbelt.",
+      "Stand up while the bus is moving.",
+      "Throw rubbish out of the window.",
+      "Shout at the driver."
+    ],
+    "answer": 0,
+    "explanation": "Okul servisinde emniyet kemeri takmak (wear your seatbelt) bir kuraldır. Diğerleri tehlikeli ya da kaba davranışlardır."
+  },
+  {
+    "id": "ing-6-1-e25",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tolga: What grade are you in? Sude: _____",
+    "choices": [
+      "I'm twelve years old.",
+      "I'm in Room 12.",
+      "I'm fine, thanks.",
+      "I'm in the sixth grade."
+    ],
+    "answer": 3,
+    "explanation": "\"What grade\" kaçıncı sınıf olduğunu sorar: I'm in the sixth grade."
+  },
+  {
+    "id": "ing-6-1-e26",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elif: I'm always tired in the morning. Can: You _____ go to bed early.",
+    "choices": [
+      "should",
+      "shouldn't",
+      "mustn't",
+      "don't"
+    ],
+    "answer": 0,
+    "explanation": "Tavsiye verirken \"should\" kullanılır. Sabah yorgun olan kişiye erken yatması önerilir."
+  },
+  {
+    "id": "ing-6-1-e27",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ozan gets up at 7:00 on school days, but at 10:00 at weekends. Which sentence is true?",
+    "choices": [
+      "He gets up earlier at weekends.",
+      "He gets up later at weekends.",
+      "He never gets up at 7:00.",
+      "He always gets up at 10:00."
+    ],
+    "answer": 1,
+    "explanation": "Hafta sonu 10:00'da, okul günlerinde 7:00'de kalkar; yani hafta sonu daha geç kalkar (later)."
+  },
+  {
+    "id": "ing-6-1-e28",
+    "unit": "ing-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The _____ rings at the end of the lesson.",
+    "choices": [
+      "board",
+      "book",
+      "bell",
+      "desk"
+    ],
+    "answer": 2,
+    "explanation": "Ders bitince zil (bell) çalar."
+  },
+  {
+    "id": "ing-6-2-e01",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Look! Ali _____ on the board.",
+    "choices": [
+      "writes",
+      "write",
+      "is writing",
+      "are writing"
+    ],
+    "answer": 2,
+    "explanation": "\"Look!\" şu an olan bir şeyi gösterir. Şimdiki zaman \"is + fiil-ing\" ile kurulur: is writing."
+  },
+  {
+    "id": "ing-6-2-e02",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Be quiet! The students _____ to the teacher now.",
+    "choices": [
+      "is listening",
+      "are listening",
+      "listen",
+      "listens"
+    ],
+    "answer": 1,
+    "explanation": "\"Now\" şimdiki zamanı gösterir; çoğul özneyle \"are + -ing\" kullanılır."
+  },
+  {
+    "id": "ing-6-2-e03",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I _____ my homework at the moment.",
+    "choices": [
+      "am doing",
+      "is doing",
+      "are doing",
+      "do"
+    ],
+    "answer": 0,
+    "explanation": "\"At the moment\" şu anda demektir. \"I\" ile \"am + -ing\" kullanılır: I am doing."
+  },
+  {
+    "id": "ing-6-2-e04",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ece isn't sleeping. She _____ a book.",
+    "choices": [
+      "reads",
+      "are reading",
+      "read",
+      "is reading"
+    ],
+    "answer": 3,
+    "explanation": "Cümle şu an olanı anlatır. \"She\" ile \"is + -ing\" kullanılır: She is reading."
+  },
+  {
+    "id": "ing-6-2-e05",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What _____ you doing now?",
+    "choices": [
+      "is",
+      "do",
+      "are",
+      "does"
+    ],
+    "answer": 2,
+    "explanation": "Şimdiki zaman sorusu \"are/is + özne + -ing\" ile kurulur: What are you doing?"
+  },
+  {
+    "id": "ing-6-2-e06",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "_____ Murat drawing a picture? — Yes, he is.",
+    "choices": [
+      "Are",
+      "Is",
+      "Does",
+      "Do"
+    ],
+    "answer": 1,
+    "explanation": "\"Murat\" he demektir. Şimdiki zaman sorusu \"Is\" ile başlar: Is Murat drawing?"
+  },
+  {
+    "id": "ing-6-2-e07",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Are they playing chess? — _____",
+    "choices": [
+      "No, they don't.",
+      "No, they isn't.",
+      "No, he isn't.",
+      "No, they aren't."
+    ],
+    "answer": 3,
+    "explanation": "\"Are they...?\" sorusuna olumsuz kısa cevap \"No, they aren't\" olur."
+  },
+  {
+    "id": "ing-6-2-e08",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the -ing form of \"write\"?",
+    "choices": [
+      "writing",
+      "writeing",
+      "writting",
+      "wrighting"
+    ],
+    "answer": 0,
+    "explanation": "Sessiz \"e\" ile biten fiillerde \"e\" düşer, -ing eklenir: write → writing."
+  },
+  {
+    "id": "ing-6-2-e09",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which spelling is correct?",
+    "choices": [
+      "running",
+      "runing",
+      "runnig",
+      "runeing"
+    ],
+    "answer": 0,
+    "explanation": "Tek heceli, sesli + sessiz ile biten fiillerde son harf ikilenir: run → running."
+  },
+  {
+    "id": "ing-6-2-e10",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the -ing form of \"make\"?",
+    "choices": [
+      "makeing",
+      "makking",
+      "making",
+      "maked"
+    ],
+    "answer": 2,
+    "explanation": "Sessiz \"e\" ile biten fiillerde \"e\" düşer: make → making."
+  },
+  {
+    "id": "ing-6-2-e11",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which time expression goes with the present continuous?",
+    "choices": [
+      "every day",
+      "right now",
+      "on Mondays",
+      "usually"
+    ],
+    "answer": 1,
+    "explanation": "\"Right now\" şu anda demektir ve şimdiki zamanla kullanılır. Diğerleri geniş zaman ifadeleridir."
+  },
+  {
+    "id": "ing-6-2-e12",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which present continuous sentence is correct?",
+    "choices": [
+      "They is cleaning the board now.",
+      "They cleaning the board now.",
+      "They are clean the board now.",
+      "They are cleaning the board now."
+    ],
+    "answer": 3,
+    "explanation": "Şimdiki zaman: özne + am/is/are + fiil-ing. \"They\" ile \"are cleaning\" olur."
+  },
+  {
+    "id": "ing-6-2-e13",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which one is NOT a present continuous sentence?",
+    "choices": [
+      "We play football on Fridays.",
+      "We are playing football now.",
+      "She is sitting next to me.",
+      "They are writing a story."
+    ],
+    "answer": 0,
+    "explanation": "\"We play football on Fridays\" bir alışkanlığı anlatır, geniş zamandır. Diğerleri \"am/is/are + -ing\" içerir."
+  },
+  {
+    "id": "ing-6-2-e14",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Selin usually _____ to school, but today she is going by car.",
+    "choices": [
+      "is walking",
+      "walk",
+      "walking",
+      "walks"
+    ],
+    "answer": 3,
+    "explanation": "\"Usually\" alışkanlık bildirir ve geniş zamanla kullanılır: She usually walks."
+  },
+  {
+    "id": "ing-6-2-e15",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Today we _____ a film in English class. We don't usually watch films.",
+    "choices": [
+      "watch",
+      "are watching",
+      "watches",
+      "is watching"
+    ],
+    "answer": 1,
+    "explanation": "\"Today\" ile bugüne özgü, şu an olan bir durum anlatılıyor; \"we\" ile \"are watching\" kullanılır."
+  },
+  {
+    "id": "ing-6-2-e16",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali isn't paying attention. He _____ out of the window.",
+    "choices": [
+      "looks",
+      "look",
+      "is looking",
+      "are looking"
+    ],
+    "answer": 2,
+    "explanation": "Şu an olan eylem şimdiki zamanla anlatılır: He is looking out of the window."
+  },
+  {
+    "id": "ing-6-2-e17",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Listen! Somebody _____ at the door.",
+    "choices": [
+      "knocks",
+      "knock",
+      "are knocking",
+      "is knocking"
+    ],
+    "answer": 3,
+    "explanation": "\"Listen!\" şu anı gösterir. \"Somebody\" tekildir: is knocking."
+  },
+  {
+    "id": "ing-6-2-e18",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "We _____ in the classroom now. We're having lunch in the canteen.",
+    "choices": [
+      "aren't sitting",
+      "don't sit",
+      "isn't sitting",
+      "not sitting"
+    ],
+    "answer": 0,
+    "explanation": "Şimdiki zamanın olumsuzu \"am not / isn't / aren't + -ing\" ile yapılır. \"We\" ile \"aren't sitting\" olur."
+  },
+  {
+    "id": "ing-6-2-e19",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mr. Yılmaz is our Science teacher. He _____ an experiment now.",
+    "choices": [
+      "does",
+      "is doing",
+      "are doing",
+      "do"
+    ],
+    "answer": 1,
+    "explanation": "\"Now\" şimdiki zamanı gösterir: He is doing an experiment."
+  },
+  {
+    "id": "ing-6-2-e20",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We use a _____ to stick paper.",
+    "choices": [
+      "ruler",
+      "sharpener",
+      "glue stick",
+      "eraser"
+    ],
+    "answer": 2,
+    "explanation": "Kâğıt yapıştırmak için yapıştırıcı (glue stick) kullanılır."
+  },
+  {
+    "id": "ing-6-2-e21",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The teacher writes on the _____ with a marker.",
+    "choices": [
+      "whiteboard",
+      "map",
+      "window",
+      "door"
+    ],
+    "answer": 0,
+    "explanation": "Öğretmen tahtaya (whiteboard) kalemle (marker) yazar."
+  },
+  {
+    "id": "ing-6-2-e22",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The teacher turns on the _____ to show a video.",
+    "choices": [
+      "calculator",
+      "sharpener",
+      "projector",
+      "dictionary"
+    ],
+    "answer": 2,
+    "explanation": "Video göstermek için projeksiyon cihazı (projector) açılır."
+  },
+  {
+    "id": "ing-6-2-e23",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I don't know this word. I'll look it up in the _____.",
+    "choices": [
+      "atlas",
+      "dictionary",
+      "calculator",
+      "diary"
+    ],
+    "answer": 1,
+    "explanation": "Bilmediğimiz kelimeye sözlükte (dictionary) bakarız. Atlas haritalar kitabıdır."
+  },
+  {
+    "id": "ing-6-2-e24",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Student: I'm sorry, I didn't do my homework. Teacher: _____",
+    "choices": [
+      "Nice to meet you.",
+      "Yes, you can go out.",
+      "It's on page ten.",
+      "OK, but please do it for tomorrow."
+    ],
+    "answer": 3,
+    "explanation": "Öğrenci özür diliyor; öğretmen ödevi yarına yapmasını ister."
+  },
+  {
+    "id": "ing-6-2-e25",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Student: _____ I open the window? It's hot in here. Teacher: Of course.",
+    "choices": [
+      "Do",
+      "Can",
+      "Am",
+      "Does"
+    ],
+    "answer": 1,
+    "explanation": "İzin isterken \"Can I...?\" kalıbı kullanılır: Can I open the window?"
+  },
+  {
+    "id": "ing-6-2-e26",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Student: Can I borrow your eraser? Friend: _____",
+    "choices": [
+      "You're welcome.",
+      "Yes, I am.",
+      "Sure, here you are.",
+      "Thank you very much."
+    ],
+    "answer": 2,
+    "explanation": "Bir şey verirken \"Sure, here you are\" (Tabii, buyur) denir."
+  },
+  {
+    "id": "ing-6-2-e27",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Friend: Thank you for your help. You: _____",
+    "choices": [
+      "You're welcome.",
+      "Here you are.",
+      "Excuse me.",
+      "I'm sorry."
+    ],
+    "answer": 0,
+    "explanation": "Teşekküre \"You're welcome\" (Rica ederim) diye karşılık verilir."
+  },
+  {
+    "id": "ing-6-2-e28",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "You want to ask your teacher a question. You raise your hand and say: _____",
+    "choices": [
+      "You're welcome.",
+      "Goodbye, teacher.",
+      "Here you are.",
+      "Excuse me, teacher."
+    ],
+    "answer": 3,
+    "explanation": "Birinin dikkatini kibarca çekmek için \"Excuse me\" (Affedersiniz) denir."
+  },
+  {
+    "id": "ing-6-2-e29",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Teacher: Why are you laughing, Can? Can: _____",
+    "choices": [
+      "Because Mert is telling a joke.",
+      "Because I'm very tired.",
+      "Because we have a test.",
+      "Because my head hurts."
+    ],
+    "answer": 0,
+    "explanation": "Gülmenin sebebi komik bir şey olmalıdır: Mert fıkra anlatıyor (telling a joke)."
+  },
+  {
+    "id": "ing-6-2-e30",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What does \"Work in pairs\" mean?",
+    "choices": [
+      "Grup olarak çalışın.",
+      "İkişerli çalışın.",
+      "Tek başınıza çalışın.",
+      "Evde çalışın."
+    ],
+    "answer": 1,
+    "explanation": "\"Pair\" çift demektir. \"Work in pairs\" ikişerli çalışın anlamına gelir."
+  },
+  {
+    "id": "ing-6-2-e31",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What does \"Hand in your homework\" mean?",
+    "choices": [
+      "Ödevini bitir.",
+      "Ödevini unut.",
+      "Ödevini kontrol et.",
+      "Ödevini teslim et."
+    ],
+    "answer": 3,
+    "explanation": "\"Hand in\" teslim etmek demektir."
+  },
+  {
+    "id": "ing-6-2-e32",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Teacher: _____ your books. We are starting the lesson.",
+    "choices": [
+      "Close",
+      "Lose",
+      "Open",
+      "Forget"
+    ],
+    "answer": 2,
+    "explanation": "Derse başlarken kitaplar açılır: Open your books."
+  },
+  {
+    "id": "ing-6-2-e33",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A student asks \"Can you speak louder, please?\". What does the student want?",
+    "choices": [
+      "Daha yavaş konuşulmasını",
+      "Sessiz olunmasını",
+      "Daha yüksek sesle konuşulmasını",
+      "Pencerenin açılmasını"
+    ],
+    "answer": 2,
+    "explanation": "\"Louder\" daha yüksek sesle demektir. Öğrenci duyamadığı için daha yüksek sesle konuşulmasını istiyor."
+  },
+  {
+    "id": "ing-6-2-e34",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "What is the -ing form of \"sit\"?",
+    "choices": [
+      "sitting",
+      "siting",
+      "sitteing",
+      "sitted"
+    ],
+    "answer": 0,
+    "explanation": "Tek heceli, sesli + sessiz ile biten fiillerde son harf ikilenir: sit → sitting."
+  },
+  {
+    "id": "ing-6-2-e35",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Look at Hakan! He _____ his hand. He wants to answer the question.",
+    "choices": [
+      "raises",
+      "is raising",
+      "raise",
+      "are raising"
+    ],
+    "answer": 1,
+    "explanation": "\"Look!\" şu an olanı gösterir. \"He\" ile \"is + -ing\" kullanılır: is raising."
+  },
+  {
+    "id": "ing-6-2-e36",
+    "unit": "ing-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zeynep has an exam tomorrow. She is _____ for it now.",
+    "choices": [
+      "studies",
+      "study",
+      "studied",
+      "studying"
+    ],
+    "answer": 3,
+    "explanation": "\"Is\" ile şimdiki zaman kurulur; fiil -ing alır: is studying."
+  },
+  {
+    "id": "ing-6-3-e01",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I have a stomachache. I _____ eat too much chocolate.",
+    "choices": [
+      "should",
+      "must",
+      "can",
+      "shouldn't"
+    ],
+    "answer": 3,
+    "explanation": "Midesi ağrıyan birine çok çikolata yememesi tavsiye edilir: shouldn't."
+  },
+  {
+    "id": "ing-6-3-e02",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I have a fever. I should _____.",
+    "choices": [
+      "see a doctor",
+      "play outside",
+      "eat ice cream",
+      "go swimming"
+    ],
+    "answer": 0,
+    "explanation": "Ateşi (fever) olan kişi doktora gitmelidir: see a doctor."
+  },
+  {
+    "id": "ing-6-3-e03",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I have a sore throat. I should drink _____.",
+    "choices": [
+      "cold cola",
+      "iced water",
+      "warm tea with honey",
+      "a milkshake"
+    ],
+    "answer": 2,
+    "explanation": "Boğaz ağrısında (sore throat) ılık, ballı çay iyi gelir; soğuk içecekler iyi gelmez."
+  },
+  {
+    "id": "ing-6-3-e04",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which one is a health problem?",
+    "choices": [
+      "A cousin",
+      "A cough",
+      "A kitchen",
+      "A coat"
+    ],
+    "answer": 1,
+    "explanation": "\"Cough\" öksürük demektir, bir sağlık sorunudur."
+  },
+  {
+    "id": "ing-6-3-e05",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doctor: What's the matter? Boy: _____",
+    "choices": [
+      "I'm twelve.",
+      "It's Monday.",
+      "I like music.",
+      "I have a headache."
+    ],
+    "answer": 3,
+    "explanation": "\"What's the matter?\" (Neyin var?) sorusuna bir sorun söyleyerek cevap verilir: I have a headache."
+  },
+  {
+    "id": "ing-6-3-e06",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ayşe: I have a backache. Ali: _____",
+    "choices": [
+      "You should rest.",
+      "You should carry a heavy bag.",
+      "You should lift heavy boxes.",
+      "You should sit for hours."
+    ],
+    "answer": 0,
+    "explanation": "Sırt ağrısı (backache) olan birine dinlenmesi (rest) tavsiye edilir."
+  },
+  {
+    "id": "ing-6-3-e07",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tomorrow is my birthday party. I feel very _____.",
+    "choices": [
+      "bored",
+      "tired",
+      "excited",
+      "angry"
+    ],
+    "answer": 2,
+    "explanation": "Yaklaşan güzel bir olay için heyecan duyarız: excited."
+  },
+  {
+    "id": "ing-6-3-e08",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "There's a big dog in front of the little boy. He is _____.",
+    "choices": [
+      "happy",
+      "scared",
+      "bored",
+      "hungry"
+    ],
+    "answer": 1,
+    "explanation": "Büyük bir köpek küçük çocuğu korkutur: scared (korkmuş)."
+  },
+  {
+    "id": "ing-6-3-e09",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I have nothing to do. I'm _____.",
+    "choices": [
+      "excited",
+      "scared",
+      "bored",
+      "surprised"
+    ],
+    "answer": 2,
+    "explanation": "Yapacak bir şeyi olmayan kişi sıkılır: bored."
+  },
+  {
+    "id": "ing-6-3-e10",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I'm _____. I want to eat something.",
+    "choices": [
+      "thirsty",
+      "hungry",
+      "sleepy",
+      "angry"
+    ],
+    "answer": 1,
+    "explanation": "Yemek yemek isteyen kişi açtır: hungry. Thirsty susamış demektir."
+  },
+  {
+    "id": "ing-6-3-e11",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I worked all day. I'm very _____.",
+    "choices": [
+      "tired",
+      "surprised",
+      "scared",
+      "bored"
+    ],
+    "answer": 0,
+    "explanation": "Bütün gün çalışan kişi yorgun olur: tired."
+  },
+  {
+    "id": "ing-6-3-e12",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kaan is interested _____ science.",
+    "choices": [
+      "at",
+      "on",
+      "of",
+      "in"
+    ],
+    "answer": 3,
+    "explanation": "\"Interested\" kelimesi \"in\" ile kullanılır: interested in science."
+  },
+  {
+    "id": "ing-6-3-e13",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "My sister is fond _____ animals.",
+    "choices": [
+      "in",
+      "at",
+      "of",
+      "on"
+    ],
+    "answer": 2,
+    "explanation": "\"Fond\" kelimesi \"of\" ile kullanılır: fond of animals (hayvanlara düşkün)."
+  },
+  {
+    "id": "ing-6-3-e14",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "I'm crazy _____ football.",
+    "choices": [
+      "at",
+      "about",
+      "in",
+      "of"
+    ],
+    "answer": 1,
+    "explanation": "\"Crazy\" bir şeye bayılmak anlamında \"about\" ile kullanılır: crazy about football."
+  },
+  {
+    "id": "ing-6-3-e15",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Melis likes _____ photos of nature.",
+    "choices": [
+      "take",
+      "takes",
+      "took",
+      "taking"
+    ],
+    "answer": 3,
+    "explanation": "\"Like\" fiilinden sonra fiil -ing alır: likes taking photos."
+  },
+  {
+    "id": "ing-6-3-e16",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doruk: What are your hobbies? Zeynep: _____",
+    "choices": [
+      "I like painting and singing.",
+      "I'm in the sixth grade.",
+      "I have a cold.",
+      "I'm from Bursa."
+    ],
+    "answer": 0,
+    "explanation": "\"Hobbies\" hobiler demektir. Cevap boş zaman etkinliklerini söyler."
+  },
+  {
+    "id": "ing-6-3-e17",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Arda's hobby is collecting stamps. He is a stamp _____.",
+    "choices": [
+      "seller",
+      "collector",
+      "maker",
+      "writer"
+    ],
+    "answer": 1,
+    "explanation": "Pul biriktiren kişiye pul koleksiyoncusu (stamp collector) denir."
+  },
+  {
+    "id": "ing-6-3-e18",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Deniz always helps other people. She is _____.",
+    "choices": [
+      "helpful",
+      "lazy",
+      "rude",
+      "selfish"
+    ],
+    "answer": 0,
+    "explanation": "Başkalarına hep yardım eden kişi yardımseverdir: helpful."
+  },
+  {
+    "id": "ing-6-3-e19",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Emre never does his homework and sleeps all day. He is _____.",
+    "choices": [
+      "hardworking",
+      "clever",
+      "friendly",
+      "lazy"
+    ],
+    "answer": 3,
+    "explanation": "Ödev yapmayan ve bütün gün uyuyan kişi tembeldir: lazy."
+  },
+  {
+    "id": "ing-6-3-e20",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My friend talks to everyone and makes new friends easily. He is _____.",
+    "choices": [
+      "shy",
+      "lazy",
+      "friendly",
+      "rude"
+    ],
+    "answer": 2,
+    "explanation": "Herkesle konuşup kolay arkadaş edinen kişi arkadaş canlısıdır: friendly."
+  },
+  {
+    "id": "ing-6-3-e21",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Selin doesn't like talking to new people. She is _____.",
+    "choices": [
+      "outgoing",
+      "talkative",
+      "funny",
+      "shy"
+    ],
+    "answer": 3,
+    "explanation": "Yeni insanlarla konuşmayı sevmeyen kişi utangaçtır: shy. Outgoing dışa dönük demektir."
+  },
+  {
+    "id": "ing-6-3-e22",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I can't stand loud music.\" What does it mean?",
+    "choices": [
+      "Yüksek sesli müziğe dayanamam.",
+      "Yüksek sesli müziği severim.",
+      "Yüksek sesli müzik çalamam.",
+      "Yüksek sesli müziği ayakta dinlerim."
+    ],
+    "answer": 0,
+    "explanation": "\"Can't stand\" bir şeye katlanamamak, hiç sevmemek demektir."
+  },
+  {
+    "id": "ing-6-3-e23",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Nil: I'm thirsty. Efe: _____",
+    "choices": [
+      "Go to bed.",
+      "Eat some bread.",
+      "Have some water.",
+      "Put on your coat."
+    ],
+    "answer": 2,
+    "explanation": "\"Thirsty\" susamış demektir. Susayan kişiye su içmesi önerilir."
+  },
+  {
+    "id": "ing-6-3-e24",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bora: I've got a cold. Lale: Get well _____!",
+    "choices": [
+      "now",
+      "soon",
+      "late",
+      "good"
+    ],
+    "answer": 1,
+    "explanation": "Hasta birine \"Get well soon!\" (Geçmiş olsun, çabuk iyileş!) denir."
+  },
+  {
+    "id": "ing-6-3-e25",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which advice is good for someone with the flu?",
+    "choices": [
+      "Go to school and play football.",
+      "Eat ice cream and drink cold drinks.",
+      "Stay in bed and drink a lot of water.",
+      "Sleep less and work more."
+    ],
+    "answer": 2,
+    "explanation": "Grip (flu) olan kişi dinlenmeli ve bol sıvı almalıdır."
+  },
+  {
+    "id": "ing-6-3-e26",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Why do we use \"should\"?",
+    "choices": [
+      "Tavsiye vermek için",
+      "Geçmişi anlatmak için",
+      "Yetenek belirtmek için",
+      "Karşılaştırma yapmak için"
+    ],
+    "answer": 0,
+    "explanation": "\"Should\" tavsiye (öğüt) vermek için kullanılır: You should rest."
+  },
+  {
+    "id": "ing-6-3-e27",
+    "unit": "ing-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Does your sister like riding horses? — Yes, she _____.",
+    "choices": [
+      "is",
+      "does",
+      "do",
+      "likes"
+    ],
+    "answer": 1,
+    "explanation": "\"Does\" ile sorulan soruya kısa cevap \"Yes, she does\" olur."
+  },
+  {
+    "id": "ing-6-4-e01",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We cook meals in the _____.",
+    "choices": [
+      "kitchen",
+      "bathroom",
+      "bedroom",
+      "garage"
+    ],
+    "answer": 0,
+    "explanation": "Yemek mutfakta (kitchen) pişirilir."
+  },
+  {
+    "id": "ing-6-4-e02",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We have a shower in the _____.",
+    "choices": [
+      "living room",
+      "kitchen",
+      "bathroom",
+      "garden"
+    ],
+    "answer": 2,
+    "explanation": "Duş banyoda (bathroom) alınır."
+  },
+  {
+    "id": "ing-6-4-e03",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We park the car in the _____.",
+    "choices": [
+      "balcony",
+      "attic",
+      "hall",
+      "garage"
+    ],
+    "answer": 3,
+    "explanation": "Araba garajda (garage) durur. Attic çatı katı, hall giriş holüdür."
+  },
+  {
+    "id": "ing-6-4-e04",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We watch TV and sit on the sofa in the _____.",
+    "choices": [
+      "bathroom",
+      "living room",
+      "garage",
+      "balcony"
+    ],
+    "answer": 1,
+    "explanation": "Oturma odasına \"living room\" denir; televizyon ve kanepe genellikle oradadır."
+  },
+  {
+    "id": "ing-6-4-e05",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I _____ my homework yesterday.",
+    "choices": [
+      "do",
+      "does",
+      "did",
+      "doing"
+    ],
+    "answer": 2,
+    "explanation": "\"Yesterday\" geçmiş zamanı gösterir. \"Do\" fiilinin geçmiş hâli \"did\" olur."
+  },
+  {
+    "id": "ing-6-4-e06",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We _____ a cake for Mum's birthday last week.",
+    "choices": [
+      "make",
+      "makes",
+      "making",
+      "made"
+    ],
+    "answer": 3,
+    "explanation": "\"Last week\" geçmiş zamandır. \"Make\" düzensiz fiildir; geçmiş hâli \"made\" olur."
+  },
+  {
+    "id": "ing-6-4-e07",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My grandmother _____ a delicious soup last night.",
+    "choices": [
+      "cooks",
+      "cooked",
+      "cook",
+      "cooking"
+    ],
+    "answer": 1,
+    "explanation": "\"Last night\" geçmişi gösterir. Düzenli fiiller -ed alır: cooked."
+  },
+  {
+    "id": "ing-6-4-e08",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "They _____ at home last weekend.",
+    "choices": [
+      "were",
+      "was",
+      "are",
+      "is"
+    ],
+    "answer": 0,
+    "explanation": "Geçmiş zamanda \"they\" ile \"were\" kullanılır."
+  },
+  {
+    "id": "ing-6-4-e09",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I _____ at the cinema yesterday.",
+    "choices": [
+      "were",
+      "am",
+      "was",
+      "be"
+    ],
+    "answer": 2,
+    "explanation": "Geçmiş zamanda \"I\" ile \"was\" kullanılır."
+  },
+  {
+    "id": "ing-6-4-e10",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My sister _____ the dishes after dinner yesterday.",
+    "choices": [
+      "washes",
+      "washed",
+      "wash",
+      "washing"
+    ],
+    "answer": 1,
+    "explanation": "\"Yesterday\" geçmişi gösterir: washed."
+  },
+  {
+    "id": "ing-6-4-e11",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Did you clean your room? — Yes, I _____.",
+    "choices": [
+      "do",
+      "was",
+      "am",
+      "did"
+    ],
+    "answer": 3,
+    "explanation": "\"Did\" ile sorulan soruya kısa cevap \"Yes, I did\" olur."
+  },
+  {
+    "id": "ing-6-4-e12",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "We didn't _____ to the park yesterday. It was rainy.",
+    "choices": [
+      "go",
+      "went",
+      "goes",
+      "going"
+    ],
+    "answer": 0,
+    "explanation": "\"Didn't\" dan sonra fiil yalın hâlde kullanılır: didn't go."
+  },
+  {
+    "id": "ing-6-4-e13",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pick the correct past sentence.",
+    "choices": [
+      "She didn't watch TV last night.",
+      "She didn't watched TV last night.",
+      "She don't watch TV last night.",
+      "She not watched TV last night."
+    ],
+    "answer": 0,
+    "explanation": "Geçmiş zamanın olumsuzunda \"didn't\" + yalın fiil kullanılır: didn't watch."
+  },
+  {
+    "id": "ing-6-4-e14",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the past form of \"study\"?",
+    "choices": [
+      "studyed",
+      "studid",
+      "studied",
+      "studed"
+    ],
+    "answer": 2,
+    "explanation": "Sessiz harf + y ile biten fiillerde y düşer, -ied gelir: study → studied."
+  },
+  {
+    "id": "ing-6-4-e15",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the past form of \"stop\"?",
+    "choices": [
+      "stoped",
+      "stopt",
+      "stopping",
+      "stopped"
+    ],
+    "answer": 3,
+    "explanation": "Tek heceli, sesli + sessiz ile biten fiillerde son harf ikilenir: stop → stopped."
+  },
+  {
+    "id": "ing-6-4-e16",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What is the past simple form of \"write\"?",
+    "choices": [
+      "writed",
+      "wrote",
+      "written",
+      "writes"
+    ],
+    "answer": 1,
+    "explanation": "\"Write\" düzensiz bir fiildir: write → wrote. \"Written\" üçüncü hâlidir."
+  },
+  {
+    "id": "ing-6-4-e17",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the past form of \"sleep\"?",
+    "choices": [
+      "sleeped",
+      "sleept",
+      "sleeps",
+      "slept"
+    ],
+    "answer": 3,
+    "explanation": "\"Sleep\" düzensiz bir fiildir: sleep → slept."
+  },
+  {
+    "id": "ing-6-4-e18",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which time expression is about the past?",
+    "choices": [
+      "last week",
+      "tomorrow",
+      "next year",
+      "now"
+    ],
+    "answer": 0,
+    "explanation": "\"Last week\" (geçen hafta) geçmişi gösterir. Tomorrow ve next year gelecek, now şimdiki zamandır."
+  },
+  {
+    "id": "ing-6-4-e19",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mina: What did you do last weekend? Kerem: _____",
+    "choices": [
+      "I visit my aunt every Sunday.",
+      "I visited my aunt.",
+      "I will visit my aunt.",
+      "I'm visiting my aunt."
+    ],
+    "answer": 1,
+    "explanation": "Soru geçmiş zamanla sorulmuş (did); cevap da geçmiş zamanda olmalıdır: I visited."
+  },
+  {
+    "id": "ing-6-4-e20",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pelin: When did you move to this house? Umut: _____",
+    "choices": [
+      "Next month.",
+      "Every day.",
+      "Two years ago.",
+      "At the moment."
+    ],
+    "answer": 2,
+    "explanation": "\"When did...?\" geçmişteki zamanı sorar. \"Ago\" (önce) geçmişi gösterir."
+  },
+  {
+    "id": "ing-6-4-e21",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "We celebrated my grandparents' 50th wedding _____ last month.",
+    "choices": [
+      "anniversary",
+      "birthday",
+      "holiday",
+      "festival"
+    ],
+    "answer": 0,
+    "explanation": "Evlilik yıl dönümüne \"wedding anniversary\" denir."
+  },
+  {
+    "id": "ing-6-4-e22",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yesterday I _____ the laundry and hung the clothes outside.",
+    "choices": [
+      "made",
+      "took",
+      "set",
+      "did"
+    ],
+    "answer": 3,
+    "explanation": "Çamaşır yıkamak İngilizcede \"do the laundry\" diye söylenir; geçmişi \"did\" olur."
+  },
+  {
+    "id": "ing-6-4-e23",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Who _____ dinner last night? — My father did.",
+    "choices": [
+      "cooks",
+      "cook",
+      "cooked",
+      "does cook"
+    ],
+    "answer": 2,
+    "explanation": "\"Last night\" geçmişi gösterir; \"Who\" özne sorusunda fiil geçmiş hâlde gelir: Who cooked?"
+  },
+  {
+    "id": "ing-6-4-e24",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Last summer we _____ in a small house near the sea.",
+    "choices": [
+      "stay",
+      "stayed",
+      "stays",
+      "staying"
+    ],
+    "answer": 1,
+    "explanation": "\"Last summer\" geçmiş zamandır: stayed."
+  },
+  {
+    "id": "ing-6-4-e25",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The cat is _____ the sofa. (Kedi koltuğun üstünde.)",
+    "choices": [
+      "under",
+      "in",
+      "on",
+      "behind"
+    ],
+    "answer": 2,
+    "explanation": "\"On\" üstünde demektir: on the sofa."
+  },
+  {
+    "id": "ing-6-4-e26",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "My bedroom is upstairs. I go _____ the stairs to my room.",
+    "choices": [
+      "down",
+      "in",
+      "out",
+      "up"
+    ],
+    "answer": 3,
+    "explanation": "Üst kattaki odaya merdiveni çıkarak gideriz: go up the stairs."
+  },
+  {
+    "id": "ing-6-4-e27",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Was your mother at work yesterday? — Yes, she _____.",
+    "choices": [
+      "was",
+      "were",
+      "did",
+      "is"
+    ],
+    "answer": 0,
+    "explanation": "\"Was\" ile sorulan soruya kısa cevap \"Yes, she was\" olur."
+  },
+  {
+    "id": "ing-6-4-e28",
+    "unit": "ing-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "There _____ a big table in our old kitchen.",
+    "choices": [
+      "were",
+      "was",
+      "did",
+      "had"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte tekil bir şeyin varlığı \"there was\" ile anlatılır."
+  },
+  {
+    "id": "ing-6-5-e01",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A bicycle is _____ than a car.",
+    "choices": [
+      "slow",
+      "more slow",
+      "slower",
+      "slowest"
+    ],
+    "answer": 2,
+    "explanation": "Kısa sıfatlar -er alır: slow → slower. Bisiklet arabadan daha yavaştır."
+  },
+  {
+    "id": "ing-6-5-e02",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "This street has a lot of cars. It is _____ than that street.",
+    "choices": [
+      "busier",
+      "busyer",
+      "more busy",
+      "busiest"
+    ],
+    "answer": 0,
+    "explanation": "-y ile biten sıfatlarda y düşer, -ier gelir: busy → busier."
+  },
+  {
+    "id": "ing-6-5-e03",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mount Ağrı is _____ than Mount Erciyes.",
+    "choices": [
+      "high",
+      "highest",
+      "more high",
+      "higher"
+    ],
+    "answer": 3,
+    "explanation": "Ağrı Dağı (5137 m), Erciyes Dağı'ndan (3917 m) daha yüksektir: higher."
+  },
+  {
+    "id": "ing-6-5-e04",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A plane is _____ than a train.",
+    "choices": [
+      "fast",
+      "faster",
+      "fastest",
+      "more fast"
+    ],
+    "answer": 1,
+    "explanation": "Kısa sıfatlar -er alır: fast → faster."
+  },
+  {
+    "id": "ing-6-5-e05",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which comparison sentence is correct?",
+    "choices": [
+      "My town is safer than the city.",
+      "My town is more safe than the city.",
+      "My town is safest than the city.",
+      "My town is safer then the city."
+    ],
+    "answer": 0,
+    "explanation": "\"Safe\" kısa sıfattır: safer. Karşılaştırmada \"then\" değil \"than\" kullanılır."
+  },
+  {
+    "id": "ing-6-5-e06",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the comparative form of \"beautiful\"?",
+    "choices": [
+      "beautifuller",
+      "most beautiful",
+      "more beautiful",
+      "beautifulier"
+    ],
+    "answer": 2,
+    "explanation": "Uzun sıfatlar \"more\" ile karşılaştırılır: more beautiful."
+  },
+  {
+    "id": "ing-6-5-e07",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the comparative form of \"hot\"?",
+    "choices": [
+      "hoter",
+      "more hot",
+      "hottest",
+      "hotter"
+    ],
+    "answer": 3,
+    "explanation": "Sesli + sessiz ile biten kısa sıfatlarda son harf ikilenir: hot → hotter."
+  },
+  {
+    "id": "ing-6-5-e08",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "There _____ any hospitals in our village.",
+    "choices": [
+      "isn't",
+      "aren't",
+      "is",
+      "are"
+    ],
+    "answer": 1,
+    "explanation": "Çoğul isimle olumsuz cümle \"there aren't any\" ile kurulur."
+  },
+  {
+    "id": "ing-6-5-e09",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "_____ there any cafés near your house? — Yes, there are.",
+    "choices": [
+      "Is",
+      "Do",
+      "Are",
+      "Does"
+    ],
+    "answer": 2,
+    "explanation": "Çoğul isimle soru \"Are there any...?\" diye kurulur."
+  },
+  {
+    "id": "ing-6-5-e10",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "There is _____ old library in my town.",
+    "choices": [
+      "a",
+      "some",
+      "many",
+      "an"
+    ],
+    "answer": 3,
+    "explanation": "\"Old\" sesli harfle başladığı için \"an\" kullanılır: an old library."
+  },
+  {
+    "id": "ing-6-5-e11",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A customer asks \"Can I try it on?\". What does the customer want to do?",
+    "choices": [
+      "Giysiyi iade etmek",
+      "Giysiyi denemek",
+      "Fiyatı sormak",
+      "Para üstünü almak"
+    ],
+    "answer": 1,
+    "explanation": "\"Try on\" bir giysiyi denemek demektir."
+  },
+  {
+    "id": "ing-6-5-e12",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Shop assistant: Can I help you? Customer: _____",
+    "choices": [
+      "Yes, I'm looking for a jacket.",
+      "Yes, it's on the left.",
+      "No, it's cheap.",
+      "Here's your change."
+    ],
+    "answer": 0,
+    "explanation": "Satıcının \"Yardım edebilir miyim?\" sorusuna müşteri ne aradığını söyler."
+  },
+  {
+    "id": "ing-6-5-e13",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Customer: _____ are these shoes? Shop assistant: They're 500 liras.",
+    "choices": [
+      "How many",
+      "How much",
+      "What time",
+      "Where"
+    ],
+    "answer": 1,
+    "explanation": "Fiyat sorarken \"How much\" kullanılır."
+  },
+  {
+    "id": "ing-6-5-e14",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "A _____ delivers letters and parcels.",
+    "choices": [
+      "postman",
+      "waiter",
+      "pilot",
+      "farmer"
+    ],
+    "answer": 0,
+    "explanation": "Mektup ve kolileri postacı (postman) getirir."
+  },
+  {
+    "id": "ing-6-5-e15",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "A _____ cuts and styles hair.",
+    "choices": [
+      "dentist",
+      "plumber",
+      "mechanic",
+      "hairdresser"
+    ],
+    "answer": 3,
+    "explanation": "Saç kesen kişi kuaför ya da berberdir: hairdresser."
+  },
+  {
+    "id": "ing-6-5-e16",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "A _____ sells medicine at a pharmacy.",
+    "choices": [
+      "butcher",
+      "vet",
+      "pharmacist",
+      "pilot"
+    ],
+    "answer": 2,
+    "explanation": "Eczanede ilaç veren kişi eczacıdır: pharmacist."
+  },
+  {
+    "id": "ing-6-5-e17",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which phrase means \"trafik sıkışıklığı\"?",
+    "choices": [
+      "Traffic light",
+      "Traffic jam",
+      "Car park",
+      "Crossroads"
+    ],
+    "answer": 1,
+    "explanation": "\"Traffic jam\" trafik sıkışıklığıdır. Traffic light trafik ışığı, crossroads kavşaktır."
+  },
+  {
+    "id": "ing-6-5-e18",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kemal's flat is 80 m². Aylin's flat is 120 m². Which sentence is true?",
+    "choices": [
+      "Kemal's flat is bigger than Aylin's.",
+      "Aylin's flat is smaller than Kemal's.",
+      "Kemal's flat is as big as Aylin's.",
+      "Aylin's flat is bigger than Kemal's."
+    ],
+    "answer": 3,
+    "explanation": "120 m², 80 m²'den büyüktür; bu yüzden Aylin'in dairesi daha büyüktür."
+  },
+  {
+    "id": "ing-6-5-e19",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The red bag is 300 liras and the blue bag is 450 liras. The red bag is _____ than the blue one.",
+    "choices": [
+      "more expensive",
+      "cheapest",
+      "cheaper",
+      "more cheap"
+    ],
+    "answer": 2,
+    "explanation": "300 lira, 450 liradan azdır; kırmızı çanta daha ucuzdur: cheaper."
+  },
+  {
+    "id": "ing-6-5-e20",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "There aren't many shops here, _____ there is a big supermarket.",
+    "choices": [
+      "but",
+      "and",
+      "so",
+      "because"
+    ],
+    "answer": 0,
+    "explanation": "İki zıt düşünceyi \"but\" (ama) bağlar."
+  },
+  {
+    "id": "ing-6-5-e21",
+    "unit": "ing-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "A: Where do you live? B: I live in a flat _____ the city centre.",
+    "choices": [
+      "on",
+      "at",
+      "in",
+      "under"
+    ],
+    "answer": 2,
+    "explanation": "Şehir merkezi gibi alanlarla \"in\" kullanılır: in the city centre."
+  },
+  {
+    "id": "ing-6-6-e01",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "_____ is the capital city of Türkiye.",
+    "choices": [
+      "İstanbul",
+      "İzmir",
+      "Bursa",
+      "Ankara"
+    ],
+    "answer": 3,
+    "explanation": "Türkiye'nin başkenti Ankara'dır."
+  },
+  {
+    "id": "ing-6-6-e02",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Madrid is the capital city of _____.",
+    "choices": [
+      "Italy",
+      "Spain",
+      "Portugal",
+      "Mexico"
+    ],
+    "answer": 1,
+    "explanation": "Madrid, İspanya'nın (Spain) başkentidir."
+  },
+  {
+    "id": "ing-6-6-e03",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Berlin is the capital city of _____.",
+    "choices": [
+      "Germany",
+      "Austria",
+      "France",
+      "Poland"
+    ],
+    "answer": 0,
+    "explanation": "Berlin, Almanya'nın (Germany) başkentidir."
+  },
+  {
+    "id": "ing-6-6-e04",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tokyo is the capital city of _____.",
+    "choices": [
+      "China",
+      "India",
+      "Japan",
+      "Thailand"
+    ],
+    "answer": 2,
+    "explanation": "Tokyo, Japonya'nın (Japan) başkentidir."
+  },
+  {
+    "id": "ing-6-6-e05",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "People in Brazil speak _____.",
+    "choices": [
+      "Portuguese",
+      "Spanish",
+      "Brazilian",
+      "English"
+    ],
+    "answer": 0,
+    "explanation": "Brezilya'da Portekizce (Portuguese) konuşulur. \"Brazilian\" bir dil değil, milliyettir."
+  },
+  {
+    "id": "ing-6-6-e06",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "People in Egypt mainly speak _____.",
+    "choices": [
+      "Egyptian",
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "answer": 1,
+    "explanation": "Mısır'da (Egypt) Arapça (Arabic) konuşulur."
+  },
+  {
+    "id": "ing-6-6-e07",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "People in Russia speak _____.",
+    "choices": [
+      "Russia",
+      "Polish",
+      "German",
+      "Russian"
+    ],
+    "answer": 3,
+    "explanation": "Rusya'da (Russia) Rusça (Russian) konuşulur."
+  },
+  {
+    "id": "ing-6-6-e08",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The Eiffel Tower is in _____.",
+    "choices": [
+      "London",
+      "Rome",
+      "Paris",
+      "Madrid"
+    ],
+    "answer": 2,
+    "explanation": "Eyfel Kulesi (Eiffel Tower) Paris'tedir."
+  },
+  {
+    "id": "ing-6-6-e09",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Big Ben is in _____.",
+    "choices": [
+      "New York",
+      "Berlin",
+      "London",
+      "Paris"
+    ],
+    "answer": 2,
+    "explanation": "Big Ben saat kulesi Londra'dadır (London)."
+  },
+  {
+    "id": "ing-6-6-e10",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The Colosseum is in _____.",
+    "choices": [
+      "Athens",
+      "Rome",
+      "Madrid",
+      "Paris"
+    ],
+    "answer": 1,
+    "explanation": "Kolezyum (Colosseum) İtalya'nın başkenti Roma'dadır (Rome)."
+  },
+  {
+    "id": "ing-6-6-e11",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The Statue of Liberty is in _____.",
+    "choices": [
+      "Los Angeles",
+      "London",
+      "Chicago",
+      "New York"
+    ],
+    "answer": 3,
+    "explanation": "Özgürlük Heykeli (Statue of Liberty) New York'tadır."
+  },
+  {
+    "id": "ing-6-6-e12",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The Great Wall is in _____.",
+    "choices": [
+      "China",
+      "Japan",
+      "India",
+      "Egypt"
+    ],
+    "answer": 0,
+    "explanation": "Çin Seddi (Great Wall) Çin'dedir (China)."
+  },
+  {
+    "id": "ing-6-6-e13",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The pyramids of Giza are in _____.",
+    "choices": [
+      "Mexico",
+      "Egypt",
+      "Greece",
+      "India"
+    ],
+    "answer": 1,
+    "explanation": "Giza piramitleri Mısır'dadır (Egypt)."
+  },
+  {
+    "id": "ing-6-6-e14",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The Taj Mahal is in _____.",
+    "choices": [
+      "India",
+      "China",
+      "Egypt",
+      "Iran"
+    ],
+    "answer": 0,
+    "explanation": "Tac Mahal (Taj Mahal) Hindistan'dadır (India)."
+  },
+  {
+    "id": "ing-6-6-e15",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hagia Sophia is in _____.",
+    "choices": [
+      "Ankara",
+      "Konya",
+      "İstanbul",
+      "Trabzon"
+    ],
+    "answer": 2,
+    "explanation": "Ayasofya (Hagia Sophia) İstanbul'dadır."
+  },
+  {
+    "id": "ing-6-6-e16",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Cappadocia is famous for its fairy chimneys and hot air _____.",
+    "choices": [
+      "boats",
+      "trains",
+      "bikes",
+      "balloons"
+    ],
+    "answer": 3,
+    "explanation": "Kapadokya peribacaları ve sıcak hava balonlarıyla (hot air balloons) ünlüdür."
+  },
+  {
+    "id": "ing-6-6-e17",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Last year we _____ to Egypt and saw the pyramids.",
+    "choices": [
+      "travelled",
+      "travel",
+      "travels",
+      "travelling"
+    ],
+    "answer": 0,
+    "explanation": "\"Last year\" geçmişi gösterir: travelled."
+  },
+  {
+    "id": "ing-6-6-e18",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "_____ you visit any museums in Rome? — Yes, we did.",
+    "choices": [
+      "Do",
+      "Were",
+      "Was",
+      "Did"
+    ],
+    "answer": 3,
+    "explanation": "Geçmiş zamanda soru \"Did\" ile kurulur; cevaptaki \"did\" de bunu gösterir."
+  },
+  {
+    "id": "ing-6-6-e19",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aslı: How did you go to London? Ege: _____",
+    "choices": [
+      "For two weeks.",
+      "Last summer.",
+      "We went by plane.",
+      "With my parents."
+    ],
+    "answer": 2,
+    "explanation": "\"How\" nasıl / hangi araçla gittiğini sorar: We went by plane."
+  },
+  {
+    "id": "ing-6-6-e20",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Seda: When did you go to Paris? Arda: _____",
+    "choices": [
+      "By train.",
+      "Two years ago.",
+      "With my family.",
+      "For a week."
+    ],
+    "answer": 1,
+    "explanation": "\"When\" zamanı sorar: Two years ago (iki yıl önce)."
+  },
+  {
+    "id": "ing-6-6-e21",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali: Who did you go with? Ayla: _____",
+    "choices": [
+      "By bus.",
+      "Last month.",
+      "With my cousins.",
+      "In July."
+    ],
+    "answer": 2,
+    "explanation": "\"Who ... with?\" kiminle gittiğini sorar: With my cousins."
+  },
+  {
+    "id": "ing-6-6-e22",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We _____ a lot of photos in Venice last summer.",
+    "choices": [
+      "take",
+      "taked",
+      "takes",
+      "took"
+    ],
+    "answer": 3,
+    "explanation": "\"Take\" düzensiz bir fiildir: take → took."
+  },
+  {
+    "id": "ing-6-6-e23",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What does \"souvenir\" mean?",
+    "choices": [
+      "Hediyelik eşya",
+      "Pasaport",
+      "Bilet",
+      "Bavul"
+    ],
+    "answer": 0,
+    "explanation": "\"Souvenir\" gezilen yerden alınan hatıra, hediyelik eşyadır."
+  },
+  {
+    "id": "ing-6-6-e24",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "You need a _____ to travel to another country.",
+    "choices": [
+      "receipt",
+      "passport",
+      "menu",
+      "dictionary"
+    ],
+    "answer": 1,
+    "explanation": "Başka bir ülkeye gitmek için pasaport (passport) gerekir."
+  },
+  {
+    "id": "ing-6-6-e25",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Before a trip, we put our clothes in a _____.",
+    "choices": [
+      "wallet",
+      "passport",
+      "suitcase",
+      "ticket"
+    ],
+    "answer": 2,
+    "explanation": "Giysiler bavula (suitcase) konur. Wallet cüzdandır."
+  },
+  {
+    "id": "ing-6-6-e26",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "People in many countries celebrate New Year's Eve on _____.",
+    "choices": [
+      "1st January",
+      "25th March",
+      "14th February",
+      "31st December"
+    ],
+    "answer": 3,
+    "explanation": "Yılbaşı gecesi (New Year's Eve) 31 Aralık'tır. 1 Ocak ise yeni yılın ilk günüdür."
+  },
+  {
+    "id": "ing-6-6-e27",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "In Japan, people usually eat with _____.",
+    "choices": [
+      "chopsticks",
+      "spoons",
+      "forks",
+      "knives"
+    ],
+    "answer": 0,
+    "explanation": "Japonya'da yemekler genellikle yemek çubuklarıyla (chopsticks) yenir."
+  },
+  {
+    "id": "ing-6-6-e28",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "In Türkiye, the Ramadan Feast is a _____-day holiday.",
+    "choices": [
+      "four",
+      "three",
+      "two",
+      "five"
+    ],
+    "answer": 1,
+    "explanation": "Ramazan Bayramı üç gündür. Kurban Bayramı ise dört gün sürer."
+  },
+  {
+    "id": "ing-6-6-e29",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "In Türkiye, children visit their neighbours and collect sweets during _____.",
+    "choices": [
+      "Republic Day",
+      "the Ramadan Feast",
+      "Victory Day",
+      "Teachers' Day"
+    ],
+    "answer": 1,
+    "explanation": "Ramazan Bayramı'na Şeker Bayramı da denir; çocuklar kapı kapı dolaşıp şeker toplar."
+  },
+  {
+    "id": "ing-6-6-e30",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The flag of Japan is white with a red _____ in the middle.",
+    "choices": [
+      "circle",
+      "star",
+      "moon",
+      "stripe"
+    ],
+    "answer": 0,
+    "explanation": "Japonya bayrağı beyazdır ve ortasında kırmızı bir daire (circle) vardır."
+  },
+  {
+    "id": "ing-6-6-e31",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which country is in South America?",
+    "choices": [
+      "Canada",
+      "Egypt",
+      "Argentina",
+      "Australia"
+    ],
+    "answer": 2,
+    "explanation": "Arjantin (Argentina) Güney Amerika'dadır. Kanada Kuzey Amerika'da, Mısır Afrika'dadır."
+  },
+  {
+    "id": "ing-6-6-e32",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kangaroos live in the wild in _____.",
+    "choices": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "answer": 3,
+    "explanation": "Kangurular doğal olarak Avustralya'da (Australia) yaşar."
+  },
+  {
+    "id": "ing-6-6-e33",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which one is a continent?",
+    "choices": [
+      "Japan",
+      "Tokyo",
+      "Pacific",
+      "Asia"
+    ],
+    "answer": 3,
+    "explanation": "Asya (Asia) bir kıtadır. Japonya ülke, Tokyo şehir, Pasifik okyanustur."
+  },
+  {
+    "id": "ing-6-6-e34",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Eda: Did you like the food in Italy? Can: _____ It was delicious.",
+    "choices": [
+      "Yes, I do.",
+      "Yes, it is.",
+      "Yes, I did.",
+      "No, I didn't."
+    ],
+    "answer": 2,
+    "explanation": "\"Did you...?\" sorusuna olumlu kısa cevap \"Yes, I did\" olur. \"Delicious\" dediği için cevap olumludur."
+  },
+  {
+    "id": "ing-6-6-e35",
+    "unit": "ing-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "It was rainy in London. We _____ our umbrellas every day.",
+    "choices": [
+      "use",
+      "used",
+      "using",
+      "uses"
+    ],
+    "answer": 1,
+    "explanation": "Cümle geçmişten (was rainy) söz ediyor: used."
+  },
+  {
+    "id": "ing-6-7-e01",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "It's snowy. Let's build a _____.",
+    "choices": [
+      "snowman",
+      "sandcastle",
+      "campfire",
+      "treehouse"
+    ],
+    "answer": 0,
+    "explanation": "Karlı havada kardan adam (snowman) yapılır. Sandcastle kumdan kaledir."
+  },
+  {
+    "id": "ing-6-7-e02",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "It's windy. Let's fly a _____.",
+    "choices": [
+      "boat",
+      "snowman",
+      "bike",
+      "kite"
+    ],
+    "answer": 3,
+    "explanation": "Rüzgârlı havada uçurtma (kite) uçurulur."
+  },
+  {
+    "id": "ing-6-7-e03",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "It's very foggy. Drivers can't _____ the road well.",
+    "choices": [
+      "hear",
+      "see",
+      "smell",
+      "taste"
+    ],
+    "answer": 1,
+    "explanation": "Sisli (foggy) havada görüş azalır; sürücüler yolu iyi göremez: see."
+  },
+  {
+    "id": "ing-6-7-e04",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ece: What's the weather like today? Ali: _____",
+    "choices": [
+      "It's Monday.",
+      "It's three o'clock.",
+      "It's cloudy and cold.",
+      "It's my umbrella."
+    ],
+    "answer": 2,
+    "explanation": "\"What's the weather like?\" hava durumunu sorar: It's cloudy and cold."
+  },
+  {
+    "id": "ing-6-7-e05",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "In winter, it is cold. In summer, it is _____.",
+    "choices": [
+      "snowy",
+      "freezing",
+      "foggy",
+      "hot"
+    ],
+    "answer": 3,
+    "explanation": "Kışın hava soğuk, yazın sıcaktır: hot."
+  },
+  {
+    "id": "ing-6-7-e06",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Spring comes after _____.",
+    "choices": [
+      "summer",
+      "autumn",
+      "winter",
+      "July"
+    ],
+    "answer": 2,
+    "explanation": "Mevsimlerin sırası: winter (kış), spring (ilkbahar), summer (yaz), autumn (sonbahar)."
+  },
+  {
+    "id": "ing-6-7-e07",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which month is in autumn in Türkiye?",
+    "choices": [
+      "July",
+      "October",
+      "January",
+      "April"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye'de sonbahar ayları eylül, ekim ve kasımdır. October ekim demektir."
+  },
+  {
+    "id": "ing-6-7-e08",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The temperature is 35°C. It's very _____.",
+    "choices": [
+      "hot",
+      "cold",
+      "snowy",
+      "cool"
+    ],
+    "answer": 0,
+    "explanation": "35 derece çok sıcaktır: hot."
+  },
+  {
+    "id": "ing-6-7-e09",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The temperature is -5°C. Water _____ at this temperature.",
+    "choices": [
+      "freezes",
+      "boils",
+      "melts",
+      "evaporates"
+    ],
+    "answer": 0,
+    "explanation": "Su 0°C'de donar; -5°C'de su donar: freezes."
+  },
+  {
+    "id": "ing-6-7-e10",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We should use _____ bags instead of plastic bags.",
+    "choices": [
+      "nylon",
+      "cloth",
+      "rubbish",
+      "freezer"
+    ],
+    "answer": 1,
+    "explanation": "Bez torba (cloth bag) defalarca kullanılabilir, bu yüzden plastik poşetten daha iyidir."
+  },
+  {
+    "id": "ing-6-7-e11",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Which phrase means \"küresel ısınma\"?",
+    "choices": [
+      "Air pollution",
+      "Recycling",
+      "Global warming",
+      "Climate zone"
+    ],
+    "answer": 2,
+    "explanation": "\"Global warming\" küresel ısınma demektir."
+  },
+  {
+    "id": "ing-6-7-e12",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Because of global warming, the ice at the North and South Poles is _____.",
+    "choices": [
+      "freezing",
+      "growing",
+      "falling",
+      "melting"
+    ],
+    "answer": 3,
+    "explanation": "Küresel ısınma kutuplardaki buzların erimesine (melting) yol açar."
+  },
+  {
+    "id": "ing-6-7-e13",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "We _____ throw rubbish on the ground.",
+    "choices": [
+      "should",
+      "must",
+      "can",
+      "shouldn't"
+    ],
+    "answer": 3,
+    "explanation": "Çöpü yere atmamalıyız: shouldn't."
+  },
+  {
+    "id": "ing-6-7-e14",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "We should take a short _____ to save water.",
+    "choices": [
+      "walk",
+      "sleep",
+      "shower",
+      "trip"
+    ],
+    "answer": 2,
+    "explanation": "Kısa duş almak (take a short shower) su tasarrufu sağlar."
+  },
+  {
+    "id": "ing-6-7-e15",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The Mediterranean monk seal is an _____ animal. There are very few of them today.",
+    "choices": [
+      "extinct",
+      "endangered",
+      "domestic",
+      "farm"
+    ],
+    "answer": 1,
+    "explanation": "Akdeniz foku nesli tehlike altındaki (endangered) bir hayvandır. Extinct nesli tükenmiş demektir."
+  },
+  {
+    "id": "ing-6-7-e16",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dinosaurs are _____. There aren't any dinosaurs today.",
+    "choices": [
+      "extinct",
+      "endangered",
+      "wild",
+      "domestic"
+    ],
+    "answer": 0,
+    "explanation": "Nesli tamamen tükenmiş canlılara \"extinct\" denir. Dinozorlar bugün yaşamaz."
+  },
+  {
+    "id": "ing-6-7-e17",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "The ground shakes during an _____.",
+    "choices": [
+      "flood",
+      "storm",
+      "earthquake",
+      "avalanche"
+    ],
+    "answer": 2,
+    "explanation": "Yer sarsıntısına deprem (earthquake) denir."
+  },
+  {
+    "id": "ing-6-7-e18",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Too much rain can cause a _____.",
+    "choices": [
+      "drought",
+      "flood",
+      "earthquake",
+      "fire"
+    ],
+    "answer": 1,
+    "explanation": "Aşırı yağmur sele (flood) yol açabilir."
+  },
+  {
+    "id": "ing-6-7-e19",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "There is no rain for a long time. This causes a _____.",
+    "choices": [
+      "drought",
+      "flood",
+      "storm",
+      "landslide"
+    ],
+    "answer": 0,
+    "explanation": "Uzun süre yağmur yağmaması kuraklığa (drought) neden olur."
+  },
+  {
+    "id": "ing-6-7-e20",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "During an earthquake, you should _____.",
+    "choices": [
+      "use the lift",
+      "run down the stairs",
+      "stand next to a window",
+      "get under a strong table"
+    ],
+    "answer": 3,
+    "explanation": "Deprem sırasında \"çök, kapan, tutun\" yapılır: sağlam bir masanın altına girilir. Asansör kullanılmaz."
+  },
+  {
+    "id": "ing-6-7-e21",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "You _____ leave a campfire burning in the forest.",
+    "choices": [
+      "must",
+      "should",
+      "mustn't",
+      "can"
+    ],
+    "answer": 2,
+    "explanation": "Yanan kamp ateşini ormanda bırakmak yangına yol açar, bu yüzden yasaktır: mustn't."
+  },
+  {
+    "id": "ing-6-7-e22",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "What does \"reuse\" mean?",
+    "choices": [
+      "Yeniden kullanmak",
+      "Geri dönüştürmek",
+      "Azaltmak",
+      "Çöpe atmak"
+    ],
+    "answer": 0,
+    "explanation": "\"Reuse\" bir şeyi atmadan tekrar kullanmaktır. \"Recycle\" geri dönüştürmek, \"reduce\" azaltmak demektir."
+  },
+  {
+    "id": "ing-6-7-e23",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What is the weather like in Erzurum in winter?",
+    "choices": [
+      "It's hot and dry.",
+      "It's snowy and freezing.",
+      "It's sunny and warm.",
+      "It's hot and humid."
+    ],
+    "answer": 1,
+    "explanation": "Erzurum'da kışlar çok soğuk ve karlı geçer: snowy and freezing."
+  },
+  {
+    "id": "ing-6-7-e24",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Take your sunglasses. It's _____ today.",
+    "choices": [
+      "foggy",
+      "rainy",
+      "stormy",
+      "sunny"
+    ],
+    "answer": 3,
+    "explanation": "Güneş gözlüğü güneşli havada takılır: sunny."
+  },
+  {
+    "id": "ing-6-7-e25",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "There is a big storm outside. We _____ stay inside.",
+    "choices": [
+      "shouldn't",
+      "don't",
+      "aren't",
+      "should"
+    ],
+    "answer": 3,
+    "explanation": "Fırtınada içeride kalmak tavsiye edilir: should."
+  },
+  {
+    "id": "ing-6-7-e26",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Is it raining now? — _____ Take your raincoat.",
+    "choices": [
+      "Yes, it does.",
+      "Yes, it is.",
+      "No, it isn't.",
+      "Yes, it was."
+    ],
+    "answer": 1,
+    "explanation": "\"Is it...?\" sorusuna kısa cevap \"Yes, it is\" olur. Yağmurluk alması söylendiği için cevap olumludur."
+  },
+  {
+    "id": "ing-6-7-e27",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Trees give us _____.",
+    "choices": [
+      "plastic",
+      "petrol",
+      "oxygen",
+      "smoke"
+    ],
+    "answer": 2,
+    "explanation": "Ağaçlar fotosentez yaparak havaya oksijen (oxygen) verir."
+  },
+  {
+    "id": "ing-6-7-e28",
+    "unit": "ing-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Weather forecast: \"Tomorrow will be 30°C and sunny in Antalya.\" What should you take to the beach?",
+    "choices": [
+      "A hat and sunscreen",
+      "A coat and gloves",
+      "A scarf and boots",
+      "An umbrella and a raincoat"
+    ],
+    "answer": 0,
+    "explanation": "Sıcak ve güneşli havada şapka ve güneş kremi (sunscreen) gerekir."
+  },
+  {
+    "id": "ing-6-8-e01",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "I think robots _____ clean our houses in the future.",
+    "choices": [
+      "are",
+      "did",
+      "will",
+      "was"
+    ],
+    "answer": 2,
+    "explanation": "Gelecekle ilgili tahminde \"will\" + yalın fiil kullanılır: will clean."
+  },
+  {
+    "id": "ing-6-8-e02",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Next year, my brother _____ twelve years old.",
+    "choices": [
+      "will be",
+      "is being",
+      "was",
+      "will is"
+    ],
+    "answer": 0,
+    "explanation": "Gelecekteki bir durum \"will be\" ile anlatılır."
+  },
+  {
+    "id": "ing-6-8-e03",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Will people live on the Moon next year? — I don't think so. They _____.",
+    "choices": [
+      "will",
+      "won't",
+      "don't",
+      "didn't"
+    ],
+    "answer": 1,
+    "explanation": "\"Will\" sorusuna olumsuz kısa cevap \"won't\" (will not) olur."
+  },
+  {
+    "id": "ing-6-8-e04",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Won't\" is short for _____.",
+    "choices": [
+      "want not",
+      "would not",
+      "was not",
+      "will not"
+    ],
+    "answer": 3,
+    "explanation": "\"Won't\", \"will not\" ifadesinin kısaltmasıdır. \"Would not\" ise \"wouldn't\" diye kısalır."
+  },
+  {
+    "id": "ing-6-8-e05",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which future sentence is correct?",
+    "choices": [
+      "She will be a famous scientist.",
+      "She will is a famous scientist.",
+      "She wills be a famous scientist.",
+      "She will being a famous scientist."
+    ],
+    "answer": 0,
+    "explanation": "\"Will\" ek almaz ve ardından fiil yalın gelir: will be."
+  },
+  {
+    "id": "ing-6-8-e06",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Melis: What will you be in the future? Onur: _____",
+    "choices": [
+      "I was a student.",
+      "I'll be an engineer.",
+      "I'm in the garden.",
+      "I'd like some tea."
+    ],
+    "answer": 1,
+    "explanation": "Gelecekle ilgili soruya \"will\" ile cevap verilir: I'll be an engineer."
+  },
+  {
+    "id": "ing-6-8-e07",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "What does \"probably\" mean?",
+    "choices": [
+      "Kesinlikle",
+      "Asla",
+      "Muhtemelen",
+      "Bazen"
+    ],
+    "answer": 2,
+    "explanation": "\"Probably\" muhtemelen demektir: People will probably live on Mars."
+  },
+  {
+    "id": "ing-6-8-e08",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mars has got two small _____.",
+    "choices": [
+      "rings",
+      "suns",
+      "oceans",
+      "moons"
+    ],
+    "answer": 3,
+    "explanation": "Mars'ın Phobos ve Deimos adında iki küçük uydusu (moons) vardır."
+  },
+  {
+    "id": "ing-6-8-e09",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The first person to walk on the Moon was _____.",
+    "choices": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Alper Gezeravcı",
+      "Buzz Aldrin"
+    ],
+    "answer": 1,
+    "explanation": "Ay'a ilk ayak basan kişi 1969'da Neil Armstrong'dur. Buzz Aldrin ikinci olmuştur."
+  },
+  {
+    "id": "ing-6-8-e10",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "The first person to travel into space was _____.",
+    "choices": [
+      "Neil Armstrong",
+      "Alper Gezeravcı",
+      "Yuri Gagarin",
+      "Buzz Aldrin"
+    ],
+    "answer": 2,
+    "explanation": "Uzaya giden ilk insan 1961'de Yuri Gagarin'dir."
+  },
+  {
+    "id": "ing-6-8-e11",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Astronauts live and work on the International Space _____.",
+    "choices": [
+      "Rocket",
+      "Planet",
+      "Galaxy",
+      "Station"
+    ],
+    "answer": 3,
+    "explanation": "Uluslararası Uzay İstasyonu İngilizcede \"International Space Station\" (ISS) diye adlandırılır."
+  },
+  {
+    "id": "ing-6-8-e12",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Communication satellites go around the _____ and send TV signals.",
+    "choices": [
+      "Earth",
+      "Sun",
+      "Mars",
+      "Jupiter"
+    ],
+    "answer": 0,
+    "explanation": "İletişim uyduları Dünya'nın (Earth) etrafında döner ve TV sinyali gönderir."
+  },
+  {
+    "id": "ing-6-8-e13",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "The first Turkish astronaut is _____.",
+    "choices": [
+      "Alper Gezeravcı",
+      "Aziz Sancar",
+      "Cahit Arf",
+      "Neil Armstrong"
+    ],
+    "answer": 0,
+    "explanation": "İlk Türk astronot Alper Gezeravcı'dır. Aziz Sancar Nobel ödüllü bir bilim insanı, Cahit Arf bir matematikçidir."
+  },
+  {
+    "id": "ing-6-8-e14",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Maybe people _____ go on holiday to Mars one day.",
+    "choices": [
+      "are",
+      "did",
+      "will",
+      "does"
+    ],
+    "answer": 2,
+    "explanation": "\"One day\" (bir gün) geleceği gösterir: will go."
+  },
+  {
+    "id": "ing-6-8-e15",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Will it be sunny tomorrow? — Yes, it _____.",
+    "choices": [
+      "is",
+      "will",
+      "does",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "\"Will\" ile sorulan soruya kısa cevap \"Yes, it will\" olur."
+  },
+  {
+    "id": "ing-6-8-e16",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Make it negative: \"They will build a new spaceship.\"",
+    "choices": [
+      "They don't will build a new spaceship.",
+      "They willn't build a new spaceship.",
+      "They will not builds a new spaceship.",
+      "They won't build a new spaceship."
+    ],
+    "answer": 3,
+    "explanation": "\"Will\" cümlesinin olumsuzu \"will not / won't\" + yalın fiil ile yapılır."
+  },
+  {
+    "id": "ing-6-8-e17",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Make it a question: \"You will go to space.\"",
+    "choices": [
+      "Will you go to space?",
+      "Do you will go to space?",
+      "You go will to space?",
+      "Are you will go to space?"
+    ],
+    "answer": 0,
+    "explanation": "\"Will\" ile soru yaparken \"will\" öznenin önüne geçer: Will you go...?"
+  },
+  {
+    "id": "ing-6-8-e18",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Which time expression is about the future?",
+    "choices": [
+      "last year",
+      "two days ago",
+      "yesterday",
+      "next year"
+    ],
+    "answer": 3,
+    "explanation": "\"Next year\" (gelecek yıl) geleceği gösterir. Diğerleri geçmiş zaman ifadeleridir."
+  },
+  {
+    "id": "ing-6-8-e19",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Which planet is the third planet from the Sun?",
+    "choices": [
+      "Mars",
+      "Venus",
+      "Earth",
+      "Mercury"
+    ],
+    "answer": 2,
+    "explanation": "Güneş'ten uzaklık sırası: Merkür, Venüs, Dünya... Üçüncü gezegen Dünya'dır (Earth)."
+  },
+  {
+    "id": "ing-6-8-e20",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Light from the Sun reaches the Earth in about _____.",
+    "choices": [
+      "8 seconds",
+      "8 minutes",
+      "8 hours",
+      "8 days"
+    ],
+    "answer": 1,
+    "explanation": "Güneş ışığı Dünya'ya yaklaşık 8 dakikada (8 minutes) ulaşır."
+  },
+  {
+    "id": "ing-6-8-e21",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "In stories, an alien is a creature from _____.",
+    "choices": [
+      "the sea",
+      "the forest",
+      "another planet",
+      "the mountains"
+    ],
+    "answer": 2,
+    "explanation": "Hikâyelerde \"alien\" başka bir gezegenden gelen yaratık demektir."
+  },
+  {
+    "id": "ing-6-8-e22",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "UFO stands for \"Unidentified Flying _____\".",
+    "choices": [
+      "Object",
+      "Orbit",
+      "Ocean",
+      "Operation"
+    ],
+    "answer": 0,
+    "explanation": "UFO, \"Unidentified Flying Object\" (Tanımlanamayan Uçan Cisim) demektir."
+  },
+  {
+    "id": "ing-6-8-e23",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "I want to be a scientist. I _____ find cures for diseases.",
+    "choices": [
+      "was",
+      "am",
+      "did",
+      "will"
+    ],
+    "answer": 3,
+    "explanation": "Gelecekle ilgili plan ya da tahmin \"will\" + yalın fiil ile anlatılır: will find."
+  },
+  {
+    "id": "ing-6-8-e24",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pınar: Do you think we will find life on other planets? Emir: _____",
+    "choices": [
+      "Yes, I found it yesterday.",
+      "Maybe. Scientists are still looking.",
+      "No, I didn't.",
+      "Yes, it was."
+    ],
+    "answer": 1,
+    "explanation": "Gelecekle ilgili bir tahmin sorusuna \"Maybe\" (Belki) diyerek görüş bildirilir."
+  },
+  {
+    "id": "ing-6-8-e25",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "A spaceship is a vehicle that travels _____.",
+    "choices": [
+      "in space",
+      "under the sea",
+      "on rails",
+      "on roads"
+    ],
+    "answer": 0,
+    "explanation": "Uzay gemisi (spaceship) uzayda (in space) yolculuk eden araçtır."
+  },
+  {
+    "id": "ing-6-8-e26",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Neil Armstrong walked on the Moon in _____.",
+    "choices": [
+      "1961",
+      "1989",
+      "1969",
+      "2000"
+    ],
+    "answer": 2,
+    "explanation": "Neil Armstrong 20 Temmuz 1969'da Ay'a ayak bastı."
+  },
+  {
+    "id": "ing-6-8-e27",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Next Monday is a holiday, so we _____ go to school.",
+    "choices": [
+      "will",
+      "didn't",
+      "aren't",
+      "won't"
+    ],
+    "answer": 3,
+    "explanation": "Gelecekteki olumsuz durum \"won't\" ile anlatılır."
+  },
+  {
+    "id": "ing-6-8-e28",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I'll call you tonight.\" What does this sentence talk about?",
+    "choices": [
+      "Geçmiş",
+      "Gelecek",
+      "Şu an",
+      "Her gün yapılan bir alışkanlık"
+    ],
+    "answer": 1,
+    "explanation": "\"I'll\" (I will) ve \"tonight\" (bu akşam) gelecekten söz eder."
+  },
+  {
+    "id": "ing-6-8-e29",
+    "unit": "ing-6-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Jupiter is _____ than the Earth.",
+    "choices": [
+      "smaller",
+      "bigger",
+      "biggest",
+      "more big"
+    ],
+    "answer": 1,
+    "explanation": "Jüpiter, Güneş sisteminin en büyük gezegenidir; Dünya'dan çok daha büyüktür: bigger."
+  }
+]

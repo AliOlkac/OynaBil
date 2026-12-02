@@ -1,0 +1,3032 @@
+[
+  {
+    "id": "mat-6-1-e01",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2⁵ ifadesinin değeri kaçtır?",
+    "choices": [
+      "10",
+      "25",
+      "32",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32'dir. Taban ile üs çarpılmaz; taban, üs kadar kendisiyle çarpılır."
+  },
+  {
+    "id": "mat-6-1-e02",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sayı 4 ile kalansız bölünebilir?",
+    "choices": [
+      "3 716",
+      "2 514",
+      "1 342",
+      "5 106"
+    ],
+    "answer": 0,
+    "explanation": "Son iki basamağı 4'e bölünen sayı 4 ile bölünür. 16, 4'e bölünür; 14, 42 ve 06 bölünmez."
+  },
+  {
+    "id": "mat-6-1-e03",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sayı 9 ile kalansız bölünebilir?",
+    "choices": [
+      "7 253",
+      "8 106",
+      "5 432",
+      "4 536"
+    ],
+    "answer": 3,
+    "explanation": "Rakamları toplamı 9'un katı olan sayı 9 ile bölünür. 4 + 5 + 3 + 6 = 18 olduğundan 4 536 bölünür. 8 106'nın rakamları toplamı 15'tir; 3'e bölünür ama 9'a bölünmez."
+  },
+  {
+    "id": "mat-6-1-e04",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "48 sayısının kaç tane doğal sayı çarpanı vardır?",
+    "choices": [
+      "8",
+      "10",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "48'in çarpanları 1, 2, 3, 4, 6, 8, 12, 16, 24 ve 48'dir; toplam 10 tane."
+  },
+  {
+    "id": "mat-6-1-e05",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "20 ile 30 arasında kaç tane asal sayı vardır?",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "20 ile 30 arasındaki asal sayılar 23 ve 29'dur. 21, 25 ve 27 tek olmalarına rağmen asal değildir."
+  },
+  {
+    "id": "mat-6-1-e06",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hem 3 hem 4 ile kalansız bölünebilen üç basamaklı en küçük sayı kaçtır?",
+    "choices": [
+      "102",
+      "108",
+      "112",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "Hem 3 hem 4 ile bölünen sayılar 12'nin katlarıdır. 12 × 9 = 108, üç basamaklı en küçük katıdır. 102 4'e, 112 ise 3'e bölünmez."
+  },
+  {
+    "id": "mat-6-1-e07",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "6'nın katlarından kaç tanesi 40 ile 60 arasındadır?",
+    "choices": [
+      "4",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "40 ile 60 arasındaki 6'nın katları 42, 48 ve 54'tür."
+  },
+  {
+    "id": "mat-6-1-e08",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "72 ve 90 sayılarının ortak bölenlerinin en büyüğü kaçtır?",
+    "choices": [
+      "18",
+      "9",
+      "6",
+      "36"
+    ],
+    "answer": 0,
+    "explanation": "72 = 2³ × 3², 90 = 2 × 3² × 5'tir. Ortak çarpanlar 2 × 3² = 18'dir."
+  },
+  {
+    "id": "mat-6-1-e09",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "84 cm ve 126 cm uzunluğundaki iki çubuk, hiç artmadan eşit uzunlukta en uzun parçalara bölünecektir. Bir parça kaç cm olur?",
+    "choices": [
+      "21",
+      "14",
+      "6",
+      "42"
+    ],
+    "answer": 3,
+    "explanation": "Parça uzunluğu her iki sayıyı da bölmeli ve en büyük olmalıdır. 84 ile 126'nın ortak bölenlerinin en büyüğü 42'dir."
+  },
+  {
+    "id": "mat-6-1-e10",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2, 3 ve 5 ile kalansız bölünebilen bir sayı hangi sayıya da kesinlikle kalansız bölünür?",
+    "choices": [
+      "4",
+      "9",
+      "30",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "Bu sayı 2 × 3 × 5 = 30'un katıdır, bu yüzden 30'a kesinlikle bölünür. Örneğin 30 sayısı 4'e, 9'a ve 25'e bölünmez."
+  },
+  {
+    "id": "mat-6-1-e11",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Asal çarpanları yalnızca 2 ve 7 olan sayı hangisidir?",
+    "choices": [
+      "42",
+      "56",
+      "70",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "56 = 2 × 2 × 2 × 7'dir. 42'de 3, 70'te 5, 21'de 3 asal çarpanı da vardır."
+  },
+  {
+    "id": "mat-6-1-e12",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "(3 + 5)² − 4 × 6 işleminin sonucu kaçtır?",
+    "choices": [
+      "40",
+      "10",
+      "360",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Önce parantez: 8² = 64. Sonra çarpma: 4 × 6 = 24. En son çıkarma: 64 − 24 = 40."
+  },
+  {
+    "id": "mat-6-1-e13",
+    "unit": "mat-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Toplamı 18 olan iki asal sayının çarpımı en çok kaçtır?",
+    "choices": [
+      "77",
+      "65",
+      "81",
+      "32"
+    ],
+    "answer": 0,
+    "explanation": "Toplamı 18 olan asal sayı çiftleri 5 ile 13 ve 7 ile 11'dir. Çarpımlar 65 ve 77'dir; en büyüğü 77'dir."
+  },
+  {
+    "id": "mat-6-2-e01",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Bir sayının yarısının 6 fazlası\" ifadesinin cebirsel gösterimi hangisidir? (Sayı: x)",
+    "choices": [
+      "(x + 6)/2",
+      "2x + 6",
+      "x/6 + 2",
+      "x/2 + 6"
+    ],
+    "answer": 3,
+    "explanation": "Önce sayının yarısı alınır (x/2), sonra 6 eklenir: x/2 + 6. (x + 6)/2 ise 6 fazlasının yarısıdır."
+  },
+  {
+    "id": "mat-6-2-e02",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "a = 3 ve b = 5 için 4a − 2b + 1 ifadesinin değeri kaçtır?",
+    "choices": [
+      "1",
+      "3",
+      "23",
+      "13"
+    ],
+    "answer": 1,
+    "explanation": "4 × 3 − 2 × 5 + 1 = 12 − 10 + 1 = 3."
+  },
+  {
+    "id": "mat-6-2-e03",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3(x + 4) ifadesinin eşiti hangisidir?",
+    "choices": [
+      "3x + 4",
+      "x + 12",
+      "3x + 12",
+      "3x + 7"
+    ],
+    "answer": 2,
+    "explanation": "Parantez dışındaki 3, içerideki her terimle çarpılır: 3 × x + 3 × 4 = 3x + 12."
+  },
+  {
+    "id": "mat-6-2-e04",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "7x + 4 − 3x + 9 ifadesinin en sade hâli hangisidir?",
+    "choices": [
+      "4x + 13",
+      "10x + 13",
+      "4x + 5",
+      "17x"
+    ],
+    "answer": 0,
+    "explanation": "Benzer terimler toplanır: 7x − 3x = 4x ve 4 + 9 = 13. Sonuç 4x + 13."
+  },
+  {
+    "id": "mat-6-2-e05",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "6x − 2y + 9 cebirsel ifadesinin kaç terimi vardır?",
+    "choices": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Terimler toplama ve çıkarma işaretleriyle ayrılır: 6x, −2y ve 9. İfadenin 3 terimi vardır."
+  },
+  {
+    "id": "mat-6-2-e06",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "5y − 3 cebirsel ifadesinde değişken hangisidir?",
+    "choices": [
+      "5",
+      "y",
+      "−3",
+      "5y"
+    ],
+    "answer": 1,
+    "explanation": "Değeri değişebilen ve harfle gösterilen y değişkendir. 5 katsayı, −3 sabit terimdir."
+  },
+  {
+    "id": "mat-6-2-e07",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kenar uzunluğu (x + 2) cm olan karenin çevresi hangi ifadeyle gösterilir?",
+    "choices": [
+      "4x + 8",
+      "4x + 2",
+      "x + 8",
+      "2x + 4"
+    ],
+    "answer": 0,
+    "explanation": "Karenin çevresi 4 × kenardır: 4(x + 2) = 4x + 8."
+  },
+  {
+    "id": "mat-6-2-e08",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali x yaşındadır. Ablası Ali'den 5 yaş büyüktür. 3 yıl sonra ablasının yaşı hangi ifadeyle gösterilir?",
+    "choices": [
+      "x + 5",
+      "x + 2",
+      "3x + 5",
+      "x + 8"
+    ],
+    "answer": 3,
+    "explanation": "Ablanın şimdiki yaşı x + 5'tir. 3 yıl sonra x + 5 + 3 = x + 8 olur."
+  },
+  {
+    "id": "mat-6-2-e09",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Her kutuda n kalem vardır. 4 kutudaki kalemlerden 6 tanesi kullanılırsa kalan kalem sayısı hangisidir?",
+    "choices": [
+      "4n − 6",
+      "4(n − 6)",
+      "6n − 4",
+      "4 − 6n"
+    ],
+    "answer": 0,
+    "explanation": "4 kutuda 4n kalem vardır. 6 tanesi kullanılınca 4n − 6 kalem kalır."
+  },
+  {
+    "id": "mat-6-2-e10",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuralı 2n + 5 olan örüntünün kaçıncı terimi 41'dir?",
+    "choices": [
+      "87",
+      "18",
+      "23",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "2n + 5 = 41 olmalıdır. 2n = 36, n = 18. Kontrol: 2 × 18 + 5 = 41."
+  },
+  {
+    "id": "mat-6-2-e11",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "8, 13, 18, 23, ... örüntüsünün genel kuralı hangisidir? (n: adım sayısı)",
+    "choices": [
+      "5n + 8",
+      "n + 5",
+      "5n + 3",
+      "8n"
+    ],
+    "answer": 2,
+    "explanation": "Terimler 5'er arttığından kural 5n ile başlar. n = 1 için 5 + 3 = 8 olduğundan kural 5n + 3'tür."
+  },
+  {
+    "id": "mat-6-2-e12",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kuralı 3n − 1 olan örüntünün ilk üç terimi hangisidir?",
+    "choices": [
+      "3, 6, 9",
+      "−1, 2, 5",
+      "2, 4, 6",
+      "2, 5, 8"
+    ],
+    "answer": 3,
+    "explanation": "n = 1: 3 − 1 = 2; n = 2: 6 − 1 = 5; n = 3: 9 − 1 = 8."
+  },
+  {
+    "id": "mat-6-2-e13",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "x = 6 için (x + 4) ÷ 2 + 3x ifadesinin değeri kaçtır?",
+    "choices": [
+      "26",
+      "33",
+      "14",
+      "23"
+    ],
+    "answer": 3,
+    "explanation": "(6 + 4) ÷ 2 = 5 ve 3 × 6 = 18'dir. 5 + 18 = 23."
+  },
+  {
+    "id": "mat-6-2-e14",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Defterin tanesi 15 TL, kalemin tanesi 4 TL'dir. a defter ve b kalem için ödenecek tutar hangisidir?",
+    "choices": [
+      "19ab",
+      "15a + 4b",
+      "15b + 4a",
+      "19(a + b)"
+    ],
+    "answer": 1,
+    "explanation": "a defter 15a TL, b kalem 4b TL tutar. Toplam 15a + 4b TL'dir."
+  },
+  {
+    "id": "mat-6-2-e15",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sinema bileti x TL'dir. Çocuklar yarı fiyat ödüyor. 3 yetişkin ve 2 çocuk için kaç TL ödenir?",
+    "choices": [
+      "5x",
+      "3x + 1",
+      "4x",
+      "2x"
+    ],
+    "answer": 2,
+    "explanation": "3 yetişkin 3x öder. Bir çocuk x/2 ödediğinden 2 çocuk x öder. Toplam 3x + x = 4x."
+  },
+  {
+    "id": "mat-6-2-e16",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "3x ifadesi ne anlama gelir?",
+    "choices": [
+      "x'in 3 katı",
+      "x'in 3 fazlası",
+      "3'ün x fazlası",
+      "x'in üçte biri"
+    ],
+    "answer": 0,
+    "explanation": "Katsayı ile değişken arasındaki çarpma işareti yazılmaz: 3x = 3 × x, yani x'in 3 katıdır."
+  },
+  {
+    "id": "mat-6-2-e17",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "5(2a − 3) ifadesinin eşiti hangisidir?",
+    "choices": [
+      "10a − 3",
+      "7a − 8",
+      "10a − 15",
+      "2a − 15"
+    ],
+    "answer": 2,
+    "explanation": "5 hem 2a ile hem 3 ile çarpılır: 5 × 2a − 5 × 3 = 10a − 15."
+  },
+  {
+    "id": "mat-6-2-e18",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi ifade 2x + 3x ile her zaman aynı değeri verir?",
+    "choices": [
+      "6x",
+      "5x",
+      "5 + x",
+      "2x + 3"
+    ],
+    "answer": 1,
+    "explanation": "2x ile 3x benzer terimlerdir; katsayılar toplanır: 2x + 3x = 5x."
+  },
+  {
+    "id": "mat-6-2-e19",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir dikdörtgenin kısa kenarı a cm, uzun kenarı kısa kenarından 4 cm fazladır. Çevresi hangi ifadeyle gösterilir?",
+    "choices": [
+      "4a + 8",
+      "2a + 4",
+      "4a + 4",
+      "2a + 8"
+    ],
+    "answer": 0,
+    "explanation": "Uzun kenar a + 4'tür. Çevre 2 × (a + a + 4) = 2 × (2a + 4) = 4a + 8."
+  },
+  {
+    "id": "mat-6-2-e20",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "a = 8 için a/4 + 7 ifadesinin değeri kaçtır?",
+    "choices": [
+      "15",
+      "39",
+      "2",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "8 ÷ 4 = 2 ve 2 + 7 = 9 olur."
+  },
+  {
+    "id": "mat-6-2-e21",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Otoparkta ilk saat 40 TL, sonraki her saat 15 TL ödeniyor. t saat (t ≥ 1) kalan araç için ücret hangisidir?",
+    "choices": [
+      "40 + 15t",
+      "40 + 15(t − 1)",
+      "55t",
+      "15 + 40t"
+    ],
+    "answer": 1,
+    "explanation": "İlk saat 40 TL'dir. Geriye t − 1 saat kalır ve her biri 15 TL'dir: 40 + 15(t − 1)."
+  },
+  {
+    "id": "mat-6-2-e22",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi cebirsel ifade değildir?",
+    "choices": [
+      "a + 8",
+      "3x",
+      "15 + 8",
+      "2y − 1"
+    ],
+    "answer": 2,
+    "explanation": "Cebirsel ifade en az bir değişken (bilinmeyen) içerir. 15 + 8'de değişken olmadığı için bu bir sayısal ifadedir."
+  },
+  {
+    "id": "mat-6-2-e23",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "x = 2 için hangi ifadenin değeri en büyüktür?",
+    "choices": [
+      "x + 10",
+      "4x + 1",
+      "5x",
+      "3x + 5"
+    ],
+    "answer": 0,
+    "explanation": "x = 2 için değerler: x + 10 = 12, 4x + 1 = 9, 5x = 10, 3x + 5 = 11. En büyüğü 12'dir."
+  },
+  {
+    "id": "mat-6-2-e24",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir örüntünün n. terimi 4n + 3'tür. 10. terim ile 9. terim arasındaki fark kaçtır?",
+    "choices": [
+      "3",
+      "7",
+      "1",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "10. terim 43, 9. terim 39'dur; fark 4'tür. Kuraldaki n'nin katsayısı ardışık terimler arasındaki farkı verir."
+  },
+  {
+    "id": "mat-6-2-e25",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuralı 6n − 4 olan örüntünün 100'den büyük ilk terimi kaçtır?",
+    "choices": [
+      "104",
+      "98",
+      "110",
+      "102"
+    ],
+    "answer": 0,
+    "explanation": "n = 17 için 6 × 17 − 4 = 98, n = 18 için 6 × 18 − 4 = 104 olur. 100'den büyük ilk terim 104'tür."
+  },
+  {
+    "id": "mat-6-2-e26",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "y = 5 için 3y − 4 ve 2y + 1 ifadelerinin değerleri için hangisi doğrudur?",
+    "choices": [
+      "İlki 1 fazladır",
+      "İkincisi 1 fazladır",
+      "İlki 2 fazladır",
+      "Birbirine eşittir"
+    ],
+    "answer": 3,
+    "explanation": "3 × 5 − 4 = 11 ve 2 × 5 + 1 = 11 olduğundan değerler eşittir."
+  },
+  {
+    "id": "mat-6-2-e27",
+    "unit": "mat-6-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "a = 0 için 8a ifadesinin değeri kaçtır?",
+    "choices": [
+      "8",
+      "0",
+      "80",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "8a = 8 × a'dır. a = 0 için 8 × 0 = 0 olur."
+  },
+  {
+    "id": "mat-6-3-e01",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2/5 + 3/10 işleminin sonucu kaçtır?",
+    "choices": [
+      "5/15",
+      "7/10",
+      "5/10",
+      "6/10"
+    ],
+    "answer": 1,
+    "explanation": "2/5 = 4/10'dur. 4/10 + 3/10 = 7/10."
+  },
+  {
+    "id": "mat-6-3-e02",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "3 tam 1/2 − 1 tam 3/4 işleminin sonucu kaçtır?",
+    "choices": [
+      "2 tam 1/4",
+      "2 tam 3/4",
+      "1 tam 1/4",
+      "1 tam 3/4"
+    ],
+    "answer": 3,
+    "explanation": "3 tam 1/2 = 14/4, 1 tam 3/4 = 7/4'tür. 14/4 − 7/4 = 7/4 = 1 tam 3/4."
+  },
+  {
+    "id": "mat-6-3-e03",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sayının 3/4'ü 36 ise bu sayı kaçtır?",
+    "choices": [
+      "27",
+      "9",
+      "48",
+      "144"
+    ],
+    "answer": 2,
+    "explanation": "Sayının 3/4'ü 36 ise 1/4'ü 36 ÷ 3 = 12'dir. Tamamı 4 × 12 = 48 olur."
+  },
+  {
+    "id": "mat-6-3-e04",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2/3 × 15 işleminin sonucu kaçtır?",
+    "choices": [
+      "10",
+      "5",
+      "22,5",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "15'in 1/3'ü 5, 2/3'ü 10'dur. Ya da (2 × 15)/3 = 30/3 = 10."
+  },
+  {
+    "id": "mat-6-3-e05",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "6 ÷ 3/4 işleminin sonucu kaçtır?",
+    "choices": [
+      "4,5",
+      "2",
+      "8",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Kesre bölmek, ters çevrilmiş kesirle çarpmaktır: 6 × 4/3 = 24/3 = 8."
+  },
+  {
+    "id": "mat-6-3-e06",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2 litre su, 1/4 litrelik bardaklara bölüştürülüyor. Kaç bardak dolar?",
+    "choices": [
+      "8",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "2 ÷ 1/4 = 2 × 4 = 8 bardak. Her litre 4 bardak eder."
+  },
+  {
+    "id": "mat-6-3-e07",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "0,36 × 100 işleminin sonucu kaçtır?",
+    "choices": [
+      "3,6",
+      "360",
+      "0,0036",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "100 ile çarparken virgül iki basamak sağa kayar: 0,36 × 100 = 36."
+  },
+  {
+    "id": "mat-6-3-e08",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3,6 × 2,5 işleminin sonucu kaçtır?",
+    "choices": [
+      "0,9",
+      "9",
+      "90",
+      "6,1"
+    ],
+    "answer": 1,
+    "explanation": "36 × 25 = 900'dür. Çarpanlarda toplam 2 ondalık basamak olduğundan sonuç 9,00 = 9'dur."
+  },
+  {
+    "id": "mat-6-3-e09",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "7,2 ÷ 0,8 işleminin sonucu kaçtır?",
+    "choices": [
+      "0,9",
+      "90",
+      "5,76",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Bölen ve bölünen 10 ile çarpılır: 72 ÷ 8 = 9."
+  },
+  {
+    "id": "mat-6-3-e10",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tanesi 12,75 TL olan defterlerden 4 tane alan Selin kasaya 100 TL veriyor. Kaç TL para üstü alır?",
+    "choices": [
+      "49",
+      "51",
+      "87,25",
+      "59"
+    ],
+    "answer": 0,
+    "explanation": "4 defter 4 × 12,75 = 51 TL tutar. Para üstü 100 − 51 = 49 TL'dir."
+  },
+  {
+    "id": "mat-6-3-e11",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2,4 ondalık gösteriminin en sade kesir hâli hangisidir?",
+    "choices": [
+      "6/25",
+      "24/5",
+      "12/5",
+      "5/12"
+    ],
+    "answer": 2,
+    "explanation": "2,4 = 24/10'dur. Pay ve payda 2'ye bölünürse 12/5 bulunur."
+  },
+  {
+    "id": "mat-6-3-e12",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "3/4, 0,7 ve %72 küçükten büyüğe sıralanırsa ortada hangisi olur?",
+    "choices": [
+      "3/4",
+      "%72",
+      "0,7",
+      "%7"
+    ],
+    "answer": 1,
+    "explanation": "Hepsi ondalık gösterime çevrilir: 3/4 = 0,75; 0,7 = 0,70; %72 = 0,72. Sıra 0,70 < 0,72 < 0,75 olduğundan ortadaki %72'dir."
+  },
+  {
+    "id": "mat-6-3-e13",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Torbada 5 kırmızı ve 8 mavi bilye var. Mavi bilye sayısının tüm bilye sayısına oranı kaçtır?",
+    "choices": [
+      "5/8",
+      "8/5",
+      "5/13",
+      "8/13"
+    ],
+    "answer": 3,
+    "explanation": "Bilyelerin tamamı 5 + 8 = 13'tür. Mavilerin tümüne oranı 8/13'tür."
+  },
+  {
+    "id": "mat-6-3-e14",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir tarifte 2 su bardağı una 3 yumurta konuyor. 8 su bardağı un için kaç yumurta gerekir?",
+    "choices": [
+      "9",
+      "12",
+      "11",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Un miktarı 8 ÷ 2 = 4 katına çıkmıştır. Yumurta da 4 katına çıkar: 3 × 4 = 12."
+  },
+  {
+    "id": "mat-6-3-e15",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir sınıfta kızların sayısının erkeklerin sayısına oranı 4/5'tir. Sınıfta 36 öğrenci varsa kaç kız vardır?",
+    "choices": [
+      "16",
+      "20",
+      "4",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Her 4 kıza 5 erkek düşer; 9 kişilik gruplar oluşur. 36 ÷ 9 = 4 grup vardır. Kız sayısı 4 × 4 = 16'dır."
+  },
+  {
+    "id": "mat-6-3-e16",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "25 soruluk bir sınavda 20 doğru yapan öğrenci soruların yüzde kaçını doğru yapmıştır?",
+    "choices": [
+      "%20",
+      "%5",
+      "%80",
+      "%75"
+    ],
+    "answer": 2,
+    "explanation": "20/25 = 80/100 = %80."
+  },
+  {
+    "id": "mat-6-3-e17",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "%35'i 21 olan sayı kaçtır?",
+    "choices": [
+      "56",
+      "70",
+      "35",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "%35'i 21 ise %5'i 21 ÷ 7 = 3'tür. %100'ü 20 × 3 = 60 olur."
+  },
+  {
+    "id": "mat-6-3-e18",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir okuldaki 600 öğrencinin %45'i kızdır. Erkek öğrenci sayısı kızlardan kaç fazladır?",
+    "choices": [
+      "270",
+      "60",
+      "330",
+      "90"
+    ],
+    "answer": 1,
+    "explanation": "Kızlar 600'ün %45'i = 270, erkekler 600 − 270 = 330'dur. Fark 330 − 270 = 60."
+  },
+  {
+    "id": "mat-6-3-e19",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "4,5 + 2/5 işleminin sonucu kaçtır?",
+    "choices": [
+      "4,9",
+      "4,7",
+      "4,52",
+      "6,5"
+    ],
+    "answer": 0,
+    "explanation": "2/5 = 4/10 = 0,4'tür. 4,5 + 0,4 = 4,9."
+  },
+  {
+    "id": "mat-6-3-e20",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1,2 ÷ 4 işleminin sonucu kaçtır?",
+    "choices": [
+      "3",
+      "0,03",
+      "0,3",
+      "4,8"
+    ],
+    "answer": 2,
+    "explanation": "12 onda biri 4'e bölünür: 12 ÷ 4 = 3 onda bir, yani 0,3."
+  },
+  {
+    "id": "mat-6-3-e21",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir sayının 2/5'inin 3/4'ü 12 ise bu sayı kaçtır?",
+    "choices": [
+      "30",
+      "18",
+      "16",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "2/5 × 3/4 = 6/20 = 3/10'dur. Sayının 3/10'u 12 ise 1/10'u 4, tamamı 40'tır."
+  },
+  {
+    "id": "mat-6-3-e22",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Saatte 1,5 litre su akıtan bir musluk 6,5 saatte kaç litre su akıtır?",
+    "choices": [
+      "8",
+      "9,25",
+      "9,75",
+      "97,5"
+    ],
+    "answer": 2,
+    "explanation": "1,5 × 6,5 = 9,75 litre. (15 × 65 = 975, iki ondalık basamak.)"
+  },
+  {
+    "id": "mat-6-3-e23",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "3/8 ve 5/12 kesirleri için hangisi doğrudur?",
+    "choices": [
+      "5/12 daha büyüktür, fark 1/24",
+      "3/8 daha büyüktür, fark 1/24",
+      "5/12 daha büyüktür, fark 1/2",
+      "İki kesir eşittir"
+    ],
+    "answer": 0,
+    "explanation": "Ortak payda 24'tür: 3/8 = 9/24, 5/12 = 10/24. 5/12 daha büyüktür ve fark 1/24'tür."
+  },
+  {
+    "id": "mat-6-3-e24",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "5 m kumaşın 2/5'i ile perde dikiliyor. Perde için kaç metre kumaş kullanılmıştır?",
+    "choices": [
+      "3",
+      "2",
+      "2,5",
+      "12,5"
+    ],
+    "answer": 1,
+    "explanation": "5'in 1/5'i 1 m, 2/5'i 2 m'dir."
+  },
+  {
+    "id": "mat-6-3-e25",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Peynirin kilogramı 320 TL'dir. 2,5 kg peynir için kaç TL ödenir?",
+    "choices": [
+      "800",
+      "640",
+      "820",
+      "128"
+    ],
+    "answer": 0,
+    "explanation": "320 × 2,5 = 320 × 2 + 320 × 0,5 = 640 + 160 = 800 TL."
+  },
+  {
+    "id": "mat-6-3-e26",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir şişe 1/3'ü suyla doluyken 500 g, 2/3'ü doluyken 800 g gelmektedir. Boş şişe kaç gramdır?",
+    "choices": [
+      "300",
+      "100",
+      "200",
+      "250"
+    ],
+    "answer": 2,
+    "explanation": "Aradaki fark suyun 1/3'üdür: 800 − 500 = 300 g. Boş şişe 500 − 300 = 200 g'dır."
+  },
+  {
+    "id": "mat-6-3-e27",
+    "unit": "mat-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali parasının %25'ini harcayınca 360 TL'si kalıyor. Ali'nin başta kaç TL'si vardı?",
+    "choices": [
+      "450",
+      "480",
+      "90",
+      "1 440"
+    ],
+    "answer": 1,
+    "explanation": "Kalan para %75'tir ve 360 TL'dir. %25'i 120 TL, tamamı 4 × 120 = 480 TL'dir."
+  },
+  {
+    "id": "mat-6-4-e01",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ortak bir kenarı ve ortak bir köşesi olan, iç bölgeleri kesişmeyen iki açıya ne ad verilir?",
+    "choices": [
+      "Ters açılar",
+      "Tümler açılar",
+      "Komşu açılar",
+      "Bütünler açılar"
+    ],
+    "answer": 2,
+    "explanation": "Köşesi ve bir kenarı ortak olan, iç bölgeleri ortak noktası olmayan açılar komşu açılardır."
+  },
+  {
+    "id": "mat-6-4-e02",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tümler iki açıdan biri diğerinin 2 katıdır. Küçük açı kaç derecedir?",
+    "choices": [
+      "60°",
+      "45°",
+      "20°",
+      "30°"
+    ],
+    "answer": 3,
+    "explanation": "Tümler açıların toplamı 90°'dir. Küçük açı 1 pay, büyük açı 2 pay ise 3 pay 90° eder; 1 pay 30°'dir."
+  },
+  {
+    "id": "mat-6-4-e03",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bütünler iki açıdan biri diğerinden 40° büyüktür. Büyük açı kaç derecedir?",
+    "choices": [
+      "70°",
+      "110°",
+      "140°",
+      "100°"
+    ],
+    "answer": 1,
+    "explanation": "Toplam 180°'dir. Farkı çıkarınca 140° kalır; bu iki eşit parçadır: 70°. Büyük açı 70° + 40° = 110°."
+  },
+  {
+    "id": "mat-6-4-e04",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kesişen iki doğrunun oluşturduğu açılardan biri 65° ise bu açıya komşu olan açı kaç derecedir?",
+    "choices": [
+      "115°",
+      "65°",
+      "25°",
+      "295°"
+    ],
+    "answer": 0,
+    "explanation": "Kesişen doğrularda komşu açılar bir doğru açı oluşturur ve bütünlerdir: 180° − 65° = 115°."
+  },
+  {
+    "id": "mat-6-4-e05",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kesişen iki doğrunun oluşturduğu dört açıdan üçünün ölçüleri toplamı 290°'dir. Dördüncü açı kaç derecedir?",
+    "choices": [
+      "110°",
+      "70°",
+      "20°",
+      "90°"
+    ],
+    "answer": 1,
+    "explanation": "Bir nokta etrafındaki dört açının toplamı 360°'dir. Dördüncü açı 360° − 290° = 70°'dir."
+  },
+  {
+    "id": "mat-6-4-e06",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir açının tümleri 28° ise bu açının bütünleri kaç derecedir?",
+    "choices": [
+      "118°",
+      "152°",
+      "62°",
+      "28°"
+    ],
+    "answer": 0,
+    "explanation": "Açı 90° − 28° = 62°'dir. Bütünleri 180° − 62° = 118° olur."
+  },
+  {
+    "id": "mat-6-4-e07",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir üçgenin iki iç açısı 48° ve 67°'dir. Üçüncü açısı kaç derecedir?",
+    "choices": [
+      "75°",
+      "115°",
+      "65°",
+      "55°"
+    ],
+    "answer": 2,
+    "explanation": "Üçgenin iç açıları toplamı 180°'dir: 180° − (48° + 67°) = 180° − 115° = 65°."
+  },
+  {
+    "id": "mat-6-4-e08",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dar açıları birbirine eşit olan bir dik üçgende dar açılardan biri kaç derecedir?",
+    "choices": [
+      "90°",
+      "60°",
+      "30°",
+      "45°"
+    ],
+    "answer": 3,
+    "explanation": "Dik üçgende dar açıların toplamı 90°'dir. Eşit olduklarından her biri 90° ÷ 2 = 45°'dir."
+  },
+  {
+    "id": "mat-6-4-e09",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir üçgenin bir kenarı uzatılınca oluşan dış açı 120°'dir. Bu dış açıya komşu olan iç açı kaç derecedir?",
+    "choices": [
+      "60°",
+      "120°",
+      "240°",
+      "30°"
+    ],
+    "answer": 0,
+    "explanation": "Dış açı ile komşu iç açı bir doğru üzerinde oluşur ve bütünlerdir: 180° − 120° = 60°."
+  },
+  {
+    "id": "mat-6-4-e10",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İç açılarının ölçüleri 2, 3 ve 4 ile orantılı olan üçgenin en küçük açısı kaç derecedir?",
+    "choices": [
+      "20°",
+      "60°",
+      "80°",
+      "40°"
+    ],
+    "answer": 3,
+    "explanation": "Toplam 2 + 3 + 4 = 9 pay 180° eder; 1 pay 20°'dir. Açılar 40°, 60° ve 80°'dir; en küçüğü 40°."
+  },
+  {
+    "id": "mat-6-4-e11",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi açı ölçüleriyle bir üçgen oluşturulabilir?",
+    "choices": [
+      "90°, 90°, 10°",
+      "40°, 50°, 80°",
+      "50°, 60°, 70°",
+      "100°, 50°, 40°"
+    ],
+    "answer": 2,
+    "explanation": "Üçgenin iç açıları toplamı 180° olmalıdır. Yalnızca 50° + 60° + 70° = 180°'dir; diğer toplamlar 190°, 170° ve 190°'dir."
+  },
+  {
+    "id": "mat-6-4-e12",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çember üzerindeki iki nokta arasında kalan çember parçasına ne ad verilir?",
+    "choices": [
+      "Kiriş",
+      "Yay",
+      "Çap",
+      "Daire dilimi"
+    ],
+    "answer": 1,
+    "explanation": "Çember üzerindeki iki nokta arasındaki eğri parça yaydır. Bu iki noktayı birleştiren doğru parçası ise kiriştir."
+  },
+  {
+    "id": "mat-6-4-e13",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çapı 26 cm olan çemberin yarıçapı kaç cm'dir?",
+    "choices": [
+      "13",
+      "52",
+      "26",
+      "6,5"
+    ],
+    "answer": 0,
+    "explanation": "Yarıçap çapın yarısıdır: 26 ÷ 2 = 13 cm."
+  },
+  {
+    "id": "mat-6-4-e14",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çember ile daire arasındaki fark hangisidir?",
+    "choices": [
+      "Çember, daire ile iç bölgesinin birleşimidir",
+      "Çember ile daire aynı şekildir",
+      "Daire, çember ile iç bölgesinin birleşimidir",
+      "Dairenin merkezi yoktur"
+    ],
+    "answer": 2,
+    "explanation": "Çember yalnızca kapalı eğri çizgidir. Çember ile çemberin iç bölgesi birlikte daireyi oluşturur."
+  },
+  {
+    "id": "mat-6-4-e15",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Merkezleri aynı olan iki çemberin yarıçapları 5 cm ve 8 cm'dir. İki çember arasındaki halkanın genişliği kaç cm'dir?",
+    "choices": [
+      "13",
+      "3",
+      "6",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Merkezden dışarı doğru küçük çembere 5 cm, büyük çembere 8 cm vardır. Aradaki genişlik 8 − 5 = 3 cm'dir."
+  },
+  {
+    "id": "mat-6-4-e16",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir açının ölçüsü bütünlerinin ölçüsüne eşitse bu açı kaç derecedir?",
+    "choices": [
+      "45°",
+      "180°",
+      "60°",
+      "90°"
+    ],
+    "answer": 3,
+    "explanation": "İki eşit açının toplamı 180° olmalıdır: 180° ÷ 2 = 90°."
+  },
+  {
+    "id": "mat-6-4-e17",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir açının ölçüsü tümlerinin ölçüsüne eşitse bu açı kaç derecedir?",
+    "choices": [
+      "90°",
+      "45°",
+      "30°",
+      "60°"
+    ],
+    "answer": 1,
+    "explanation": "İki eşit açının toplamı 90° olmalıdır: 90° ÷ 2 = 45°."
+  },
+  {
+    "id": "mat-6-4-e18",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Geniş açılı bir üçgende kaç tane dar açı vardır?",
+    "choices": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Geniş açı 90°'den büyüktür. Kalan iki açının toplamı 90°'den küçük olduğundan ikisi de dar açıdır."
+  },
+  {
+    "id": "mat-6-4-e19",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir doğru üzerindeki bir noktada oluşan üç komşu açı 40°, x ve 75°'dir. x kaç derecedir?",
+    "choices": [
+      "115°",
+      "35°",
+      "75°",
+      "65°"
+    ],
+    "answer": 3,
+    "explanation": "Bir doğru üzerindeki komşu açıların toplamı 180°'dir: x = 180° − (40° + 75°) = 65°."
+  },
+  {
+    "id": "mat-6-4-e20",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir noktanın etrafındaki dört açının ölçüleri 85°, 95°, 110° ve x'tir. x kaç derecedir?",
+    "choices": [
+      "250°",
+      "80°",
+      "70°",
+      "110°"
+    ],
+    "answer": 2,
+    "explanation": "Bir noktanın etrafındaki açıların toplamı 360°'dir: x = 360° − (85° + 95° + 110°) = 360° − 290° = 70°."
+  },
+  {
+    "id": "mat-6-4-e21",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ölçüsü dik açının yarısı kadar olan açının bütünleri kaç derecedir?",
+    "choices": [
+      "135°",
+      "45°",
+      "90°",
+      "155°"
+    ],
+    "answer": 0,
+    "explanation": "Dik açının yarısı 45°'dir. Bütünleri 180° − 45° = 135° olur."
+  },
+  {
+    "id": "mat-6-4-e22",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kesişen iki doğrunun oluşturduğu açılardan biri dik açı ise diğer üç açı için hangisi doğrudur?",
+    "choices": [
+      "İkisi dar, biri geniş açıdır",
+      "Biri dik, ikisi geniş açıdır",
+      "Üçü de dar açıdır",
+      "Üçü de dik açıdır"
+    ],
+    "answer": 3,
+    "explanation": "Dik açının ters açısı da 90°'dir. Komşu açılar 180° − 90° = 90°'dir. Böylece dört açı da diktir."
+  },
+  {
+    "id": "mat-6-4-e23",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir üçgenin bir açısı 90°'den büyükse diğer iki açısının toplamı için ne söylenebilir?",
+    "choices": [
+      "90°'ye eşittir",
+      "90°'den küçüktür",
+      "90°'den büyüktür",
+      "180°'ye eşittir"
+    ],
+    "answer": 1,
+    "explanation": "Üç açının toplamı 180°'dir. Bir açı 90°'yi geçerse geriye 90°'den az kalır."
+  },
+  {
+    "id": "mat-6-4-e24",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saatin yelkovanı 15 dakikada kaç derecelik açı süpürür?",
+    "choices": [
+      "15°",
+      "180°",
+      "90°",
+      "60°"
+    ],
+    "answer": 2,
+    "explanation": "Yelkovan 60 dakikada tam tur, yani 360° döner. 15 dakika bunun dörtte biridir: 90°."
+  },
+  {
+    "id": "mat-6-4-e25",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yarıçapı 4 cm olan bir çemberin merkezine 4 cm uzaklıktaki bir nokta nerededir?",
+    "choices": [
+      "Çemberin üzerinde",
+      "Çemberin iç bölgesinde",
+      "Çemberin dış bölgesinde",
+      "Çemberin merkezinde"
+    ],
+    "answer": 0,
+    "explanation": "Çember, merkeze yarıçap uzaklığındaki noktalardan oluşur. Uzaklık yarıçapa eşitse nokta çemberin üzerindedir."
+  },
+  {
+    "id": "mat-6-4-e26",
+    "unit": "mat-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir çemberin merkezine 7 cm uzaklıktaki bir nokta çemberin dışındadır. Çemberin yarıçapı kaç cm olabilir?",
+    "choices": [
+      "7",
+      "9",
+      "5",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Nokta dışarıdaysa merkeze uzaklığı yarıçaptan büyüktür. Yarıçap 7 cm'den küçük olmalıdır; seçeneklerde yalnızca 5 cm uyar."
+  },
+  {
+    "id": "mat-6-5-e01",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Taban uzunluğu 9 cm, yüksekliği 7 cm olan paralelkenarın alanı kaç cm²'dir?",
+    "choices": [
+      "63",
+      "32",
+      "31,5",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Paralelkenarın alanı taban × yüksekliktir: 9 × 7 = 63 cm²."
+  },
+  {
+    "id": "mat-6-5-e02",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alanı 96 cm² olan paralelkenarın yüksekliği 8 cm'dir. Bu yüksekliğe ait taban kaç cm'dir?",
+    "choices": [
+      "24",
+      "6",
+      "88",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Taban × yükseklik = alan olduğundan taban 96 ÷ 8 = 12 cm'dir."
+  },
+  {
+    "id": "mat-6-5-e03",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dik kenarları 6 cm ve 10 cm olan dik üçgenin alanı kaç cm²'dir?",
+    "choices": [
+      "60",
+      "16",
+      "30",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "Dik üçgende dik kenarlardan biri taban, diğeri yüksekliktir: (6 × 10) ÷ 2 = 30 cm²."
+  },
+  {
+    "id": "mat-6-5-e04",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kenarı 8 cm olan kare, bir köşegeni boyunca kesilip iki üçgene ayrılıyor. Bir üçgenin alanı kaç cm²'dir?",
+    "choices": [
+      "64",
+      "32",
+      "16",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Karenin alanı 8 × 8 = 64 cm²'dir. Köşegen kareyi iki eş üçgene ayırır: 64 ÷ 2 = 32 cm²."
+  },
+  {
+    "id": "mat-6-5-e05",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Paralelkenarın tabanı 2 katına çıkarılır, yüksekliği aynı kalırsa alanı nasıl değişir?",
+    "choices": [
+      "4 katına çıkar",
+      "Değişmez",
+      "Yarıya iner",
+      "2 katına çıkar"
+    ],
+    "answer": 3,
+    "explanation": "Alan = taban × yüksekliktir. Yalnızca taban 2 katına çıkarsa alan da 2 katına çıkar."
+  },
+  {
+    "id": "mat-6-5-e06",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tabanları ve yükseklikleri eşit olan bir paralelkenar ile bir üçgenin alanları için hangisi doğrudur?",
+    "choices": [
+      "Alanları eşittir",
+      "Paralelkenarınki üçgeninkinin 2 katıdır",
+      "Üçgeninki paralelkenarınkinin 2 katıdır",
+      "Paralelkenarınki üçgeninkinin 4 katıdır"
+    ],
+    "answer": 1,
+    "explanation": "Paralelkenarın alanı taban × yükseklik, üçgeninki bunun yarısıdır. Bu yüzden paralelkenarın alanı 2 katıdır."
+  },
+  {
+    "id": "mat-6-5-e07",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1 m² kaç dm²'dir?",
+    "choices": [
+      "100",
+      "10",
+      "1 000",
+      "10 000"
+    ],
+    "answer": 0,
+    "explanation": "1 m = 10 dm'dir. 1 m² = 10 dm × 10 dm = 100 dm²."
+  },
+  {
+    "id": "mat-6-5-e08",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "35 000 cm² kaç m²'dir?",
+    "choices": [
+      "350",
+      "35",
+      "3,5",
+      "0,35"
+    ],
+    "answer": 2,
+    "explanation": "1 m² = 10 000 cm²'dir. 35 000 ÷ 10 000 = 3,5 m²."
+  },
+  {
+    "id": "mat-6-5-e09",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1 dekar kaç m²'dir?",
+    "choices": [
+      "100",
+      "10 000",
+      "10",
+      "1 000"
+    ],
+    "answer": 3,
+    "explanation": "Dekar arazi ölçmede kullanılır: 1 dekar = 1 000 m²'dir."
+  },
+  {
+    "id": "mat-6-5-e10",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3 hektarlık bir tarla kaç dekardır?",
+    "choices": [
+      "30",
+      "300",
+      "3 000",
+      "0,3"
+    ],
+    "answer": 0,
+    "explanation": "1 hektar = 10 000 m² = 10 dekardır. 3 hektar = 30 dekar."
+  },
+  {
+    "id": "mat-6-5-e11",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "4 500 m²'lik bir bahçe kaç dekardır?",
+    "choices": [
+      "45",
+      "450",
+      "4,5",
+      "0,45"
+    ],
+    "answer": 2,
+    "explanation": "1 dekar = 1 000 m²'dir. 4 500 ÷ 1 000 = 4,5 dekar."
+  },
+  {
+    "id": "mat-6-5-e12",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir ayrıtı 5 cm olan küpün hacmi kaç cm³'tür?",
+    "choices": [
+      "25",
+      "125",
+      "60",
+      "150"
+    ],
+    "answer": 1,
+    "explanation": "Küpün hacmi ayrıt × ayrıt × ayrıttır: 5 × 5 × 5 = 125 cm³."
+  },
+  {
+    "id": "mat-6-5-e13",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İç ölçüleri 50 cm, 40 cm ve 30 cm olan bir akvaryum tamamen doldurulursa kaç litre su alır?",
+    "choices": [
+      "600",
+      "6",
+      "6 000",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "Hacim 50 × 40 × 30 = 60 000 cm³'tür. 1 L = 1 000 cm³ olduğundan 60 000 ÷ 1 000 = 60 L."
+  },
+  {
+    "id": "mat-6-5-e14",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1 litre kaç cm³'tür?",
+    "choices": [
+      "1 000",
+      "100",
+      "10",
+      "10 000"
+    ],
+    "answer": 0,
+    "explanation": "1 L = 1 dm³ = 1 000 cm³'tür."
+  },
+  {
+    "id": "mat-6-5-e15",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1 dm³ hacimli bir kap kaç litre su alır?",
+    "choices": [
+      "10",
+      "1",
+      "100",
+      "1 000"
+    ],
+    "answer": 1,
+    "explanation": "1 dm³ = 1 litredir. Kenarı 10 cm olan küp biçimindeki kap 1 litre su alır."
+  },
+  {
+    "id": "mat-6-5-e16",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2,5 L kaç mL'dir?",
+    "choices": [
+      "250",
+      "25 000",
+      "2 500",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "1 L = 1 000 mL'dir. 2,5 × 1 000 = 2 500 mL."
+  },
+  {
+    "id": "mat-6-5-e17",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "750 mL'lik şişelerden 8 tanesi toplam kaç litre su alır?",
+    "choices": [
+      "60",
+      "6",
+      "0,6",
+      "7,5"
+    ],
+    "answer": 1,
+    "explanation": "8 × 750 = 6 000 mL'dir. 6 000 mL = 6 L."
+  },
+  {
+    "id": "mat-6-5-e18",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hacmi 96 cm³ olan dikdörtgenler prizmasının taban ayrıtları 4 cm ve 6 cm'dir. Yüksekliği kaç cm'dir?",
+    "choices": [
+      "4",
+      "8",
+      "86",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Taban alanı 4 × 6 = 24 cm²'dir. Yükseklik 96 ÷ 24 = 4 cm'dir."
+  },
+  {
+    "id": "mat-6-5-e19",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ayrıtı 1 cm olan birim küplerle ayrıtları 3 cm, 4 cm ve 5 cm olan bir prizma oluşturuluyor. Kaç birim küp gerekir?",
+    "choices": [
+      "12",
+      "47",
+      "94",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "Her birim küp 1 cm³'tür. Prizmanın hacmi 3 × 4 × 5 = 60 cm³ olduğundan 60 birim küp gerekir."
+  },
+  {
+    "id": "mat-6-5-e20",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir küpün ayrıt uzunluğu 2 katına çıkarılırsa hacmi kaç katına çıkar?",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Hacim üç ayrıtın çarpımıdır. Her ayrıt 2 katına çıkınca hacim 2 × 2 × 2 = 8 katına çıkar."
+  },
+  {
+    "id": "mat-6-5-e21",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ayrıtı 2 cm olan küplerden kaç tanesiyle bir ayrıtı 6 cm olan küp oluşturulur?",
+    "choices": [
+      "27",
+      "3",
+      "9",
+      "216"
+    ],
+    "answer": 0,
+    "explanation": "Her ayrıt boyunca 6 ÷ 2 = 3 küp sıralanır. Toplam 3 × 3 × 3 = 27 küp gerekir."
+  },
+  {
+    "id": "mat-6-5-e22",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "0,5 m³ kaç dm³'tür?",
+    "choices": [
+      "50",
+      "5 000",
+      "500",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "1 m³ = 1 000 dm³'tür. 0,5 × 1 000 = 500 dm³."
+  },
+  {
+    "id": "mat-6-5-e23",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1,2 L meyve suyu 200 mL'lik bardaklara dolduruluyor. Kaç bardak dolar?",
+    "choices": [
+      "60",
+      "6",
+      "12",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "1,2 L = 1 200 mL'dir. 1 200 ÷ 200 = 6 bardak."
+  },
+  {
+    "id": "mat-6-5-e24",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tabanı 12 cm olan bir üçgenin alanı, bir kenarı 6 cm olan karenin alanına eşittir. Üçgenin bu tabana ait yüksekliği kaç cm'dir?",
+    "choices": [
+      "3",
+      "12",
+      "24",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Karenin alanı 36 cm²'dir. Üçgende (12 × h) ÷ 2 = 36, yani 6 × h = 36 ve h = 6 cm."
+  },
+  {
+    "id": "mat-6-5-e25",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir üçgenin hem tabanı hem de bu tabana ait yüksekliği 2 katına çıkarılırsa alanı kaç katına çıkar?",
+    "choices": [
+      "2",
+      "8",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Alan taban ile yüksekliğin çarpımının yarısıdır. İkisi de 2 katına çıkınca alan 2 × 2 = 4 katına çıkar."
+  },
+  {
+    "id": "mat-6-5-e26",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir dikdörtgenler prizmasının kaç yüzü vardır?",
+    "choices": [
+      "6",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Dikdörtgenler prizmasının alt, üst ve dört yan yüzü vardır; toplam 6 yüz."
+  },
+  {
+    "id": "mat-6-5-e27",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir küpün kaç ayrıtı vardır?",
+    "choices": [
+      "6",
+      "8",
+      "24",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Küpün altta 4, üstte 4 ve yanlarda 4 ayrıtı vardır: 12 ayrıt."
+  },
+  {
+    "id": "mat-6-5-e28",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir paralelkenarın kenarları 10 cm ve 6 cm'dir. 10 cm'lik kenara ait yükseklik 3 cm ise 6 cm'lik kenara ait yükseklik kaç cm'dir?",
+    "choices": [
+      "3",
+      "5",
+      "18",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Alan 10 × 3 = 30 cm²'dir. Aynı alan 6 × h ile de bulunur: h = 30 ÷ 6 = 5 cm."
+  },
+  {
+    "id": "mat-6-5-e29",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir su deposunun iç ölçüleri 2 m, 1 m ve 1,5 m'dir. Depo kaç litre su alır?",
+    "choices": [
+      "3 000",
+      "300",
+      "30 000",
+      "4,5"
+    ],
+    "answer": 0,
+    "explanation": "Hacim 2 × 1 × 1,5 = 3 m³'tür. 1 m³ = 1 000 L olduğundan depo 3 000 L su alır."
+  },
+  {
+    "id": "mat-6-5-e30",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir hacim ölçme birimidir?",
+    "choices": [
+      "cm²",
+      "cm³",
+      "m",
+      "kg"
+    ],
+    "answer": 1,
+    "explanation": "Hacim birimleri küp birimlerdir (cm³, dm³, m³). cm² alan, m uzunluk, kg kütle birimidir."
+  },
+  {
+    "id": "mat-6-5-e31",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tabanı 10 cm × 8 cm olan prizma biçimli boş bir kaba 300 mL su konuyor. Suyun yüksekliği kaç cm olur?",
+    "choices": [
+      "7,5",
+      "6",
+      "3,75",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "300 mL = 300 cm³'tür. Taban alanı 80 cm²'dir. Yükseklik 300 ÷ 80 = 3,75 cm."
+  },
+  {
+    "id": "mat-6-5-e32",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Taban alanı 20 cm², yüksekliği 7 cm olan dikdörtgenler prizmasının hacmi kaç cm³'tür?",
+    "choices": [
+      "27",
+      "70",
+      "280",
+      "140"
+    ],
+    "answer": 3,
+    "explanation": "Prizmanın hacmi taban alanı × yüksekliktir: 20 × 7 = 140 cm³."
+  },
+  {
+    "id": "mat-6-5-e33",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir dik üçgenin alanı 24 cm², bir dik kenarı 6 cm'dir. Diğer dik kenarı kaç cm'dir?",
+    "choices": [
+      "8",
+      "4",
+      "18",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "(6 × b) ÷ 2 = 24 ise 6 × b = 48 ve b = 8 cm'dir."
+  },
+  {
+    "id": "mat-6-5-e34",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Taban ayrıtı 3 cm, yüksekliği 10 cm olan kare prizmanın hacmi kaç cm³'tür?",
+    "choices": [
+      "30",
+      "90",
+      "60",
+      "300"
+    ],
+    "answer": 1,
+    "explanation": "Taban bir karedir: 3 × 3 = 9 cm². Hacim 9 × 10 = 90 cm³."
+  },
+  {
+    "id": "mat-6-5-e35",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1 m³ kaç litredir?",
+    "choices": [
+      "100",
+      "10 000",
+      "1 000",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "1 m³ = 1 000 dm³'tür ve 1 dm³ = 1 L olduğundan 1 m³ = 1 000 L."
+  },
+  {
+    "id": "mat-6-5-e36",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir şişede 0,15 L şurup vardır. Her seferinde 5 mL içilirse şurup kaç seferde biter?",
+    "choices": [
+      "3",
+      "300",
+      "75",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "0,15 L = 150 mL'dir. 150 ÷ 5 = 30 sefer."
+  },
+  {
+    "id": "mat-6-5-e37",
+    "unit": "mat-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tabanları eşit olan bir paralelkenar ile bir üçgenin alanları da eşittir. Üçgenin yüksekliği paralelkenarınkinin kaç katıdır?",
+    "choices": [
+      "2",
+      "1/2",
+      "1",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Üçgenin alanı taban × yüksekliğin yarısıdır. Aynı alanı vermesi için üçgenin yüksekliği paralelkenarınkinin 2 katı olmalıdır."
+  },
+  {
+    "id": "mat-6-6-e01",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "7, 3, 8, 10 ve 2 verilerinin aritmetik ortalaması kaçtır?",
+    "choices": [
+      "30",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Toplam 7 + 3 + 8 + 10 + 2 = 30'dur. Veri sayısı 5 olduğundan ortalama 30 ÷ 5 = 6."
+  },
+  {
+    "id": "mat-6-6-e02",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "12, 15, 15, 18, 20 ve 16 verilerinin aritmetik ortalaması kaçtır?",
+    "choices": [
+      "16",
+      "15",
+      "17",
+      "96"
+    ],
+    "answer": 0,
+    "explanation": "Toplam 96, veri sayısı 6'dır. 96 ÷ 6 = 16."
+  },
+  {
+    "id": "mat-6-6-e03",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "45, 38, 52, 41 ve 60 verilerinin açıklığı kaçtır?",
+    "choices": [
+      "15",
+      "22",
+      "14",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Açıklık en büyük ile en küçük değerin farkıdır: 60 − 38 = 22."
+  },
+  {
+    "id": "mat-6-6-e04",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir öğrencinin 4 sınav puanı 70, 85, 90 ve x'tir. Puan ortalaması 80 ise x kaçtır?",
+    "choices": [
+      "80",
+      "85",
+      "75",
+      "65"
+    ],
+    "answer": 2,
+    "explanation": "4 sınavın toplamı 4 × 80 = 320 olmalıdır. 70 + 85 + 90 = 245, x = 320 − 245 = 75."
+  },
+  {
+    "id": "mat-6-6-e05",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "6 kişilik bir grubun yaş ortalaması 12'dir. Gruba 19 yaşında biri katılınca yeni yaş ortalaması kaç olur?",
+    "choices": [
+      "15,5",
+      "13",
+      "12",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "Yaşlar toplamı 6 × 12 = 72'dir. Yeni toplam 72 + 19 = 91, kişi sayısı 7 olur: 91 ÷ 7 = 13."
+  },
+  {
+    "id": "mat-6-6-e06",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir veri grubundaki her veriye 5 eklenirse aritmetik ortalama nasıl değişir?",
+    "choices": [
+      "Değişmez",
+      "5 katına çıkar",
+      "5 artar",
+      "Veri sayısının 5 katı kadar artar"
+    ],
+    "answer": 2,
+    "explanation": "Her veri 5 artınca toplam, veri sayısının 5 katı kadar artar; bu da veri sayısına bölününce ortalamayı 5 artırır."
+  },
+  {
+    "id": "mat-6-6-e07",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir veri grubundaki her veriye 5 eklenirse açıklık nasıl değişir?",
+    "choices": [
+      "Değişmez",
+      "5 artar",
+      "10 artar",
+      "5 azalır"
+    ],
+    "answer": 0,
+    "explanation": "En büyük ve en küçük değer de 5 artar. Farkları aynı kaldığından açıklık değişmez."
+  },
+  {
+    "id": "mat-6-6-e08",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi iki grubu karşılaştırmayı gerektiren bir araştırma sorusudur?",
+    "choices": [
+      "Okulumuzda kaç öğrenci var?",
+      "Bugün hava kaç derece?",
+      "En sevdiğin renk hangisi?",
+      "6-A ve 6-B'nin günlük ekran süreleri farklı mı?"
+    ],
+    "answer": 3,
+    "explanation": "İki grubu karşılaştıran soruda iki farklı gruptan veri toplanır. İlk soru 6-A ve 6-B'yi karşılaştırır."
+  },
+  {
+    "id": "mat-6-6-e09",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kızların ve erkeklerin en sevdiği sporları aynı tabloda gösteren tabloya ne ad verilir?",
+    "choices": [
+      "İkili sıklık tablosu",
+      "Çetele tablosu",
+      "Sayı doğrusu",
+      "Ağaç şeması"
+    ],
+    "answer": 0,
+    "explanation": "İki grubun aynı kategorilerdeki sıklıklarını birlikte gösteren tablo ikili sıklık tablosudur."
+  },
+  {
+    "id": "mat-6-6-e10",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İkili sütun grafiğinde 6-A'da futbolu 12, 6-B'de 9 öğrenci seçmiştir. Futbolu seçen toplam kaç öğrenci vardır?",
+    "choices": [
+      "3",
+      "12",
+      "21",
+      "108"
+    ],
+    "answer": 2,
+    "explanation": "İki sınıftaki futbolu seçenler toplanır: 12 + 9 = 21."
+  },
+  {
+    "id": "mat-6-6-e11",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "6-A'nın matematik puan ortalaması 72, 6-B'ninki 68'dir. Hangisi kesinlikle doğrudur?",
+    "choices": [
+      "6-A'daki herkesin puanı 6-B'dekilerden yüksektir",
+      "6-A'nın ortalaması 6-B'ninkinden 4 puan fazladır",
+      "6-A'da en yüksek puan 72'dir",
+      "6-B'de 68'den yüksek puan alan yoktur"
+    ],
+    "answer": 1,
+    "explanation": "Ortalama grubun tamamını özetler, tek tek kişiler hakkında kesin bilgi vermez. Kesin olan, ortalamalar arasındaki 4 puanlık farktır."
+  },
+  {
+    "id": "mat-6-6-e12",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir veri grubunun açıklığının küçük olması neyi gösterir?",
+    "choices": [
+      "Ortalamanın küçük olduğunu",
+      "Veri sayısının az olduğunu",
+      "En büyük değerin küçük olduğunu",
+      "Verilerin birbirine yakın olduğunu"
+    ],
+    "answer": 3,
+    "explanation": "Açıklık, en büyük ile en küçük değer arasındaki farktır. Fark küçükse veriler birbirine yakındır."
+  },
+  {
+    "id": "mat-6-6-e13",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A ve B sınıflarının puan ortalamaları eşittir. A'nın açıklığı 10, B'ninki 40'tır. Hangisi söylenebilir?",
+    "choices": [
+      "A sınıfının puanları birbirine daha yakındır",
+      "B sınıfı daha başarılıdır",
+      "A sınıfında daha az öğrenci vardır",
+      "B sınıfının puanları birbirine daha yakındır"
+    ],
+    "answer": 0,
+    "explanation": "Ortalamalar eşit olduğundan başarı farkı söylenemez. Açıklığı küçük olan A sınıfının puanları daha az dağılmıştır."
+  },
+  {
+    "id": "mat-6-6-e14",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Toplamı 85 olan 5 sayının aritmetik ortalaması kaçtır?",
+    "choices": [
+      "80",
+      "17",
+      "425",
+      "90"
+    ],
+    "answer": 1,
+    "explanation": "Ortalama, toplamın veri sayısına bölümüdür: 85 ÷ 5 = 17."
+  },
+  {
+    "id": "mat-6-6-e15",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ortalaması 14 olan 5 sayıdan biri çıkarılınca kalanların ortalaması 15 oluyor. Çıkarılan sayı kaçtır?",
+    "choices": [
+      "1",
+      "14",
+      "10",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "5 sayının toplamı 5 × 14 = 70, kalan 4 sayının toplamı 4 × 15 = 60'tır. Çıkarılan sayı 70 − 60 = 10."
+  },
+  {
+    "id": "mat-6-6-e16",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi veri grubunun açıklığı en büyüktür?",
+    "choices": [
+      "10, 12, 20",
+      "25, 30, 33",
+      "40, 41, 45",
+      "3, 9, 15"
+    ],
+    "answer": 3,
+    "explanation": "Açıklıklar: 15 − 3 = 12, 20 − 10 = 10, 33 − 25 = 8, 45 − 40 = 5. En büyüğü 12'dir."
+  },
+  {
+    "id": "mat-6-6-e17",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir hafta ölçülen günlük sıcaklıklar 18, 21, 19, 24, 22, 20 ve 16 °C'dir. Haftalık sıcaklık ortalaması kaç °C'dir?",
+    "choices": [
+      "19",
+      "21",
+      "20",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Toplam 140 °C, gün sayısı 7'dir. 140 ÷ 7 = 20 °C."
+  },
+  {
+    "id": "mat-6-6-e18",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir haftanın sıcaklıkları 18, 21, 19, 24, 22, 20 ve 16 °C'dir. Bu verilerin açıklığı kaç °C'dir?",
+    "choices": [
+      "8",
+      "6",
+      "20",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "En yüksek sıcaklık 24 °C, en düşük 16 °C'dir. Açıklık 24 − 16 = 8 °C."
+  },
+  {
+    "id": "mat-6-6-e19",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ankette kızlardan 14'ü, erkeklerden 9'u kitabı; kızlardan 6'sı, erkeklerden 11'i oyunu seçmiştir. Ankete kaç erkek katılmıştır?",
+    "choices": [
+      "23",
+      "20",
+      "17",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "Erkeklerin seçimleri toplanır: 9 + 11 = 20."
+  },
+  {
+    "id": "mat-6-6-e20",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ankette kızlardan 14'ü, erkeklerden 9'u kitabı; kızlardan 6'sı, erkeklerden 11'i oyunu seçmiştir. Oyunu kaç kişi seçmiştir?",
+    "choices": [
+      "20",
+      "23",
+      "11",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "Oyunu seçen kızlar ve erkekler toplanır: 6 + 11 = 17."
+  },
+  {
+    "id": "mat-6-6-e21",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A sınıfında 30 öğrenciden 12'si, B sınıfında 20 öğrenciden 10'u satranç oynuyor. Hangisi doğrudur?",
+    "choices": [
+      "A'da satranç oynayanların oranı daha yüksektir",
+      "İki sınıfta oranlar eşittir",
+      "B'de satranç oynayan sayısı daha fazladır",
+      "B'de satranç oynayanların oranı daha yüksektir"
+    ],
+    "answer": 3,
+    "explanation": "Oranlar 12/30 = 2/5 ve 10/20 = 1/2'dir. 1/2 > 2/5 olduğundan B sınıfında oran daha yüksektir, ama sayıca A'da daha çok kişi oynar."
+  },
+  {
+    "id": "mat-6-6-e22",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "2, 3, 4, 3 ve 48 verilerinin aritmetik ortalaması için hangisi doğrudur?",
+    "choices": [
+      "Verilerin çoğundan büyük çıkar",
+      "En küçük veriye eşittir",
+      "3'e eşittir",
+      "48'e eşittir"
+    ],
+    "answer": 0,
+    "explanation": "Ortalama 60 ÷ 5 = 12'dir. Çok büyük tek bir değer ortalamayı yukarı çeker; 12, beş verinin dördünden büyüktür."
+  },
+  {
+    "id": "mat-6-6-e23",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "6-A ve 6-B'nin her ay okuduğu kitap sayısını gösteren ikili sütun grafiğinde her ay için kaç sütun bulunur?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "İkili sütun grafiğinde her kategori için iki grubun her birine ait birer sütun, toplam 2 sütun çizilir."
+  },
+  {
+    "id": "mat-6-6-e24",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "7 öğrencinin boy ortalaması 150 cm'dir. Boyu 168 cm olan öğrenci gruptan ayrılırsa kalanların boy ortalaması kaç cm olur?",
+    "choices": [
+      "153",
+      "150",
+      "147",
+      "144"
+    ],
+    "answer": 2,
+    "explanation": "Boylar toplamı 7 × 150 = 1 050 cm'dir. Ayrılan çıkınca 1 050 − 168 = 882 cm kalır; 882 ÷ 6 = 147 cm."
+  },
+  {
+    "id": "mat-6-6-e25",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir futbolcunun 5 maçta attığı gol sayıları 2, 0, 1, 3 ve 4'tür. Maç başına ortalama kaç gol atmıştır?",
+    "choices": [
+      "10",
+      "2",
+      "2,5",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Toplam gol 10, maç sayısı 5'tir. 10 ÷ 5 = 2. 0 gol atılan maç da sayıya katılır."
+  },
+  {
+    "id": "mat-6-6-e26",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "A grubu: 10, 20, 30. B grubu: 18, 20, 22. Bu gruplar için hangisi doğrudur?",
+    "choices": [
+      "Ortalamalar eşit, B'nin açıklığı daha büyüktür",
+      "A grubunun ortalaması daha büyüktür",
+      "Ortalamalar eşit, A'nın açıklığı daha büyüktür",
+      "İki grubun açıklıkları eşittir"
+    ],
+    "answer": 2,
+    "explanation": "İki grubun da ortalaması 60 ÷ 3 = 20'dir. A'nın açıklığı 30 − 10 = 20, B'ninki 22 − 18 = 4'tür."
+  },
+  {
+    "id": "mat-6-6-e27",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ortalaması 20 olan 3 sayının her biri 2 ile çarpılırsa yeni ortalama kaç olur?",
+    "choices": [
+      "40",
+      "22",
+      "20",
+      "60"
+    ],
+    "answer": 0,
+    "explanation": "Her veri 2 katına çıkınca toplam da 2 katına çıkar; veri sayısı aynı kaldığından ortalama 2 × 20 = 40 olur."
+  },
+  {
+    "id": "mat-6-6-e28",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ayakkabı numaraları 36, 37, 37, 38, 40 ve 41 olan öğrencilerin verilerinin açıklığı kaçtır?",
+    "choices": [
+      "4",
+      "41",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Açıklık = en büyük − en küçük = 41 − 36 = 5."
+  },
+  {
+    "id": "mat-6-6-e29",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "5 verinin ortalaması 18 bulunmuş, sonra bir verinin 12 yerine 21 yazıldığı anlaşılmıştır. Doğru ortalama kaçtır?",
+    "choices": [
+      "16,2",
+      "18",
+      "19,8",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Yanlış toplam 5 × 18 = 90'dır. Fazla yazılan 21 − 12 = 9 çıkarılınca 81 olur. Doğru ortalama 81 ÷ 5 = 16,2."
+  },
+  {
+    "id": "mat-6-6-e30",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dört arkadaşın harçlık ortalaması 50 TL'dir. Her biri 10'ar TL daha alırsa toplam harçlıkları kaç TL olur?",
+    "choices": [
+      "200",
+      "240",
+      "60",
+      "210"
+    ],
+    "answer": 1,
+    "explanation": "İlk toplam 4 × 50 = 200 TL'dir. Her birine 10 TL eklenince 4 × 10 = 40 TL artar: 240 TL."
+  },
+  {
+    "id": "mat-6-6-e31",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir veri grubunun açıklığı 0 ise ne söylenebilir?",
+    "choices": [
+      "Bütün veriler 0'dır",
+      "Aritmetik ortalama 0'dır",
+      "Grupta yalnızca bir veri vardır",
+      "Bütün veriler birbirine eşittir"
+    ],
+    "answer": 3,
+    "explanation": "En büyük ile en küçük değer arasındaki fark 0 ise en büyük ve en küçük değer aynıdır; yani bütün veriler eşittir. Örneğin 5, 5, 5'in açıklığı 0'dır."
+  },
+  {
+    "id": "mat-6-6-e32",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir mağazanın 5 günlük satışları 120, 95, 140, 110 ve 135 adettir. Günlük ortalama satış kaç adettir?",
+    "choices": [
+      "115",
+      "125",
+      "120",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "Toplam satış 600 adettir. 600 ÷ 5 = 120."
+  },
+  {
+    "id": "mat-6-6-e33",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir mağazanın 5 günlük satışları 120, 95, 140, 110 ve 135 adettir. Kaç gün ortalamanın üzerinde satış yapılmıştır?",
+    "choices": [
+      "3",
+      "2",
+      "1",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Ortalama 600 ÷ 5 = 120'dir. 120'den fazla satış yapılan günler 140 ve 135'tir; 2 gün."
+  },
+  {
+    "id": "mat-6-6-e34",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir araştırmada veri toplama yöntemi değildir?",
+    "choices": [
+      "Anket yapmak",
+      "Gözlem yapmak",
+      "Deney yapmak",
+      "Sonuçları önceden tahmin edip yazmak"
+    ],
+    "answer": 3,
+    "explanation": "Veri, gerçek durumdan toplanır. Sonucu önceden tahmin edip yazmak veri toplamak değildir."
+  },
+  {
+    "id": "mat-6-6-e35",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "4 sayının ortalaması 10'dur. Bu sayılardan biri 8 artırılırsa yeni ortalama kaç olur?",
+    "choices": [
+      "18",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Toplam 40'tan 48'e çıkar. Yeni ortalama 48 ÷ 4 = 12 olur."
+  },
+  {
+    "id": "mat-6-6-e36",
+    "unit": "mat-6-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kulübe katılan öğrencilerin yaşları 11, 12, 12, 11, 13, 12, 11 ve 12'dir. Yaş ortalaması kaçtır?",
+    "choices": [
+      "11,75",
+      "12",
+      "11,5",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "Yaşlar toplamı 94, öğrenci sayısı 8'dir. 94 ÷ 8 = 11,75."
+  },
+  {
+    "id": "mat-6-7-e01",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hilesiz bir madenî para atıldığında tura gelme olasılığı kaçtır?",
+    "choices": [
+      "1",
+      "1/2",
+      "0",
+      "1/4"
+    ],
+    "answer": 1,
+    "explanation": "Paranın iki eş olası yüzü vardır: yazı ve tura. Tura gelme olasılığı 1/2'dir."
+  },
+  {
+    "id": "mat-6-7-e02",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hilesiz bir zar atıldığında 5'ten küçük bir sayı gelme olasılığı kaçtır?",
+    "choices": [
+      "5/6",
+      "1/2",
+      "2/3",
+      "1/3"
+    ],
+    "answer": 2,
+    "explanation": "5'ten küçük sayılar 1, 2, 3, 4'tür. Olasılık 4/6 = 2/3'tür."
+  },
+  {
+    "id": "mat-6-7-e03",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1'den 12'ye kadar numaralı kartlardan rastgele çekilen kartın 3'ün katı olma olasılığı kaçtır?",
+    "choices": [
+      "1/3",
+      "1/4",
+      "1/12",
+      "1/2"
+    ],
+    "answer": 0,
+    "explanation": "3'ün katları 3, 6, 9, 12'dir. Olasılık 4/12 = 1/3'tür."
+  },
+  {
+    "id": "mat-6-7-e04",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Torbada 6 kırmızı, 4 beyaz, 10 siyah bilye var. Rastgele çekilen bilyenin beyaz olma olasılığı kaçtır?",
+    "choices": [
+      "1/4",
+      "2/5",
+      "1/2",
+      "1/5"
+    ],
+    "answer": 3,
+    "explanation": "Toplam 20 bilye vardır. Beyaz çekme olasılığı 4/20 = 1/5'tir."
+  },
+  {
+    "id": "mat-6-7-e05",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 3 mavi ve bir miktar yeşil top var. Mavi top çekme olasılığı 1/4 ise torbada kaç yeşil top vardır?",
+    "choices": [
+      "12",
+      "4",
+      "9",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "3 mavi top tüm topların 1/4'ü ise toplam 12 toptur. Yeşil top sayısı 12 − 3 = 9'dur."
+  },
+  {
+    "id": "mat-6-7-e06",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kesin bir olayın olma olasılığı kaçtır?",
+    "choices": [
+      "1",
+      "0",
+      "1/2",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "Her durumda gerçekleşen olay kesin olaydır ve olasılığı 1'dir."
+  },
+  {
+    "id": "mat-6-7-e07",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"KALEM\" kelimesinin harfleri ayrı kartlara yazılıyor. Rastgele çekilen kartta ünlü (sesli) harf olma olasılığı kaçtır?",
+    "choices": [
+      "3/5",
+      "2/5",
+      "1/5",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "KALEM'de 5 harf vardır; ünlüler A ve E'dir. Olasılık 2/5'tir."
+  },
+  {
+    "id": "mat-6-7-e08",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"İSTANBUL\" kelimesinin harflerinden biri rastgele seçiliyor. Seçilen harfin ünsüz (sessiz) olma olasılığı kaçtır?",
+    "choices": [
+      "3/8",
+      "1/2",
+      "5/7",
+      "5/8"
+    ],
+    "answer": 3,
+    "explanation": "8 harfin ünlüleri İ, A, U (3 tane), ünsüzleri S, T, N, B, L (5 tane). Olasılık 5/8'dir."
+  },
+  {
+    "id": "mat-6-7-e09",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "10 eş bölmeli bir çarkın 3 bölmesi kırmızıdır. Çarkın kırmızıda durmama olasılığı kaçtır?",
+    "choices": [
+      "3/10",
+      "7/10",
+      "1/3",
+      "3/7"
+    ],
+    "answer": 1,
+    "explanation": "Kırmızı olmayan bölme sayısı 10 − 3 = 7'dir. Olasılık 7/10'dur."
+  },
+  {
+    "id": "mat-6-7-e10",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sınıfta 14 kız ve 16 erkek öğrenci var. Rastgele seçilen öğrencinin kız olma olasılığı kaçtır?",
+    "choices": [
+      "7/8",
+      "1/2",
+      "7/15",
+      "8/15"
+    ],
+    "answer": 2,
+    "explanation": "Toplam 30 öğrenci vardır. Kız olma olasılığı 14/30 = 7/15'tir."
+  },
+  {
+    "id": "mat-6-7-e11",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 40 kart var. Mavi kart çekme olasılığı 3/8 ise torbada kaç mavi kart vardır?",
+    "choices": [
+      "15",
+      "3",
+      "8",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "40'ın 3/8'i: 40 ÷ 8 = 5, 5 × 3 = 15 mavi kart."
+  },
+  {
+    "id": "mat-6-7-e12",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hilesiz bir zar atıldığında 2 ya da 3 gelme olasılığı kaçtır?",
+    "choices": [
+      "1/6",
+      "1/2",
+      "2/3",
+      "1/3"
+    ],
+    "answer": 3,
+    "explanation": "İstenen çıktılar 2 ve 3'tür. Olasılık 2/6 = 1/3'tür."
+  },
+  {
+    "id": "mat-6-7-e13",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir olayın olma olasılığı 0,35 ise olmama olasılığı kaçtır?",
+    "choices": [
+      "0,35",
+      "0,65",
+      "0,75",
+      "1,35"
+    ],
+    "answer": 1,
+    "explanation": "Olma ve olmama olasılıklarının toplamı 1'dir: 1 − 0,35 = 0,65."
+  },
+  {
+    "id": "mat-6-7-e14",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 5 kırmızı ve 7 mavi top var. Torbadan 2 kırmızı top alınıyor. Sonra çekilen topun kırmızı olma olasılığı kaçtır?",
+    "choices": [
+      "5/12",
+      "3/12",
+      "3/10",
+      "2/10"
+    ],
+    "answer": 2,
+    "explanation": "Torbada 3 kırmızı ve 7 mavi, toplam 10 top kalır. Olasılık 3/10'dur."
+  },
+  {
+    "id": "mat-6-7-e15",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1'den 20'ye kadar numaralı toplardan rastgele çekilen topun numarasının asal olma olasılığı kaçtır?",
+    "choices": [
+      "9/20",
+      "1/2",
+      "7/20",
+      "2/5"
+    ],
+    "answer": 3,
+    "explanation": "20'ye kadar asal sayılar 2, 3, 5, 7, 11, 13, 17, 19'dur (8 tane). 1 asal değildir. Olasılık 8/20 = 2/5'tir."
+  },
+  {
+    "id": "mat-6-7-e16",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "12 kalemin 5'i kırmızı, 4'ü mavi, gerisi siyahtır. Rastgele alınan kalemin siyah olma olasılığı kaçtır?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "5/12",
+      "3/4"
+    ],
+    "answer": 0,
+    "explanation": "Siyah kalem sayısı 12 − 9 = 3'tür. Olasılık 3/12 = 1/4'tür."
+  },
+  {
+    "id": "mat-6-7-e17",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi olayın olasılığı 1/2'dir?",
+    "choices": [
+      "Zar atıldığında 6 gelmesi",
+      "Zar atıldığında tek sayı gelmesi",
+      "Zar atıldığında 3'ten küçük sayı gelmesi",
+      "Zar atıldığında 7 gelmesi"
+    ],
+    "answer": 1,
+    "explanation": "Tek sayılar 1, 3, 5'tir: 3/6 = 1/2. Diğerleri 1/6, 2/6 = 1/3 ve 0'dır."
+  },
+  {
+    "id": "mat-6-7-e18",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Eş olasılıklı 8 çıktısı olan bir deneyde her bir çıktının olasılığı kaçtır?",
+    "choices": [
+      "8",
+      "1/4",
+      "7/8",
+      "1/8"
+    ],
+    "answer": 3,
+    "explanation": "Eş olasılıklı çıktıların olasılıkları eşittir ve toplamları 1'dir. Her biri 1/8'dir."
+  },
+  {
+    "id": "mat-6-7-e19",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada sarı, yeşil ve mor toplar var. Sarı çekme olasılığı 1/3, yeşil çekme olasılığı 1/4 ise mor çekme olasılığı kaçtır?",
+    "choices": [
+      "7/12",
+      "1/12",
+      "5/12",
+      "2/7"
+    ],
+    "answer": 2,
+    "explanation": "Bütün olasılıkların toplamı 1'dir. 1/3 + 1/4 = 7/12 olduğundan mor için 1 − 7/12 = 5/12 kalır."
+  },
+  {
+    "id": "mat-6-7-e20",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sınıftaki öğrencilerin 3/5'i gözlüksüzdür. Rastgele seçilen öğrencinin gözlüklü olma olasılığı kaçtır?",
+    "choices": [
+      "2/5",
+      "3/5",
+      "1/5",
+      "5/3"
+    ],
+    "answer": 0,
+    "explanation": "Gözlüklü öğrenciler 1 − 3/5 = 2/5'tir. Olasılık 2/5'tir."
+  },
+  {
+    "id": "mat-6-7-e21",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 4 kırmızı ve 6 mavi top var. Kırmızı çekme olasılığının 1/4 olması için torbaya kaç mavi top eklenmelidir?",
+    "choices": [
+      "2",
+      "6",
+      "4",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "4 kırmızı top tümün 1/4'ü olmalıdır; toplam 16 top gerekir. 16 − 10 = 6 mavi top eklenmelidir."
+  },
+  {
+    "id": "mat-6-7-e22",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir para 50 kez atılmış ve 28 kez tura gelmiştir. Bu deneyde tura gelme sayısının atış sayısına oranı kaçtır?",
+    "choices": [
+      "14/25",
+      "1/2",
+      "11/25",
+      "28/22"
+    ],
+    "answer": 0,
+    "explanation": "Deneysel olasılık = olayın görülme sayısı ÷ deneme sayısı: 28/50 = 14/25."
+  },
+  {
+    "id": "mat-6-7-e23",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi deneyde bütün çıktılar eşit olasılıklıdır?",
+    "choices": [
+      "Bölmeleri farklı büyüklükte bir çarkın çevrilmesi",
+      "3 kırmızı, 1 mavi toptan renk çekilmesi",
+      "Bir köşesi ağırlaştırılmış zarın atılması",
+      "Hilesiz bir zarın atılması"
+    ],
+    "answer": 3,
+    "explanation": "Hilesiz zarın her yüzü aynı şansa sahiptir. Diğerlerinde bazı çıktıların gelme şansı daha fazladır."
+  },
+  {
+    "id": "mat-6-7-e24",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Haftanın günlerinden biri rastgele seçiliyor. Seçilen günün adının Ç harfiyle başlama olasılığı kaçtır?",
+    "choices": [
+      "2/7",
+      "1/2",
+      "1/7",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Yedi günden yalnızca çarşamba Ç ile başlar (cuma C ile başlar). Olasılık 1/7'dir."
+  },
+  {
+    "id": "mat-6-7-e25",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yılın 12 ayından biri rastgele seçiliyor. Seçilen ayın 31 gün çekme olasılığı kaçtır?",
+    "choices": [
+      "5/12",
+      "1/2",
+      "4/12",
+      "7/12"
+    ],
+    "answer": 3,
+    "explanation": "31 gün çeken aylar ocak, mart, mayıs, temmuz, ağustos, ekim ve aralıktır (7 ay). Olasılık 7/12'dir."
+  },
+  {
+    "id": "mat-6-7-e26",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1'den 30'a kadar numaralı toplardan çekilen topun numarasının hem 2'nin hem 3'ün katı olma olasılığı kaçtır?",
+    "choices": [
+      "1/2",
+      "1/6",
+      "1/3",
+      "5/6"
+    ],
+    "answer": 1,
+    "explanation": "Hem 2'nin hem 3'ün katı olanlar 6'nın katlarıdır: 6, 12, 18, 24, 30. Olasılık 5/30 = 1/6'dır."
+  },
+  {
+    "id": "mat-6-7-e27",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Olasılığı 0 olan olay hangisidir?",
+    "choices": [
+      "Zar atıldığında 0 gelmesi",
+      "Zar atıldığında 1 gelmesi",
+      "Para atıldığında yazı gelmesi",
+      "Zar atıldığında 6 gelmesi"
+    ],
+    "answer": 0,
+    "explanation": "Zarda 0 yoktur; bu olay hiç gerçekleşmez ve olasılığı 0'dır."
+  },
+  {
+    "id": "mat-6-7-e28",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Torbada yalnızca 9 sarı top var. Rastgele çekilen topun sarı olma olasılığı kaçtır?",
+    "choices": [
+      "9",
+      "1/9",
+      "1",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Torbadaki her top sarı olduğu için sarı top çekmek kesindir; olasılık 9/9 = 1'dir."
+  },
+  {
+    "id": "mat-6-7-e29",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "36 eş bölmeli bir çarkta kırmızıda durma olasılığı 2/9'dur. Kaç bölme kırmızıdır?",
+    "choices": [
+      "2",
+      "8",
+      "9",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "36'nın 2/9'u: 36 ÷ 9 = 4, 4 × 2 = 8 bölme."
+  },
+  {
+    "id": "mat-6-7-e30",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okuldaki 5 kulüpten 2'si spor kulübüdür. Rastgele seçilen kulübün spor kulübü olmama olasılığı kaçtır?",
+    "choices": [
+      "2/5",
+      "1/5",
+      "3/5",
+      "3/2"
+    ],
+    "answer": 2,
+    "explanation": "Spor kulübü olmayan 3 kulüp vardır. Olasılık 3/5'tir."
+  },
+  {
+    "id": "mat-6-7-e31",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir olayın olma olasılığı ile olmama olasılığının toplamı kaçtır?",
+    "choices": [
+      "1",
+      "0",
+      "1/2",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Bir olay ya olur ya olmaz. Bu iki durumun olasılıkları toplamı her zaman 1'dir."
+  },
+  {
+    "id": "mat-6-7-e32",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbada 8 kırmızı ve 12 beyaz top var. Kırmızı ve beyaz çekme olasılıklarının eşit olması için torbadan kaç beyaz top çıkarılmalıdır?",
+    "choices": [
+      "8",
+      "12",
+      "20",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Olasılıkların eşit olması için iki renkten eşit sayıda top kalmalıdır. 12 − 8 = 4 beyaz top çıkarılmalıdır."
+  },
+  {
+    "id": "mat-6-7-e33",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ece 1'den 9'a kadar sayılardan birini aklında tutuyor. Rastgele bir tahminin doğru çıkma olasılığı kaçtır?",
+    "choices": [
+      "1/10",
+      "9",
+      "1/9",
+      "1/8"
+    ],
+    "answer": 2,
+    "explanation": "9 eş olası sayıdan yalnızca biri doğrudur. Olasılık 1/9'dur."
+  },
+  {
+    "id": "mat-6-7-e34",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "30 öğrenciden 18'i yüzme bilmektedir. Rastgele seçilen öğrencinin yüzme bilmeme olasılığı kaçtır?",
+    "choices": [
+      "3/5",
+      "2/5",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explanation": "Yüzme bilmeyen 30 − 18 = 12 öğrenci vardır. Olasılık 12/30 = 2/5'tir."
+  },
+  {
+    "id": "mat-6-7-e35",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"OLASILIK\" kelimesinin harflerinden biri rastgele seçiliyor. Seçilen harfin L olma olasılığı kaçtır?",
+    "choices": [
+      "1/8",
+      "3/8",
+      "1/2",
+      "1/4"
+    ],
+    "answer": 3,
+    "explanation": "Kelimede 8 harf vardır ve 2'si L'dir. Olasılık 2/8 = 1/4'tür."
+  },
+  {
+    "id": "mat-6-7-e36",
+    "unit": "mat-6-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Torbadaki kırmızı top sayısı mavi top sayısının 3 katıdır. Torbada yalnızca bu toplar varsa mavi top çekme olasılığı kaçtır?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "3/4",
+      "1/2"
+    ],
+    "answer": 0,
+    "explanation": "Her 1 maviye 3 kırmızı düşer; 4 toptan 1'i mavidir. Olasılık 1/4'tür."
+  }
+]

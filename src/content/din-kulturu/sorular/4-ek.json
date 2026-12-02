@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "dkab-4-1-e01",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Vefat eden biri için hangi dileği söyleriz?",
+    "choices": [
+      "Allah kabul etsin.",
+      "Hayırlı olsun.",
+      "Kolay gelsin.",
+      "Allah rahmet eylesin."
+    ],
+    "answer": 3,
+    "explanation": "Vefat eden kişi için \"Allah rahmet eylesin.\" diyerek dua ederiz."
+  },
+  {
+    "id": "dkab-4-1-e02",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yakını vefat eden birine ne söyleriz?",
+    "choices": [
+      "Hayırlı olsun.",
+      "Afiyet olsun.",
+      "Başınız sağ olsun.",
+      "Maşallah."
+    ],
+    "answer": 2,
+    "explanation": "Yakınını kaybeden kişiyi \"Başınız sağ olsun.\" diyerek teselli ederiz."
+  },
+  {
+    "id": "dkab-4-1-e03",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çalışan birinin yanından geçerken ne deriz?",
+    "choices": [
+      "Kolay gelsin.",
+      "Başınız sağ olsun.",
+      "Allah rahmet eylesin.",
+      "Geçmiş olsun."
+    ],
+    "answer": 0,
+    "explanation": "Çalışan kişiye \"Kolay gelsin.\" diyerek işinin kolaylaşmasını dileriz."
+  },
+  {
+    "id": "dkab-4-1-e04",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Namaz kılan ya da oruç tutan birine hangi dileği söyleriz?",
+    "choices": [
+      "Başınız sağ olsun.",
+      "Afiyet olsun.",
+      "Hayırlı yolculuklar.",
+      "Allah kabul etsin."
+    ],
+    "answer": 3,
+    "explanation": "İbadet eden birine \"Allah kabul etsin.\" diyerek ibadetinin kabulünü dileriz."
+  },
+  {
+    "id": "dkab-4-1-e05",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Duaların sonunda söylenen \"Âmin\" sözü ne anlama gelir?",
+    "choices": [
+      "Allah en büyüktür.",
+      "Allah'a hamdolsun.",
+      "Allah dilerse.",
+      "Allah'ım kabul eyle."
+    ],
+    "answer": 3,
+    "explanation": "\"Âmin\", \"Allah'ım duamızı kabul eyle.\" anlamına gelir."
+  },
+  {
+    "id": "dkab-4-1-e06",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Allahu ekber\" sözüne ne ad verilir?",
+    "choices": [
+      "Besmele",
+      "Selam",
+      "Tekbir",
+      "Hamdele"
+    ],
+    "answer": 2,
+    "explanation": "\"Allahu ekber\" demeye tekbir getirmek denir."
+  },
+  {
+    "id": "dkab-4-1-e07",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Elhamdülillah\" diyerek Allah'a hamdetmeye ne ad verilir?",
+    "choices": [
+      "Tekbir",
+      "Besmele",
+      "Hamdele",
+      "Tesbih"
+    ],
+    "answer": 2,
+    "explanation": "\"Elhamdülillah\" sözüne hamdele denir. Nimetler için Allah'a şükrü ifade eder."
+  },
+  {
+    "id": "dkab-4-1-e08",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Sübhanallah\" demeye ne ad verilir?",
+    "choices": [
+      "Tekbir",
+      "Hamdele",
+      "Tesbih",
+      "Besmele"
+    ],
+    "answer": 2,
+    "explanation": "\"Sübhanallah\" demek tesbih etmektir. Allah'ın her türlü eksiklikten uzak olduğunu ifade eder."
+  },
+  {
+    "id": "dkab-4-1-e09",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim okumaya başlamadan önce söylenen \"Euzübillahimineşşeytanirracim\" ne anlama gelir?",
+    "choices": [
+      "Allah en büyüktür.",
+      "Kovulmuş şeytandan Allah'a sığınırım.",
+      "Allah dilerse.",
+      "Allah'a hamdolsun."
+    ],
+    "answer": 1,
+    "explanation": "Kur'an okumaya başlarken önce Allah'a sığınır, sonra besmele çekeriz."
+  },
+  {
+    "id": "dkab-4-1-e10",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ezanın ilk sözü hangisidir?",
+    "choices": [
+      "Elhamdülillah",
+      "Maşallah",
+      "Allahu ekber",
+      "Estağfirullah"
+    ],
+    "answer": 2,
+    "explanation": "Ezan \"Allahu ekber\" sözleriyle başlar."
+  },
+  {
+    "id": "dkab-4-1-e11",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yolculuğa çıkan birine ne söyleriz?",
+    "choices": [
+      "Başınız sağ olsun.",
+      "Allah rahmet eylesin.",
+      "Hayırlı yolculuklar.",
+      "Afiyet olsun."
+    ],
+    "answer": 2,
+    "explanation": "Yola çıkan kişiye \"Hayırlı yolculuklar.\" ya da \"Allah'a emanet ol.\" deriz."
+  },
+  {
+    "id": "dkab-4-1-e12",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Vedalaşırken söylenen dinî ifade hangisidir?",
+    "choices": [
+      "Allah kabul etsin.",
+      "Allah rahmet eylesin.",
+      "Sübhanallah.",
+      "Allah'a emanet ol."
+    ],
+    "answer": 3,
+    "explanation": "Ayrılırken \"Allah'a emanet ol.\" diyerek karşımızdakini Allah'ın korumasına emanet ederiz."
+  },
+  {
+    "id": "dkab-4-1-e13",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Besmeledeki \"Rahman\" ismi Allah'ın hangi özelliğini anlatır?",
+    "choices": [
+      "Bütün canlılara merhamet etmesini",
+      "Her şeyi işitmesini",
+      "Her şeyi görmesini",
+      "Hiç uyumamasını"
+    ],
+    "answer": 0,
+    "explanation": "Rahman, dünyada bütün varlıklara merhamet eden demektir."
+  },
+  {
+    "id": "dkab-4-1-e14",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kur'an-ı Kerim'in ilk suresi hangisidir?",
+    "choices": [
+      "İhlas",
+      "Fâtiha",
+      "Kevser",
+      "Nas"
+    ],
+    "answer": 1,
+    "explanation": "Fâtiha Suresi, Kur'an-ı Kerim'in ilk suresidir. \"Açılış\" anlamına gelir."
+  },
+  {
+    "id": "dkab-4-1-e15",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fâtiha Suresi kaç ayettir?",
+    "choices": [
+      "7",
+      "3",
+      "4",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Fâtiha Suresi yedi ayettir."
+  },
+  {
+    "id": "dkab-4-1-e16",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fâtiha Suresi hangi ayetle başlar?",
+    "choices": [
+      "Elhamdülillahi rabbil âlemin",
+      "Kul hüvallahü ehad",
+      "İnna a'taynâkel kevser",
+      "Kul eûzü bi rabbin nâs"
+    ],
+    "answer": 0,
+    "explanation": "Fâtiha Suresi, \"Hamd, âlemlerin Rabbi Allah'a mahsustur.\" anlamındaki ayetle başlar."
+  },
+  {
+    "id": "dkab-4-1-e17",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Fâtiha\" kelimesinin anlamı nedir?",
+    "choices": [
+      "Açılış",
+      "Kapanış",
+      "Bereket",
+      "Yardım"
+    ],
+    "answer": 0,
+    "explanation": "Fâtiha, açılış demektir. Kur'an-ı Kerim bu sureyle açılır."
+  },
+  {
+    "id": "dkab-4-1-e18",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fâtiha Suresi'nde Allah'tan ne istenir?",
+    "choices": [
+      "Zengin olmak",
+      "Doğru yola iletilmek",
+      "Ünlü olmak",
+      "Yarışma kazanmak"
+    ],
+    "answer": 1,
+    "explanation": "Fâtiha Suresi'nde \"Bizi doğru yola ilet.\" diye dua edilir."
+  },
+  {
+    "id": "dkab-4-1-e19",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed (sav) selamlaşmayla ilgili ne öğütlemiştir?",
+    "choices": [
+      "Yalnızca tanıdıklarınıza selam veriniz.",
+      "Selamı aranızda yayınız.",
+      "Selamı kısa kesiniz.",
+      "Selam vermeyi bırakınız."
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz selamlaşmanın yaygınlaşmasını istemiştir. Selam, insanlar arasında sevgiyi artırır."
+  },
+  {
+    "id": "dkab-4-1-e20",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed'in (sav) öğüdüne göre selamı önce kim verir?",
+    "choices": [
+      "Oturan, yürüyene",
+      "Çok olan, az olana",
+      "Yürüyen, oturana",
+      "Büyük, küçüğe"
+    ],
+    "answer": 2,
+    "explanation": "Hadiste yürüyenin oturana, küçüğün büyüğe, az olanın çok olana selam vermesi öğütlenir."
+  },
+  {
+    "id": "dkab-4-1-e21",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an-ı Kerim okunduktan sonra söylenen \"Sadakallahülazim\" ne anlama gelir?",
+    "choices": [
+      "Allah dilerse.",
+      "Allah'a sığınırım.",
+      "Allah en büyüktür.",
+      "Yüce Allah doğru söylemiştir."
+    ],
+    "answer": 3,
+    "explanation": "Kur'an okunduktan sonra \"Sadakallahülazim\" denir. Bu, Allah'ın sözünün doğru olduğunu ifade eder."
+  },
+  {
+    "id": "dkab-4-1-e22",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kandil gecelerinde birbirimize hangi dileği söyleriz?",
+    "choices": [
+      "Başınız sağ olsun.",
+      "Geçmiş olsun.",
+      "Kolay gelsin.",
+      "Kandiliniz mübarek olsun."
+    ],
+    "answer": 3,
+    "explanation": "Kandillerde birbirimizi \"Kandiliniz mübarek olsun.\" diyerek kutlarız."
+  },
+  {
+    "id": "dkab-4-1-e23",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bayramlarda birbirimizi nasıl kutlarız?",
+    "choices": [
+      "Allah rahmet eylesin.",
+      "Geçmiş olsun.",
+      "Allah şifa versin.",
+      "Bayramınız mübarek olsun."
+    ],
+    "answer": 3,
+    "explanation": "Bayramlarda \"Bayramınız mübarek olsun.\" diyerek birbirimizi kutlarız."
+  },
+  {
+    "id": "dkab-4-1-e24",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ali, yeni doğan kardeşini görmeye gelen komşularına teşekkür etti. Komşuların bebek için söylemesi uygun söz hangisidir?",
+    "choices": [
+      "Allah rahmet eylesin.",
+      "Başınız sağ olsun.",
+      "Allah analı babalı büyütsün.",
+      "Allah kabul etsin."
+    ],
+    "answer": 2,
+    "explanation": "Yeni doğan bebek için \"Allah analı babalı büyütsün.\" diyerek iyi dileklerimizi bildiririz."
+  },
+  {
+    "id": "dkab-4-1-e25",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sofradan kalkarken nimetler için şükretmek amacıyla hangi söz söylenir?",
+    "choices": [
+      "İnşallah",
+      "Estağfirullah",
+      "Euzübillah",
+      "Elhamdülillah"
+    ],
+    "answer": 3,
+    "explanation": "Yemekten sonra \"Elhamdülillah\" diyerek verdiği nimetler için Allah'a şükrederiz."
+  },
+  {
+    "id": "dkab-4-1-e26",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Birine yaptığı iyilik için teşekkür ederken söylenebilecek dinî ifade hangisidir?",
+    "choices": [
+      "Allah rahmet eylesin.",
+      "Başın sağ olsun.",
+      "Allah senden razı olsun.",
+      "Allahu ekber."
+    ],
+    "answer": 2,
+    "explanation": "\"Allah senden razı olsun.\" sözü teşekkürümüzü dua ile ifade eder."
+  },
+  {
+    "id": "dkab-4-1-e27",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Selam vermek insanlar arasında neyi artırır?",
+    "choices": [
+      "Kıskançlığı",
+      "Kavgayı",
+      "Kırgınlığı",
+      "Sevgi ve dostluğu"
+    ],
+    "answer": 3,
+    "explanation": "Selamlaşmak, insanlar arasında sevgi, güven ve dostluğu artırır."
+  },
+  {
+    "id": "dkab-4-1-e28",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mehmet, arkadaşının yaptığı güzel resmi görünce kıskanmak yerine ne demelidir?",
+    "choices": [
+      "Maşallah",
+      "Estağfirullah",
+      "Allah rahmet eylesin",
+      "Euzübillah"
+    ],
+    "answer": 0,
+    "explanation": "Beğendiğimiz güzel bir şey karşısında \"Maşallah\" diyerek takdirimizi dile getiririz."
+  },
+  {
+    "id": "dkab-4-1-e29",
+    "unit": "dkab-4-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Allah'ın adını anarak işe başlamak bize ne kazandırır?",
+    "choices": [
+      "İşimizi zorlaştırır",
+      "İşi yarıda bırakmamızı sağlar",
+      "İşimize bereket ve güzellik katar",
+      "İşi başkasına yaptırmamızı sağlar"
+    ],
+    "answer": 2,
+    "explanation": "Besmele ile başlamak, Allah'ın yardımını dilemek ve işi güzel yapmaya niyet etmektir."
+  },
+  {
+    "id": "dkab-4-2-e01",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İslam dinine inanan kişiye ne denir?",
+    "choices": [
+      "Müslüman",
+      "Hristiyan",
+      "Yahudi",
+      "Budist"
+    ],
+    "answer": 0,
+    "explanation": "İslam dinini kabul eden ve ona göre yaşamaya çalışan kişiye Müslüman denir."
+  },
+  {
+    "id": "dkab-4-2-e02",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Lâ ilâhe illallah Muhammedün resulullah\" sözüne ne ad verilir?",
+    "choices": [
+      "Kelime-i tevhid",
+      "Besmele",
+      "Tekbir",
+      "Sübhaneke"
+    ],
+    "answer": 0,
+    "explanation": "Kelime-i tevhid, Allah'tan başka ilah olmadığını ve Hz. Muhammed'in O'nun elçisi olduğunu bildirir."
+  },
+  {
+    "id": "dkab-4-2-e03",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kelime-i tevhiddeki \"tevhid\" kelimesi ne anlama gelir?",
+    "choices": [
+      "Allah'ı bir bilmek",
+      "Allah'a şükretmek",
+      "Allah'tan af dilemek",
+      "Allah'a sığınmak"
+    ],
+    "answer": 0,
+    "explanation": "Tevhid, Allah'ın bir olduğuna inanmak demektir."
+  },
+  {
+    "id": "dkab-4-2-e04",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed (sav) hangi dinin peygamberidir?",
+    "choices": [
+      "Yahudilik",
+      "Hristiyanlık",
+      "İslam",
+      "Budizm"
+    ],
+    "answer": 2,
+    "explanation": "Hz. Muhammed (sav), İslam dininin peygamberi ve son peygamberdir."
+  },
+  {
+    "id": "dkab-4-2-e05",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Peygamberlerin sonuncusu kimdir?",
+    "choices": [
+      "Hz. İsa",
+      "Hz. Musa",
+      "Hz. Muhammed (sav)",
+      "Hz. İbrahim"
+    ],
+    "answer": 2,
+    "explanation": "Hz. Muhammed (sav) son peygamberdir. Ondan sonra peygamber gelmeyecektir."
+  },
+  {
+    "id": "dkab-4-2-e06",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kur'an-ı Kerim hangi dilde indirilmiştir?",
+    "choices": [
+      "Türkçe",
+      "Arapça",
+      "Farsça",
+      "İbranice"
+    ],
+    "answer": 1,
+    "explanation": "Kur'an-ı Kerim, Hz. Muhammed'e (sav) Arapça olarak indirilmiştir."
+  },
+  {
+    "id": "dkab-4-2-e07",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim'in anlamını kendi dilimizde okumak için hangisinden yararlanırız?",
+    "choices": [
+      "Meal",
+      "Hutbe",
+      "Ezan",
+      "Kaside"
+    ],
+    "answer": 0,
+    "explanation": "Meal, Kur'an-ı Kerim'in anlamının başka bir dile aktarılmasıdır."
+  },
+  {
+    "id": "dkab-4-2-e08",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sübhaneke duasında hangi anlam yer alır?",
+    "choices": [
+      "Peygamberin doğduğu yer",
+      "Orucun nasıl tutulacağı",
+      "Kâbe'nin nerede olduğu",
+      "Allah'ın eksikliklerden uzak olduğu"
+    ],
+    "answer": 3,
+    "explanation": "Sübhaneke duası \"Allah'ım, seni her türlü eksiklikten uzak tutarım.\" anlamıyla başlar."
+  },
+  {
+    "id": "dkab-4-2-e09",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İslam'ın şartlarından hangisi yalnızca gücü yetenlere farzdır?",
+    "choices": [
+      "Kelime-i şehadet getirmek",
+      "Namaz kılmak",
+      "Oruç tutmak",
+      "Hacca gitmek"
+    ],
+    "answer": 3,
+    "explanation": "Hac, sağlık ve maddi gücü yerinde olan Müslümanlara ömürde bir kez farzdır."
+  },
+  {
+    "id": "dkab-4-2-e10",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İmanın şartlarından ilki hangisidir?",
+    "choices": [
+      "Kadere inanmak",
+      "Ahirete inanmak",
+      "Allah'a inanmak",
+      "Meleklere inanmak"
+    ],
+    "answer": 2,
+    "explanation": "İmanın şartlarının ilki Allah'a inanmaktır."
+  },
+  {
+    "id": "dkab-4-2-e11",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Allah'ın varlığına ve birliğine inanmak, peygamberine ve kitabına inanmak birlikte neyi oluşturur?",
+    "choices": [
+      "İbadet",
+      "Ahlak",
+      "İman",
+      "Temizlik"
+    ],
+    "answer": 2,
+    "explanation": "İman, Allah'a ve O'nun bildirdiklerine gönülden inanmaktır."
+  },
+  {
+    "id": "dkab-4-2-e12",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim kaç yılda indirilmiştir?",
+    "choices": [
+      "1 yılda",
+      "40 yılda",
+      "7 yılda",
+      "Yaklaşık 23 yılda"
+    ],
+    "answer": 3,
+    "explanation": "Kur'an-ı Kerim, Hz. Muhammed'e (sav) yaklaşık 23 yılda parça parça indirilmiştir."
+  },
+  {
+    "id": "dkab-4-2-e13",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Allah'ın emirlerini insanlara peygamberler aracılığıyla bildirmesine ne denir?",
+    "choices": [
+      "Hutbe",
+      "Dua",
+      "Kandil",
+      "Vahiy"
+    ],
+    "answer": 3,
+    "explanation": "Vahiy, Allah'ın mesajlarını peygamberlerine bildirmesidir."
+  },
+  {
+    "id": "dkab-4-2-e14",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Müslümanların ibadet ettiği yere ne denir?",
+    "choices": [
+      "Cami",
+      "Kütüphane",
+      "Müze",
+      "Okul"
+    ],
+    "answer": 0,
+    "explanation": "Camiler, Müslümanların namaz kılmak için toplandığı ibadet yerleridir."
+  },
+  {
+    "id": "dkab-4-2-e15",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim'de kaç sure vardır?",
+    "choices": [
+      "99",
+      "40",
+      "114",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "Kur'an-ı Kerim 114 sureden oluşur."
+  },
+  {
+    "id": "dkab-4-2-e16",
+    "unit": "dkab-4-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Müslümanların yöneldiği kıble neresidir?",
+    "choices": [
+      "Mescid-i Aksa",
+      "Kâbe",
+      "Hira Mağarası",
+      "Uhud Dağı"
+    ],
+    "answer": 1,
+    "explanation": "Müslümanlar namaz kılarken Mekke'deki Kâbe'ye yönelir. Kâbe, Müslümanların kıblesidir."
+  },
+  {
+    "id": "dkab-4-3-e01",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Emanet edilen bir eşyayı korumak hangi değere örnektir?",
+    "choices": [
+      "Kıskançlık",
+      "Cimrilik",
+      "Güvenilirlik",
+      "Tembellik"
+    ],
+    "answer": 2,
+    "explanation": "Emanete sahip çıkmak, güvenilir bir insan olmanın göstergesidir."
+  },
+  {
+    "id": "dkab-4-3-e02",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Paylaşmayı sevmeyen, malından başkasına vermeyen kişiye ne denir?",
+    "choices": [
+      "Cimri",
+      "Cömert",
+      "Dürüst",
+      "Sabırlı"
+    ],
+    "answer": 0,
+    "explanation": "Cimrilik kötü bir huydur. Dinimiz cömert olmayı öğütler."
+  },
+  {
+    "id": "dkab-4-3-e03",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elindekini ihtiyaç sahipleriyle paylaşmayı seven kişiye ne denir?",
+    "choices": [
+      "Cimri",
+      "Kibirli",
+      "Cömert",
+      "Kıskanç"
+    ],
+    "answer": 2,
+    "explanation": "Cömert insan, sahip olduklarını başkalarıyla paylaşmaktan mutlu olur."
+  },
+  {
+    "id": "dkab-4-3-e04",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Başkasının hakkına girmemek neyin göstergesidir?",
+    "choices": [
+      "Kıskanç olmanın",
+      "Adaletli olmanın",
+      "Bencil olmanın",
+      "Kibirli olmanın"
+    ],
+    "answer": 1,
+    "explanation": "Adaletli insan herkese hakkını verir ve kimsenin hakkını yemez."
+  },
+  {
+    "id": "dkab-4-3-e05",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) \"Sizin en hayırlınız ahlakı en güzel olanınızdır.\" buyurmuştur. Bu söz neyin önemini anlatır?",
+    "choices": [
+      "Zenginliğin",
+      "Güçlü olmanın",
+      "Ünlü olmanın",
+      "Güzel ahlakın"
+    ],
+    "answer": 3,
+    "explanation": "Peygamberimize göre insanların en hayırlısı, ahlakı en güzel olanıdır."
+  },
+  {
+    "id": "dkab-4-3-e06",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir insanın arkasından onu çekiştirmeye ne denir?",
+    "choices": [
+      "Tebessüm",
+      "Selam",
+      "Teşekkür",
+      "Gıybet"
+    ],
+    "answer": 3,
+    "explanation": "Gıybet, birinin hoşlanmayacağı şeyleri arkasından konuşmaktır. Dinimiz gıybeti yasaklar."
+  },
+  {
+    "id": "dkab-4-3-e07",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Söz taşıyarak insanların arasını bozmaya ne denir?",
+    "choices": [
+      "Cömertlik",
+      "Yardımseverlik",
+      "Koğuculuk",
+      "Merhamet"
+    ],
+    "answer": 2,
+    "explanation": "Koğuculuk, laf taşıyarak insanların arasını açmaktır. Güzel ahlakla bağdaşmaz."
+  },
+  {
+    "id": "dkab-4-3-e08",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav), güler yüzle ilgili ne buyurmuştur?",
+    "choices": [
+      "Gülmek yasaktır.",
+      "Kardeşine gülümsemen sadakadır.",
+      "Gülümsemek gereksizdir.",
+      "Yalnızca bayramda gülümseyin."
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz güler yüzü bir iyilik ve sadaka olarak görmüştür."
+  },
+  {
+    "id": "dkab-4-3-e09",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sözünü tutan kişi hangi özelliğe sahiptir?",
+    "choices": [
+      "Kibir",
+      "Cimrilik",
+      "Tembellik",
+      "Güvenilirlik"
+    ],
+    "answer": 3,
+    "explanation": "Verdiği sözü tutan kişiye herkes güvenir."
+  },
+  {
+    "id": "dkab-4-3-e10",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elif, arkadaşının sırrını kimseye söylemedi. Elif'in davranışı neye örnektir?",
+    "choices": [
+      "Gıybet",
+      "Emanete sadakat",
+      "Kibir",
+      "Kıskançlık"
+    ],
+    "answer": 1,
+    "explanation": "Sır da bir emanettir. Sırrı saklamak güvenilir olmanın göstergesidir."
+  },
+  {
+    "id": "dkab-4-3-e11",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) Müslümanı nasıl tanımlamıştır?",
+    "choices": [
+      "Elinden ve dilinden insanların güvende olduğu kişi",
+      "Çok zengin olan kişi",
+      "Herkesten güçlü olan kişi",
+      "Hiç konuşmayan kişi"
+    ],
+    "answer": 0,
+    "explanation": "Hadiste Müslüman, elinden ve dilinden başkalarının zarar görmediği kişi olarak tanımlanır."
+  },
+  {
+    "id": "dkab-4-3-e12",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hayvanlara iyi davranmak hangi değerle ilgilidir?",
+    "choices": [
+      "Kibir",
+      "Cimrilik",
+      "Merhamet",
+      "Bencillik"
+    ],
+    "answer": 2,
+    "explanation": "Merhametli insan, insanlara olduğu gibi hayvanlara da şefkatle davranır."
+  },
+  {
+    "id": "dkab-4-3-e13",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Allah'ın verdiği nimetlere teşekkür etmeye ne denir?",
+    "choices": [
+      "Şükür",
+      "Gıybet",
+      "Kibir",
+      "İsraf"
+    ],
+    "answer": 0,
+    "explanation": "Şükür, nimetlerin değerini bilmek ve Allah'a teşekkür etmektir."
+  },
+  {
+    "id": "dkab-4-3-e14",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Nimetleri gereğinden fazla ve boşa harcamaya ne denir?",
+    "choices": [
+      "Tasarruf",
+      "Cömertlik",
+      "İsraf",
+      "Kanaat"
+    ],
+    "answer": 2,
+    "explanation": "İsraf, ihtiyaçtan fazla harcamaktır. Dinimiz israfı yasaklar."
+  },
+  {
+    "id": "dkab-4-3-e15",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi güzel bir sözdür?",
+    "choices": [
+      "Sana ne!",
+      "Çekil önümden!",
+      "Sus!",
+      "Teşekkür ederim."
+    ],
+    "answer": 3,
+    "explanation": "Güzel söz kalpleri kazanır. Nazik konuşmak güzel ahlaktandır."
+  },
+  {
+    "id": "dkab-4-3-e16",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yaptığı hatayı kabul edip özür dilemek nasıl bir davranıştır?",
+    "choices": [
+      "Kibirli",
+      "Erdemli",
+      "Bencil",
+      "Kaba"
+    ],
+    "answer": 1,
+    "explanation": "Hatasını kabul edip özür dilemek olgunluk ve erdemdir."
+  },
+  {
+    "id": "dkab-4-3-e17",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sahip olduğuyla yetinmeye ve gönül zenginliğine ne denir?",
+    "choices": [
+      "Hırs",
+      "İsraf",
+      "Cimrilik",
+      "Kanaat"
+    ],
+    "answer": 3,
+    "explanation": "Kanaatkâr insan, sahip olduklarına şükreder ve hırslı olmaz."
+  },
+  {
+    "id": "dkab-4-3-e18",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Anne babamıza nasıl davranmalıyız?",
+    "choices": [
+      "Kaba ve sert",
+      "İlgisiz ve soğuk",
+      "Sinirli ve bağırarak",
+      "Saygı ve sevgiyle"
+    ],
+    "answer": 3,
+    "explanation": "Kur'an-ı Kerim anne babaya iyi davranmayı emreder."
+  },
+  {
+    "id": "dkab-4-3-e19",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim'e göre anne babaya karşı hangi söz söylenmemelidir?",
+    "choices": [
+      "Teşekkür ederim.",
+      "Sizi seviyorum.",
+      "Nasılsınız?",
+      "Öf bile demeyin."
+    ],
+    "answer": 3,
+    "explanation": "İsrâ Suresi'nde anne babaya \"öf\" bile denmemesi, onlara güzel söz söylenmesi öğütlenir."
+  },
+  {
+    "id": "dkab-4-3-e20",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Arkadaşlarını kendinden aşağı gören kişi hangi kötü huya sahiptir?",
+    "choices": [
+      "Tevazu",
+      "Kibir",
+      "Cömertlik",
+      "Sabır"
+    ],
+    "answer": 1,
+    "explanation": "Kibirli insan kendini üstün görür. Bunun tersi olan alçakgönüllülüğe tevazu denir."
+  },
+  {
+    "id": "dkab-4-3-e21",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kendini başkalarından üstün görmeyen, alçakgönüllü olmaya ne denir?",
+    "choices": [
+      "Tevazu",
+      "Kibir",
+      "Hırs",
+      "Gurur"
+    ],
+    "answer": 0,
+    "explanation": "Tevazu, alçakgönüllülüktür. Peygamberimiz çok mütevazı bir insandı."
+  },
+  {
+    "id": "dkab-4-3-e22",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okuldaki bir arkadaşımız bize kötü davrandı. İslam'ın öğütlediği davranış hangisidir?",
+    "choices": [
+      "İntikam almak",
+      "Ona vurmak",
+      "Kötülüğe iyilikle karşılık vermek",
+      "Onunla alay etmek"
+    ],
+    "answer": 2,
+    "explanation": "Kur'an-ı Kerim kötülüğü en güzel davranışla savmayı öğütler."
+  },
+  {
+    "id": "dkab-4-3-e23",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doğru sözlü ve güvenilir olan Hz. Muhammed (sav) kendisine emanet edilen eşyaları hicret sırasında ne yapmıştır?",
+    "choices": [
+      "Yanında götürmüştür",
+      "Sahiplerine iade ettirmiştir",
+      "Satmıştır",
+      "Saklamıştır"
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz hicret ederken emanetleri sahiplerine vermesi için Hz. Ali'yi Mekke'de bırakmıştır."
+  },
+  {
+    "id": "dkab-4-3-e24",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) \"Merhamet etmeyene merhamet olunmaz.\" buyurmuştur. Bu söz bize neyi öğütler?",
+    "choices": [
+      "Zengin olmayı",
+      "Merhametli olmayı",
+      "Ünlü olmayı",
+      "Güçlü olmayı"
+    ],
+    "answer": 1,
+    "explanation": "Bu hadis, başkalarına merhamet etmenin önemini anlatır."
+  },
+  {
+    "id": "dkab-4-3-e25",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kul hakkı ne demektir?",
+    "choices": [
+      "Başka insanların hakkı",
+      "Allah'a yapılan ibadet",
+      "Bir bayram adı",
+      "Bir dua adı"
+    ],
+    "answer": 0,
+    "explanation": "Kul hakkı, başka insanların maddi ve manevi haklarıdır. Kul hakkına girmemeye dikkat ederiz."
+  },
+  {
+    "id": "dkab-4-3-e26",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıra beklerken araya girmek neyi çiğnemektir?",
+    "choices": [
+      "Kendi hakkımızı",
+      "Trafik ışığını",
+      "Okul saatini",
+      "Başkalarının hakkını"
+    ],
+    "answer": 3,
+    "explanation": "Sırada beklemek, başkalarının hakkına saygı göstermektir."
+  },
+  {
+    "id": "dkab-4-3-e27",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yardıma ihtiyacı olan bir sınıf arkadaşına ders konusunu anlatmak hangi değere örnektir?",
+    "choices": [
+      "Yardımlaşma",
+      "Kıskançlık",
+      "Kibir",
+      "Bencillik"
+    ],
+    "answer": 0,
+    "explanation": "Bildiklerimizi paylaşmak ve arkadaşlarımıza yardım etmek güzel ahlaktandır."
+  },
+  {
+    "id": "dkab-4-3-e28",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) \"Ben güzel ahlakı tamamlamak için gönderildim.\" buyurmuştur. Bu söz neyi gösterir?",
+    "choices": [
+      "Ticaretin önemini",
+      "Savaşın önemini",
+      "Zenginliğin önemini",
+      "Ahlakın dindeki önemini"
+    ],
+    "answer": 3,
+    "explanation": "Bu hadis, güzel ahlakın İslam'ın temel amaçlarından biri olduğunu gösterir."
+  },
+  {
+    "id": "dkab-4-3-e29",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Başkalarının başarısını çekememeye ne denir?",
+    "choices": [
+      "Sevinç",
+      "Merhamet",
+      "Kıskançlık",
+      "Cömertlik"
+    ],
+    "answer": 2,
+    "explanation": "Kıskançlık kötü bir duygudur. Başkalarının başarısına sevinmeliyiz."
+  },
+  {
+    "id": "dkab-4-3-e30",
+    "unit": "dkab-4-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yolda bulduğumuz bir cüzdanı ne yapmalıyız?",
+    "choices": [
+      "Kendimize almalıyız",
+      "Sahibine ulaştırmalıyız",
+      "Çöpe atmalıyız",
+      "İçindeki parayı harcamalıyız"
+    ],
+    "answer": 1,
+    "explanation": "Bulunan eşyayı sahibine ulaştırmak dürüstlük ve kul hakkına saygıdır."
+  },
+  {
+    "id": "dkab-4-4-e01",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed'in (sav) doğduğu yılın adı nedir?",
+    "choices": [
+      "Hüzün Yılı",
+      "Hicret Yılı",
+      "Fil Yılı",
+      "Veda Yılı"
+    ],
+    "answer": 2,
+    "explanation": "Hz. Muhammed (sav), Ebrehe'nin fillerle Kâbe'ye saldırdığı yıl doğmuştur. Bu yıla Fil Yılı denir."
+  },
+  {
+    "id": "dkab-4-4-e02",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed (sav) annesi vefat ettiğinde kaç yaşındaydı?",
+    "choices": [
+      "2",
+      "6",
+      "12",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Annesi Âmine Hatun, Hz. Muhammed (sav) altı yaşındayken vefat etmiştir."
+  },
+  {
+    "id": "dkab-4-4-e03",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed'in (sav) annesi nerede vefat etmiştir?",
+    "choices": [
+      "Mekke",
+      "Ebva",
+      "Taif",
+      "Kudüs"
+    ],
+    "answer": 1,
+    "explanation": "Âmine Hatun, Medine'den Mekke'ye dönüş yolunda Ebva denilen yerde vefat etmiştir."
+  },
+  {
+    "id": "dkab-4-4-e04",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed (sav) Hz. Hatice ile evlendiğinde kaç yaşındaydı?",
+    "choices": [
+      "25",
+      "15",
+      "40",
+      "53"
+    ],
+    "answer": 0,
+    "explanation": "Hz. Muhammed (sav), 25 yaşında Hz. Hatice ile evlenmiştir."
+  },
+  {
+    "id": "dkab-4-4-e05",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed'e (sav) vahyi getiren melek hangisidir?",
+    "choices": [
+      "Mikail",
+      "Cebrail",
+      "İsrafil",
+      "Azrail"
+    ],
+    "answer": 1,
+    "explanation": "Vahiy meleği Cebrail'dir. Allah'ın mesajlarını peygamberlere iletmiştir."
+  },
+  {
+    "id": "dkab-4-4-e06",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed'e (sav) gelen ilk ayetlerin ilk emri nedir?",
+    "choices": [
+      "Yaz",
+      "Oku",
+      "Koş",
+      "Bekle"
+    ],
+    "answer": 1,
+    "explanation": "İlk vahiy \"Oku!\" emriyle başlar. Bu emir, okumanın ve bilginin önemini gösterir."
+  },
+  {
+    "id": "dkab-4-4-e07",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İlk ayetler hangi surede yer alır?",
+    "choices": [
+      "Fâtiha",
+      "Bakara",
+      "İhlas",
+      "Alak"
+    ],
+    "answer": 3,
+    "explanation": "İlk inen ayetler, Alak Suresi'nin ilk beş ayetidir."
+  },
+  {
+    "id": "dkab-4-4-e08",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed'e (sav) ilk inanan kişi kimdir?",
+    "choices": [
+      "Hz. Ömer",
+      "Hz. Hamza",
+      "Hz. Hatice",
+      "Ebu Cehil"
+    ],
+    "answer": 2,
+    "explanation": "Peygamberimizin eşi Hz. Hatice, ona ilk inanan kişidir."
+  },
+  {
+    "id": "dkab-4-4-e09",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çocuklardan ilk Müslüman olan kimdir?",
+    "choices": [
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Hz. Ali",
+      "Hz. Hamza"
+    ],
+    "answer": 2,
+    "explanation": "Peygamberimizin yanında büyüyen Hz. Ali, çocuklardan ilk Müslüman olandır."
+  },
+  {
+    "id": "dkab-4-4-e10",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yetişkin erkeklerden ilk Müslüman olan kimdir?",
+    "choices": [
+      "Hz. Ömer",
+      "Hz. Ebubekir",
+      "Hz. Osman",
+      "Hz. Hamza"
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimizin yakın dostu Hz. Ebubekir, yetişkin erkeklerden ilk Müslüman olandır."
+  },
+  {
+    "id": "dkab-4-4-e11",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Azatlı kölelerden ilk Müslüman olan ve Peygamberimizin evlatlığı olan kimdir?",
+    "choices": [
+      "Zeyd bin Harise",
+      "Bilal-i Habeşi",
+      "Selman-ı Farisi",
+      "Hz. Ali"
+    ],
+    "answer": 0,
+    "explanation": "Zeyd bin Harise, Peygamberimizin yanında büyüyen ve ilk Müslümanlardan olan kişidir."
+  },
+  {
+    "id": "dkab-4-4-e12",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed (sav) Mekke'den hangi şehre hicret etmiştir?",
+    "choices": [
+      "Taif",
+      "Kudüs",
+      "Şam",
+      "Medine"
+    ],
+    "answer": 3,
+    "explanation": "Hz. Muhammed (sav) 622 yılında Mekke'den Medine'ye hicret etmiştir."
+  },
+  {
+    "id": "dkab-4-4-e13",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hicret hangi yılda olmuştur?",
+    "choices": [
+      "571",
+      "610",
+      "622",
+      "632"
+    ],
+    "answer": 2,
+    "explanation": "Hicret 622 yılında gerçekleşmiştir. Hicri takvim bu olayı başlangıç kabul eder."
+  },
+  {
+    "id": "dkab-4-4-e14",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hicret yolculuğunda Hz. Muhammed'e (sav) kim eşlik etmiştir?",
+    "choices": [
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Hz. Ebubekir",
+      "Hz. Hamza"
+    ],
+    "answer": 2,
+    "explanation": "Peygamberimiz hicret ederken Hz. Ebubekir ile birlikte Sevr Mağarası'nda saklanmıştır."
+  },
+  {
+    "id": "dkab-4-4-e15",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed'in (sav) Medine'de evinin yanında yaptırdığı mescidin adı nedir?",
+    "choices": [
+      "Mescid-i Aksa",
+      "Mescid-i Nebevi",
+      "Mescid-i Haram",
+      "Süleymaniye"
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz Medine'ye gelince Mescid-i Nebevi'yi yaptırmıştır. Kuba Mescidi ise yolda yapılmıştır."
+  },
+  {
+    "id": "dkab-4-4-e16",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hicret yolculuğunda Medine'ye varmadan önce yapılan ilk mescit hangisidir?",
+    "choices": [
+      "Mescid-i Nebevi",
+      "Mescid-i Aksa",
+      "Kuba Mescidi",
+      "Mescid-i Haram"
+    ],
+    "answer": 2,
+    "explanation": "Kuba Mescidi, İslam tarihinde inşa edilen ilk mesciddir."
+  },
+  {
+    "id": "dkab-4-4-e17",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed'in (sav) kabri hangi şehirdedir?",
+    "choices": [
+      "Mekke",
+      "Kudüs",
+      "Taif",
+      "Medine"
+    ],
+    "answer": 3,
+    "explanation": "Peygamberimizin kabri Medine'de, Mescid-i Nebevi'nin içindedir."
+  },
+  {
+    "id": "dkab-4-4-e18",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed (sav) çocukluğunda hangi işi yapmıştır?",
+    "choices": [
+      "Demircilik",
+      "Terzilik",
+      "Denizcilik",
+      "Çobanlık"
+    ],
+    "answer": 3,
+    "explanation": "Peygamberimiz çocukluğunda koyun güderek çobanlık yapmıştır."
+  },
+  {
+    "id": "dkab-4-4-e19",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed (sav) gençliğinde haksızlığa uğrayanları korumak için kurulan hangi topluluğa katılmıştır?",
+    "choices": [
+      "Ensar",
+      "Muhacir",
+      "Ashab-ı Suffe",
+      "Hilfu'l-Fudul"
+    ],
+    "answer": 3,
+    "explanation": "Hilfu'l-Fudul, Mekke'de haksızlığa uğrayanlara yardım etmek için kurulan erdemliler birliğidir."
+  },
+  {
+    "id": "dkab-4-4-e20",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Medine'de Hz. Muhammed'e (sav) ve Mekkeli Müslümanlara kucak açan Medinelilere ne ad verilir?",
+    "choices": [
+      "Muhacir",
+      "Ensar",
+      "Sahabe",
+      "Tabiin"
+    ],
+    "answer": 1,
+    "explanation": "Ensar, \"yardım edenler\" demektir. Medineli Müslümanlar Mekke'den gelen kardeşlerine yardım etmiştir."
+  },
+  {
+    "id": "dkab-4-4-e21",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mekke'den Medine'ye göç eden Müslümanlara ne denir?",
+    "choices": [
+      "Ensar",
+      "Muhacir",
+      "Tabiin",
+      "Hafız"
+    ],
+    "answer": 1,
+    "explanation": "Muhacir, \"göç eden\" demektir. Mekkeli Müslümanlar dinlerini yaşamak için Medine'ye göç etmiştir."
+  },
+  {
+    "id": "dkab-4-4-e22",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed (sav) hangi yılda vefat etmiştir?",
+    "choices": [
+      "571",
+      "610",
+      "622",
+      "632"
+    ],
+    "answer": 3,
+    "explanation": "Peygamberimiz 632 yılında Medine'de vefat etmiştir."
+  },
+  {
+    "id": "dkab-4-4-e23",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed'e (sav) peygamberlik kaç yaşında gelmiştir?",
+    "choices": [
+      "25",
+      "30",
+      "40",
+      "63"
+    ],
+    "answer": 2,
+    "explanation": "Peygamberimize ilk vahiy 610 yılında, 40 yaşındayken gelmiştir."
+  },
+  {
+    "id": "dkab-4-4-e24",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed'in (sav) torunları Hz. Hasan ve Hz. Hüseyin'in annesi kimdir?",
+    "choices": [
+      "Hz. Zeynep",
+      "Hz. Fatıma",
+      "Hz. Rukiye",
+      "Hz. Ümmü Gülsüm"
+    ],
+    "answer": 1,
+    "explanation": "Hz. Hasan ve Hz. Hüseyin, Hz. Fatıma ile Hz. Ali'nin oğullarıdır."
+  },
+  {
+    "id": "dkab-4-4-e25",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İhlas Suresi'nin ana konusu nedir?",
+    "choices": [
+      "Peygamberin hayatı",
+      "Orucun nasıl tutulacağı",
+      "Allah'ın birliği",
+      "Kâbe'nin yapılışı"
+    ],
+    "answer": 2,
+    "explanation": "İhlas Suresi, Allah'ın bir olduğunu, doğmadığını ve doğurulmadığını anlatır."
+  },
+  {
+    "id": "dkab-4-4-e26",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim'in en kısa suresi hangisidir?",
+    "choices": [
+      "Fâtiha",
+      "Bakara",
+      "Yasin",
+      "Kevser"
+    ],
+    "answer": 3,
+    "explanation": "Kevser Suresi üç ayetle Kur'an'ın en kısa suresidir."
+  },
+  {
+    "id": "dkab-4-4-e27",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed (sav) çocuklara nasıl davranırdı?",
+    "choices": [
+      "Sert ve kaba",
+      "İlgisiz",
+      "Kızgın",
+      "Sevgi ve şefkatle"
+    ],
+    "answer": 3,
+    "explanation": "Peygamberimiz çocukları sever, onlara selam verir ve onlarla ilgilenirdi."
+  },
+  {
+    "id": "dkab-4-4-e28",
+    "unit": "dkab-4-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) ilk vahiyden sonra insanları önce nasıl İslam'a davet etmiştir?",
+    "choices": [
+      "Gizlice, yakın çevresini",
+      "Hemen bütün Mekke'yi açıkça",
+      "Mektuplarla krallara",
+      "Ordular göndererek"
+    ],
+    "answer": 0,
+    "explanation": "İlk üç yıl davet gizli yapılmış, önce yakın çevreye anlatılmıştır."
+  },
+  {
+    "id": "dkab-4-5-e01",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi giysi temizliğine örnektir?",
+    "choices": [
+      "Diş fırçalamak",
+      "Saç taramak",
+      "Bahçeyi sulamak",
+      "Kirlenen elbiseyi yıkamak"
+    ],
+    "answer": 3,
+    "explanation": "Giysilerimizi temiz tutmak, beden temizliği kadar önemlidir."
+  },
+  {
+    "id": "dkab-4-5-e02",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Abdest almak için ne gerekir?",
+    "choices": [
+      "Toprak",
+      "Temiz su",
+      "Kum",
+      "Kolonya"
+    ],
+    "answer": 1,
+    "explanation": "Abdest temiz suyla alınır. Su bulunmadığında teyemmüm yapılır."
+  },
+  {
+    "id": "dkab-4-5-e03",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Abdeste başlarken ne söylenir?",
+    "choices": [
+      "Tekbir",
+      "Âmin",
+      "Besmele",
+      "Selam"
+    ],
+    "answer": 2,
+    "explanation": "Abdeste besmele ile başlanır."
+  },
+  {
+    "id": "dkab-4-5-e04",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi ibadeti yapabilmek için abdest almak gerekir?",
+    "choices": [
+      "Oruç",
+      "Zekât",
+      "Sadaka",
+      "Namaz"
+    ],
+    "answer": 3,
+    "explanation": "Namaz kılabilmek için abdestli olmak gerekir."
+  },
+  {
+    "id": "dkab-4-5-e05",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an-ı Kerim'de \"Allah, tövbe edenleri ve temizlenenleri sever.\" buyrulur. Bu ayet neyi gösterir?",
+    "choices": [
+      "Temizliğin gereksiz olduğunu",
+      "Temizliğin Allah katında değerli olduğunu",
+      "Yalnızca evin temiz olması gerektiğini",
+      "Temizliğin yalnızca yazın yapılacağını"
+    ],
+    "answer": 1,
+    "explanation": "Bakara Suresi'ndeki bu ayet temizliğin Allah katında sevilen bir davranış olduğunu bildirir."
+  },
+  {
+    "id": "dkab-4-5-e06",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi beden temizliğidir?",
+    "choices": [
+      "Banyo yapmak",
+      "Odayı toplamak",
+      "Bahçeyi süpürmek",
+      "Çöpü atmak"
+    ],
+    "answer": 0,
+    "explanation": "Banyo yapmak, el yüz yıkamak, diş fırçalamak beden temizliğidir."
+  },
+  {
+    "id": "dkab-4-5-e07",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi çevre temizliğidir?",
+    "choices": [
+      "Tırnak kesmek",
+      "Diş fırçalamak",
+      "Sokağa çöp atmamak",
+      "Saç taramak"
+    ],
+    "answer": 2,
+    "explanation": "Yaşadığımız yerleri temiz tutmak çevre temizliğidir."
+  },
+  {
+    "id": "dkab-4-5-e08",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İbadet yerlerinin temiz tutulması neden önemlidir?",
+    "choices": [
+      "Daha az kişi gelsin diye",
+      "Herkes huzurla ibadet etsin diye",
+      "Daha gürültülü olsun diye",
+      "Kapılar kapansın diye"
+    ],
+    "answer": 1,
+    "explanation": "Camiler temiz tutulursa insanlar rahatça ibadet eder."
+  },
+  {
+    "id": "dkab-4-5-e09",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) cuma günü camiye gitmeden önce ne yapılmasını tavsiye etmiştir?",
+    "choices": [
+      "Yıkanıp temiz elbise giymeyi",
+      "Uzun süre uyumayı",
+      "Kirli kıyafet giymeyi",
+      "Hiç su kullanmamayı"
+    ],
+    "answer": 0,
+    "explanation": "Peygamberimiz cuma günü yıkanmayı, temiz giyinmeyi ve güzel koku sürünmeyi tavsiye etmiştir."
+  },
+  {
+    "id": "dkab-4-5-e10",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kalbimizi kötü duygulardan arındırmaya ne denir?",
+    "choices": [
+      "Beden temizliği",
+      "Manevi temizlik",
+      "Çevre temizliği",
+      "Giysi temizliği"
+    ],
+    "answer": 1,
+    "explanation": "Kıskançlık, kin ve kötü düşüncelerden uzak durmak manevi temizliktir."
+  },
+  {
+    "id": "dkab-4-5-e11",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi manevi temizliğe örnektir?",
+    "choices": [
+      "Saç yıkamak",
+      "Ayakkabı boyamak",
+      "Kin tutmamak",
+      "Çamaşır yıkamak"
+    ],
+    "answer": 2,
+    "explanation": "Kalbi kin, nefret ve kıskançlıktan temizlemek manevi temizliktir."
+  },
+  {
+    "id": "dkab-4-5-e12",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Haram yollardan para kazanmamak hangi temizliğe örnektir?",
+    "choices": [
+      "Beden temizliği",
+      "Çevre temizliği",
+      "Giysi temizliği",
+      "Kazanç temizliği"
+    ],
+    "answer": 3,
+    "explanation": "Dinimiz helal yoldan kazanmayı öğütler. Buna kazanç temizliği de denir."
+  },
+  {
+    "id": "dkab-4-5-e13",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Abdest alırken suyu nasıl kullanmalıyız?",
+    "choices": [
+      "Tasarruflu",
+      "Musluğu sonuna kadar açarak",
+      "Boşa akıtarak",
+      "Bardak bardak dökerek"
+    ],
+    "answer": 0,
+    "explanation": "Peygamberimiz akan bir nehirden abdest alırken bile suyu israf etmemeyi öğütlemiştir."
+  },
+  {
+    "id": "dkab-4-5-e14",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed'in (sav) diş temizliği için kullandığı misvak neyden yapılır?",
+    "choices": [
+      "Plastikten",
+      "Erak ağacının dalından",
+      "Demirden",
+      "Camdan"
+    ],
+    "answer": 1,
+    "explanation": "Misvak, erak ağacının dalından yapılan doğal bir diş temizleme aracıdır."
+  },
+  {
+    "id": "dkab-4-5-e15",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Teyemmüm ne zaman yapılır?",
+    "choices": [
+      "Su çok olduğunda",
+      "Her namazdan sonra",
+      "Yalnızca bayramlarda",
+      "Su bulunmadığında ya da kullanılamadığında"
+    ],
+    "answer": 3,
+    "explanation": "Su bulunmadığında veya hastalık gibi bir nedenle kullanılamadığında teyemmüm yapılır."
+  },
+  {
+    "id": "dkab-4-5-e16",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dişlerimizi temiz tutmak için ne yaparız?",
+    "choices": [
+      "Hiç fırçalamayız",
+      "Düzenli fırçalarız",
+      "Yalnızca bayramda fırçalarız",
+      "Şeker yeriz"
+    ],
+    "answer": 1,
+    "explanation": "Dişlerimizi günde en az iki kez fırçalarız. Peygamberimiz de diş temizliğine önem vermiştir."
+  },
+  {
+    "id": "dkab-4-5-e17",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Camiye giderken nasıl giyinmeliyiz?",
+    "choices": [
+      "Kirli ve dağınık",
+      "Temiz ve düzgün",
+      "Islak giysilerle",
+      "Çamurlu ayakkabıyla"
+    ],
+    "answer": 1,
+    "explanation": "İbadet ederken ve camiye giderken temiz ve düzgün giysiler giymeliyiz."
+  },
+  {
+    "id": "dkab-4-5-e18",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an-ı Kerim'de \"Elbiseni temiz tut.\" ayeti hangi surede yer alır?",
+    "choices": [
+      "Fâtiha",
+      "İhlas",
+      "Müddessir",
+      "Kevser"
+    ],
+    "answer": 2,
+    "explanation": "Müddessir Suresi'nin dördüncü ayetinde \"Elbiseni temiz tut.\" buyrulur."
+  },
+  {
+    "id": "dkab-4-5-e19",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yemek yedikten sonra ne yaparız?",
+    "choices": [
+      "Hemen uyuruz",
+      "Ellerimizi ve ağzımızı temizleriz",
+      "Ellerimizi giysimize sileriz",
+      "Sofrayı dağınık bırakırız"
+    ],
+    "answer": 1,
+    "explanation": "Yemekten sonra el ve ağız temizliği sağlıklı olmamızı sağlar."
+  },
+  {
+    "id": "dkab-4-5-e20",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Abdest almak bize hangi faydayı sağlar?",
+    "choices": [
+      "Uykumuzu artırmayı",
+      "Su israfını",
+      "Hastalanmayı",
+      "Hem bedenen hem manen arınmayı"
+    ],
+    "answer": 3,
+    "explanation": "Abdest hem bedeni temizler hem de insanı ibadete manevi olarak hazırlar."
+  },
+  {
+    "id": "dkab-4-5-e21",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Gusül abdesti ile teyemmüm arasındaki fark nedir?",
+    "choices": [
+      "İkisi de toprakla yapılır",
+      "Gusül toprakla, teyemmüm suyla yapılır",
+      "İkisi de kolonyayla yapılır",
+      "Gusül suyla, teyemmüm temiz toprakla yapılır"
+    ],
+    "answer": 3,
+    "explanation": "Gusülde bütün vücut suyla yıkanır. Teyemmüm ise su yokken temiz toprakla yapılır."
+  },
+  {
+    "id": "dkab-4-5-e22",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okulda sıralarımızı temiz tutmak hangi temizliğe örnektir?",
+    "choices": [
+      "Beden temizliği",
+      "Çevre temizliği",
+      "Kazanç temizliği",
+      "Diş temizliği"
+    ],
+    "answer": 1,
+    "explanation": "Okulumuz ve sınıfımız yaşadığımız çevrenin parçasıdır."
+  },
+  {
+    "id": "dkab-4-5-e23",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tırnaklarımızı düzenli kesmek hangi temizliğe örnektir?",
+    "choices": [
+      "Çevre temizliği",
+      "Beden temizliği",
+      "Kazanç temizliği",
+      "Manevi temizlik"
+    ],
+    "answer": 1,
+    "explanation": "Tırnak kesmek beden temizliğidir. Peygamberimiz tırnak kesmeyi tavsiye etmiştir."
+  },
+  {
+    "id": "dkab-4-5-e24",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) yollardan eziyet veren şeyleri kaldırmayı nasıl nitelendirmiştir?",
+    "choices": [
+      "Gereksiz bir iş",
+      "İmanın bir parçası",
+      "Görevlinin işi",
+      "Zaman kaybı"
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz yoldan taş, diken gibi zararlı şeyleri kaldırmayı imanın bir şubesi olarak görmüştür."
+  },
+  {
+    "id": "dkab-4-5-e25",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Peygamberimiz temizlik ve güzel koku konusunda nasıldı?",
+    "choices": [
+      "Kokuyla hiç ilgilenmezdi",
+      "Güzel koku sürünmeyi severdi",
+      "Temizliğe önem vermezdi",
+      "Yalnızca yolculukta temizlenirdi"
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz temiz giyinir ve güzel koku sürünmeyi severdi."
+  },
+  {
+    "id": "dkab-4-5-e26",
+    "unit": "dkab-4-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Suyu kirletmek neden yanlıştır?",
+    "choices": [
+      "Su çok fazladır",
+      "Su hiç bitmez",
+      "Bütün canlılar suya muhtaçtır",
+      "Su yalnızca insanlarındır"
+    ],
+    "answer": 2,
+    "explanation": "Su hayatın kaynağıdır. Suyu kirletmek bütün canlılara zarar verir."
+  }
+]

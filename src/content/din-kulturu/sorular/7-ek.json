@@ -1,0 +1,182 @@
+[
+  {
+    "id": "dkab-7-2-e01",
+    "unit": "dkab-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hac ibadeti hicri takvimin hangi ayında yapılır?",
+    "choices": [
+      "Ramazan",
+      "Muharrem",
+      "Zilhicce",
+      "Recep"
+    ],
+    "answer": 2,
+    "explanation": "Hac, hicri takvimin son ayı olan Zilhicce ayında yapılır."
+  },
+  {
+    "id": "dkab-7-2-e02",
+    "unit": "dkab-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kâbe'nin içinde bulunduğu mescidin adı nedir?",
+    "choices": [
+      "Mescid-i Nebevi",
+      "Mescid-i Aksa",
+      "Mescid-i Haram",
+      "Kuba Mescidi"
+    ],
+    "answer": 2,
+    "explanation": "Kâbe, Mekke'deki Mescid-i Haram'ın ortasında yer alır."
+  },
+  {
+    "id": "dkab-7-2-e03",
+    "unit": "dkab-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Zemzem suyunun ortaya çıkışı, hangi peygamberin bebekken susuz kaldığı olayla ilişkilendirilir?",
+    "choices": [
+      "Hz. İshak",
+      "Hz. Yakub",
+      "Hz. Musa",
+      "Hz. İsmail"
+    ],
+    "answer": 3,
+    "explanation": "Hz. Hacer bebeği Hz. İsmail için su ararken Allah'ın izniyle zemzem suyu çıkmıştır."
+  },
+  {
+    "id": "dkab-7-2-e04",
+    "unit": "dkab-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Kurban\" kelimesi ne anlama gelir?",
+    "choices": [
+      "Yaklaşmak",
+      "Paylaşmak",
+      "Bağışlamak",
+      "Yolculuk etmek"
+    ],
+    "answer": 0,
+    "explanation": "Kurban, Allah'a yaklaşmak anlamına gelir. Kurban ibadetiyle Allah'ın rızası amaçlanır."
+  },
+  {
+    "id": "dkab-7-2-e05",
+    "unit": "dkab-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hac ve kurbanla ilgili ayetlerde Allah'a ulaşanın kurbanın eti ya da kanı değil, neyi olduğu bildirilir?",
+    "choices": [
+      "Fiyatı",
+      "Büyüklüğü",
+      "Rengi",
+      "Takva"
+    ],
+    "answer": 3,
+    "explanation": "Hac Suresi'nde Allah'a ulaşanın kurbanın eti ve kanı değil, kişinin takvası olduğu bildirilir."
+  },
+  {
+    "id": "dkab-7-4-e01",
+    "unit": "dkab-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed'in (sav) Medine'de Ensar ile Muhacirler arasında kurduğu kardeşliğe ne ad verilir?",
+    "choices": [
+      "Akabe Biatı",
+      "Hudeybiye",
+      "Muâhât",
+      "Hılfu'l-Fudul"
+    ],
+    "answer": 2,
+    "explanation": "Muâhât, Medineli ve Mekkeli Müslümanlar arasında kurulan kardeşliktir. Ensar, Muhacirlerle evini ve malını paylaşmıştır."
+  },
+  {
+    "id": "dkab-7-4-e02",
+    "unit": "dkab-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed'in (sav) bir gece Mekke'deki Mescid-i Haram'dan Kudüs'teki Mescid-i Aksa'ya götürülmesine ne ad verilir?",
+    "choices": [
+      "Hicret",
+      "İsra",
+      "Muâhât",
+      "Vakfe"
+    ],
+    "answer": 1,
+    "explanation": "İsra, Mescid-i Haram'dan Mescid-i Aksa'ya yapılan gece yolculuğudur. Ardından Miraç gerçekleşmiştir."
+  },
+  {
+    "id": "dkab-7-5-e01",
+    "unit": "dkab-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yahudilikte kutsal metinlerin bütününe ne ad verilir?",
+    "choices": [
+      "Talmud",
+      "Tanah",
+      "Avesta",
+      "Vedalar"
+    ],
+    "answer": 1,
+    "explanation": "Tanah; Tevrat, Peygamberler ve Kitaplar bölümlerinden oluşan Yahudi kutsal metinlerinin bütünüdür."
+  },
+  {
+    "id": "dkab-7-5-e02",
+    "unit": "dkab-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hristiyanların Hz. İsa'nın doğumunu kutladıkları bayrama ne ad verilir?",
+    "choices": [
+      "Noel",
+      "Paskalya",
+      "Hamursuz",
+      "Yom Kippur"
+    ],
+    "answer": 0,
+    "explanation": "Noel, Hristiyanların Hz. İsa'nın doğumunu kutladıkları bayramdır."
+  },
+  {
+    "id": "dkab-7-5-e03",
+    "unit": "dkab-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hristiyanların Hz. İsa'nın dirildiğine inandıkları günü kutladıkları bayram hangisidir?",
+    "choices": [
+      "Paskalya",
+      "Noel",
+      "Hamursuz",
+      "Purim"
+    ],
+    "answer": 0,
+    "explanation": "Hristiyanlar Paskalya'da Hz. İsa'nın dirilişine inandıkları günü kutlar."
+  },
+  {
+    "id": "dkab-7-5-e04",
+    "unit": "dkab-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yahudilerin Hz. Musa önderliğinde Mısır'dan çıkışını andıkları bayram hangisidir?",
+    "choices": [
+      "Noel",
+      "Paskalya",
+      "Diwali",
+      "Hamursuz (Pesah)"
+    ],
+    "answer": 3,
+    "explanation": "Hamursuz Bayramı, Yahudilerin Mısır'daki esaretten kurtuluşlarını anar."
+  },
+  {
+    "id": "dkab-7-5-e05",
+    "unit": "dkab-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şintoizm hangi ülkede ortaya çıkmış bir inanç sistemidir?",
+    "choices": [
+      "Japonya",
+      "Hindistan",
+      "Çin",
+      "İran"
+    ],
+    "answer": 0,
+    "explanation": "Şintoizm, Japonya'ya özgü geleneksel bir inanç sistemidir."
+  }
+]

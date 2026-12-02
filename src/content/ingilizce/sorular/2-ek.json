@@ -1,0 +1,2132 @@
+[
+  {
+    "id": "ing-2-1-e01",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Hi\" sözü ne demektir?",
+    "choices": [
+      "Güle güle",
+      "Teşekkürler",
+      "Özür dilerim",
+      "Merhaba"
+    ],
+    "answer": 3,
+    "explanation": "\"Hi\", \"Hello\" gibi selamlaşırken söylenir ve \"Merhaba\" demektir."
+  },
+  {
+    "id": "ing-2-1-e02",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Bye\" sözünü ne zaman söyleriz?",
+    "choices": [
+      "Tanışırken",
+      "Teşekkür ederken",
+      "Özür dilerken",
+      "Ayrılırken"
+    ],
+    "answer": 3,
+    "explanation": "\"Bye\", \"Goodbye\" sözünün kısasıdır; birinden ayrılırken söyleriz."
+  },
+  {
+    "id": "ing-2-1-e03",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Öğrenci\" kelimesinin İngilizcesi hangisidir?",
+    "choices": [
+      "teacher",
+      "student",
+      "friend",
+      "school"
+    ],
+    "answer": 1,
+    "explanation": "Öğrenci İngilizcede \"student\" demektir. Okulda ders öğrenen kişiye \"student\" deriz."
+  },
+  {
+    "id": "ing-2-1-e04",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"friend\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Öğretmen",
+      "Arkadaş",
+      "Öğrenci",
+      "Komşu"
+    ],
+    "answer": 1,
+    "explanation": "\"friend\" arkadaş demektir. \"This is my friend.\" deyince arkadaşımızı tanıtırız."
+  },
+  {
+    "id": "ing-2-1-e05",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"classroom\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Bahçe",
+      "Kantin",
+      "Sınıf",
+      "Kütüphane"
+    ],
+    "answer": 2,
+    "explanation": "\"classroom\" ders yaptığımız sınıf demektir."
+  },
+  {
+    "id": "ing-2-1-e06",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"My name is Can.\" cümlesi ne demektir?",
+    "choices": [
+      "Ben Can'ı severim.",
+      "Bu Can'ın kitabı.",
+      "Benim adım Can.",
+      "Can benim arkadaşım."
+    ],
+    "answer": 2,
+    "explanation": "\"My name is ...\" kalıbıyla adımızı söyleriz. \"My name is Can.\" \"Benim adım Can.\" demektir."
+  },
+  {
+    "id": "ing-2-1-e07",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Arkadaşına adını sormak için ne dersin?",
+    "choices": [
+      "How are you?",
+      "What is your name?",
+      "How old are you?",
+      "Who is she?"
+    ],
+    "answer": 1,
+    "explanation": "Birinin adını öğrenmek için \"What is your name?\" diye sorarız."
+  },
+  {
+    "id": "ing-2-1-e08",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I'm fine, thank you.\" cevabı hangi soruya verilir?",
+    "choices": [
+      "What is your name?",
+      "Who is he?",
+      "How are you?",
+      "What is this?"
+    ],
+    "answer": 2,
+    "explanation": "\"How are you?\" (Nasılsın?) sorusuna \"I'm fine, thank you.\" (İyiyim, teşekkür ederim.) diye cevap veririz."
+  },
+  {
+    "id": "ing-2-1-e09",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Akşam eve gelen babamızı selamlarken ne deriz?",
+    "choices": [
+      "Good morning",
+      "Good night",
+      "Good afternoon",
+      "Good evening"
+    ],
+    "answer": 3,
+    "explanation": "Akşam saatlerinde karşılaştığımız birini \"Good evening\" diyerek selamlarız."
+  },
+  {
+    "id": "ing-2-1-e10",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gece yatmadan önce ailemize ne deriz?",
+    "choices": [
+      "Good morning",
+      "Hello",
+      "Good afternoon",
+      "Good night"
+    ],
+    "answer": 3,
+    "explanation": "Gece uyumaya giderken \"Good night\" (İyi geceler) deriz."
+  },
+  {
+    "id": "ing-2-1-e11",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Biri bize \"Thank you.\" dediğinde ne cevap veririz?",
+    "choices": [
+      "I'm sorry.",
+      "Good night.",
+      "I'm fine.",
+      "You're welcome."
+    ],
+    "answer": 3,
+    "explanation": "\"Thank you.\"ya \"You're welcome.\" (Rica ederim.) diye cevap veririz."
+  },
+  {
+    "id": "ing-2-1-e12",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Sorry\" sözünü ne zaman söyleriz?",
+    "choices": [
+      "Özür dilerken",
+      "Selam verirken",
+      "Teşekkür ederken",
+      "Ayrılırken"
+    ],
+    "answer": 0,
+    "explanation": "\"Sorry\" \"Özür dilerim\" demektir. Bir hata yaptığımızda söyleriz."
+  },
+  {
+    "id": "ing-2-1-e13",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"See you!\" sözü ne demektir?",
+    "choices": [
+      "Görüşürüz!",
+      "Hoş geldin!",
+      "Teşekkürler!",
+      "Günaydın!"
+    ],
+    "answer": 0,
+    "explanation": "\"See you!\" ayrılırken söylenir ve \"Görüşürüz!\" demektir."
+  },
+  {
+    "id": "ing-2-1-e14",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I am Zeynep.\" diyen Zeynep ne yapmaktadır?",
+    "choices": [
+      "Arkadaşını tanıtmaktadır.",
+      "Kendini tanıtmaktadır.",
+      "Özür dilemektedir.",
+      "Teşekkür etmektedir."
+    ],
+    "answer": 1,
+    "explanation": "\"I am ...\" diyerek kendimizi tanıtırız. Zeynep kendi adını söylemektedir."
+  },
+  {
+    "id": "ing-2-1-e15",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Good afternoon\" sözü günün hangi zamanında söylenir?",
+    "choices": [
+      "Sabah erkenden",
+      "Gece yatarken",
+      "Gece yarısı",
+      "Öğleden sonra"
+    ],
+    "answer": 3,
+    "explanation": "\"afternoon\" öğleden sonra demektir. \"Good afternoon\" öğleden sonra selam vermek için söylenir."
+  },
+  {
+    "id": "ing-2-1-e16",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Öğretmenimiz kapıda \"Welcome!\" diyor. Bu ne demektir?",
+    "choices": [
+      "Güle güle!",
+      "Oturun!",
+      "Hoş geldiniz!",
+      "Aferin!"
+    ],
+    "answer": 2,
+    "explanation": "\"Welcome!\" birini karşılarken söylenir ve \"Hoş geldin / Hoş geldiniz!\" demektir."
+  },
+  {
+    "id": "ing-2-1-e17",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Nice to meet you.\" sözüne hangi cevap verilir?",
+    "choices": [
+      "Nice to meet you, too.",
+      "Good night.",
+      "I'm sorry.",
+      "Yes, it is."
+    ],
+    "answer": 0,
+    "explanation": "Tanışan kişiye \"Nice to meet you, too.\" (Ben de memnun oldum.) diye karşılık veririz."
+  },
+  {
+    "id": "ing-2-1-e18",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"How are you?\" sorusu ne demektir?",
+    "choices": [
+      "Adın ne?",
+      "Kaç yaşındasın?",
+      "Bu kim?",
+      "Nasılsın?"
+    ],
+    "answer": 3,
+    "explanation": "\"How are you?\" \"Nasılsın?\" demektir; birinin hâlini sorarız."
+  },
+  {
+    "id": "ing-2-1-e19",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"What is your name?\" sorusu ne demektir?",
+    "choices": [
+      "Nasılsın?",
+      "Adın ne?",
+      "Nerelisin?",
+      "Bu ne?"
+    ],
+    "answer": 1,
+    "explanation": "\"What is your name?\" \"Adın ne?\" demektir. \"My name is ...\" diye cevap veririz."
+  },
+  {
+    "id": "ing-2-1-e20",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ali: \"Hello, I'm Ali.\" Ayşe: \"...\" Ayşe'nin cevabı hangisi olabilir?",
+    "choices": [
+      "Hi, I'm Ayşe.",
+      "Goodbye, Ali.",
+      "I'm sorry.",
+      "Thank you, Ali."
+    ],
+    "answer": 0,
+    "explanation": "Kendini tanıtan birine selam verip kendimizi tanıtırız: \"Hi, I'm Ayşe.\""
+  },
+  {
+    "id": "ing-2-1-e21",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"How are you?\" sorusuna Ece \"I'm great!\" diyor. Ece ne demek istiyor?",
+    "choices": [
+      "Harikayım.",
+      "Yorgunum.",
+      "Üzgünüm.",
+      "Açım."
+    ],
+    "answer": 0,
+    "explanation": "\"great\" harika demektir. \"I'm great!\" \"Harikayım!\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-1-e22",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"This is my friend.\" cümlesi ne demektir?",
+    "choices": [
+      "Bu benim öğretmenim.",
+      "Ben senin arkadaşınım.",
+      "Bu benim okulum.",
+      "Bu benim arkadaşım."
+    ],
+    "answer": 3,
+    "explanation": "\"This is my ...\" kalıbıyla birini tanıtırız. \"friend\" arkadaş demektir."
+  },
+  {
+    "id": "ing-2-1-e23",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Please\" kelimesi ne demektir?",
+    "choices": [
+      "Teşekkürler",
+      "Özür dilerim",
+      "Lütfen",
+      "Rica ederim"
+    ],
+    "answer": 2,
+    "explanation": "\"Please\" bir şey isterken söylediğimiz kibar sözdür ve \"Lütfen\" demektir."
+  },
+  {
+    "id": "ing-2-1-e24",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Excuse me.\" sözü ne demektir?",
+    "choices": [
+      "Lütfen.",
+      "Affedersiniz.",
+      "Güle güle.",
+      "Hoş geldin."
+    ],
+    "answer": 1,
+    "explanation": "Birinin dikkatini kibarca çekmek için \"Excuse me.\" (Affedersiniz.) deriz."
+  },
+  {
+    "id": "ing-2-1-e25",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi \"Hello\" ile aynı anlama gelir?",
+    "choices": [
+      "Hi",
+      "Bye",
+      "Sorry",
+      "Please"
+    ],
+    "answer": 0,
+    "explanation": "\"Hello\" ve \"Hi\" ikisi de selamlaşırken söylenir ve \"Merhaba\" demektir."
+  },
+  {
+    "id": "ing-2-1-e26",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Okul otobüsü\" İngilizcede nasıl söylenir?",
+    "choices": [
+      "school bag",
+      "classroom",
+      "school bus",
+      "playground"
+    ],
+    "answer": 2,
+    "explanation": "\"school\" okul, \"bus\" otobüs demektir; \"school bus\" okul otobüsüdür."
+  },
+  {
+    "id": "ing-2-1-e27",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Thank you\" yerine kullanabileceğimiz kısa söz hangisidir?",
+    "choices": [
+      "Thanks",
+      "Sorry",
+      "Please",
+      "Bye"
+    ],
+    "answer": 0,
+    "explanation": "\"Thanks\", \"Thank you\" sözünün kısa ve samimi hâlidir; ikisi de teşekkür etmek için söylenir."
+  },
+  {
+    "id": "ing-2-1-e28",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"name\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Yaş",
+      "Ad",
+      "Sınıf",
+      "Okul"
+    ],
+    "answer": 1,
+    "explanation": "\"name\" ad, isim demektir. \"My name is Elif.\" \"Benim adım Elif.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-1-e29",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"girl\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kız çocuk",
+      "Erkek çocuk",
+      "Bebek",
+      "Öğretmen"
+    ],
+    "answer": 0,
+    "explanation": "\"girl\" kız çocuk demektir. Erkek çocuğa \"boy\" deriz."
+  },
+  {
+    "id": "ing-2-1-e30",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"boy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kız çocuk",
+      "Arkadaş",
+      "Öğrenci",
+      "Erkek çocuk"
+    ],
+    "answer": 3,
+    "explanation": "\"boy\" erkek çocuk demektir. Kız çocuğa \"girl\" deriz."
+  },
+  {
+    "id": "ing-2-1-e31",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Biri bize \"Good morning!\" dediğinde ne cevap veririz?",
+    "choices": [
+      "Good night!",
+      "Goodbye!",
+      "You're welcome!",
+      "Good morning!"
+    ],
+    "answer": 3,
+    "explanation": "Selama aynı selamla karşılık veririz: \"Good morning!\""
+  },
+  {
+    "id": "ing-2-1-e32",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Bye, see you tomorrow!\" cümlesindeki \"tomorrow\" ne demektir?",
+    "choices": [
+      "Yarın",
+      "Bugün",
+      "Dün",
+      "Akşam"
+    ],
+    "answer": 0,
+    "explanation": "\"tomorrow\" yarın demektir. \"See you tomorrow!\" \"Yarın görüşürüz!\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-1-e33",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Mr. Kaya is my teacher.\" cümlesine göre Mr. Kaya kimdir?",
+    "choices": [
+      "Kardeşim",
+      "Arkadaşım",
+      "Babam",
+      "Öğretmenim"
+    ],
+    "answer": 3,
+    "explanation": "\"teacher\" öğretmen demektir. Cümle \"Kaya Bey benim öğretmenim.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-1-e34",
+    "unit": "ing-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Öğretmen yoklamada \"Elif?\" diyor. Elif sınıftaysa ne demelidir?",
+    "choices": [
+      "Goodbye!",
+      "Sorry!",
+      "Thank you!",
+      "Here!"
+    ],
+    "answer": 3,
+    "explanation": "Yoklamada adımız okununca \"Here!\" (Buradayım!) deriz."
+  },
+  {
+    "id": "ing-2-2-e01",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Tükenmez kalem\" kelimesinin İngilizcesi hangisidir?",
+    "choices": [
+      "ruler",
+      "bag",
+      "pen",
+      "eraser"
+    ],
+    "answer": 2,
+    "explanation": "Tükenmez kalem İngilizcede \"pen\" demektir. Kurşun kaleme ise \"pencil\" deriz."
+  },
+  {
+    "id": "ing-2-2-e02",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Turuncu\" renginin İngilizcesi hangisidir?",
+    "choices": [
+      "orange",
+      "brown",
+      "grey",
+      "purple"
+    ],
+    "answer": 0,
+    "explanation": "Turuncu renk İngilizcede \"orange\" demektir. Portakal da \"orange\" diye söylenir."
+  },
+  {
+    "id": "ing-2-2-e03",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"brown\" hangi renktir?",
+    "choices": [
+      "Gri",
+      "Turuncu",
+      "Kahverengi",
+      "Mor"
+    ],
+    "answer": 2,
+    "explanation": "\"brown\" kahverengi demektir. Çikolata kahverengidir: \"Chocolate is brown.\""
+  },
+  {
+    "id": "ing-2-2-e04",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Öğretmen \"Stand up, please.\" derse ne yaparız?",
+    "choices": [
+      "Ayağa kalkarız.",
+      "Otururuz.",
+      "Kitabı açarız.",
+      "Elimizi kaldırırız."
+    ],
+    "answer": 0,
+    "explanation": "\"Stand up\" ayağa kalk demektir. \"Sit down\" ise otur demektir."
+  },
+  {
+    "id": "ing-2-2-e05",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Close your book.\" yönergesi ne demektir?",
+    "choices": [
+      "Kitabını aç.",
+      "Kitabına bak.",
+      "Kitabını ver.",
+      "Kitabını kapat."
+    ],
+    "answer": 3,
+    "explanation": "\"close\" kapatmak, \"open\" açmak demektir. \"Close your book.\" \"Kitabını kapat.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-2-e06",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Öğretmen \"Listen!\" derse ne yaparız?",
+    "choices": [
+      "Yazarız.",
+      "Çizeriz.",
+      "Dinleriz.",
+      "Koşarız."
+    ],
+    "answer": 2,
+    "explanation": "\"Listen\" dinle demektir. Öğretmen konuşurken dikkatle dinleriz."
+  },
+  {
+    "id": "ing-2-2-e07",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"four\" ile \"four\" sayılarını toplarsak hangi sayıyı buluruz?",
+    "choices": [
+      "six",
+      "seven",
+      "eight",
+      "nine"
+    ],
+    "answer": 2,
+    "explanation": "four (4) + four (4) = eight (8) eder."
+  },
+  {
+    "id": "ing-2-2-e08",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"What colour is it?\" sorusu neyi öğrenmek için sorulur?",
+    "choices": [
+      "Bir şeyin rengini",
+      "Bir şeyin sayısını",
+      "Birinin adını",
+      "Birinin yaşını"
+    ],
+    "answer": 0,
+    "explanation": "\"colour\" renk demektir. \"What colour is it?\" \"Ne renk?\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-2-e09",
+    "unit": "ing-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Look at the board.\" yönergesi ne demektir?",
+    "choices": [
+      "Tahtayı sil.",
+      "Tahtaya yaz.",
+      "Tahtaya bak.",
+      "Kitabına bak."
+    ],
+    "answer": 2,
+    "explanation": "\"Look at\" bakmak, \"board\" tahta demektir. Cümle \"Tahtaya bak.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-3-e01",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Saç\" kelimesinin İngilizcesi hangisidir?",
+    "choices": [
+      "leg",
+      "face",
+      "finger",
+      "hair"
+    ],
+    "answer": 3,
+    "explanation": "Saç İngilizcede \"hair\" demektir."
+  },
+  {
+    "id": "ing-2-3-e02",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"leg\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kol",
+      "Bacak",
+      "Ayak",
+      "Parmak"
+    ],
+    "answer": 1,
+    "explanation": "\"leg\" bacak demektir. Bacaklarımızla yürür ve koşarız."
+  },
+  {
+    "id": "ing-2-3-e03",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"finger\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Tırnak",
+      "Bacak",
+      "Diz",
+      "Parmak"
+    ],
+    "answer": 3,
+    "explanation": "\"finger\" parmak demektir. Bir elimizde beş parmak vardır."
+  },
+  {
+    "id": "ing-2-3-e04",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"face\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Saç",
+      "Yüz",
+      "Boyun",
+      "Omuz"
+    ],
+    "answer": 1,
+    "explanation": "\"face\" yüz demektir. Gözlerimiz, burnumuz ve ağzımız yüzümüzdedir."
+  },
+  {
+    "id": "ing-2-3-e05",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"teeth\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Dudaklar",
+      "Gözler",
+      "Dişler",
+      "Parmaklar"
+    ],
+    "answer": 2,
+    "explanation": "\"teeth\" dişler demektir. Tek bir dişe \"tooth\" denir."
+  },
+  {
+    "id": "ing-2-3-e06",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Müziği hangi organımızla duyarız?",
+    "choices": [
+      "eye",
+      "nose",
+      "ear",
+      "mouth"
+    ],
+    "answer": 2,
+    "explanation": "\"ear\" kulak demektir. Sesleri kulaklarımızla duyarız."
+  },
+  {
+    "id": "ing-2-3-e07",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"How many eyes have you got?\" sorusunun doğru cevabı hangisidir?",
+    "choices": [
+      "Two.",
+      "One.",
+      "Three.",
+      "Four."
+    ],
+    "answer": 0,
+    "explanation": "İki gözümüz vardır: \"I have got two eyes.\""
+  },
+  {
+    "id": "ing-2-3-e08",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Touch your head.\" yönergesi ne demektir?",
+    "choices": [
+      "Başına dokun.",
+      "Başını salla.",
+      "Başını kaldır.",
+      "Başını eğ."
+    ],
+    "answer": 0,
+    "explanation": "\"touch\" dokunmak, \"head\" baş demektir. Cümle \"Başına dokun.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-3-e09",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Clap your hands.\" yönergesi ne demektir?",
+    "choices": [
+      "Ellerini çırp.",
+      "Ellerini yıka.",
+      "Elini kaldır.",
+      "Ellerini sakla."
+    ],
+    "answer": 0,
+    "explanation": "\"clap\" alkışlamak, el çırpmak demektir. \"Clap your hands.\" \"Ellerini çırp.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-3-e10",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"ball\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Bebek",
+      "Balon",
+      "Uçurtma",
+      "Top"
+    ],
+    "answer": 3,
+    "explanation": "\"ball\" top demektir. \"I play with my ball.\" \"Topumla oynarım.\""
+  },
+  {
+    "id": "ing-2-3-e11",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Oyuncak ayı\" İngilizcede nasıl söylenir?",
+    "choices": [
+      "doll",
+      "robot",
+      "ball",
+      "teddy bear"
+    ],
+    "answer": 3,
+    "explanation": "Oyuncak ayıya İngilizcede \"teddy bear\" deriz."
+  },
+  {
+    "id": "ing-2-3-e12",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"puzzle\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Top",
+      "Uçurtma",
+      "Kaydırak",
+      "Yapboz"
+    ],
+    "answer": 3,
+    "explanation": "\"puzzle\" yapboz demektir. Parçaları birleştirerek resmi tamamlarız."
+  },
+  {
+    "id": "ing-2-3-e13",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"toy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Oyun alanı",
+      "Kitap",
+      "Oyuncak",
+      "Arkadaş"
+    ],
+    "answer": 2,
+    "explanation": "\"toy\" oyuncak demektir. Top, bebek ve oyuncak ayı birer \"toy\"dur."
+  },
+  {
+    "id": "ing-2-3-e14",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"angry\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Mutlu",
+      "Uykulu",
+      "Korkmuş",
+      "Kızgın"
+    ],
+    "answer": 3,
+    "explanation": "\"angry\" kızgın demektir. \"I am angry.\" \"Kızgınım.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-3-e15",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"scared\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kızgın",
+      "Mutlu",
+      "Korkmuş",
+      "Aç"
+    ],
+    "answer": 2,
+    "explanation": "\"scared\" korkmuş demektir. \"I am scared.\" \"Korkuyorum.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-3-e16",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"sleepy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Uykulu",
+      "Susamış",
+      "Kızgın",
+      "Şaşkın"
+    ],
+    "answer": 0,
+    "explanation": "\"sleepy\" uykulu demektir. Gece geç olunca uykumuz gelir: \"I am sleepy.\""
+  },
+  {
+    "id": "ing-2-3-e17",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bugün doğum günün ve çok güzel hediyeler aldın. Nasıl hissedersin?",
+    "choices": [
+      "happy",
+      "sad",
+      "angry",
+      "sleepy"
+    ],
+    "answer": 0,
+    "explanation": "\"happy\" mutlu demektir. Hediye alınca mutlu oluruz."
+  },
+  {
+    "id": "ing-2-3-e18",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "En sevdiği oyuncağı kırılan bir çocuk nasıl hisseder?",
+    "choices": [
+      "happy",
+      "hungry",
+      "sad",
+      "sleepy"
+    ],
+    "answer": 2,
+    "explanation": "\"sad\" üzgün demektir. Sevdiğimiz bir şey kırılınca üzülürüz."
+  },
+  {
+    "id": "ing-2-3-e19",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Do you like ice cream?\" sorusuna verilen \"Yes, I do.\" cevabı ne demektir?",
+    "choices": [
+      "Hayır, sevmem.",
+      "Evet, yiyebilirim.",
+      "Evet, severim.",
+      "Evet, bende var."
+    ],
+    "answer": 2,
+    "explanation": "\"Do you like ...?\" sorusuna \"Yes, I do.\" (Evet, severim.) ya da \"No, I don't.\" (Hayır, sevmem.) diye cevap veririz."
+  },
+  {
+    "id": "ing-2-3-e20",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I like my teddy bear.\" cümlesi ne demektir?",
+    "choices": [
+      "Oyuncak ayım yok.",
+      "Oyuncak ayımı severim.",
+      "Oyuncak ayımı sevmem.",
+      "Bu senin oyuncak ayın."
+    ],
+    "answer": 1,
+    "explanation": "\"I like ...\" \"... severim\" demektir. \"teddy bear\" oyuncak ayıdır."
+  },
+  {
+    "id": "ing-2-3-e21",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I have got a ball. It is red.\" cümlelerine göre top ne renktir?",
+    "choices": [
+      "Mavi",
+      "Kırmızı",
+      "Sarı",
+      "Yeşil"
+    ],
+    "answer": 1,
+    "explanation": "\"red\" kırmızı demektir. \"It is red.\" \"O kırmızı.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-3-e22",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yemeği hangisiyle çiğneriz?",
+    "choices": [
+      "ears",
+      "eyes",
+      "teeth",
+      "hair"
+    ],
+    "answer": 2,
+    "explanation": "\"teeth\" dişler demektir. Yemeği dişlerimizle çiğneriz."
+  },
+  {
+    "id": "ing-2-3-e23",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yürümek için vücudumuzun hangi bölümünü kullanırız?",
+    "choices": [
+      "ears",
+      "hair",
+      "nose",
+      "legs"
+    ],
+    "answer": 3,
+    "explanation": "\"legs\" bacaklar demektir. Bacaklarımızla yürür, koşar ve zıplarız."
+  },
+  {
+    "id": "ing-2-3-e24",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I have got two hands and ten ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "fingers",
+      "eyes",
+      "heads",
+      "noses"
+    ],
+    "answer": 0,
+    "explanation": "İki elimizde toplam on parmak (ten fingers) vardır."
+  },
+  {
+    "id": "ing-2-3-e25",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"How do you feel?\" sorusu ne demektir?",
+    "choices": [
+      "Nasıl hissediyorsun?",
+      "Adın ne?",
+      "Kaç yaşındasın?",
+      "Ne yapıyorsun?"
+    ],
+    "answer": 0,
+    "explanation": "\"feel\" hissetmek demektir. Bu soruya \"I am happy.\" gibi cevap veririz."
+  },
+  {
+    "id": "ing-2-3-e26",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Can \"I am thirsty.\" diyor. Can ne yapmak ister?",
+    "choices": [
+      "Su içmek",
+      "Uyumak",
+      "Oyun oynamak",
+      "Kitap okumak"
+    ],
+    "answer": 0,
+    "explanation": "\"thirsty\" susamış demektir. Susayan kişi su içmek ister."
+  },
+  {
+    "id": "ing-2-3-e27",
+    "unit": "ing-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"My favourite toy is my doll.\" cümlesindeki \"favourite\" ne demektir?",
+    "choices": [
+      "En sevdiği",
+      "En büyük",
+      "En yeni",
+      "En eski"
+    ],
+    "answer": 0,
+    "explanation": "\"favourite\" en sevilen demektir. Cümle \"En sevdiğim oyuncak bebeğim.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-4-e01",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"family\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Ev",
+      "Aile",
+      "Arkadaş",
+      "Okul"
+    ],
+    "answer": 1,
+    "explanation": "\"family\" aile demektir. Anne, baba ve kardeşler bir ailedir."
+  },
+  {
+    "id": "ing-2-4-e02",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"mum\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Baba",
+      "Kardeş",
+      "Dede",
+      "Anne"
+    ],
+    "answer": 3,
+    "explanation": "\"mum\", \"mother\" kelimesinin günlük konuşmadaki hâlidir ve anne demektir."
+  },
+  {
+    "id": "ing-2-4-e03",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"dad\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Baba",
+      "Anne",
+      "Amca",
+      "Kardeş"
+    ],
+    "answer": 0,
+    "explanation": "\"dad\", \"father\" kelimesinin günlük konuşmadaki hâlidir ve baba demektir."
+  },
+  {
+    "id": "ing-2-4-e04",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"grandma\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Büyükbaba",
+      "Büyükanne",
+      "Anne",
+      "Kız kardeş"
+    ],
+    "answer": 1,
+    "explanation": "\"grandma\", \"grandmother\" kelimesinin kısa hâlidir ve büyükanne demektir."
+  },
+  {
+    "id": "ing-2-4-e05",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"grandpa\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Büyükanne",
+      "Baba",
+      "Erkek kardeş",
+      "Büyükbaba"
+    ],
+    "answer": 3,
+    "explanation": "\"grandpa\", \"grandfather\" kelimesinin kısa hâlidir ve büyükbaba demektir."
+  },
+  {
+    "id": "ing-2-4-e06",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Babamın babası benim neyimdir?",
+    "choices": [
+      "grandfather",
+      "father",
+      "brother",
+      "uncle"
+    ],
+    "answer": 0,
+    "explanation": "Babamızın babası da annemizin babası da bizim büyükbabamızdır: \"grandfather\"."
+  },
+  {
+    "id": "ing-2-4-e07",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"He is my brother.\" cümlesi ne demektir?",
+    "choices": [
+      "O benim kız kardeşim.",
+      "O benim babam.",
+      "O benim erkek kardeşim.",
+      "O benim arkadaşım."
+    ],
+    "answer": 2,
+    "explanation": "\"brother\" erkek kardeş demektir. \"He\" erkekler için kullanılır."
+  },
+  {
+    "id": "ing-2-4-e08",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"She is my grandmother.\" cümlesi ne demektir?",
+    "choices": [
+      "O benim annem.",
+      "O benim büyükannem.",
+      "O benim kız kardeşim.",
+      "O benim büyükbabam."
+    ],
+    "answer": 1,
+    "explanation": "\"grandmother\" büyükanne demektir. \"She\" kadınlar ve kızlar için kullanılır."
+  },
+  {
+    "id": "ing-2-4-e09",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"___ is my mother.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "He",
+      "It",
+      "They",
+      "She"
+    ],
+    "answer": 3,
+    "explanation": "Kadınlar ve kızlar için \"She\" kullanırız: \"She is my mother.\""
+  },
+  {
+    "id": "ing-2-4-e10",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"___ is my father.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "He",
+      "She",
+      "It",
+      "They"
+    ],
+    "answer": 0,
+    "explanation": "Erkekler ve erkek çocuklar için \"He\" kullanırız: \"He is my father.\""
+  },
+  {
+    "id": "ing-2-4-e11",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"I love my family.\" cümlesi ne demektir?",
+    "choices": [
+      "Ailem beni seviyor.",
+      "Ailemi seviyorum.",
+      "Ailem büyük.",
+      "Bu benim ailem."
+    ],
+    "answer": 1,
+    "explanation": "\"I love ...\" \"... seviyorum\" demektir. \"family\" ailedir."
+  },
+  {
+    "id": "ing-2-4-e12",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"This is my dad.\" cümlesi ne demektir?",
+    "choices": [
+      "Bu benim annem.",
+      "Bu benim dedem.",
+      "Bu benim babam.",
+      "Bu benim kardeşim."
+    ],
+    "answer": 2,
+    "explanation": "\"This is my ...\" ile birini tanıtırız. \"dad\" baba demektir."
+  },
+  {
+    "id": "ing-2-4-e13",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ece \"This is my baby brother.\" diyor. Ece kimi tanıtıyor?",
+    "choices": [
+      "Babasını",
+      "Bebek erkek kardeşini",
+      "Büyükbabasını",
+      "Kız kardeşini"
+    ],
+    "answer": 1,
+    "explanation": "\"baby\" bebek, \"brother\" erkek kardeş demektir. Ece bebek olan erkek kardeşini tanıtıyor."
+  },
+  {
+    "id": "ing-2-4-e14",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I have got one brother and one sister.\" diyen çocuğun kaç kardeşi vardır?",
+    "choices": [
+      "İki",
+      "Bir",
+      "Üç",
+      "Dört"
+    ],
+    "answer": 0,
+    "explanation": "Bir erkek kardeş (one brother) ve bir kız kardeş (one sister) toplam iki kardeş eder."
+  },
+  {
+    "id": "ing-2-4-e15",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir aile üyesi değildir?",
+    "choices": [
+      "teacher",
+      "mother",
+      "sister",
+      "grandpa"
+    ],
+    "answer": 0,
+    "explanation": "\"teacher\" öğretmendir; aile üyesi değildir. Diğerleri anne, kız kardeş ve büyükbabadır."
+  },
+  {
+    "id": "ing-2-4-e16",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"My family is big.\" cümlesi ne demektir?",
+    "choices": [
+      "Ailem küçük.",
+      "Ailem kalabalık.",
+      "Evim büyük.",
+      "Ailem mutlu."
+    ],
+    "answer": 1,
+    "explanation": "\"big\" büyük demektir. \"My family is big.\" ailemizin kalabalık olduğunu anlatır."
+  },
+  {
+    "id": "ing-2-4-e17",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"He is my grandfather. He is old.\" cümlelerindeki \"old\" ne demektir?",
+    "choices": [
+      "Genç",
+      "Uzun",
+      "Mutlu",
+      "Yaşlı"
+    ],
+    "answer": 3,
+    "explanation": "\"old\" yaşlı demektir. Zıt anlamlısı \"young\" (genç) kelimesidir."
+  },
+  {
+    "id": "ing-2-4-e18",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"twins\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kuzenler",
+      "Bebekler",
+      "İkizler",
+      "Arkadaşlar"
+    ],
+    "answer": 2,
+    "explanation": "Aynı gün doğan kardeşlere \"twins\" (ikizler) denir."
+  },
+  {
+    "id": "ing-2-4-e19",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"This is my mum.\" cümlesindeki \"my\" ne demektir?",
+    "choices": [
+      "Senin",
+      "Benim",
+      "Onun",
+      "Bizim"
+    ],
+    "answer": 1,
+    "explanation": "\"my\" benim demektir. \"my mum\" \"benim annem\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-4-e20",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Is this your dad?\" sorusu ne demektir?",
+    "choices": [
+      "Bu benim babam.",
+      "Baban nerede?",
+      "Baban kaç yaşında?",
+      "Bu senin baban mı?"
+    ],
+    "answer": 3,
+    "explanation": "\"your\" senin demektir. \"Is this ...?\" ile \"Bu ... mı?\" diye sorarız."
+  },
+  {
+    "id": "ing-2-4-e21",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Is he your brother?\" sorusuna hangisi doğru bir cevaptır?",
+    "choices": [
+      "Yes, he is.",
+      "Yes, she is.",
+      "Yes, I am.",
+      "Yes, it is."
+    ],
+    "answer": 0,
+    "explanation": "Soruda \"he\" geçtiği için cevapta da \"he\" kullanırız: \"Yes, he is.\""
+  },
+  {
+    "id": "ing-2-4-e22",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I hug my mum.\" cümlesi ne demektir?",
+    "choices": [
+      "Annemi ararım.",
+      "Anneme sarılırım.",
+      "Anneme yardım ederim.",
+      "Annemi beklerim."
+    ],
+    "answer": 1,
+    "explanation": "\"hug\" sarılmak demektir. \"I hug my mum.\" \"Anneme sarılırım.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-4-e23",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Can is a boy. He is my ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "brother",
+      "sister",
+      "mother",
+      "grandmother"
+    ],
+    "answer": 0,
+    "explanation": "Can bir erkek çocuk olduğu için onu \"brother\" (erkek kardeş) diye tanıtırız."
+  },
+  {
+    "id": "ing-2-4-e24",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Elif is a girl. She is my ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "brother",
+      "father",
+      "grandfather",
+      "sister"
+    ],
+    "answer": 3,
+    "explanation": "Elif bir kız çocuk olduğu için onu \"sister\" (kız kardeş) diye tanıtırız."
+  },
+  {
+    "id": "ing-2-4-e25",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Meet my family!\" cümlesi ne demektir?",
+    "choices": [
+      "Ailemi ara!",
+      "Ailemle tanış!",
+      "Ailemle oyna!",
+      "Ailemi bekle!"
+    ],
+    "answer": 1,
+    "explanation": "\"meet\" tanışmak demektir. Ailemizi tanıtırken \"Meet my family!\" deriz."
+  },
+  {
+    "id": "ing-2-4-e26",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"grandparents\" kelimesi kimleri anlatır?",
+    "choices": [
+      "Anne ve baba",
+      "Kardeşler",
+      "Büyükanne ve büyükbaba",
+      "Kuzenler"
+    ],
+    "answer": 2,
+    "explanation": "\"grandparents\" büyükanne ve büyükbabanın birlikte adıdır."
+  },
+  {
+    "id": "ing-2-4-e27",
+    "unit": "ing-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Who is this?\" sorusu ne demektir?",
+    "choices": [
+      "Bu ne?",
+      "Bu kim?",
+      "Bu nerede?",
+      "Bu kaç tane?"
+    ],
+    "answer": 1,
+    "explanation": "\"Who\" kim demektir. \"Who is this?\" sorusuna \"This is my mum.\" gibi cevap veririz."
+  },
+  {
+    "id": "ing-2-5-e01",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"room\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Ev",
+      "Oda",
+      "Kapı",
+      "Bahçe"
+    ],
+    "answer": 1,
+    "explanation": "\"room\" oda demektir. \"bedroom\" yatak odası, \"living room\" oturma odasıdır."
+  },
+  {
+    "id": "ing-2-5-e02",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Masa\" kelimesinin İngilizcesi hangisidir?",
+    "choices": [
+      "chair",
+      "bed",
+      "table",
+      "door"
+    ],
+    "answer": 2,
+    "explanation": "Masa İngilizcede \"table\" demektir."
+  },
+  {
+    "id": "ing-2-5-e03",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"chair\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Masa",
+      "Yatak",
+      "Dolap",
+      "Sandalye"
+    ],
+    "answer": 3,
+    "explanation": "\"chair\" sandalye demektir. Sandalyeye otururuz."
+  },
+  {
+    "id": "ing-2-5-e04",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"sofa\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Halı",
+      "Yatak",
+      "Kanepe",
+      "Perde"
+    ],
+    "answer": 2,
+    "explanation": "\"sofa\" kanepe demektir. Oturma odasında kanepeye otururuz."
+  },
+  {
+    "id": "ing-2-5-e05",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"lamp\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Saat",
+      "Ayna",
+      "Raf",
+      "Lamba"
+    ],
+    "answer": 3,
+    "explanation": "\"lamp\" lamba demektir. Lamba odayı aydınlatır."
+  },
+  {
+    "id": "ing-2-5-e06",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"roof\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Duvar",
+      "Merdiven",
+      "Balkon",
+      "Çatı"
+    ],
+    "answer": 3,
+    "explanation": "\"roof\" çatı demektir. Evin en üstündeki bölümdür."
+  },
+  {
+    "id": "ing-2-5-e07",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"wall\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çatı",
+      "Duvar",
+      "Kapı",
+      "Pencere"
+    ],
+    "answer": 1,
+    "explanation": "\"wall\" duvar demektir. Resimleri duvara asarız."
+  },
+  {
+    "id": "ing-2-5-e08",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"stairs\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Asansör",
+      "Balkon",
+      "Koridor",
+      "Merdiven"
+    ],
+    "answer": 3,
+    "explanation": "\"stairs\" merdiven demektir. Üst kata merdivenle çıkarız."
+  },
+  {
+    "id": "ing-2-5-e09",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ailece televizyon izlediğimiz ve sohbet ettiğimiz oda hangisidir?",
+    "choices": [
+      "bathroom",
+      "living room",
+      "kitchen",
+      "bedroom"
+    ],
+    "answer": 1,
+    "explanation": "\"living room\" oturma odasıdır. Ailece televizyon izler, sohbet ederiz."
+  },
+  {
+    "id": "ing-2-5-e10",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Where is the cat? It is on the bed.\" konuşmasına göre kedi nerededir?",
+    "choices": [
+      "Yatağın altında",
+      "Yatağın içinde",
+      "Yatağın yanında",
+      "Yatağın üstünde"
+    ],
+    "answer": 3,
+    "explanation": "\"on\" üstünde demektir. Kedi yatağın üstündedir."
+  },
+  {
+    "id": "ing-2-5-e11",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"The book is in the bag.\" cümlesine göre kitap nerededir?",
+    "choices": [
+      "Çantanın üstünde",
+      "Çantanın altında",
+      "Çantanın içinde",
+      "Çantanın arkasında"
+    ],
+    "answer": 2,
+    "explanation": "\"in\" içinde demektir. Kitap çantanın içindedir."
+  },
+  {
+    "id": "ing-2-5-e12",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"The dog is under the chair.\" cümlesine göre köpek nerededir?",
+    "choices": [
+      "Sandalyenin üstünde",
+      "Sandalyenin önünde",
+      "Sandalyenin altında",
+      "Sandalyenin içinde"
+    ],
+    "answer": 2,
+    "explanation": "\"under\" altında demektir. Köpek sandalyenin altındadır."
+  },
+  {
+    "id": "ing-2-5-e13",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"in\" kelimesi ne demektir?",
+    "choices": [
+      "İçinde",
+      "Üstünde",
+      "Altında",
+      "Yanında"
+    ],
+    "answer": 0,
+    "explanation": "\"in\" içinde demektir: \"The pen is in the box.\" \"Kalem kutunun içinde.\""
+  },
+  {
+    "id": "ing-2-5-e14",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"on\" kelimesi ne demektir?",
+    "choices": [
+      "İçinde",
+      "Altında",
+      "Arkasında",
+      "Üstünde"
+    ],
+    "answer": 3,
+    "explanation": "\"on\" üstünde demektir: \"The cup is on the table.\" \"Fincan masanın üstünde.\""
+  },
+  {
+    "id": "ing-2-5-e15",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"My house is big.\" cümlesi ne demektir?",
+    "choices": [
+      "Evim küçük.",
+      "Evim büyük.",
+      "Evim güzel.",
+      "Evim yeni."
+    ],
+    "answer": 1,
+    "explanation": "\"house\" ev, \"big\" büyük demektir."
+  },
+  {
+    "id": "ing-2-5-e16",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"street\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Sokak",
+      "Park",
+      "Ev",
+      "Mahalle"
+    ],
+    "answer": 0,
+    "explanation": "\"street\" sokak demektir. Evimiz bir sokaktadır."
+  },
+  {
+    "id": "ing-2-5-e17",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"neighbour\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Akraba",
+      "Komşu",
+      "Misafir",
+      "Arkadaş"
+    ],
+    "answer": 1,
+    "explanation": "\"neighbour\" komşu demektir. Yanımızdaki evde oturan kişi komşumuzdur."
+  },
+  {
+    "id": "ing-2-5-e18",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"shop\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Okul",
+      "Park",
+      "Hastane",
+      "Dükkân"
+    ],
+    "answer": 3,
+    "explanation": "\"shop\" dükkân demektir. Alışveriş yapmak için dükkâna gideriz."
+  },
+  {
+    "id": "ing-2-5-e19",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"I wash my hands in the ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "bedroom",
+      "garden",
+      "bathroom",
+      "living room"
+    ],
+    "answer": 2,
+    "explanation": "Ellerimizi banyoda (bathroom) yıkarız."
+  },
+  {
+    "id": "ing-2-5-e20",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"There are flowers and trees in the ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "garden",
+      "kitchen",
+      "bathroom",
+      "bedroom"
+    ],
+    "answer": 0,
+    "explanation": "Çiçekler ve ağaçlar bahçede (garden) bulunur."
+  },
+  {
+    "id": "ing-2-5-e21",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Where is my ball?\" sorusu ne demektir?",
+    "choices": [
+      "Topum ne renk?",
+      "Topum nerede?",
+      "Bu kimin topu?",
+      "Kaç topum var?"
+    ],
+    "answer": 1,
+    "explanation": "\"Where\" nerede demektir. \"Where is my ball?\" \"Topum nerede?\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-5-e22",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Where\" kelimesi ne demektir?",
+    "choices": [
+      "Ne",
+      "Kim",
+      "Kaç",
+      "Nerede"
+    ],
+    "answer": 3,
+    "explanation": "\"Where\" bir şeyin yerini sormak için kullanılır ve \"nerede\" demektir."
+  },
+  {
+    "id": "ing-2-5-e23",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Ayna\" kelimesinin İngilizcesi hangisidir?",
+    "choices": [
+      "mirror",
+      "window",
+      "clock",
+      "lamp"
+    ],
+    "answer": 0,
+    "explanation": "Ayna İngilizcede \"mirror\" demektir. Aynada kendimizi görürüz."
+  },
+  {
+    "id": "ing-2-5-e24",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"clock\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Lamba",
+      "Saat",
+      "Ayna",
+      "Halı"
+    ],
+    "answer": 1,
+    "explanation": "\"clock\" duvarda ya da masada duran saattir. Saatin kaç olduğunu gösterir."
+  },
+  {
+    "id": "ing-2-5-e25",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir oda değildir?",
+    "choices": [
+      "kitchen",
+      "bedroom",
+      "window",
+      "bathroom"
+    ],
+    "answer": 2,
+    "explanation": "\"window\" penceredir, oda değildir. Diğerleri mutfak, yatak odası ve banyodur."
+  },
+  {
+    "id": "ing-2-5-e26",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"There is a big tree in my garden.\" cümlesi ne demektir?",
+    "choices": [
+      "Bahçemde küçük bir ağaç var.",
+      "Bahçemde büyük bir ağaç var.",
+      "Parkta büyük bir ağaç var.",
+      "Bahçemde çiçekler var."
+    ],
+    "answer": 1,
+    "explanation": "\"There is ...\" \"... var\" demektir. \"big tree\" büyük ağaç, \"garden\" bahçedir."
+  },
+  {
+    "id": "ing-2-5-e27",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kapıyı çalan arkadaşımıza \"Come in!\" deriz. Bu ne demektir?",
+    "choices": [
+      "Dışarı çık!",
+      "Kapıyı kapat!",
+      "Bekle!",
+      "İçeri gel!"
+    ],
+    "answer": 3,
+    "explanation": "\"Come in!\" birini içeri davet ederken söylenir ve \"İçeri gel!\" demektir."
+  },
+  {
+    "id": "ing-2-5-e28",
+    "unit": "ing-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"big\" kelimesinin zıt anlamlısı hangisidir?",
+    "choices": [
+      "long",
+      "small",
+      "hot",
+      "happy"
+    ],
+    "answer": 1,
+    "explanation": "\"big\" büyük, \"small\" küçük demektir. İkisi zıt anlamlıdır."
+  },
+  {
+    "id": "ing-2-6-e01",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"monkey\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Ayı",
+      "Fil",
+      "Maymun",
+      "Zürafa"
+    ],
+    "answer": 2,
+    "explanation": "\"monkey\" maymun demektir. Maymunlar ağaçlara tırmanmayı sever."
+  },
+  {
+    "id": "ing-2-6-e02",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"duck\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Tavuk",
+      "Kaz",
+      "Ördek",
+      "Kuş"
+    ],
+    "answer": 2,
+    "explanation": "\"duck\" ördek demektir. Ördekler hem yüzer hem yürür."
+  },
+  {
+    "id": "ing-2-6-e03",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"sheep\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Koyun",
+      "Keçi",
+      "İnek",
+      "At"
+    ],
+    "answer": 0,
+    "explanation": "\"sheep\" koyun demektir. Yünümüzü koyunlardan elde ederiz."
+  },
+  {
+    "id": "ing-2-6-e04",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi hayvan \"Moo!\" diye ses çıkarır?",
+    "choices": [
+      "cat",
+      "dog",
+      "cow",
+      "duck"
+    ],
+    "answer": 2,
+    "explanation": "İnek (cow) \"Moo!\" diye ses çıkarır. Kedi \"Meow\", köpek \"Woof\" der."
+  },
+  {
+    "id": "ing-2-6-e05",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"snowy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Karlı",
+      "Yağmurlu",
+      "Güneşli",
+      "Bulutlu"
+    ],
+    "answer": 0,
+    "explanation": "\"snowy\" karlı demektir. \"It is snowy.\" \"Hava karlı.\" anlamına gelir."
+  },
+  {
+    "id": "ing-2-6-e06",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"cloudy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Rüzgârlı",
+      "Karlı",
+      "Güneşli",
+      "Bulutlu"
+    ],
+    "answer": 3,
+    "explanation": "\"cloudy\" bulutlu demektir. Gökyüzü bulutlarla kaplıysa \"It is cloudy.\" deriz."
+  },
+  {
+    "id": "ing-2-6-e07",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"windy\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Bulutlu",
+      "Yağmurlu",
+      "Rüzgârlı",
+      "Sisli"
+    ],
+    "answer": 2,
+    "explanation": "\"windy\" rüzgârlı demektir. Rüzgârlı havada uçurtma uçururuz."
+  },
+  {
+    "id": "ing-2-6-e08",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"boat\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Tren",
+      "Otobüs",
+      "Uçak",
+      "Tekne"
+    ],
+    "answer": 3,
+    "explanation": "\"boat\" tekne, kayık demektir. Tekneler suda gider."
+  },
+  {
+    "id": "ing-2-6-e09",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"plane\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Tren",
+      "Gemi",
+      "Uçak",
+      "Bisiklet"
+    ],
+    "answer": 2,
+    "explanation": "\"plane\" uçak demektir. Uçaklar gökyüzünde uçar."
+  },
+  {
+    "id": "ing-2-6-e10",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"bike\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Araba",
+      "Bisiklet",
+      "Motosiklet",
+      "Kaykay"
+    ],
+    "answer": 1,
+    "explanation": "\"bike\" bisiklet demektir. \"I ride my bike.\" \"Bisikletime binerim.\""
+  },
+  {
+    "id": "ing-2-6-e11",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Elma\" kelimesinin İngilizcesi hangisidir?",
+    "choices": [
+      "orange",
+      "banana",
+      "apple",
+      "grapes"
+    ],
+    "answer": 2,
+    "explanation": "Elma İngilizcede \"apple\" demektir."
+  },
+  {
+    "id": "ing-2-6-e12",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Çilek\" kelimesinin İngilizcesi hangisidir?",
+    "choices": [
+      "watermelon",
+      "cherry",
+      "apple",
+      "strawberry"
+    ],
+    "answer": 3,
+    "explanation": "Çilek İngilizcede \"strawberry\" demektir."
+  },
+  {
+    "id": "ing-2-6-e13",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"grapes\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Kiraz",
+      "Üzüm",
+      "Erik",
+      "Armut"
+    ],
+    "answer": 1,
+    "explanation": "\"grapes\" üzüm demektir."
+  },
+  {
+    "id": "ing-2-6-e14",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"flower\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Ağaç",
+      "Yaprak",
+      "Çimen",
+      "Çiçek"
+    ],
+    "answer": 3,
+    "explanation": "\"flower\" çiçek demektir. Bahçede ve parkta çiçekler açar."
+  },
+  {
+    "id": "ing-2-6-e15",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi taşıt raylarda gider?",
+    "choices": [
+      "car",
+      "bus",
+      "train",
+      "plane"
+    ],
+    "answer": 2,
+    "explanation": "Tren (train) raylar üzerinde gider."
+  },
+  {
+    "id": "ing-2-6-e16",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"A lion is big. A mouse is ___.\" Boşluğa hangisi gelir?",
+    "choices": [
+      "big",
+      "tall",
+      "small",
+      "long"
+    ],
+    "answer": 2,
+    "explanation": "Aslan büyük, fare ise küçüktür. Küçük \"small\" demektir."
+  },
+  {
+    "id": "ing-2-6-e17",
+    "unit": "ing-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"zoo\" kelimesinin Türkçesi nedir?",
+    "choices": [
+      "Çiftlik",
+      "Hayvanat bahçesi",
+      "Orman",
+      "Park"
+    ],
+    "answer": 1,
+    "explanation": "\"zoo\" hayvanat bahçesi demektir. Aslan ve fil gibi hayvanları orada görebiliriz."
+  }
+]

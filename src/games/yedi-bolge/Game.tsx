@@ -1,5 +1,6 @@
 "use client";
 
+import { useStageGuard } from "@/games/shared/guard";
 import confetti from "canvas-confetti";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Check, Flag, Hand, Pause, Play, X } from "lucide-react";
@@ -167,6 +168,8 @@ export default function YediBolge({ config, deck, onRestart, solo }: GameProps) 
     );
     return () => window.clearTimeout(id);
   }, [s.moves, s.phase, s.endReason]);
+  // Telefonda maç bitince sonuç ekranı kendiliğinden gelir (düğmeye basılmasa da).
+  useStageGuard(Boolean(solo) && s.phase === "finished" && finaleDone && !showResults, "sonuc", () => setShowResults(true), 3500);
   useEffect(() => {
     if (s.phase !== "finished") return;
     const id = window.setTimeout(

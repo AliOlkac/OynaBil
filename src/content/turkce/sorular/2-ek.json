@@ -1,0 +1,2327 @@
+[
+  {
+    "id": "tr-2-1-e01",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sözcük alfabetik sırada en sonda yer alır?",
+    "choices": [
+      "armut",
+      "muz",
+      "elma",
+      "zeytin"
+    ],
+    "answer": 3,
+    "explanation": "Sözcüklerin ilk harfleri a, e, m, z'dir. \"z\" alfabenin son harfi olduğu için \"zeytin\" en sonda yer alır."
+  },
+  {
+    "id": "tr-2-1-e02",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"ceviz, ayva, balık, dut\" sözcükleri alfabetik sıraya dizilirse ikinci sırada hangisi olur?",
+    "choices": [
+      "balık",
+      "ayva",
+      "ceviz",
+      "dut"
+    ],
+    "answer": 0,
+    "explanation": "Alfabetik sıra: ayva (a), balık (b), ceviz (c), dut (d). İkinci sırada \"balık\" yer alır."
+  },
+  {
+    "id": "tr-2-1-e03",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"çilek, cüzdan, ceviz, civciv\" sözcüklerinden hangisi alfabetik sırada en önce gelir?",
+    "choices": [
+      "civciv",
+      "cüzdan",
+      "ceviz",
+      "çilek"
+    ],
+    "answer": 2,
+    "explanation": "\"c\" harfi \"ç\"den önce gelir. \"c\" ile başlayanlarda ikinci harflere bakılır: e, i, ü. \"e\" en önce geldiği için \"ceviz\" ilk sıradadır."
+  },
+  {
+    "id": "tr-2-1-e04",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alfabetik sıralamada ilk harfleri aynı olan sözcüklerde neye bakılır?",
+    "choices": [
+      "Son harflerine",
+      "Hece sayılarına",
+      "Harf sayılarına",
+      "İkinci harflerine"
+    ],
+    "answer": 3,
+    "explanation": "İlk harfler aynıysa ikinci harfe bakılır; o da aynıysa üçüncü harfe geçilir."
+  },
+  {
+    "id": "tr-2-1-e05",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"kedi, kuzu, kalem, köpek\" sözcüklerinden hangisi alfabetik sırada en önce gelir?",
+    "choices": [
+      "kedi",
+      "kalem",
+      "köpek",
+      "kuzu"
+    ],
+    "answer": 1,
+    "explanation": "Hepsi \"k\" ile başlar. İkinci harfler a, e, ö, u'dur. \"a\" en önce geldiği için \"kalem\" ilk sıradadır."
+  },
+  {
+    "id": "tr-2-1-e06",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"kuş, kaz, kartal, kurt\" sözcüklerinden hangisi alfabetik sırada en sonda yer alır?",
+    "choices": [
+      "kaz",
+      "kartal",
+      "kuş",
+      "kurt"
+    ],
+    "answer": 2,
+    "explanation": "Sıralama: kartal, kaz, kurt, kuş. \"kurt\" ile \"kuş\"ta üçüncü harfler r ve ş'dir; \"ş\" sonra geldiği için \"kuş\" en sondadır."
+  },
+  {
+    "id": "tr-2-1-e07",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Alfabede \"ş\" harfinden hemen sonra hangi harf gelir?",
+    "choices": [
+      "t",
+      "s",
+      "u",
+      "r"
+    ],
+    "answer": 0,
+    "explanation": "Alfabede sıra r, s, ş, t, u biçimindedir. \"ş\" harfinden sonra \"t\" gelir."
+  },
+  {
+    "id": "tr-2-1-e08",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alfabede \"h\" ile \"i\" harfleri arasında hangi harf vardır?",
+    "choices": [
+      "ı",
+      "ğ",
+      "j",
+      "g"
+    ],
+    "answer": 0,
+    "explanation": "Alfabede sıra g, ğ, h, ı, i, j biçimindedir. \"h\" ile \"i\" arasında \"ı\" vardır."
+  },
+  {
+    "id": "tr-2-1-e09",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Alfabede \"ğ\" harfinden hemen önce hangi harf gelir?",
+    "choices": [
+      "h",
+      "f",
+      "g",
+      "ı"
+    ],
+    "answer": 2,
+    "explanation": "Alfabede sıra f, g, ğ, h biçimindedir. \"ğ\" harfinden önce \"g\" gelir."
+  },
+  {
+    "id": "tr-2-1-e10",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Alfabemizin 10. harfi hangisidir?",
+    "choices": [
+      "ğ",
+      "h",
+      "ı",
+      "j"
+    ],
+    "answer": 1,
+    "explanation": "Alfabe sırası: a, b, c, ç, d, e, f, g, ğ, h… Onuncu harf \"h\"dir."
+  },
+  {
+    "id": "tr-2-1-e11",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sözlükte \"ayakkabı\" sözcüğünden sonra hangisi yer alır?",
+    "choices": [
+      "araba",
+      "anahtar",
+      "ağaç",
+      "ayna"
+    ],
+    "answer": 3,
+    "explanation": "\"ayakkabı\" ile \"ayna\"nın ilk iki harfi aynıdır (ay). Üçüncü harfler a ve n'dir; \"n\" sonra geldiği için \"ayna\" sonra yer alır."
+  },
+  {
+    "id": "tr-2-1-e12",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"şiir\" sözcüğü hecelerine nasıl ayrılır?",
+    "choices": [
+      "şii-r",
+      "şi-ir",
+      "ş-iir",
+      "şiir"
+    ],
+    "answer": 1,
+    "explanation": "Yan yana gelen iki ünlü ayrı hecelerde bulunur. \"şiir\" sözcüğü \"şi\" ve \"ir\" olmak üzere iki hecelidir."
+  },
+  {
+    "id": "tr-2-1-e13",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sözcük beş hecelidir?",
+    "choices": [
+      "televizyon",
+      "ayakkabı",
+      "öğretmen",
+      "kaplumbağalar"
+    ],
+    "answer": 3,
+    "explanation": "\"kaplumbağalar\" kap-lum-ba-ğa-lar olmak üzere beş hecelidir. \"televizyon\" ve \"ayakkabı\" dört, \"öğretmen\" üç hecelidir."
+  },
+  {
+    "id": "tr-2-1-e14",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sözcüğün ikinci hecesi \"ta\"dır?",
+    "choices": [
+      "patates",
+      "kitap",
+      "tabak",
+      "ütü"
+    ],
+    "answer": 0,
+    "explanation": "\"patates\" pa-ta-tes diye hecelenir; ikinci hecesi \"ta\"dır."
+  },
+  {
+    "id": "tr-2-1-e15",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Satır sonunda \"kütüphane\" sözcüğü hangi biçimde doğru bölünür?",
+    "choices": [
+      "kütü-phane",
+      "kütüph-ane",
+      "kütüp-hane",
+      "k-ütüphane"
+    ],
+    "answer": 2,
+    "explanation": "Sözcükler hecelerinden bölünür. \"kütüphane\" kü-tüp-ha-ne diye hecelendiği için \"kütüp-hane\" doğrudur."
+  },
+  {
+    "id": "tr-2-1-e16",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"ılık, ırmak, inek, ilaç\" sözcüklerinden hangisi alfabetik sırada en önce gelir?",
+    "choices": [
+      "ırmak",
+      "inek",
+      "ilaç",
+      "ılık"
+    ],
+    "answer": 3,
+    "explanation": "Alfabede \"ı\", \"i\"den önce gelir. \"ılık\" ile \"ırmak\"ta ikinci harfler l ve r'dir; \"l\" önce geldiği için \"ılık\" ilk sıradadır."
+  },
+  {
+    "id": "tr-2-1-e17",
+    "unit": "tr-2-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alfabetik sırada \"ördek\" sözcüğünden önce hangisi gelir?",
+    "choices": [
+      "üzüm",
+      "orman",
+      "pamuk",
+      "sabun"
+    ],
+    "answer": 1,
+    "explanation": "Alfabede \"o\" harfi \"ö\"den önce gelir. Bu yüzden \"orman\", \"ördek\"ten önce yer alır."
+  },
+  {
+    "id": "tr-2-2-e01",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Gökten iri dolu yağdı.\" cümlesinde \"dolu\" sözcüğü hangi anlamdadır?",
+    "choices": [
+      "Buz taneleri hâlinde yağan yağış",
+      "İçi boş olmayan",
+      "Çok ağır olan",
+      "Islak olan"
+    ],
+    "answer": 0,
+    "explanation": "\"dolu\" eş sesli bir sözcüktür. Bu cümlede gökten buz taneleri hâlinde düşen yağış anlamındadır."
+  },
+  {
+    "id": "tr-2-2-e02",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"ay\" sözcüğü hangi cümlede \"yılın on iki bölümünden biri\" anlamında kullanılmıştır?",
+    "choices": [
+      "Ay bu gece çok parlak.",
+      "Gökyüzünde ay doğdu.",
+      "Bu ay doğum günüm var.",
+      "Ay ışığında yürüdük."
+    ],
+    "answer": 2,
+    "explanation": "\"Bu ay doğum günüm var.\" cümlesinde \"ay\", takvimdeki aylardan birini anlatır. Öteki cümlelerde gökteki Ay kastedilir."
+  },
+  {
+    "id": "tr-2-2-e03",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"yaş\" sözcüğü hangi cümlede \"ıslak\" anlamında kullanılmıştır?",
+    "choices": [
+      "Kardeşimin yaşı küçük.",
+      "Dedem ileri yaştadır.",
+      "Yaş günümde pasta yedik.",
+      "Yağmurda saçlarım yaş oldu."
+    ],
+    "answer": 3,
+    "explanation": "\"Saçlarım yaş oldu.\" cümlesinde \"yaş\" ıslak demektir. Öteki cümlelerde kaç yıllık olunduğunu anlatır."
+  },
+  {
+    "id": "tr-2-2-e04",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"ben\" sözcüğü hangi cümlede \"derideki küçük koyu leke\" anlamında kullanılmıştır?",
+    "choices": [
+      "Ben okula gidiyorum.",
+      "Yanağında küçük bir ben var.",
+      "Ödevimi ben yaptım.",
+      "Bunu ben de biliyorum."
+    ],
+    "answer": 1,
+    "explanation": "\"Yanağında küçük bir ben var.\" cümlesinde \"ben\" derideki lekeyi anlatır. Öteki cümlelerde konuşan kişiyi gösterir."
+  },
+  {
+    "id": "tr-2-2-e05",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"kara\" sözcüğü hangi cümlede \"deniz olmayan toprak parçası\" anlamında kullanılmıştır?",
+    "choices": [
+      "Kara kedi bahçeye girdi.",
+      "Kara bulutlar yaklaşıyor.",
+      "Gemi sonunda karaya yanaştı.",
+      "Kara önlüğünü giydi."
+    ],
+    "answer": 2,
+    "explanation": "\"karaya yanaştı\" sözünde \"kara\", denizin bittiği toprak parçası demektir. Öteki cümlelerde siyah rengi anlatır."
+  },
+  {
+    "id": "tr-2-2-e06",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eş sesli sözcük neye denir?",
+    "choices": [
+      "Yazılışı ve okunuşu aynı, anlamı farklı sözcüğe",
+      "Anlamı aynı, yazılışı farklı sözcüğe",
+      "Anlamca birbirine karşıt sözcüğe",
+      "Aynı harfle başlayan sözcüğe"
+    ],
+    "answer": 0,
+    "explanation": "\"yüz\" (sayı) ile \"yüz\" (surat) gibi yazılışı ve okunuşu aynı, anlamı farklı sözcüklere eş sesli (sesteş) sözcük denir."
+  },
+  {
+    "id": "tr-2-2-e07",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"kurt\" sözcüğü hangi cümlede \"küçük, solucan gibi böcek\" anlamında kullanılmıştır?",
+    "choices": [
+      "Elmanın içinden kurt çıktı.",
+      "Ormanda bir kurt uludu.",
+      "Kurtlar sürü hâlinde yaşar.",
+      "Çoban kurdu köyden uzaklaştırdı."
+    ],
+    "answer": 0,
+    "explanation": "Elmanın içinden çıkan kurt küçük bir böcek kurtçuğudur. Öteki cümlelerde vahşi bir hayvan olan kurt anlatılır."
+  },
+  {
+    "id": "tr-2-2-e08",
+    "unit": "tr-2-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"el\" sözcüğü hangi cümlede \"yabancı\" anlamında kullanılmıştır?",
+    "choices": [
+      "Elimi sıcak suyla yıkadım.",
+      "Sağ elimle yazı yazarım.",
+      "El adamına sırrını söyleme.",
+      "Ellerini havaya kaldır."
+    ],
+    "answer": 2,
+    "explanation": "\"El adamı\" yabancı kişi demektir. Öteki cümlelerde \"el\" vücudumuzun bir parçasıdır."
+  },
+  {
+    "id": "tr-2-3-e01",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Can hızlıca koştu.\" cümlesinde \"Nasıl?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "Can",
+      "koştu",
+      "hızlıca",
+      "yavaşça"
+    ],
+    "answer": 2,
+    "explanation": "\"Can nasıl koştu?\" sorusunun cevabı \"hızlıca\"dır."
+  },
+  {
+    "id": "tr-2-3-e02",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Annem pazardan meyve aldı.\" cümlesinde \"Nereden?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "annem",
+      "meyve",
+      "aldı",
+      "pazardan"
+    ],
+    "answer": 3,
+    "explanation": "\"Annem nereden meyve aldı?\" sorusunun cevabı \"pazardan\"dır."
+  },
+  {
+    "id": "tr-2-3-e03",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Kardeşim yağmur yağdığı için evde kaldı.\" cümlesinde \"Neden?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "evde",
+      "yağmur yağdığı için",
+      "kardeşim",
+      "kaldı"
+    ],
+    "answer": 1,
+    "explanation": "\"Kardeşim neden evde kaldı?\" sorusunun cevabı \"yağmur yağdığı için\"dir."
+  },
+  {
+    "id": "tr-2-3-e04",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Öğretmenimiz bize masal okudu.\" cümlesinde masalı kim okumuştur?",
+    "choices": [
+      "Biz",
+      "Annemiz",
+      "Öğretmenimiz",
+      "Kardeşimiz"
+    ],
+    "answer": 2,
+    "explanation": "Cümlede işi yapan \"öğretmenimiz\"dir. Masalı öğretmen okumuştur."
+  },
+  {
+    "id": "tr-2-3-e05",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Ece kütüphanede kitap okudu.\" cümlesine göre Ece ne okudu?",
+    "choices": [
+      "kitap",
+      "gazete",
+      "dergi",
+      "mektup"
+    ],
+    "answer": 0,
+    "explanation": "Cümlede Ece'nin kütüphanede kitap okuduğu söylenmektedir."
+  },
+  {
+    "id": "tr-2-3-e06",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Bugün parka gideceğiz.\" cümlesinin olumsuzu hangisidir?",
+    "choices": [
+      "Bugün parka gitmeyeceğiz.",
+      "Bugün parka gittik.",
+      "Bugün parka gidecek miyiz?",
+      "Bugün parka gidiyoruz."
+    ],
+    "answer": 0,
+    "explanation": "Olumsuz cümle işin yapılmayacağını bildirir: \"gideceğiz\" sözcüğü \"gitmeyeceğiz\" olur."
+  },
+  {
+    "id": "tr-2-3-e07",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Kardeşim süt içmedi.\" cümlesinin olumlusu hangisidir?",
+    "choices": [
+      "Kardeşim süt içmeyecek.",
+      "Kardeşim süt içti mi?",
+      "Kardeşim süt içti.",
+      "Kardeşim süt içmiyor."
+    ],
+    "answer": 2,
+    "explanation": "\"içmedi\" olumsuzdur; olumlusu \"içti\"dir: \"Kardeşim süt içti.\""
+  },
+  {
+    "id": "tr-2-3-e08",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi bir soru cümlesi değildir?",
+    "choices": [
+      "Neden geç kaldın?",
+      "Neden geç kaldığını biliyorum.",
+      "Saat kaç?",
+      "Ödevini yaptın mı?"
+    ],
+    "answer": 1,
+    "explanation": "\"Neden geç kaldığını biliyorum.\" cümlesinde \"neden\" sözcüğü geçse de soru sorulmaz; bir bilgi bildirilir."
+  },
+  {
+    "id": "tr-2-3-e09",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümle şu anda olan bir işi anlatır?",
+    "choices": [
+      "Kuşlar dün öttü.",
+      "Kuşlar yarın ötecek.",
+      "Kuşlar geçen yıl öttü.",
+      "Kuşlar şu anda ötüyor."
+    ],
+    "answer": 3,
+    "explanation": "\"şu anda\" ve \"ötüyor\" sözcükleri işin şimdi yapıldığını gösterir."
+  },
+  {
+    "id": "tr-2-3-e10",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Ali yarın bize ... .\" cümlesini hangisi doğru tamamlar?",
+    "choices": [
+      "geldi",
+      "gelecek",
+      "gelmişti",
+      "geliyordu"
+    ],
+    "answer": 1,
+    "explanation": "\"yarın\" gelecek zamanı gösterir. Bu yüzden cümle \"Ali yarın bize gelecek.\" biçiminde olmalıdır."
+  },
+  {
+    "id": "tr-2-3-e11",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Dün akşam çok ... .\" cümlesini hangisi doğru tamamlar?",
+    "choices": [
+      "yağmur yağacak",
+      "yağmur yağar",
+      "yağmur yağsın",
+      "yağmur yağdı"
+    ],
+    "answer": 3,
+    "explanation": "\"Dün akşam\" geçmiş zamanı gösterir. Bu yüzden iş de geçmiş zamanda anlatılır: \"yağmur yağdı\"."
+  },
+  {
+    "id": "tr-2-3-e12",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede bir karşılaştırma yapılmıştır?",
+    "choices": [
+      "Fil, kediden daha büyüktür.",
+      "Fil çok büyük bir hayvandır.",
+      "Kedi süt içmeyi sever.",
+      "Filin hortumu vardır."
+    ],
+    "answer": 0,
+    "explanation": "\"daha büyük\" sözüyle fil ile kedi birbiriyle karşılaştırılmıştır."
+  },
+  {
+    "id": "tr-2-3-e13",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede bir işin nedeni bildirilmiştir?",
+    "choices": [
+      "Bugün okula erken geldi.",
+      "Okula otobüsle geldi.",
+      "Hasta olduğu için okula gelmedi.",
+      "Okula annesiyle geldi."
+    ],
+    "answer": 2,
+    "explanation": "\"Hasta olduğu için\" sözü, okula gelmemenin nedenini bildirir."
+  },
+  {
+    "id": "tr-2-3-e14",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi söz tamamlanmamış bir cümledir?",
+    "choices": [
+      "Yarın sabah erkenden kalkacağım.",
+      "Sabah erkenden kalktım.",
+      "Erken kalkmayı severim.",
+      "Yarın sabah erkenden"
+    ],
+    "answer": 3,
+    "explanation": "\"Yarın sabah erkenden\" sözünde ne yapılacağı söylenmemiştir. Anlam tamamlanmadığı için cümle değildir."
+  },
+  {
+    "id": "tr-2-3-e15",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"çiçekleri / Annem / suladı.\" sözcükleri kurallı cümle olacak biçimde sıralanırsa hangisi olur?",
+    "choices": [
+      "Suladı annem çiçekleri.",
+      "Annem çiçekleri suladı.",
+      "Çiçekleri suladı annem.",
+      "Annem suladı çiçekleri."
+    ],
+    "answer": 1,
+    "explanation": "Kurallı cümlede iş bildiren sözcük sonda bulunur: \"Annem çiçekleri suladı.\""
+  },
+  {
+    "id": "tr-2-3-e16",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"okuyor / kitap / sınıfta / Zehra\" sözcükleriyle kurulan kurallı cümle hangisidir?",
+    "choices": [
+      "Okuyor Zehra sınıfta kitap.",
+      "Zehra kitap okuyor sınıfta.",
+      "Zehra sınıfta kitap okuyor.",
+      "Sınıfta okuyor Zehra kitap."
+    ],
+    "answer": 2,
+    "explanation": "İş bildiren \"okuyor\" sözcüğü sona geldiğinde kurallı cümle oluşur: \"Zehra sınıfta kitap okuyor.\""
+  },
+  {
+    "id": "tr-2-3-e17",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kurallı bir cümlede iş bildiren sözcük nerede bulunur?",
+    "choices": [
+      "Sonda",
+      "Başta",
+      "Ortada",
+      "İkinci sırada"
+    ],
+    "answer": 0,
+    "explanation": "Kurallı cümlede iş bildiren sözcük (yüklem) en sona gelir: \"Ali eve geldi.\""
+  },
+  {
+    "id": "tr-2-3-e18",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Bahçedeki ağaçlar çiçek açtı.\" cümlesinde kaç sözcük vardır?",
+    "choices": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Sözcükler: Bahçedeki / ağaçlar / çiçek / açtı. Cümlede dört sözcük vardır."
+  },
+  {
+    "id": "tr-2-3-e19",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümle dört sözcükten oluşur?",
+    "choices": [
+      "Kar yağıyor.",
+      "Kediler süt içer.",
+      "Annem bize kek yaptı.",
+      "Ben her gün kitap okurum."
+    ],
+    "answer": 2,
+    "explanation": "\"Annem / bize / kek / yaptı\" dört sözcüktür. Ötekiler iki, üç ve beş sözcüklüdür."
+  },
+  {
+    "id": "tr-2-3-e20",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Ne güzel bir gün!\" cümlesi neyi bildirir?",
+    "choices": [
+      "Bir soruyu",
+      "Beğeni ve sevinci",
+      "Bir yasağı",
+      "Bir sayıyı"
+    ],
+    "answer": 1,
+    "explanation": "\"Ne güzel\" sözü beğeni ve sevinç bildirir. Bu yüzden cümlenin sonuna ünlem konmuştur."
+  },
+  {
+    "id": "tr-2-3-e21",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi cümlede bir iş yapılması isteniyor?",
+    "choices": [
+      "Ellerimi yıkadım.",
+      "Ellerini yıkadın mı?",
+      "Ellerim temiz.",
+      "Ellerini yıka."
+    ],
+    "answer": 3,
+    "explanation": "\"Ellerini yıka.\" cümlesinde karşıdaki kişiden bir iş yapması istenmektedir."
+  },
+  {
+    "id": "tr-2-3-e22",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Mert, sınıfın en uzun öğrencisidir.\" cümlesinden hangisi çıkarılabilir?",
+    "choices": [
+      "Mert sınıfın en kısa öğrencisidir.",
+      "Sınıfta Mert'ten uzun öğrenci yoktur.",
+      "Mert sınıfa yeni gelmiştir.",
+      "Mert basketbol oynamayı sever."
+    ],
+    "answer": 1,
+    "explanation": "\"En uzun\" sözü, sınıfta Mert'ten daha uzun kimsenin olmadığını gösterir. Öteki bilgiler cümlede yoktur."
+  },
+  {
+    "id": "tr-2-3-e23",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümle hayal ürünü bir durumu anlatır?",
+    "choices": [
+      "Ağaçlar ilkbaharda çiçek açar.",
+      "Ağacın dalları rüzgârda sallandı.",
+      "Ağacın altında oturduk.",
+      "Ağaçlar şarkı söyleyerek dans etti."
+    ],
+    "answer": 3,
+    "explanation": "Ağaçlar şarkı söyleyemez, dans edemez. Bu cümle gerçek değil, hayal ürünüdür."
+  },
+  {
+    "id": "tr-2-3-e24",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi cümle gerçek bir durumu anlatır?",
+    "choices": [
+      "Kediler miyavlar.",
+      "Kedim bana masal anlattı.",
+      "Bulutlar bizimle konuştu.",
+      "Ayı uçarak ağaca kondu."
+    ],
+    "answer": 0,
+    "explanation": "Kedilerin miyavlaması gerçek hayatta olur. Öteki cümlelerdeki olaylar gerçekte olmaz."
+  },
+  {
+    "id": "tr-2-3-e25",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Babam her sabah işe arabayla gider.\" cümlesinde \"Ne ile?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "her sabah",
+      "işe",
+      "arabayla",
+      "babam"
+    ],
+    "answer": 2,
+    "explanation": "\"Babam işe ne ile gider?\" sorusunun cevabı \"arabayla\"dır."
+  },
+  {
+    "id": "tr-2-3-e26",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Okul tatil olunca dedemlere gideceğiz.\" cümlesinde \"Ne zaman?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "dedemlere",
+      "gideceğiz",
+      "biz",
+      "okul tatil olunca"
+    ],
+    "answer": 3,
+    "explanation": "\"Dedemlere ne zaman gideceğiz?\" sorusunun cevabı \"okul tatil olunca\"dır."
+  },
+  {
+    "id": "tr-2-3-e27",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede bir dilek vardır?",
+    "choices": [
+      "Dün kar yağdı.",
+      "Keşke kar yağsa.",
+      "Kar yağıyor mu?",
+      "Kar beyazdır."
+    ],
+    "answer": 1,
+    "explanation": "\"Keşke\" sözcüğü bir dileği, isteği bildirir: \"Keşke kar yağsa.\""
+  },
+  {
+    "id": "tr-2-3-e28",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Sınıfımızda yirmi öğrenci var.\" cümlesinde \"Kaç?\" sorusunun cevabı hangisidir?",
+    "choices": [
+      "sınıfımızda",
+      "öğrenci",
+      "yirmi",
+      "var"
+    ],
+    "answer": 2,
+    "explanation": "\"Sınıfımızda kaç öğrenci var?\" sorusunun cevabı \"yirmi\"dir."
+  },
+  {
+    "id": "tr-2-3-e29",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Ayşe, kardeşine yardım etti.\" cümlesinde Ayşe kime yardım etti?",
+    "choices": [
+      "Kardeşine",
+      "Annesine",
+      "Öğretmenine",
+      "Arkadaşına"
+    ],
+    "answer": 0,
+    "explanation": "Cümlede Ayşe'nin kardeşine yardım ettiği söylenmektedir."
+  },
+  {
+    "id": "tr-2-3-e30",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Ankara'da.\" cevabı hangi soruya uygundur?",
+    "choices": [
+      "Nerede yaşıyorsun?",
+      "Ne zaman geldin?",
+      "Kaç yaşındasın?",
+      "Nasılsın?"
+    ],
+    "answer": 0,
+    "explanation": "\"Ankara'da\" bir yer bildirir. Yer soran soru sözcüğü \"nerede\"dir."
+  },
+  {
+    "id": "tr-2-3-e31",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Yağmur yağdığı için.\" cevabı hangi soruya uygundur?",
+    "choices": [
+      "Nereye gidiyorsun?",
+      "Ne zaman geldin?",
+      "Neden şemsiye aldın?",
+      "Kiminle geldin?"
+    ],
+    "answer": 2,
+    "explanation": "\"Yağmur yağdığı için\" bir neden bildirir. Neden soran soru sözcüğü \"neden\"dir."
+  },
+  {
+    "id": "tr-2-3-e32",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Kardeşimle.\" cevabı hangi soruya uygundur?",
+    "choices": [
+      "Parka ne zaman gittin?",
+      "Parka kiminle gittin?",
+      "Parka nasıl gittin?",
+      "Parkta ne yaptın?"
+    ],
+    "answer": 1,
+    "explanation": "\"Kardeşimle\" sözü birlikte olunan kişiyi bildirir. Bunu soran soru \"kiminle?\"dir."
+  },
+  {
+    "id": "tr-2-3-e33",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Bu sabah erkenden kalktım.\" cümlesi ne zaman olan bir işi anlatır?",
+    "choices": [
+      "Şu anda",
+      "Gelecekte",
+      "Her zaman",
+      "Geçmişte"
+    ],
+    "answer": 3,
+    "explanation": "\"kalktım\" sözcüğü işin geçmişte yapıldığını gösterir."
+  },
+  {
+    "id": "tr-2-3-e34",
+    "unit": "tr-2-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Montumu giydim ... hava çok soğuktu.\" cümlesindeki boşluğa hangisi gelmelidir?",
+    "choices": [
+      "ama",
+      "çünkü",
+      "veya",
+      "ile"
+    ],
+    "answer": 1,
+    "explanation": "Montu giymenin nedeni havanın soğuk olmasıdır. Neden bildiren \"çünkü\" sözcüğü cümleyi doğru tamamlar."
+  },
+  {
+    "id": "tr-2-4-e01",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi cümlede \"mı\" soru eki doğru yazılmıştır?",
+    "choices": [
+      "Kapı açıkmı?",
+      "Kapı açık-mı?",
+      "Kapımı açık?",
+      "Kapı açık mı?"
+    ],
+    "answer": 3,
+    "explanation": "Soru eki \"mı, mi, mu, mü\" kendinden önceki sözcükten ayrı yazılır: \"Kapı açık mı?\""
+  },
+  {
+    "id": "tr-2-4-e02",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede soru eki yanlış yazılmıştır?",
+    "choices": [
+      "Yarın gelecek misin?",
+      "Bu kitabı okudunmu?",
+      "Hava soğuk mu?",
+      "Ödevin bitti mi?"
+    ],
+    "answer": 1,
+    "explanation": "Soru eki ayrı yazılır. Doğrusu \"Bu kitabı okudun mu?\" olmalıdır."
+  },
+  {
+    "id": "tr-2-4-e03",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Bu senin topun ...?\" cümlesindeki boşluğa hangi soru eki gelmelidir?",
+    "choices": [
+      "mı",
+      "mi",
+      "mu",
+      "mü"
+    ],
+    "answer": 2,
+    "explanation": "\"topun\" sözcüğünün son ünlüsü \"u\" olduğu için soru eki \"mu\" olur: \"Bu senin topun mu?\""
+  },
+  {
+    "id": "tr-2-4-e04",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Bugün hava sıcak ...?\" cümlesindeki boşluğa hangi soru eki gelmelidir?",
+    "choices": [
+      "mı",
+      "mi",
+      "mu",
+      "mü"
+    ],
+    "answer": 0,
+    "explanation": "\"sıcak\" sözcüğünün son ünlüsü \"a\" olduğu için soru eki \"mı\" olur: \"Bugün hava sıcak mı?\""
+  },
+  {
+    "id": "tr-2-4-e05",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi cümlede \"de\" doğru yazılmıştır?",
+    "choices": [
+      "Ben de seninle geleceğim.",
+      "Bende seninle geleceğim.",
+      "Ben-de seninle geleceğim.",
+      "Bende, seninle geleceğim."
+    ],
+    "answer": 0,
+    "explanation": "\"Ben de\" sözündeki \"de\" \"dahi, bile\" anlamı katar ve ayrı yazılır. Çıkarıldığında cümle yine anlamlı kalır."
+  },
+  {
+    "id": "tr-2-4-e06",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi cümlede \"da/de\" yanlış yazılmıştır?",
+    "choices": [
+      "Annem de bizimle geldi.",
+      "Sen de bizimle gel.",
+      "Kitabım masa da duruyor.",
+      "Ali de koşuya katıldı."
+    ],
+    "answer": 2,
+    "explanation": "\"masada\" sözcüğündeki \"-da\" yer bildiren bir ektir ve bitişik yazılır: \"Kitabım masada duruyor.\""
+  },
+  {
+    "id": "tr-2-4-e07",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisinde kesme işareti doğru kullanılmıştır?",
+    "choices": [
+      "okul'da",
+      "Ankara'da",
+      "ev'de",
+      "bahçe'de"
+    ],
+    "answer": 1,
+    "explanation": "Kesme işareti özel adlara gelen ekleri ayırır. \"Ankara\" şehir adıdır; \"okul, ev, bahçe\" özel ad değildir."
+  },
+  {
+    "id": "tr-2-4-e08",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede kesme işareti yanlış kullanılmıştır?",
+    "choices": [
+      "Mert'in topu kayboldu.",
+      "Bursa'ya gittik.",
+      "Türkiye'yi seviyorum.",
+      "Kitabı masa'ya koydum."
+    ],
+    "answer": 3,
+    "explanation": "\"masa\" özel ad değildir; ek bitişik yazılır: \"masaya\". Özel adlara gelen ekler kesme ile ayrılır."
+  },
+  {
+    "id": "tr-2-4-e09",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede kişi adına gelen ek doğru yazılmıştır?",
+    "choices": [
+      "Bu kalem Ecenin.",
+      "Bu kalem Ece'nin.",
+      "Bu kalem Ece'in.",
+      "Bu kalem Ece nin."
+    ],
+    "answer": 1,
+    "explanation": "Kişi adlarına gelen ekler kesme işaretiyle ayrılır: \"Ece'nin\"."
+  },
+  {
+    "id": "tr-2-4-e10",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sözcük cümle içinde de büyük harfle başlamalıdır?",
+    "choices": [
+      "deniz",
+      "dağ",
+      "nehir",
+      "karadeniz"
+    ],
+    "answer": 3,
+    "explanation": "\"Karadeniz\" bir denizin özel adıdır ve büyük harfle başlar. \"deniz, dağ, nehir\" özel ad değildir."
+  },
+  {
+    "id": "tr-2-4-e11",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede büyük harf yanlış kullanılmıştır?",
+    "choices": [
+      "Babam Çarşıya gitti.",
+      "Ahmet çarşıya gitti.",
+      "Çarşıya babamla gittik.",
+      "Bugün çarşı kalabalıktı."
+    ],
+    "answer": 0,
+    "explanation": "\"çarşı\" özel ad değildir; cümle ortasında küçük harfle yazılır: \"Babam çarşıya gitti.\""
+  },
+  {
+    "id": "tr-2-4-e12",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede hayvana verilen ad yanlış yazılmıştır?",
+    "choices": [
+      "Kedimin adı Pamuk.",
+      "Atın adı Yıldız.",
+      "Kuşumun adı maviş.",
+      "Balığımın adı Turuncu."
+    ],
+    "answer": 2,
+    "explanation": "Hayvanlara verilen adlar özel addır, büyük harfle başlar: \"Kuşumun adı Maviş.\""
+  },
+  {
+    "id": "tr-2-4-e13",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yağmurda kullandığımız eşyanın adı hangi seçenekte doğru yazılmıştır?",
+    "choices": [
+      "şemşiye",
+      "şemsiya",
+      "semsiye",
+      "şemsiye"
+    ],
+    "answer": 3,
+    "explanation": "Yağmurdan korunmak için kullanılan eşyanın adı \"şemsiye\" diye yazılır."
+  },
+  {
+    "id": "tr-2-4-e14",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yazımı doğru olan sözcük hangisidir?",
+    "choices": [
+      "süpriz",
+      "sürpriz",
+      "sürprız",
+      "süppriz"
+    ],
+    "answer": 1,
+    "explanation": "Doğru yazılışı \"sürpriz\"dir; sözcükte iki \"r\" harfi vardır."
+  },
+  {
+    "id": "tr-2-4-e15",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Doğru yazılmış sözcük hangisidir?",
+    "choices": [
+      "antreman",
+      "antranman",
+      "antrenman",
+      "andrenman"
+    ],
+    "answer": 2,
+    "explanation": "Doğru yazılışı \"antrenman\"dır: an-tren-man."
+  },
+  {
+    "id": "tr-2-4-e16",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisinin yazımı doğrudur?",
+    "choices": [
+      "eşofman",
+      "eşortman",
+      "eşorfman",
+      "eşoffman"
+    ],
+    "answer": 0,
+    "explanation": "Spor yaparken giyilen kıyafetin adı \"eşofman\" diye yazılır."
+  },
+  {
+    "id": "tr-2-4-e17",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sözcüğün yazımı doğrudur?",
+    "choices": [
+      "pantolon",
+      "pantalon",
+      "pantolun",
+      "pontolon"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yazılışı \"pantolon\"dur."
+  },
+  {
+    "id": "tr-2-4-e18",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yol gösteren kişi anlamındaki sözcüğün doğru yazılışı hangisidir?",
+    "choices": [
+      "klavuz",
+      "kılavus",
+      "kılavuz",
+      "kalavuz"
+    ],
+    "answer": 2,
+    "explanation": "Doğru yazılışı \"kılavuz\"dur; \"k\" ile \"l\" arasında \"ı\" vardır."
+  },
+  {
+    "id": "tr-2-4-e19",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi doğru yazılmış bir sözcüktür?",
+    "choices": [
+      "yımırta",
+      "yumurta",
+      "yumurda",
+      "yumırta"
+    ],
+    "answer": 1,
+    "explanation": "Doğru yazılışı \"yumurta\"dır."
+  },
+  {
+    "id": "tr-2-4-e20",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Satır sonuna sığmayan bir sözcük nereden bölünür?",
+    "choices": [
+      "İstenen herhangi bir harften",
+      "Her zaman ilk harften sonra",
+      "Her zaman son harften önce",
+      "Hecelerin arasından"
+    ],
+    "answer": 3,
+    "explanation": "Satır sonunda sözcükler hecelerinden bölünür ve kısa çizgi konur: \"kır-mızı\"."
+  },
+  {
+    "id": "tr-2-4-e21",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi satır sonu bölmesi yanlıştır?",
+    "choices": [
+      "ka-lem",
+      "kal-em",
+      "pen-cere",
+      "bah-çe"
+    ],
+    "answer": 1,
+    "explanation": "\"kalem\" ka-lem diye hecelenir. Hece kuralına uymayan \"kal-em\" bölmesi yanlıştır."
+  },
+  {
+    "id": "tr-2-4-e22",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sayı yazıyla doğru yazılmıştır?",
+    "choices": [
+      "onbeş",
+      "on-beş",
+      "ombeş",
+      "on beş"
+    ],
+    "answer": 3,
+    "explanation": "Sayılar yazıyla yazılırken her sayı sözcüğü ayrı yazılır: \"on beş\", \"yirmi yedi\"."
+  },
+  {
+    "id": "tr-2-4-e23",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Okulda en sevdiğim ders ... .\" cümlesinde boşluğa gelen hangi ders adı büyük harfle yazılmalıdır?",
+    "choices": [
+      "türkçe",
+      "müzik",
+      "resim",
+      "matematik"
+    ],
+    "answer": 0,
+    "explanation": "Türkçe bir dil adıdır. Dil adları büyük harfle başlar. Öteki ders adları küçük yazılır."
+  },
+  {
+    "id": "tr-2-4-e24",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi cümlede sözcükler arasında boşluk doğru bırakılmıştır?",
+    "choices": [
+      "Bugünokulda resim yaptık.",
+      "Bugün okulda resimyaptık.",
+      "Bugün okulda resim yaptık.",
+      "Bugün okul da resim yaptık."
+    ],
+    "answer": 2,
+    "explanation": "Her sözcük ayrı yazılır. \"okulda\" sözcüğündeki \"-da\" ek olduğu için bitişiktir."
+  },
+  {
+    "id": "tr-2-4-e25",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sözcüğe gelen ek kesme işaretiyle ayrılmaz?",
+    "choices": [
+      "Ankara",
+      "Ayşe",
+      "Türkiye",
+      "kalem"
+    ],
+    "answer": 3,
+    "explanation": "Kesme işareti yalnızca özel adlara gelen ekleri ayırır. \"kalem\" özel ad değildir: \"kalemi\"."
+  },
+  {
+    "id": "tr-2-4-e26",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi yazım doğrudur?",
+    "choices": [
+      "herşey",
+      "her şey",
+      "her-şey",
+      "herşeyi"
+    ],
+    "answer": 1,
+    "explanation": "\"her şey\" iki ayrı sözcüktür ve ayrı yazılır: \"Her şey hazır.\""
+  },
+  {
+    "id": "tr-2-4-e27",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi sözcüğün yazılışı doğrudur?",
+    "choices": [
+      "hiç bir",
+      "hiç-bir",
+      "hiçbir",
+      "hıçbir"
+    ],
+    "answer": 2,
+    "explanation": "\"hiçbir\" bitişik yazılır: \"Hiçbir şey bilmiyorum.\""
+  },
+  {
+    "id": "tr-2-4-e28",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi cümlede yazım doğrudur?",
+    "choices": [
+      "Komşumuz Ayşe Hanım geldi.",
+      "Komşumuz Ali bey geldi.",
+      "Öğretmenimiz Selin hanım geldi.",
+      "Komşumuz mehmet Bey geldi."
+    ],
+    "answer": 0,
+    "explanation": "Kişi adıyla birlikte kullanılan \"Hanım\" ve \"Bey\" büyük harfle başlar; kişi adı da büyük yazılır."
+  },
+  {
+    "id": "tr-2-4-e29",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede yer adı doğru yazılmıştır?",
+    "choices": [
+      "Yazın Antalya'ya gittik.",
+      "Dedem trabzon'da yaşar.",
+      "Ankarada oturuyoruz.",
+      "Teyzem izmir'e taşındı."
+    ],
+    "answer": 0,
+    "explanation": "Şehir adları büyük harfle başlar ve gelen ek kesme işaretiyle ayrılır: \"Antalya'ya\"."
+  },
+  {
+    "id": "tr-2-4-e30",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sözcük büyük harfle başlamaz?",
+    "choices": [
+      "Ahmet",
+      "Konya",
+      "kedi",
+      "Türkçe"
+    ],
+    "answer": 2,
+    "explanation": "\"kedi\" bir hayvan türünün adıdır, özel ad değildir. Kişi, şehir ve dil adları büyük harfle başlar."
+  },
+  {
+    "id": "tr-2-4-e31",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gökten düşen su damlalarına verilen ad hangi seçenekte doğru yazılmıştır?",
+    "choices": [
+      "yamur",
+      "yağmur",
+      "yağmür",
+      "yağmor"
+    ],
+    "answer": 1,
+    "explanation": "Doğru yazılışı \"yağmur\"dur. Sözcüğün ortasında \"ğ\" harfi vardır."
+  },
+  {
+    "id": "tr-2-4-e32",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Sen de mi geldin?\" cümlesindeki \"de\" için hangisi doğrudur?",
+    "choices": [
+      "Bitişik yazılır.",
+      "Kesme ile ayrılır.",
+      "Büyük harfle yazılır.",
+      "Ayrı yazılır."
+    ],
+    "answer": 3,
+    "explanation": "\"dahi, bile\" anlamı katan \"de\" ayrı yazılır: \"Sen de mi geldin?\""
+  },
+  {
+    "id": "tr-2-4-e33",
+    "unit": "tr-2-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede yazım yanlışı vardır?",
+    "choices": [
+      "Bugün okula gitmedi mi?",
+      "Bugün okula gitmedimi?",
+      "Bugün okul var mı?",
+      "Bugün tatil mi?"
+    ],
+    "answer": 1,
+    "explanation": "Soru eki her zaman ayrı yazılır: \"gitmedi mi?\" doğrusudur."
+  },
+  {
+    "id": "tr-2-5-e01",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Anne( ) bana yardım eder misin?\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Nokta",
+      "Virgül",
+      "Ünlem işareti",
+      "Kesme işareti"
+    ],
+    "answer": 1,
+    "explanation": "Birine seslenirken kullanılan sözden sonra virgül konur: \"Anne, bana yardım eder misin?\""
+  },
+  {
+    "id": "tr-2-5-e02",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Evet( ) ödevimi bitirdim.\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Nokta",
+      "Soru işareti",
+      "Virgül",
+      "Kesme işareti"
+    ],
+    "answer": 2,
+    "explanation": "\"Evet\" ve \"hayır\" sözcüklerinden sonra virgül konur: \"Evet, ödevimi bitirdim.\""
+  },
+  {
+    "id": "tr-2-5-e03",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Yazın Bodrum( )a gittik.\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Kesme işareti",
+      "Virgül",
+      "Nokta",
+      "Kısa çizgi"
+    ],
+    "answer": 0,
+    "explanation": "Yer adlarına gelen ekler kesme işaretiyle ayrılır: \"Bodrum'a\"."
+  },
+  {
+    "id": "tr-2-5-e04",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Ne kadar güzel bir manzara( )\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Ünlem işareti",
+      "Soru işareti",
+      "Virgül",
+      "Kesme işareti"
+    ],
+    "answer": 0,
+    "explanation": "Beğeni ve hayranlık bildiren cümlelerin sonuna ünlem işareti konur."
+  },
+  {
+    "id": "tr-2-5-e05",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Kitabını kime verdin( )\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Nokta",
+      "Ünlem işareti",
+      "Soru işareti",
+      "Virgül"
+    ],
+    "answer": 2,
+    "explanation": "\"kime\" soru sözcüğüdür. Soru cümlesinin sonuna soru işareti konur."
+  },
+  {
+    "id": "tr-2-5-e06",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede virgül yanlış kullanılmıştır?",
+    "choices": [
+      "Evet, geliyorum.",
+      "Elma ve, armut aldım.",
+      "Ali, buraya gel.",
+      "Kalem, silgi ve defter aldım."
+    ],
+    "answer": 1,
+    "explanation": "\"ve\" sözcüğünden sonra virgül konmaz. Doğrusu \"Elma ve armut aldım.\" olmalıdır."
+  },
+  {
+    "id": "tr-2-5-e07",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede kesme işareti doğru kullanılmıştır?",
+    "choices": [
+      "Kedi'nin mamasını verdim.",
+      "Okul'a erken geldik.",
+      "Kitap'ı okudum.",
+      "Ece'nin kedisi uyuyor."
+    ],
+    "answer": 3,
+    "explanation": "Kesme işareti yalnızca özel adlardan sonra kullanılır. \"Ece\" kişi adıdır; \"kedi, okul, kitap\" özel ad değildir."
+  },
+  {
+    "id": "tr-2-5-e08",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kısa çizgi (-) nerede kullanılır?",
+    "choices": [
+      "Soru cümlelerinin sonunda",
+      "Satır sonuna sığmayan sözcük bölünürken",
+      "Özel adlara gelen eklerden önce",
+      "Sevinç bildiren cümlelerin sonunda"
+    ],
+    "answer": 1,
+    "explanation": "Satır sonuna sığmayan sözcük hecelerinden bölünür ve araya kısa çizgi konur."
+  },
+  {
+    "id": "tr-2-5-e09",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlenin sonuna ünlem işareti konmaz?",
+    "choices": [
+      "Eyvah, bardak kırıldı",
+      "Ne güzel bir gün",
+      "Aman, dikkat et",
+      "Saat kaçta geleceksin"
+    ],
+    "answer": 3,
+    "explanation": "\"Saat kaçta geleceksin\" bir soru cümlesidir; sonuna soru işareti konur. Ötekiler korku, beğeni ve uyarı bildirir."
+  },
+  {
+    "id": "tr-2-5-e10",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Yaşasın( ) yarın tatil( )\" cümlesinde ayraçlı yerlere sırasıyla hangi işaretler gelir?",
+    "choices": [
+      "Virgül - Ünlem işareti",
+      "Nokta - Soru işareti",
+      "Ünlem işareti - Virgül",
+      "Virgül - Soru işareti"
+    ],
+    "answer": 0,
+    "explanation": "\"Yaşasın\" sözünden sonra virgül, sevinç bildiren cümlenin sonuna ünlem konur: \"Yaşasın, yarın tatil!\""
+  },
+  {
+    "id": "tr-2-5-e11",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Pazartesi( ) salı ve çarşamba günleri yüzmeye gidiyorum.\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Nokta",
+      "Kesme işareti",
+      "Virgül",
+      "Soru işareti"
+    ],
+    "answer": 2,
+    "explanation": "Art arda sıralanan gün adları virgülle ayrılır; son ikisinin arasında \"ve\" olduğu için virgül konmaz."
+  },
+  {
+    "id": "tr-2-5-e12",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi cümlenin sonuna nokta konmalıdır?",
+    "choices": [
+      "Kardeşin resim yapar mı",
+      "Vay, ne güzel bir resim",
+      "Bu resmi kim yaptı",
+      "Kardeşim çok güzel resim yapar"
+    ],
+    "answer": 3,
+    "explanation": "Bilgi veren, tamamlanmış cümlenin sonuna nokta konur."
+  },
+  {
+    "id": "tr-2-5-e13",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede noktalama yanlışı vardır?",
+    "choices": [
+      "Neden ağlıyorsun?",
+      "Neden ağlıyorsun.",
+      "Ağlama, lütfen.",
+      "Ağladığını gördüm."
+    ],
+    "answer": 1,
+    "explanation": "\"Neden\" soru sözcüğüdür. Soru cümlesinin sonuna nokta değil soru işareti konmalıdır."
+  },
+  {
+    "id": "tr-2-5-e14",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Kerem( ) kalemini bana verir misin( )\" cümlesinde ayraçlı yerlere sırasıyla hangi işaretler gelir?",
+    "choices": [
+      "Nokta - Ünlem işareti",
+      "Kesme işareti - Nokta",
+      "Virgül - Soru işareti",
+      "Virgül - Nokta"
+    ],
+    "answer": 2,
+    "explanation": "Seslenilen addan sonra virgül, soru bildiren cümlenin sonuna soru işareti konur."
+  },
+  {
+    "id": "tr-2-5-e15",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Ali( )ye bir mektup yazdım( )\" cümlesinde ayraçlı yerlere sırasıyla hangi işaretler gelir?",
+    "choices": [
+      "Kesme işareti - Nokta",
+      "Virgül - Nokta",
+      "Kesme işareti - Soru işareti",
+      "Virgül - Ünlem işareti"
+    ],
+    "answer": 0,
+    "explanation": "Kişi adına gelen ek kesme ile ayrılır; tamamlanmış cümlenin sonuna nokta konur: \"Ali'ye bir mektup yazdım.\""
+  },
+  {
+    "id": "tr-2-5-e16",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"mi\" soru eki bulunan cümlenin sonuna hangi işaret konur?",
+    "choices": [
+      "Soru işareti",
+      "Nokta",
+      "Virgül",
+      "Kesme işareti"
+    ],
+    "answer": 0,
+    "explanation": "Soru eki \"mı, mi, mu, mü\" cümleyi soru cümlesi yapar. Sonuna soru işareti konur: \"Geldin mi?\""
+  },
+  {
+    "id": "tr-2-5-e17",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cümlede virgül kullanılması gerekir?",
+    "choices": [
+      "Ben geliyorum.",
+      "Okula geliyorum.",
+      "Evet geliyorum.",
+      "Hemen geliyorum."
+    ],
+    "answer": 2,
+    "explanation": "\"Evet\" sözcüğünden sonra virgül konmalıdır: \"Evet, geliyorum.\""
+  },
+  {
+    "id": "tr-2-5-e18",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Annem( ) babam( ) ablam ve ben pikniğe gittik.\" cümlesinde ayraçlı yerlere hangi işaret gelir?",
+    "choices": [
+      "Nokta",
+      "Virgül",
+      "Kesme işareti",
+      "Ünlem işareti"
+    ],
+    "answer": 1,
+    "explanation": "Art arda sıralanan kişiler virgülle ayrılır: \"Annem, babam, ablam ve ben pikniğe gittik.\""
+  },
+  {
+    "id": "tr-2-5-e19",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir noktalama işareti değildir?",
+    "choices": [
+      "Nokta",
+      "Virgül",
+      "Kesme işareti",
+      "Hece"
+    ],
+    "answer": 3,
+    "explanation": "Hece, sözcüğün bir parçasıdır. Nokta, virgül ve kesme işareti noktalama işaretidir."
+  },
+  {
+    "id": "tr-2-5-e20",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kesme işareti hangisidir?",
+    "choices": [
+      ",",
+      "'",
+      ".",
+      "!"
+    ],
+    "answer": 1,
+    "explanation": "Kesme işareti ( ' ) biçimindedir. Özel adlara gelen ekleri ayırır: \"Ayşe'nin\"."
+  },
+  {
+    "id": "tr-2-5-e21",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi satırda noktalama işaretleri yerinde kullanılmıştır?",
+    "choices": [
+      "Adın ne. Benim adım Ali?",
+      "Adın ne! Benim adım Ali?",
+      "Adın, ne? Benim adım Ali.",
+      "Adın ne? Benim adım Ali."
+    ],
+    "answer": 3,
+    "explanation": "Soru cümlesinin sonuna soru işareti, bilgi veren cümlenin sonuna nokta konur."
+  },
+  {
+    "id": "tr-2-5-e22",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi yazılış \"üçüncü\" anlamına gelir?",
+    "choices": [
+      "3.",
+      "3",
+      "3,",
+      "3!"
+    ],
+    "answer": 0,
+    "explanation": "Rakamla yazılan sayıdan sonra nokta konursa sıra bildirir: \"3.\" üçüncü demektir."
+  },
+  {
+    "id": "tr-2-5-e23",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"29 10 1923\" tarihi yazılırken gün, ay ve yıl arasına hangi işaret konabilir?",
+    "choices": [
+      "Virgül",
+      "Ünlem işareti",
+      "Nokta",
+      "Soru işareti"
+    ],
+    "answer": 2,
+    "explanation": "Tarih yazılırken gün, ay ve yıl nokta ile ayrılabilir: 29.10.1923."
+  },
+  {
+    "id": "tr-2-5-e24",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Dikkat( ) Yolda çalışma var.\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Soru işareti",
+      "Virgül",
+      "Kesme işareti",
+      "Ünlem işareti"
+    ],
+    "answer": 3,
+    "explanation": "Uyarı bildiren sözlerden sonra ünlem işareti konur: \"Dikkat!\""
+  },
+  {
+    "id": "tr-2-5-e25",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Hayır( ) bugün parka gidemem.\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Ünlem işareti",
+      "Virgül",
+      "Kesme işareti",
+      "Soru işareti"
+    ],
+    "answer": 1,
+    "explanation": "\"Hayır\" sözcüğünden sonra virgül konur: \"Hayır, bugün parka gidemem.\""
+  },
+  {
+    "id": "tr-2-5-e26",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi tamamlanmış bir cümlenin sonuna konur?",
+    "choices": [
+      ",",
+      "'",
+      ".",
+      "-"
+    ],
+    "answer": 2,
+    "explanation": "Nokta ( . ) tamamlanmış cümlenin sonuna konur."
+  },
+  {
+    "id": "tr-2-5-e27",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Merhaba( ) nasılsın( )\" cümlesinde ayraçlı yerlere sırasıyla hangi işaretler gelir?",
+    "choices": [
+      "Virgül - Soru işareti",
+      "Nokta - Ünlem işareti",
+      "Soru işareti - Nokta",
+      "Kesme işareti - Soru işareti"
+    ],
+    "answer": 0,
+    "explanation": "\"Merhaba\" selamından sonra virgül, soru bildiren cümlenin sonuna soru işareti konur: \"Merhaba, nasılsın?\""
+  },
+  {
+    "id": "tr-2-5-e28",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Karadeniz( )de balık tuttuk.\" cümlesinde ayraçla gösterilen yere hangi işaret gelir?",
+    "choices": [
+      "Kesme işareti",
+      "Virgül",
+      "Nokta",
+      "Kısa çizgi"
+    ],
+    "answer": 0,
+    "explanation": "\"Karadeniz\" bir denizin özel adıdır. Özel adlara gelen ekler kesme ile ayrılır: \"Karadeniz'de\"."
+  },
+  {
+    "id": "tr-2-5-e29",
+    "unit": "tr-2-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Noktalaması doğru olan cümle hangisidir?",
+    "choices": [
+      "Ayşe Bursa'ya, gittin mi?",
+      "Ayşe, Bursaya gittin mi.",
+      "Ayşe, Bursa'ya gittin mi?",
+      "Ayşe' Bursa'ya gittin mi?"
+    ],
+    "answer": 2,
+    "explanation": "Seslenilen addan sonra virgül, şehir adına gelen ekten önce kesme, soru cümlesinin sonunda soru işareti kullanılır."
+  },
+  {
+    "id": "tr-2-6-e01",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Burcu'nun muhabbet kuşunun adı Maviş. Burcu her sabah Maviş'e su ve yem verir.\" Burcu her sabah Maviş'e ne verir?",
+    "choices": [
+      "Süt ve ekmek",
+      "Meyve ve sebze",
+      "Su ve yem",
+      "Et ve su"
+    ],
+    "answer": 2,
+    "explanation": "Metinde \"Burcu her sabah Maviş'e su ve yem verir.\" denmektedir."
+  },
+  {
+    "id": "tr-2-6-e02",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Burcu'nun muhabbet kuşunun adı Maviş. Burcu her sabah Maviş'e su ve yem verir.\" Maviş nedir?",
+    "choices": [
+      "Bir muhabbet kuşu",
+      "Bir kedi",
+      "Bir balık",
+      "Bir tavşan"
+    ],
+    "answer": 0,
+    "explanation": "Metnin ilk cümlesinde Maviş'in Burcu'nun muhabbet kuşu olduğu söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e03",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Cumartesi ailecek pikniğe gittik. Babam ateş yaktı, annem salata yaptı. Ben kardeşimle top oynadım. Akşam yorgun ama mutlu döndük.\" Salatayı kim yaptı?",
+    "choices": [
+      "Annem",
+      "Babam",
+      "Ben",
+      "Kardeşim"
+    ],
+    "answer": 0,
+    "explanation": "Metinde \"annem salata yaptı\" denmektedir."
+  },
+  {
+    "id": "tr-2-6-e04",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Cumartesi ailecek pikniğe gittik. Babam ateş yaktı, annem salata yaptı. Ben kardeşimle top oynadım. Akşam yorgun ama mutlu döndük.\" Pikniğe hangi gün gidildi?",
+    "choices": [
+      "Pazar",
+      "Cuma",
+      "Cumartesi",
+      "Pazartesi"
+    ],
+    "answer": 2,
+    "explanation": "Metnin ilk cümlesinde pikniğe cumartesi gidildiği söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e05",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Cumartesi ailecek pikniğe gittik. Babam ateş yaktı, annem salata yaptı. Ben kardeşimle top oynadım. Akşam yorgun ama mutlu döndük.\" Eve dönerken nasıl hissettiler?",
+    "choices": [
+      "Üzgün ve kızgın",
+      "Yorgun ama mutlu",
+      "Korkmuş ve şaşkın",
+      "Hasta ve halsiz"
+    ],
+    "answer": 1,
+    "explanation": "Metnin son cümlesinde \"Akşam yorgun ama mutlu döndük.\" denmektedir."
+  },
+  {
+    "id": "tr-2-6-e06",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Küçük karınca ırmağa düştü. Ağaçtaki güvercin suya bir yaprak attı. Karınca yaprağa tırmanıp kurtuldu.\" Karıncayı kim kurtardı?",
+    "choices": [
+      "Kurbağa",
+      "Balık",
+      "Arı",
+      "Güvercin"
+    ],
+    "answer": 3,
+    "explanation": "Metinde güvercinin suya yaprak attığı ve karıncanın bu sayede kurtulduğu anlatılmaktadır."
+  },
+  {
+    "id": "tr-2-6-e07",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Küçük karınca ırmağa düştü. Ağaçtaki güvercin suya bir yaprak attı. Karınca yaprağa tırmanıp kurtuldu.\" Güvercin karıncaya nasıl yardım etti?",
+    "choices": [
+      "Onu gagasıyla tuttu.",
+      "Suya bir yaprak attı.",
+      "Yardım çağırdı.",
+      "Suya bir dal attı."
+    ],
+    "answer": 1,
+    "explanation": "Metne göre güvercin suya bir yaprak atmış, karınca da yaprağa tırmanmıştır."
+  },
+  {
+    "id": "tr-2-6-e08",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Küçük karınca ırmağa düştü. Ağaçtaki güvercin suya bir yaprak attı. Karınca yaprağa tırmanıp kurtuldu.\" Bu metnin ana fikri hangisidir?",
+    "choices": [
+      "Karıncalar çok çalışkandır.",
+      "Güvercinler ağaçlarda yaşar.",
+      "Yapraklar suda yüzer.",
+      "Zor durumda olanlara yardım etmeliyiz."
+    ],
+    "answer": 3,
+    "explanation": "Metin, güvercinin zor durumdaki karıncaya yardım etmesini anlatır. Ana fikir yardımlaşmadır."
+  },
+  {
+    "id": "tr-2-6-e09",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Okulumuzun bahçesinde büyük bir çınar ağacı var. Yazın gölgesinde oturuyoruz. Kuşlar dallarına yuva yapıyor.\" Metinde hangi ağaçtan söz ediliyor?",
+    "choices": [
+      "Çınar",
+      "Çam",
+      "Elma",
+      "Söğüt"
+    ],
+    "answer": 0,
+    "explanation": "Metnin ilk cümlesinde okul bahçesinde büyük bir çınar ağacı olduğu söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e10",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Okulumuzun bahçesinde büyük bir çınar ağacı var. Yazın gölgesinde oturuyoruz. Kuşlar dallarına yuva yapıyor.\" Kuşlar ağaçta ne yapıyor?",
+    "choices": [
+      "Meyvelerini yiyor.",
+      "Yapraklarını topluyor.",
+      "Dallarına yuva yapıyor.",
+      "Gölgesinde uyuyor."
+    ],
+    "answer": 2,
+    "explanation": "Metnin son cümlesinde kuşların dallara yuva yaptığı söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e11",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Kerem'in dişi ağrıyordu. Annesi onu diş doktoruna götürdü. Doktor, ona dişlerini her gün fırçalamasını söyledi.\" Kerem neden doktora gitti?",
+    "choices": [
+      "Karnı ağrıdığı için",
+      "Ateşi çıktığı için",
+      "Ayağı incindiği için",
+      "Dişi ağrıdığı için"
+    ],
+    "answer": 3,
+    "explanation": "Metnin ilk cümlesinde Kerem'in dişinin ağrıdığı söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e12",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Kerem'in dişi ağrıyordu. Annesi onu diş doktoruna götürdü. Doktor, ona dişlerini her gün fırçalamasını söyledi.\" Doktor Kerem'e ne söyledi?",
+    "choices": [
+      "Daha çok şeker yemesini",
+      "Dişlerini her gün fırçalamasını",
+      "Okula gitmemesini",
+      "Erken uyumasını"
+    ],
+    "answer": 1,
+    "explanation": "Metnin son cümlesinde doktorun, dişlerini her gün fırçalamasını söylediği anlatılır."
+  },
+  {
+    "id": "tr-2-6-e13",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Dün gece çok rüzgâr çıktı. Sabah kalktığımızda bahçedeki saksı devrilmişti. Babamla saksıyı yerine koyduk.\" Saksı neden devrildi?",
+    "choices": [
+      "Kedi düşürdüğü için",
+      "Yağmur yağdığı için",
+      "Rüzgâr çıktığı için",
+      "Çocuklar top oynadığı için"
+    ],
+    "answer": 2,
+    "explanation": "Metne göre gece çok rüzgâr çıkmış, sabah saksının devrildiği görülmüştür."
+  },
+  {
+    "id": "tr-2-6-e14",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Dün gece çok rüzgâr çıktı. Sabah kalktığımızda bahçedeki saksı devrilmişti. Babamla saksıyı yerine koyduk.\" Olaylardan hangisi en önce olmuştur?",
+    "choices": [
+      "Rüzgâr çıktı.",
+      "Sabah kalktık.",
+      "Saksıyı yerine koyduk.",
+      "Saksının devrildiğini gördük."
+    ],
+    "answer": 0,
+    "explanation": "Önce gece rüzgâr çıkmış, sonra sabah kalkılmış, saksı görülmüş ve en son yerine konmuştur."
+  },
+  {
+    "id": "tr-2-6-e15",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Elif ile Deniz aynı sınıfta okur. Elif matematiği, Deniz resmi çok sever. Teneffüste birlikte ip atlarlar.\" Deniz hangi dersi çok sever?",
+    "choices": [
+      "Resmi",
+      "Matematiği",
+      "Müziği",
+      "Türkçeyi"
+    ],
+    "answer": 0,
+    "explanation": "Metinde \"Deniz resmi çok sever.\" bilgisi vardır."
+  },
+  {
+    "id": "tr-2-6-e16",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Elif ile Deniz aynı sınıfta okur. Elif matematiği, Deniz resmi çok sever. Teneffüste birlikte ip atlarlar.\" Metne göre hangisi doğrudur?",
+    "choices": [
+      "Elif resmi çok sever.",
+      "Deniz matematiği çok sever.",
+      "Elif ile Deniz aynı sınıftadır.",
+      "Teneffüste top oynarlar."
+    ],
+    "answer": 2,
+    "explanation": "Metnin ilk cümlesinde ikisinin aynı sınıfta okuduğu söylenir. Öteki seçenekler metinle uyuşmaz."
+  },
+  {
+    "id": "tr-2-6-e17",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Kaplumbağalar çok yavaş yürür. Sırtlarında sert bir kabuk vardır. Tehlike anında başlarını kabuklarına çekerler.\" Kaplumbağalar tehlike anında ne yapar?",
+    "choices": [
+      "Hızla koşarak kaçar.",
+      "Başlarını kabuklarına çeker.",
+      "Suya atlar.",
+      "Ağaca tırmanır."
+    ],
+    "answer": 1,
+    "explanation": "Metnin son cümlesinde kaplumbağaların tehlike anında başlarını kabuklarına çektiği söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e18",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Kaplumbağalar çok yavaş yürür. Sırtlarında sert bir kabuk vardır. Tehlike anında başlarını kabuklarına çekerler.\" Bu metnin konusu nedir?",
+    "choices": [
+      "Kaplumbağaların ne yediği",
+      "Hayvanların kış uykusu",
+      "Ormandaki hayvanlar",
+      "Kaplumbağaların özellikleri"
+    ],
+    "answer": 3,
+    "explanation": "Metin kaplumbağaların yürüyüşünü, kabuğunu ve kendini nasıl koruduğunu, yani özelliklerini anlatır."
+  },
+  {
+    "id": "tr-2-6-e19",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Mehmet kumbarasında para biriktirdi. Bu parayla kendine bir kitap, kardeşine de bir boyama defteri aldı.\" Mehmet kardeşine ne aldı?",
+    "choices": [
+      "Kitap",
+      "Boyama defteri",
+      "Oyuncak araba",
+      "Kalem kutusu"
+    ],
+    "answer": 1,
+    "explanation": "Metinde Mehmet'in kardeşine bir boyama defteri aldığı söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e20",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Mehmet kumbarasında para biriktirdi. Bu parayla kendine bir kitap, kardeşine de bir boyama defteri aldı.\" Mehmet nasıl bir çocuktur?",
+    "choices": [
+      "Savurgan ve bencil",
+      "Tembel ve dağınık",
+      "Korkak ve çekingen",
+      "Tutumlu ve paylaşımcı"
+    ],
+    "answer": 3,
+    "explanation": "Mehmet para biriktirdiği için tutumlu, kardeşine de hediye aldığı için paylaşımcıdır."
+  },
+  {
+    "id": "tr-2-6-e21",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Kış tatilinde Erzurum'daki dedemlere gittik. Her yer bembeyazdı. Kuzenlerimle bütün gün kızakla kaydık.\" Kış tatilinde nereye gidilmiştir?",
+    "choices": [
+      "Erzurum'daki dedemlere",
+      "İzmir'deki teyzemlere",
+      "Antalya'daki halamlara",
+      "Ankara'daki amcamlara"
+    ],
+    "answer": 0,
+    "explanation": "Metnin ilk cümlesinde Erzurum'daki dedelerine gittikleri söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e22",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Kış tatilinde Erzurum'daki dedemlere gittik. Her yer bembeyazdı. Kuzenlerimle bütün gün kızakla kaydık.\" \"Her yer bembeyazdı.\" sözünden ne anlaşılır?",
+    "choices": [
+      "Güneşin çok parladığı",
+      "Yağmur yağdığı",
+      "Her yerin karla kaplı olduğu",
+      "Yaz mevsimi olduğu"
+    ],
+    "answer": 2,
+    "explanation": "Kışın her yerin bembeyaz olması, yere kar yağdığını gösterir. Kızakla kaymaları da bunu destekler."
+  },
+  {
+    "id": "tr-2-6-e23",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Seda oyuncaklarını hiç toplamazdı. Bir gün en sevdiği bebeğini bulamadı. O günden sonra oyuncaklarını hep yerine koydu.\" Seda neden bebeğini bulamadı?",
+    "choices": [
+      "Bebeğini kardeşi aldığı için",
+      "Bebeğini okulda unuttuğu için",
+      "Bebeği kırıldığı için",
+      "Oyuncaklarını toplamadığı için"
+    ],
+    "answer": 3,
+    "explanation": "Seda oyuncaklarını toplamadığı için her yer dağınıktı ve bebeğini bulamadı."
+  },
+  {
+    "id": "tr-2-6-e24",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Seda oyuncaklarını hiç toplamazdı. Bir gün en sevdiği bebeğini bulamadı. O günden sonra oyuncaklarını hep yerine koydu.\" Bu metinden hangi ders çıkarılır?",
+    "choices": [
+      "Çok oyuncak almamalıyız.",
+      "Eşyalarımızı düzenli tutmalıyız.",
+      "Bebeklerle oynamamalıyız.",
+      "Oyuncaklarımızı paylaşmalıyız."
+    ],
+    "answer": 1,
+    "explanation": "Seda dağınıklık yüzünden bebeğini kaybetmiş ve düzenli olmayı öğrenmiştir."
+  },
+  {
+    "id": "tr-2-6-e25",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Ali okula giderken yolda bir cüzdan buldu. Cüzdanın içinde bir kimlik vardı. Ali cüzdanı hemen karakola götürdü.\" Ali cüzdanı nereye götürdü?",
+    "choices": [
+      "Okula",
+      "Evine",
+      "Karakola",
+      "Markete"
+    ],
+    "answer": 2,
+    "explanation": "Metnin son cümlesinde Ali'nin cüzdanı karakola götürdüğü söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e26",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Ali okula giderken yolda bir cüzdan buldu. Cüzdanın içinde bir kimlik vardı. Ali cüzdanı hemen karakola götürdü.\" Ali nasıl bir çocuktur?",
+    "choices": [
+      "Dürüst",
+      "Bencil",
+      "Unutkan",
+      "Tembel"
+    ],
+    "answer": 0,
+    "explanation": "Ali bulduğu cüzdanı kendine almayıp sahibine ulaşması için karakola götürmüştür. Bu, dürüstlüktür."
+  },
+  {
+    "id": "tr-2-6-e27",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Güneş denizdeki suyu ısıtır. Isınan su buharlaşıp bulut olur. Bulutlardan da yağmur yağar.\" Metne göre suyu ne ısıtır?",
+    "choices": [
+      "Güneş",
+      "Rüzgâr",
+      "Bulut",
+      "Ay"
+    ],
+    "answer": 0,
+    "explanation": "Metnin ilk cümlesinde suyu Güneş'in ısıttığı söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e28",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Güneş denizdeki suyu ısıtır. Isınan su buharlaşıp bulut olur. Bulutlardan da yağmur yağar.\" Metne göre yağmur nereden yağar?",
+    "choices": [
+      "Güneş'ten",
+      "Denizden",
+      "Bulutlardan",
+      "Ağaçlardan"
+    ],
+    "answer": 2,
+    "explanation": "Metnin son cümlesinde yağmurun bulutlardan yağdığı söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e29",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Ayşe'nin doğum günüydü. Arkadaşı Selin ona bir resim çizdi. Ayşe hediyeyi çok sevdi ve resmi odasının duvarına astı.\" Selin, Ayşe'ye ne hediye etti?",
+    "choices": [
+      "Bir masal kitabı",
+      "Çizdiği bir resmi",
+      "Bir oyuncak bebek",
+      "Bir kolye"
+    ],
+    "answer": 1,
+    "explanation": "Metinde Selin'in Ayşe'ye bir resim çizdiği söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e30",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Ayşe'nin doğum günüydü. Arkadaşı Selin ona bir resim çizdi. Ayşe hediyeyi çok sevdi ve resmi odasının duvarına astı.\" Ayşe resmi nereye astı?",
+    "choices": [
+      "Sınıf panosuna",
+      "Kapının arkasına",
+      "Mutfağa",
+      "Odasının duvarına"
+    ],
+    "answer": 3,
+    "explanation": "Metnin son cümlesinde Ayşe'nin resmi odasının duvarına astığı söylenmektedir."
+  },
+  {
+    "id": "tr-2-6-e31",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Hayvanlar nehre köprü yapmaya karar verdi. Kunduz dalları getirdi, ayı taşları taşıdı. Birlikte çalışınca köprü bir günde bitti.\" Köprü neden bir günde bitti?",
+    "choices": [
+      "Köprü çok küçük olduğu için",
+      "Hayvanlar birlikte çalıştığı için",
+      "Ayı tek başına yaptığı için",
+      "Nehir kuruduğu için"
+    ],
+    "answer": 1,
+    "explanation": "Metnin son cümlesinde köprünün \"birlikte çalışınca\" bir günde bittiği söylenir."
+  },
+  {
+    "id": "tr-2-6-e32",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Hayvanlar nehre köprü yapmaya karar verdi. Kunduz dalları getirdi, ayı taşları taşıdı. Birlikte çalışınca köprü bir günde bitti.\" Bu metne en uygun başlık hangisidir?",
+    "choices": [
+      "Tembel Ayı",
+      "Nehirde Yüzmek",
+      "Kunduzun Evi",
+      "Birlikte Çalışan Hayvanlar"
+    ],
+    "answer": 3,
+    "explanation": "Metin, hayvanların iş birliği yaparak köprüyü bitirmesini anlatır."
+  },
+  {
+    "id": "tr-2-6-e33",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Hayvanlar toplanıp 'Nehre bir köprü yapalım.' dediler. Kunduz dalları getirdi, ayı taşları taşıdı.\" Bu metin için hangisi doğrudur?",
+    "choices": [
+      "Hayal ürünüdür, çünkü hayvanlar konuşmaz.",
+      "Gerçektir, çünkü nehirlerde köprü vardır.",
+      "Gerçektir, çünkü kunduzlar dal taşır.",
+      "Hayal ürünüdür, çünkü nehirler kurur."
+    ],
+    "answer": 0,
+    "explanation": "Metinde hayvanlar insanlar gibi konuşup karar verir. Bu gerçekte olmaz; metin hayal ürünüdür."
+  },
+  {
+    "id": "tr-2-6-e34",
+    "unit": "tr-2-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Annem çay demlerken bana 'Sakın ocağa yaklaşma!' dedi. Çünkü ocak çok sıcaktı.\" Annem neden ocağa yaklaşmamamı istedi?",
+    "choices": [
+      "Çay bittiği için",
+      "Mutfak dağınık olduğu için",
+      "Ocak çok sıcak olduğu için",
+      "Ocak bozuk olduğu için"
+    ],
+    "answer": 2,
+    "explanation": "Metnin son cümlesinde \"Çünkü ocak çok sıcaktı.\" denmektedir."
+  }
+]

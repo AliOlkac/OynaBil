@@ -32,7 +32,10 @@ const INVITE_REPEAT_MS = 3_000;
 export const INVITE_TTL_MS = 90_000;
 
 export type LivePlayer = { id: string; name: string; color: TeamColor; step: number };
-export type Invite = { room: string; game: LiveGameId; from: LivePlayer; at: number };
+/** `subject` ve `grade`: katılan, bu ders ve sınıfta daha önce gördüğü soruları kurana yollar. */
+export type Invite = { room: string; game: LiveGameId; from: LivePlayer; at: number; subject?: string; grade?: number };
+/** Katılanın yolladığı, son gördüğü soruların kimlikleri (en yeniden eskiye). */
+export const GUEST_SEEN_MAX = 400;
 /** Kuranın yolladığı maç: oyun, ders, sınıf, tohum, deste ve ayarlar. */
 export type LiveStart = { gameId: LiveGameId; subjectId: string; grade: number; config: RecordedConfig; host: LivePlayer };
 
@@ -191,7 +194,9 @@ export async function hostLive(
   friendId: string,
   me: LivePlayer,
   start: LiveStart,
-  handlers: { onJoined: (session: LiveSession, room: string) => void; onDeclined: (why: "ret" | "sure") => void },
+  handlers: { onJoined: (session: LiveSession, room: string, start: LiveStart) => void; onDeclined: (why: "ret" | "sure") => void },
+  /** Katılanın gördüğü sorularla desteyi yeniden kurar: iki oyuncu da görmediği sorularla başlar. */
+  adapt?: (guestSeen: string[]) => Promise<LiveStart>,
 ): Promise<Hosting | null> {
   const c = await online();
   if (!c) return null;
@@ -204,7 +209,7 @@ export async function hostLive(
     return null;
   }
   let done = false;
-  const invite: Invite = { room, game: start.gameId, from: me, at: Date.now() };
+  const invite: Invite = { room, game: start.gameId, from: me, at: Date.now(), subject: start.subjectId, grade: start.grade };
   const stopInvites = () => {
     window.clearInterval(repeat);
     window.clearTimeout(expiry);
@@ -222,17 +227,25 @@ export async function hostLive(
   say(box, "davet", invite);
 
   let session: LiveSession | null = null;
+  // Maç ilk katılışta bir kez kurulur; sonraki katılma istekleri aynı maçı alır.
+  let final: Promise<LiveStart> | null = null;
   ch.on("broadcast", { event: "katil" }, ({ payload }) => {
-    const guest = payload as LivePlayer;
+    const guest = payload as LivePlayer & { seen?: unknown };
     if (!guest?.name) return;
-    // Katılan her seferinde maçı yeniden alır (ilk `basla` kaybolmuş olabilir).
-    say(ch, "basla", start);
-    if (done) return;
-    done = true;
-    stopInvites();
-    session = new LiveSession(c, ch, true, { id: guest.id, name: String(guest.name).slice(0, 16), color: guest.color, step: Number(guest.step) || 0 });
-    sessions.set(room, session);
-    handlers.onJoined(session, room);
+    if (!final) {
+      const seen = Array.isArray(guest.seen) ? guest.seen.filter((x): x is string => typeof x === "string").slice(0, GUEST_SEEN_MAX) : [];
+      final = adapt ? adapt(seen).catch(() => start) : Promise.resolve(start);
+    }
+    void final.then((match) => {
+      // Katılan her seferinde maçı yeniden alır (ilk `basla` kaybolmuş olabilir).
+      say(ch, "basla", match);
+      if (done) return;
+      done = true;
+      stopInvites();
+      session = new LiveSession(c, ch, true, { id: guest.id, name: String(guest.name).slice(0, 16), color: guest.color, step: Number(guest.step) || 0 });
+      sessions.set(room, session);
+      handlers.onJoined(session, room, match);
+    });
   });
   ch.on("broadcast", { event: "ret" }, () => {
     if (done) return;
@@ -254,13 +267,14 @@ export async function hostLive(
 }
 
 /** Daveti kabul eder: odaya katılır, kurandan maçı bekler. */
-export async function joinLive(invite: Invite, me: LivePlayer): Promise<{ session: LiveSession; start: LiveStart } | null> {
+export async function joinLive(invite: Invite, me: LivePlayer, seen: string[] = []): Promise<{ session: LiveSession; start: LiveStart } | null> {
   const c = await online();
   if (!c) return null;
   const ch = await join(c, `oda:${invite.room}`);
   if (!ch) return null;
   const start = await new Promise<LiveStart | null>((resolve) => {
-    const knock = window.setInterval(() => say(ch, "katil", me), 1000);
+    const hello = { ...me, seen: seen.slice(0, GUEST_SEEN_MAX) };
+    const knock = window.setInterval(() => say(ch, "katil", hello), 1000);
     const timer = window.setTimeout(() => {
       window.clearInterval(knock);
       resolve(null);
@@ -270,7 +284,7 @@ export async function joinLive(invite: Invite, me: LivePlayer): Promise<{ sessio
       window.clearTimeout(timer);
       resolve(payload as LiveStart);
     });
-    say(ch, "katil", me);
+    say(ch, "katil", hello);
   });
   if (!start || !isLiveGame(start.gameId) || !start.config?.deckIds?.length) {
     void c.removeChannel(ch);

@@ -346,14 +346,17 @@ describe("Penaltı: kaleyi rakip oyuncu korur", () => {
     expect(saved.phase).toBe("result");
   });
 
-  it("süre dolunca kim seçtiyse onunla çekilir: seçmeyen kaleci ortada, vurmayan şutçu yavaşça ortaya", () => {
+  it("süre dolunca kim seçtiyse onunla çekilir: seçmeyen kaleci ortada, vurmayan şutçunun penaltısı kaçar", () => {
     const early = reduce(scoreKick(kickOff(), 0.1, 0.3), { type: "settle", now: KICK_WINDOW_MS - 1 });
     expect(early.phase).toBe("kick");
     const noKeeper = reduce(scoreKick(kickOff(), 0.1, 0.3), { type: "settle", now: KICK_WINDOW_MS });
     expect(noKeeper.kicks.at(-1)).toMatchObject({ keeper: "orta", result: "kurtardi" });
     expect(reduce(scoreKick(kickOff(), -0.7, 0.3), { type: "settle", now: KICK_WINDOW_MS }).kicks.at(-1)!.result).toBe("gol");
     const idle = reduce(reduce(kickOff(), { type: "dive", side: 1, third: "sag", now: 400 }), { type: "settle", now: KICK_WINDOW_MS });
-    expect(idle.kicks.at(-1)).toMatchObject({ keeper: "sag", third: "orta", result: "gol", power: IDLE_SHOT.power });
+    // Şut çekmeyen gol atamaz: top kalecinin atladığı köşeye yavaşça gider, kaleci tutar.
+    expect(idle.kicks.at(-1)).toMatchObject({ keeper: "sag", third: "sag", result: "kurtardi", idle: true, power: IDLE_SHOT.power });
+    const idleCentre = reduce(kickOff(), { type: "settle", now: KICK_WINDOW_MS });
+    expect(idleCentre.kicks.at(-1)).toMatchObject({ keeper: "orta", third: "orta", result: "kurtardi", idle: true });
     // Süre dolduktan sonra gelen seçim sayılmaz.
     const late = reduce(kickOff(), { type: "dive", side: 1, third: "sol", now: KICK_WINDOW_MS + 1 });
     expect(late.dive).toBeNull();

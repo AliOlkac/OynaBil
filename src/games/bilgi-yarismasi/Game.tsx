@@ -1,5 +1,6 @@
 "use client";
 
+import { useStageGuard } from "@/games/shared/guard";
 import { BOT_SIDE, botAnswerPlan, useBotAction, useSolo } from "../shared/solo";
 import confetti from "canvas-confetti";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
@@ -125,6 +126,8 @@ export default function BilgiYarismasi({ config, deck, onRestart, solo }: GamePr
     dispatch({ type: "steal-answer", option });
   });
   // Rakip bilemezse soru doğrudan oyuncuya geçer; "kim çalacak" adımı tek oyuncuda gereksizdir.
+  // Telefonda çalma hakkı oyuncudaysa ve seçmezse soru 15 sn sonra geçer (oyun beklemede kalmaz).
+  useStageGuard(botId !== null && s.phase === "steal" && s.stealTeam === s.teams[0].id && s.stealPicked === null, `cal-sure:${s.cursor}`, () => dispatch({ type: "skip-steal" }), 15_000);
   useBotAction(botId !== null && s.phase === "steal" && team.id === botId && s.stealTeam === null, `cal-oyuncu:${s.cursor}`, { delay: 700 }, () => {
     sfx.steal();
     dispatch({ type: "steal-team", teamId: s.teams[0].id });

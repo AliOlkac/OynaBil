@@ -1,0 +1,347 @@
+[
+  {
+    "id": "dkab-6-1-e01",
+    "unit": "dkab-6-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Peygamberlerin, peygamberliklerini kanıtlamak için Allah'ın izniyle gösterdikleri olağanüstü olaylara ne ad verilir?",
+    "choices": [
+      "Vahiy",
+      "Suhuf",
+      "Mucize",
+      "Tebliğ"
+    ],
+    "answer": 2,
+    "explanation": "Mucize, peygamberlerin Allah'ın izniyle gösterdiği, benzeri yapılamayan olağanüstü olaylardır."
+  },
+  {
+    "id": "dkab-6-1-e02",
+    "unit": "dkab-6-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an-ı Kerim'de \"Kur'an'ı biz indirdik, onu koruyacak olan da biziz.\" buyrulması neyi anlatır?",
+    "choices": [
+      "Kur'an'ın yalnızca bir kavme indiğini",
+      "Kur'an'ın kısa sürede indiğini",
+      "Kur'an'ın yazılmadığını",
+      "Kur'an'ın değiştirilmeden korunacağını"
+    ],
+    "answer": 3,
+    "explanation": "Hicr Suresi'ndeki bu ayet, Kur'an-ı Kerim'in Allah'ın koruması altında olduğunu bildirir."
+  },
+  {
+    "id": "dkab-6-3-e01",
+    "unit": "dkab-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Verilen sözü tutmaya ne ad verilir?",
+    "choices": [
+      "Gıybet",
+      "İsraf",
+      "Haset",
+      "Ahde vefa"
+    ],
+    "answer": 3,
+    "explanation": "Ahde vefa, verdiği söze sadık kalmaktır. Güvenilir insanın en önemli özelliklerindendir."
+  },
+  {
+    "id": "dkab-6-3-e02",
+    "unit": "dkab-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Farklı düşüncelere ve inançlara saygı göstermeye ne denir?",
+    "choices": [
+      "Kibir",
+      "Cimrilik",
+      "Hoşgörü",
+      "Bencillik"
+    ],
+    "answer": 2,
+    "explanation": "Hoşgörü, farklılıkları anlayışla karşılamak ve saygı göstermektir."
+  },
+  {
+    "id": "dkab-6-3-e03",
+    "unit": "dkab-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Satıcının malın kusurunu gizleyerek satması hangi kötü davranıştır?",
+    "choices": [
+      "Cömertlik",
+      "Hile",
+      "Tevazu",
+      "Hoşgörü"
+    ],
+    "answer": 1,
+    "explanation": "Hz. Muhammed (sav), \"Bizi aldatan bizden değildir.\" buyurarak alışverişte hileyi yasaklamıştır."
+  },
+  {
+    "id": "dkab-6-3-e04",
+    "unit": "dkab-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) münafığın özellikleri arasında hangi davranışı saymıştır?",
+    "choices": [
+      "Hasta ziyaret etmek",
+      "Söz verince sözünde durmamak",
+      "Misafir ağırlamak",
+      "Selamlaşmak"
+    ],
+    "answer": 1,
+    "explanation": "Hadiste münafığın özellikleri; konuşunca yalan söylemek, söz verince sözünde durmamak ve emanete hıyanet etmek olarak sayılır."
+  },
+  {
+    "id": "dkab-6-3-e05",
+    "unit": "dkab-6-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed'e (sav) göre gerçek güçlü kimdir?",
+    "choices": [
+      "Güreşte herkesi yenen",
+      "Öfkelendiğinde kendine hâkim olan",
+      "En çok mala sahip olan",
+      "En yüksek sesle konuşan"
+    ],
+    "answer": 1,
+    "explanation": "Peygamberimiz, gerçek güçlünün güreşte yenen değil, öfke anında kendine hâkim olan kişi olduğunu söylemiştir."
+  },
+  {
+    "id": "dkab-6-3-e06",
+    "unit": "dkab-6-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hucurat Suresi'nde yasaklanan davranış hangisidir?",
+    "choices": [
+      "Barıştırmak",
+      "Selamlaşmak",
+      "Birbirinin kusurlarını araştırmak",
+      "Yardımlaşmak"
+    ],
+    "answer": 2,
+    "explanation": "Hucurat Suresi'nde kötü zan, başkalarının kusurlarını araştırmak ve gıybet yasaklanır."
+  },
+  {
+    "id": "dkab-6-3-e07",
+    "unit": "dkab-6-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kendisine kötülük yapanı bağışlamaya ne denir?",
+    "choices": [
+      "Kin",
+      "İntikam",
+      "Haset",
+      "Affedicilik"
+    ],
+    "answer": 3,
+    "explanation": "Affetmek, öfkeyi yenip kırgınlığı geride bırakmaktır. Kur'an affedenleri över."
+  },
+  {
+    "id": "dkab-6-4-e01",
+    "unit": "dkab-6-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed (sav) Mekke'nin hangi kabilesine mensuptur?",
+    "choices": [
+      "Evs",
+      "Hazreç",
+      "Sakif",
+      "Kureyş"
+    ],
+    "answer": 3,
+    "explanation": "Hz. Muhammed (sav), Kureyş kabilesinin Haşimoğulları koluna mensuptur."
+  },
+  {
+    "id": "dkab-6-4-e02",
+    "unit": "dkab-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fil Olayı'nda Kâbe'yi yıkmak için ordusuyla Mekke'ye gelen Habeş valisi kimdir?",
+    "choices": [
+      "Ebu Cehil",
+      "Ebu Leheb",
+      "Ebu Süfyan",
+      "Ebrehe"
+    ],
+    "answer": 3,
+    "explanation": "Ebrehe, fillerle Kâbe'yi yıkmaya gelmiş ama başarılı olamamıştır. Olay Fil Suresi'nde anlatılır."
+  },
+  {
+    "id": "dkab-6-4-e03",
+    "unit": "dkab-6-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed (sav) çocukken amcası Ebu Talip ile ticaret kervanına katılarak nereye gitmiştir?",
+    "choices": [
+      "Mısır",
+      "Yemen",
+      "Şam",
+      "Irak"
+    ],
+    "answer": 2,
+    "explanation": "Peygamberimiz çocukken amcasıyla Şam'a ticaret yolculuğuna çıkmış, yolda Rahip Bahira ile karşılaşmıştır."
+  },
+  {
+    "id": "dkab-6-4-e04",
+    "unit": "dkab-6-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Cahiliye Dönemi'nde şiir yarışmalarının yapıldığı ünlü panayır hangisidir?",
+    "choices": [
+      "Bedir",
+      "Uhud",
+      "Hendek",
+      "Ukaz"
+    ],
+    "answer": 3,
+    "explanation": "Ukaz Panayırı'nda alışverişin yanında şiir yarışmaları da düzenlenirdi."
+  },
+  {
+    "id": "dkab-6-5-e01",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ramazan'da sahur vaktini haber vermek için sokaklarda davul çalanlara ne denir?",
+    "choices": [
+      "Müezzin",
+      "Hattat",
+      "Mevlithan",
+      "Ramazan davulcusu"
+    ],
+    "answer": 3,
+    "explanation": "Ramazan davulcuları sahura kaldırmak için davul çalar. Bu, kültürümüzün eski geleneklerindendir."
+  },
+  {
+    "id": "dkab-6-5-e02",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Allah ve Peygamber sevgisini anlatan, ezgiyle okunan dinî şiirlere ne ad verilir?",
+    "choices": [
+      "Mani",
+      "İlahi",
+      "Ninni",
+      "Tekerleme"
+    ],
+    "answer": 1,
+    "explanation": "İlahiler, dinî duyguları anlatan ve makamla okunan şiirlerdir."
+  },
+  {
+    "id": "dkab-6-5-e03",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mesnevi adlı eseriyle tanınan ve Konya'da yaşamış mutasavvıf kimdir?",
+    "choices": [
+      "Mevlana Celaleddin Rumi",
+      "Hacı Bektaş-ı Veli",
+      "Ahmed Yesevi",
+      "Yunus Emre"
+    ],
+    "answer": 0,
+    "explanation": "Mevlana'nın Mesnevi'si, sevgi ve hoşgörüyü anlatan ünlü bir eserdir."
+  },
+  {
+    "id": "dkab-6-5-e04",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"Eline, diline, beline sahip ol.\" öğüdüyle tanınan Anadolu ereni kimdir?",
+    "choices": [
+      "Mevlana",
+      "Yunus Emre",
+      "Hacı Bektaş-ı Veli",
+      "Süleyman Çelebi"
+    ],
+    "answer": 2,
+    "explanation": "Hacı Bektaş-ı Veli bu öğüdüyle insanları dürüst, edepli ve iffetli olmaya çağırmıştır."
+  },
+  {
+    "id": "dkab-6-5-e05",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Divan-ı Hikmet adlı eseriyle tanınan Türk mutasavvıfı kimdir?",
+    "choices": [
+      "Ahmed Yesevi",
+      "Mevlana",
+      "Hacı Bayram-ı Veli",
+      "Süleyman Çelebi"
+    ],
+    "answer": 0,
+    "explanation": "Ahmed Yesevi, hikmet adı verilen şiirleriyle İslam'ı Türkler arasında sevdirmiştir."
+  },
+  {
+    "id": "dkab-6-5-e06",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kandil gecelerinde fırınlarda satılan susamlı halka çöreğe ne denir?",
+    "choices": [
+      "Bayram çöreği",
+      "Ramazan pidesi",
+      "Aşure",
+      "Kandil simidi"
+    ],
+    "answer": 3,
+    "explanation": "Kandil simidi, kandil gecelerinde komşularla paylaşılan geleneksel bir yiyecektir."
+  },
+  {
+    "id": "dkab-6-5-e07",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yeni doğan bebeğe ad konulurken kulağına ne okunması gelenekleşmiştir?",
+    "choices": [
+      "Mevlit",
+      "Ezan",
+      "Hutbe",
+      "Kaside"
+    ],
+    "answer": 1,
+    "explanation": "Kültürümüzde yeni doğan bebeğin kulağına ezan okunarak ad verilir."
+  },
+  {
+    "id": "dkab-6-5-e08",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mevlevilikte zikir amacıyla dönerek yapılan törene ne denir?",
+    "choices": [
+      "Hutbe",
+      "Sema",
+      "Mahya",
+      "Tezhip"
+    ],
+    "answer": 1,
+    "explanation": "Mevlevi sema töreni UNESCO'nun somut olmayan kültürel miras listesindedir."
+  },
+  {
+    "id": "dkab-6-5-e09",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kitap sayfalarını süsleyen küçük ve ayrıntılı resim sanatına ne ad verilir?",
+    "choices": [
+      "Ebru",
+      "Hat",
+      "Minyatür",
+      "Çini"
+    ],
+    "answer": 2,
+    "explanation": "Minyatür, el yazması kitaplardaki olayları anlatan küçük ve ayrıntılı resimlerdir."
+  },
+  {
+    "id": "dkab-6-5-e10",
+    "unit": "dkab-6-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ankara'da yaşamış ve adını taşıyan caminin yanında türbesi bulunan Türk mutasavvıfı kimdir?",
+    "choices": [
+      "Mevlana",
+      "Ahmed Yesevi",
+      "Hacı Bektaş-ı Veli",
+      "Hacı Bayram-ı Veli"
+    ],
+    "answer": 3,
+    "explanation": "Hacı Bayram-ı Veli, Ankara'da yaşamış; camisi ve türbesi Ulus'tadır."
+  }
+]

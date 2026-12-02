@@ -1,0 +1,2792 @@
+[
+  {
+    "id": "fen-7-1-e01",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Uzaya fırlatılan ilk yapay uydu hangisidir?",
+    "choices": [
+      "Sputnik 1",
+      "Apollo 11",
+      "Hubble",
+      "Türksat 1A"
+    ],
+    "answer": 0,
+    "explanation": "Sputnik 1, 1957 yılında Sovyetler Birliği tarafından fırlatılan ilk yapay uydudur. Uzay çağı bu olayla başlamıştır."
+  },
+  {
+    "id": "fen-7-1-e02",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Uzaya çıkan ilk insan kimdir?",
+    "choices": [
+      "Neil Armstrong",
+      "Galileo Galilei",
+      "Yuri Gagarin",
+      "Alper Gezeravcı"
+    ],
+    "answer": 2,
+    "explanation": "Yuri Gagarin, 1961 yılında Vostok 1 uzay aracıyla Dünya çevresinde dolanarak uzaya çıkan ilk insan olmuştur."
+  },
+  {
+    "id": "fen-7-1-e03",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Uzaya giden ilk Türk astronot kimdir?",
+    "choices": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Alper Gezeravcı",
+      "Cahit Arf"
+    ],
+    "answer": 2,
+    "explanation": "Alper Gezeravcı, Ocak 2024'te Uluslararası Uzay İstasyonu'na giderek uzaya çıkan ilk Türk astronot olmuştur."
+  },
+  {
+    "id": "fen-7-1-e04",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Türkiye'nin uzay çalışmalarını yürütmek amacıyla 2018 yılında kurulan kurum hangisidir?",
+    "choices": [
+      "Türk Hava Kurumu",
+      "Meteoroloji Genel Müdürlüğü",
+      "Türk Standartları Enstitüsü",
+      "Türkiye Uzay Ajansı"
+    ],
+    "answer": 3,
+    "explanation": "Türkiye Uzay Ajansı (TUA) 2018 yılında kurulmuştur. Ülkemizin uzay programını ve uzay teknolojisi çalışmalarını yürütür."
+  },
+  {
+    "id": "fen-7-1-e05",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gökyüzünü incelemek için teleskobu ilk kez kullanan ve Jüpiter'in dört uydusunu keşfeden bilim insanı kimdir?",
+    "choices": [
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Albert Einstein",
+      "Uluğ Bey"
+    ],
+    "answer": 1,
+    "explanation": "Galileo, 1609-1610 yıllarında teleskobu gökyüzüne çevirmiş; Ay'daki kraterleri ve Jüpiter'in dört büyük uydusunu gözlemlemiştir."
+  },
+  {
+    "id": "fen-7-1-e06",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mercekler kullanarak ışığı kıran ve görüntü oluşturan teleskop türü hangisidir?",
+    "choices": [
+      "Aynalı (yansıtıcı) teleskop",
+      "Radyo teleskop",
+      "Uzay sondası",
+      "Mercekli (kırıcı) teleskop"
+    ],
+    "answer": 3,
+    "explanation": "Mercekli teleskoplarda ışık merceklerden geçerken kırılır ve görüntü oluşur. Aynalı teleskoplar ise ışığı aynalarla toplar."
+  },
+  {
+    "id": "fen-7-1-e07",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gök cisimlerinden gelen ve gözle görülemeyen radyo dalgalarını algılayan teleskop türü hangisidir?",
+    "choices": [
+      "Mercekli teleskop",
+      "Aynalı teleskop",
+      "Radyo teleskop",
+      "Dürbün"
+    ],
+    "answer": 2,
+    "explanation": "Radyo teleskoplar büyük çanak antenlerle gök cisimlerinden gelen radyo dalgalarını toplar. Bulutlu havada ve gündüz de çalışabilir."
+  },
+  {
+    "id": "fen-7-1-e08",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Uzay teleskoplarının yeryüzündeki teleskoplara göre üstünlüğü nedir?",
+    "choices": [
+      "Daha ucuza yapılmaları",
+      "Onarımlarının kolay olması",
+      "Atmosferin olumsuz etkilerinden etkilenmemeleri",
+      "Gök cisimlerine daha yakın olmaları"
+    ],
+    "answer": 2,
+    "explanation": "Uzaydaki teleskoplar atmosferin ışığı bozan, soğuran etkilerinden ve hava koşullarından etkilenmez; bu yüzden daha net görüntü elde eder."
+  },
+  {
+    "id": "fen-7-1-e09",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1990 yılında Dünya yörüngesine yerleştirilen ünlü uzay teleskobu hangisidir?",
+    "choices": [
+      "James Webb Uzay Teleskobu",
+      "Sputnik 1",
+      "Hubble Uzay Teleskobu",
+      "Uluslararası Uzay İstasyonu"
+    ],
+    "answer": 2,
+    "explanation": "Hubble Uzay Teleskobu 1990 yılında fırlatılmıştır. Çektiği görüntülerle evren hakkındaki bilgilerimize büyük katkı sağlamıştır."
+  },
+  {
+    "id": "fen-7-1-e10",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Birçok ülkenin ortaklığıyla Dünya yörüngesinde kurulan ve astronotların aylarca kalarak deney yaptığı yapı hangisidir?",
+    "choices": [
+      "Uluslararası Uzay İstasyonu",
+      "Hubble Uzay Teleskobu",
+      "Türksat 5A",
+      "Apollo 11"
+    ],
+    "answer": 0,
+    "explanation": "Uluslararası Uzay İstasyonu Dünya yörüngesinde dolanan bir araştırma merkezidir. Astronotlar burada aylarca kalıp deneyler yapar."
+  },
+  {
+    "id": "fen-7-1-e11",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnsan taşımayan, gezegen ve diğer gök cisimlerini incelemek için uzaya gönderilen araçlara ne ad verilir?",
+    "choices": [
+      "Uzay mekiği",
+      "Uzay istasyonu",
+      "Uzay sondası",
+      "Gözlemevi"
+    ],
+    "answer": 2,
+    "explanation": "Uzay sondaları insansız araçlardır. Voyager gibi sondalar gezegenlerin yakınından geçerek fotoğraf ve veri gönderir."
+  },
+  {
+    "id": "fen-7-1-e12",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tekrar tekrar kullanılabilecek şekilde tasarlanan, astronot ve yük taşıyan uzay aracına ne ad verilir?",
+    "choices": [
+      "Uzay sondası",
+      "Uzay mekiği",
+      "Yapay uydu",
+      "Radyo teleskop"
+    ],
+    "answer": 1,
+    "explanation": "Uzay mekikleri uzaya gidip uçak gibi piste inebilen, tekrar kullanılabilen araçlardır. Astronot ve uydu taşımak için kullanılmıştır."
+  },
+  {
+    "id": "fen-7-1-e13",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yapay uydular aşağıdakilerden hangisinde kullanılmaz?",
+    "choices": [
+      "Hava durumunu tahmin etmede",
+      "Haberleşmede",
+      "Konum belirlemede (GPS)",
+      "Toprağı sürmede"
+    ],
+    "answer": 3,
+    "explanation": "Yapay uydular haberleşme, televizyon yayını, hava tahmini, konum belirleme ve haritalama gibi alanlarda kullanılır."
+  },
+  {
+    "id": "fen-7-1-e14",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'de üretilen ilk haberleşme uydusu olan ve 2024 yılında fırlatılan uydu hangisidir?",
+    "choices": [
+      "Türksat 1A",
+      "Türksat 6A",
+      "Sputnik 1",
+      "Hubble"
+    ],
+    "answer": 1,
+    "explanation": "Türksat 6A, büyük ölçüde yerli imkânlarla tasarlanıp üretilen ilk Türk haberleşme uydusudur ve 2024 yılında uzaya fırlatılmıştır."
+  },
+  {
+    "id": "fen-7-1-e15",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kendi ışığını ve ısısını üreten, büyük kütleli gaz kürelerine ne ad verilir?",
+    "choices": [
+      "Gezegen",
+      "Uydu",
+      "Asteroit",
+      "Yıldız"
+    ],
+    "answer": 3,
+    "explanation": "Yıldızlar, merkezlerindeki tepkimelerle ışık ve ısı üreten dev gaz kütleleridir. Güneş de bir yıldızdır."
+  },
+  {
+    "id": "fen-7-1-e16",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'ya en yakın yıldız hangisidir?",
+    "choices": [
+      "Güneş",
+      "Kutup Yıldızı",
+      "Proxima Centauri",
+      "Sirius"
+    ],
+    "answer": 0,
+    "explanation": "Dünya'ya en yakın yıldız Güneş'tir. Güneş'ten sonra en yakın yıldız yaklaşık 4,2 ışık yılı uzaklıktaki Proxima Centauri'dir."
+  },
+  {
+    "id": "fen-7-1-e17",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gökyüzünde belirli bir şekle benzetilen yıldız gruplarına ne ad verilir?",
+    "choices": [
+      "Galaksi",
+      "Takımyıldız",
+      "Bulutsu",
+      "Gezegen"
+    ],
+    "answer": 1,
+    "explanation": "Gökyüzünde birbirine yakın görünen yıldızların hayal gücüyle bir şekle benzetilmesiyle oluşturulan gruplara takımyıldız denir."
+  },
+  {
+    "id": "fen-7-1-e18",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yön bulmada kullanılan Kutup Yıldızı hangi takımyıldızda yer alır?",
+    "choices": [
+      "Büyükayı",
+      "Avcı",
+      "Küçükayı",
+      "Kraliçe"
+    ],
+    "answer": 2,
+    "explanation": "Kutup Yıldızı, Küçükayı takımyıldızının kuyruk ucundaki yıldızdır ve Kuzey Yarım Küre'de kuzey yönünü gösterir."
+  },
+  {
+    "id": "fen-7-1-e19",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yüzey sıcaklığı en yüksek olan yıldızlar hangi renkte görünür?",
+    "choices": [
+      "Kırmızı",
+      "Turuncu",
+      "Sarı",
+      "Mavi"
+    ],
+    "answer": 3,
+    "explanation": "Yıldızlarda sıcaklık arttıkça renk kırmızıdan turuncu, sarı, beyaz ve maviye doğru değişir. En sıcak yıldızlar mavidir."
+  },
+  {
+    "id": "fen-7-1-e20",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Milyarlarca yıldız, gaz ve tozdan oluşan dev yapılara ne ad verilir?",
+    "choices": [
+      "Galaksi",
+      "Takımyıldız",
+      "Güneş sistemi",
+      "Bulutsu"
+    ],
+    "answer": 0,
+    "explanation": "Galaksiler milyarlarca yıldız, gezegen, gaz ve tozun kütle çekimiyle bir arada bulunduğu dev sistemlerdir."
+  },
+  {
+    "id": "fen-7-1-e21",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Samanyolu Galaksisi biçim bakımından hangi galaksi türüne girer?",
+    "choices": [
+      "Eliptik galaksi",
+      "Düzensiz galaksi",
+      "Küresel galaksi",
+      "Sarmal galaksi"
+    ],
+    "answer": 3,
+    "explanation": "Samanyolu, merkezden dışa doğru kıvrılan kolları olan sarmal bir galaksidir. Güneş sistemi bu kollardan birinde yer alır."
+  },
+  {
+    "id": "fen-7-1-e22",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Var olan bütün madde, enerji, gök cisimleri ve boşluğun oluşturduğu bütüne ne ad verilir?",
+    "choices": [
+      "Evren",
+      "Galaksi",
+      "Güneş sistemi",
+      "Takımyıldız"
+    ],
+    "answer": 0,
+    "explanation": "Evren; galaksiler, yıldızlar, gezegenler, madde ve enerji dahil var olan her şeyi kapsar."
+  },
+  {
+    "id": "fen-7-1-e23",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Işık yılı neyi ifade eder?",
+    "choices": [
+      "Işığın bir yılda yaydığı enerjiyi",
+      "Bir yıldızın yaşını",
+      "Dünya'nın Güneş çevresindeki bir turunu",
+      "Işığın bir yılda aldığı yolu"
+    ],
+    "answer": 3,
+    "explanation": "Işık yılı bir uzaklık birimidir: ışığın boşlukta bir yılda aldığı yol, yaklaşık 9,5 trilyon kilometredir."
+  },
+  {
+    "id": "fen-7-1-e24",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Güneş'ten çıkan ışık Dünya'ya yaklaşık ne kadar sürede ulaşır?",
+    "choices": [
+      "8 dakikada",
+      "8 saniyede",
+      "8 saatte",
+      "8 günde"
+    ],
+    "answer": 0,
+    "explanation": "Güneş Dünya'dan yaklaşık 150 milyon km uzaktadır. Saniyede yaklaşık 300 000 km yol alan ışık bu uzaklığı yaklaşık 8 dakikada alır."
+  },
+  {
+    "id": "fen-7-1-e25",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atmosfere giren ve sürtünmeyle yanarak gökyüzünde parlak bir iz bırakan gök taşı parçalarına ne ad verilir?",
+    "choices": [
+      "Kuyruklu yıldız",
+      "Meteor",
+      "Asteroit",
+      "Takımyıldız"
+    ],
+    "answer": 1,
+    "explanation": "Uzaydan atmosfere giren küçük parçalar havayla sürtünerek ısınır ve yanar. Gökyüzünde görülen bu parlak ize meteor (halk arasında yıldız kayması) denir."
+  },
+  {
+    "id": "fen-7-1-e26",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Atmosferde tamamen yanmadan yeryüzüne ulaşan gök taşı parçalarına ne ad verilir?",
+    "choices": [
+      "Meteor",
+      "Kuyruklu yıldız",
+      "Meteorit",
+      "Bulutsu"
+    ],
+    "answer": 2,
+    "explanation": "Atmosferde tamamen yanmayıp yere düşen parçalara meteorit (göktaşı) denir. Büyük meteoritler çarptığı yerde krater oluşturabilir."
+  },
+  {
+    "id": "fen-7-1-e27",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Buz, toz ve gazdan oluşan, Güneş'e yaklaştıkça parlak bir kuyruk oluşturan gök cismi hangisidir?",
+    "choices": [
+      "Kuyruklu yıldız",
+      "Meteorit",
+      "Asteroit",
+      "Yapay uydu"
+    ],
+    "answer": 0,
+    "explanation": "Kuyruklu yıldızlar Güneş'e yaklaştıkça ısınır; buzları buharlaşır ve Güneş'in ters yönünde uzanan parlak bir kuyruk oluşur."
+  },
+  {
+    "id": "fen-7-1-e28",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İlk kez uzay araştırmaları için geliştirilip sonra günlük hayatta kullanılmaya başlanan teknolojiye örnek hangisidir?",
+    "choices": [
+      "Tekerlek",
+      "Hafızalı köpük yatak",
+      "Pusula",
+      "Mum"
+    ],
+    "answer": 1,
+    "explanation": "Hafızalı köpük, astronot koltukları için geliştirilmiş ve sonradan yatak ve yastıklarda kullanılmıştır. Tekerlek, pusula ve mum çok daha eski buluşlardır."
+  },
+  {
+    "id": "fen-7-1-e29",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Uzay kirliliğini azaltmaya yönelik uygun çözüm hangisidir?",
+    "choices": [
+      "Daha çok roket fırlatmak",
+      "Bozulan uyduları yörüngede bırakmak",
+      "Görevi biten uyduları atmosfere sokarak yakmak",
+      "Uyduları parçalayarak küçültmek"
+    ],
+    "answer": 2,
+    "explanation": "Görevini tamamlayan uyduların kontrollü olarak atmosfere sokulup yanması uzay çöpünü azaltır. Parçalamak ise çöp sayısını artırır."
+  },
+  {
+    "id": "fen-7-1-e30",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'nin en büyük çaplı teleskobunun bulunduğu Doğu Anadolu Gözlemevi hangi ilimizdedir?",
+    "choices": [
+      "Antalya",
+      "Erzurum",
+      "Ankara",
+      "İzmir"
+    ],
+    "answer": 1,
+    "explanation": "Doğu Anadolu Gözlemevi Erzurum'da, Karakaya Tepeleri'nde kurulmuştur. Yüksek rakımı ve temiz havası gözlem için uygundur. TÜBİTAK Ulusal Gözlemevi ise Antalya'dadır."
+  },
+  {
+    "id": "fen-7-1-e31",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çekim kuvveti çok büyük olduğu için ışığın bile kaçamadığı uzay bölgesine ne ad verilir?",
+    "choices": [
+      "Bulutsu",
+      "Galaksi",
+      "Kara delik",
+      "Takımyıldız"
+    ],
+    "answer": 2,
+    "explanation": "Kara delikler, çok büyük kütlenin çok küçük bir alanda toplandığı bölgelerdir. Çekimleri o kadar güçlüdür ki ışık bile kaçamaz; bu yüzden doğrudan görülemezler."
+  },
+  {
+    "id": "fen-7-1-e32",
+    "unit": "fen-7-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnsanlı ilk Ay yolculuğunu gerçekleştiren 1969 yılındaki uzay görevi hangisidir?",
+    "choices": [
+      "Apollo 11",
+      "Sputnik 1",
+      "Vostok 1",
+      "Voyager 1"
+    ],
+    "answer": 0,
+    "explanation": "Apollo 11 göreviyle 1969 yılında Neil Armstrong ve Buzz Aldrin Ay'a ayak basan ilk insanlar olmuştur."
+  },
+  {
+    "id": "fen-7-2-e01",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir cismin kütlesi için hangisi doğrudur?",
+    "choices": [
+      "Gezegenden gezegene değişir",
+      "Dinamometreyle ölçülür",
+      "Bulunduğu yere göre değişmez",
+      "Birimi newtondur"
+    ],
+    "answer": 2,
+    "explanation": "Kütle, cismin madde miktarıdır ve her yerde aynıdır. Eşit kollu teraziyle ölçülür, birimi kilogramdır."
+  },
+  {
+    "id": "fen-7-2-e02",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ağırlığın birimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kilogram",
+      "Newton",
+      "Joule",
+      "Metre"
+    ],
+    "answer": 1,
+    "explanation": "Ağırlık, bir cisme etki eden yer çekimi kuvvetidir. Kuvvet olduğu için birimi newtondur (N)."
+  },
+  {
+    "id": "fen-7-2-e03",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya'da kütlesi 60 kg olan bir astronotun Ay'daki kütlesi kaç kg'dır?",
+    "choices": [
+      "10 kg",
+      "360 kg",
+      "60 kg",
+      "0 kg"
+    ],
+    "answer": 2,
+    "explanation": "Kütle madde miktarıdır ve bulunulan yere göre değişmez. Astronotun kütlesi Ay'da da 60 kg'dır; değişen ağırlığıdır."
+  },
+  {
+    "id": "fen-7-2-e04",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ay'ın çekim kuvveti Dünya'nınkinin yaklaşık altıda biridir. Dünya'da ağırlığı 600 N olan astronotun Ay'daki ağırlığı yaklaşık kaç N'dir?",
+    "choices": [
+      "600 N",
+      "3600 N",
+      "100 N",
+      "0 N"
+    ],
+    "answer": 2,
+    "explanation": "Ağırlık, çekim kuvvetine bağlıdır. Ay'da çekim altıda bir olduğu için ağırlık 600 ÷ 6 = 100 N olur."
+  },
+  {
+    "id": "fen-7-2-e05",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı cismin ağırlığı ekvatorda ve kutuplarda ölçülürse hangisi doğrudur?",
+    "choices": [
+      "Ekvatorda daha büyüktür",
+      "İkisi eşittir",
+      "Kutuplarda sıfırdır",
+      "Kutuplarda daha büyüktür"
+    ],
+    "answer": 3,
+    "explanation": "Dünya kutuplardan basık olduğu için kutuplar merkeze daha yakındır ve çekim kuvveti daha büyüktür. Bu yüzden ağırlık kutuplarda biraz daha büyüktür."
+  },
+  {
+    "id": "fen-7-2-e06",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kinetik enerji hangi iki niceliğe bağlıdır?",
+    "choices": [
+      "Kütle ve yükseklik",
+      "Kütle ve sürat",
+      "Sürat ve yükseklik",
+      "Hacim ve sıcaklık"
+    ],
+    "answer": 1,
+    "explanation": "Hareket eden cismin kinetik enerjisi kütlesi ve sürati arttıkça artar. Yükseklik ise potansiyel enerjiyi etkiler."
+  },
+  {
+    "id": "fen-7-2-e07",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aynı yükseklikteki rafta duran 2 kg ve 5 kg kütleli iki kitaptan hangisinin çekim potansiyel enerjisi daha büyüktür?",
+    "choices": [
+      "2 kg olanın",
+      "5 kg olanın",
+      "İkisininki eşittir",
+      "İkisinin de enerjisi yoktur"
+    ],
+    "answer": 1,
+    "explanation": "Çekim potansiyel enerjisi ağırlık ve yükseklikle artar. Yükseklik eşitken kütlesi, dolayısıyla ağırlığı büyük olan 5 kg'lık kitabın enerjisi daha büyüktür."
+  },
+  {
+    "id": "fen-7-2-e08",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fen anlamında iş yapılabilmesi için hangi iki koşul gereklidir?",
+    "choices": [
+      "Kuvvet uygulanması ve cismin kuvvet doğrultusunda yol alması",
+      "Kuvvet uygulanması ve kişinin yorulması",
+      "Cismin ağır olması ve uzun süre beklenmesi",
+      "Cismin hareket etmesi ve ısınması"
+    ],
+    "answer": 0,
+    "explanation": "Fen anlamında iş için cisme kuvvet uygulanmalı ve cisim bu kuvvet doğrultusunda yol almalıdır. Yorulmak tek başına iş yapıldığını göstermez."
+  },
+  {
+    "id": "fen-7-2-e09",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elinde çantayla yatay yolda sabit süratle yürüyen öğrencinin çantayı taşırken uyguladığı kuvvet fen anlamında iş yapar mı?",
+    "choices": [
+      "Yapmaz; kuvvet ile hareket yönü diktir",
+      "Yapar; çanta ağır olduğu için öğrenci yorulur",
+      "Yapar; çanta yatay yönde yol almıştır",
+      "Yapmaz; çantanın kütlesi çok küçüktür"
+    ],
+    "answer": 0,
+    "explanation": "Öğrenci çantayı yukarı yönde kuvvetle tutar, çanta ise yatay yönde hareket eder. Kuvvet doğrultusunda yol alınmadığı için bu kuvvet iş yapmaz."
+  },
+  {
+    "id": "fen-7-2-e10",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İş yapabilme yeteneğine ne ad verilir?",
+    "choices": [
+      "Enerji",
+      "Kuvvet",
+      "Sürat",
+      "Ağırlık"
+    ],
+    "answer": 0,
+    "explanation": "Enerji, iş yapabilme yeteneğidir. Enerjisi olan bir cisim başka bir cisme kuvvet uygulayıp onu hareket ettirebilir."
+  },
+  {
+    "id": "fen-7-2-e11",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürtünme kuvveti hareket eden cismin enerjisinin bir kısmını hangi enerjiye dönüştürür?",
+    "choices": [
+      "Kimyasal enerji",
+      "Isı enerjisi",
+      "Nükleer enerji",
+      "Çekim potansiyel enerjisi"
+    ],
+    "answer": 1,
+    "explanation": "Sürtünen yüzeyler ısınır. Sürtünme, hareket enerjisinin bir kısmını ısı enerjisine dönüştürür; ellerimizi ovuşturunca ısınması buna örnektir."
+  },
+  {
+    "id": "fen-7-2-e12",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sürtünme kuvvetinin yönü için hangisi doğrudur?",
+    "choices": [
+      "Hareketle aynı yöndedir",
+      "Harekete dik yöndedir",
+      "Her zaman yukarı doğrudur",
+      "Harekete zıt yöndedir"
+    ],
+    "answer": 3,
+    "explanation": "Sürtünme kuvveti, cismin hareketine ya da hareket etme eğilimine karşı, yani hareketin tersi yönünde etki eder."
+  },
+  {
+    "id": "fen-7-2-e13",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürtünme kuvvetinin yararlı olduğu durum hangisidir?",
+    "choices": [
+      "Makine parçalarının aşınması",
+      "Yürürken ayağımızın kaymaması",
+      "Araba lastiklerinin yıpranması",
+      "Ayakkabı tabanlarının aşınması"
+    ],
+    "answer": 1,
+    "explanation": "Sürtünme sayesinde ayağımız yere tutunur ve kaymadan yürüyebiliriz. Aşınma ve yıpranma ise sürtünmenin zararlarıdır."
+  },
+  {
+    "id": "fen-7-2-e14",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerin hangisinde sürtünme kuvvetinin azaltılması amaçlanmıştır?",
+    "choices": [
+      "Makine parçalarının yağlanması",
+      "Kışın lastiklere zincir takılması",
+      "Merdivenlere kaydırmaz bant yapıştırılması",
+      "Ayakkabı tabanlarının tırtıklı yapılması"
+    ],
+    "answer": 0,
+    "explanation": "Yağ, yüzeyler arasında ince bir tabaka oluşturarak sürtünmeyi azaltır. Diğer uygulamalar sürtünmeyi artırarak kaymayı önler."
+  },
+  {
+    "id": "fen-7-2-e15",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pürüzlü bir zeminde yuvarlanan top bir süre sonra duruyor. Topun kinetik enerjisi için hangisi doğrudur?",
+    "choices": [
+      "Yok olmuştur",
+      "Çekim potansiyel enerjisine dönüşmüştür",
+      "Sürtünmeyle büyük ölçüde ısı enerjisine dönüşmüştür",
+      "Topun içinde aynen depolanmıştır"
+    ],
+    "answer": 2,
+    "explanation": "Enerji yoktan var edilemez, var olan enerji yok edilemez. Topun kinetik enerjisi sürtünme nedeniyle zemin ve topta ısı enerjisine dönüşür."
+  },
+  {
+    "id": "fen-7-2-e16",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sürtünmenin önemsiz olduğu bir ortamda serbest bırakılan cismin yere çarpmadan hemen önceki kinetik enerjisi, başlangıçtaki çekim potansiyel enerjisine göre nasıldır?",
+    "choices": [
+      "Eşittir",
+      "Yarısıdır",
+      "İki katıdır",
+      "Sıfırdır"
+    ],
+    "answer": 0,
+    "explanation": "Sürtünme yoksa mekanik enerji korunur. Cisim düşerken potansiyel enerjisinin tamamı kinetik enerjiye dönüşür."
+  },
+  {
+    "id": "fen-7-2-e17",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Salıncakta sallanan bir çocuğun en alt noktadan geçerken hangi enerjisi en büyüktür?",
+    "choices": [
+      "Kinetik enerjisi",
+      "Çekim potansiyel enerjisi",
+      "Esneklik potansiyel enerjisi",
+      "Kimyasal enerjisi"
+    ],
+    "answer": 0,
+    "explanation": "Salıncak en alt noktada en süratli hâldedir; bu yüzden kinetik enerjisi en büyük, çekim potansiyel enerjisi en küçüktür."
+  },
+  {
+    "id": "fen-7-2-e18",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yukarı doğru atılan bir top çıkabildiği en yüksek noktada bir an duruyor. Bu anda topun enerjisi için hangisi doğrudur?",
+    "choices": [
+      "Kinetik enerjisi en büyük, potansiyel enerjisi sıfırdır",
+      "Kinetik ve potansiyel enerjileri eşittir",
+      "Kinetik enerjisi sıfır, potansiyel enerjisi en büyüktür",
+      "İki enerjisi de sıfırdır"
+    ],
+    "answer": 2,
+    "explanation": "En yüksek noktada top bir an durduğu için kinetik enerjisi sıfırdır. Yükseklik en fazla olduğundan çekim potansiyel enerjisi en büyüktür."
+  },
+  {
+    "id": "fen-7-2-e19",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Barajda yüksekte biriktirilen su hangi enerjiye sahiptir?",
+    "choices": [
+      "Esneklik potansiyel enerjisi",
+      "Ses enerjisi",
+      "Çekim potansiyel enerjisi",
+      "Işık enerjisi"
+    ],
+    "answer": 2,
+    "explanation": "Yerden yüksekte bulunan cisimler çekim potansiyel enerjisine sahiptir. Barajdaki su aşağı akarken bu enerji kinetik enerjiye dönüşür."
+  },
+  {
+    "id": "fen-7-2-e20",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gerilen yay bırakılıp ok fırlatıldığında hangi enerji dönüşümü gerçekleşir?",
+    "choices": [
+      "Esneklik potansiyel enerjisi → kinetik enerji",
+      "Kinetik enerji → esneklik potansiyel enerjisi",
+      "Çekim potansiyel enerjisi → ısı enerjisi",
+      "Kimyasal enerji → çekim potansiyel enerjisi"
+    ],
+    "answer": 0,
+    "explanation": "Gerilen yayda esneklik potansiyel enerjisi depolanır. Yay bırakılınca bu enerji oka aktarılır ve okun kinetik enerjisine dönüşür."
+  },
+  {
+    "id": "fen-7-2-e21",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir işçi bir kutuyu kuvvet doğrultusunda 3 m iterek 150 J iş yapıyor. İşçinin uyguladığı kuvvet kaç N'dir?",
+    "choices": [
+      "450 N",
+      "50 N",
+      "153 N",
+      "147 N"
+    ],
+    "answer": 1,
+    "explanation": "İş = kuvvet × yol olduğundan kuvvet = iş ÷ yol = 150 ÷ 3 = 50 N."
+  },
+  {
+    "id": "fen-7-2-e22",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir yay daha fazla sıkıştırılırsa depoladığı esneklik potansiyel enerjisi nasıl değişir?",
+    "choices": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Sıfır olur"
+    ],
+    "answer": 1,
+    "explanation": "Yay ne kadar çok sıkıştırılır ya da gerilirse içinde depolanan esneklik potansiyel enerjisi o kadar artar."
+  },
+  {
+    "id": "fen-7-2-e23",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Paraşütlerin geniş yüzeyli yapılmasının amacı nedir?",
+    "choices": [
+      "Hava direncini azaltmak",
+      "Hava direncini artırmak",
+      "Ağırlığı artırmak",
+      "Kütleyi azaltmak"
+    ],
+    "answer": 1,
+    "explanation": "Yüzey alanı büyüdükçe hava direnci artar. Geniş paraşüt daha büyük hava direnci oluşturarak düşüş süratini azaltır."
+  },
+  {
+    "id": "fen-7-2-e24",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürtünme kuvveti aşağıdakilerden hangisine bağlıdır?",
+    "choices": [
+      "Cismin rengine",
+      "Günün saatine",
+      "Yüzeylerin pürüzlülüğüne",
+      "Gözlemcinin konumuna"
+    ],
+    "answer": 2,
+    "explanation": "Yüzeyler ne kadar pürüzlüyse sürtünme kuvveti o kadar büyük olur. Sürtünme ayrıca cismin yüzeye bastırma kuvvetine de bağlıdır."
+  },
+  {
+    "id": "fen-7-2-e25",
+    "unit": "fen-7-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sürtünmenin önemsiz olduğu bir sarkaç salınırken toplam mekanik enerjisi nasıl değişir?",
+    "choices": [
+      "Sürekli artar",
+      "Sabit kalır",
+      "Sürekli azalır",
+      "En alt noktada sıfır olur"
+    ],
+    "answer": 1,
+    "explanation": "Sürtünme yoksa potansiyel ve kinetik enerji birbirine dönüşür ama toplamları değişmez; mekanik enerji korunur."
+  },
+  {
+    "id": "fen-7-3-e01",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Proteinlerin kimyasal sindirimi hangi organda başlar?",
+    "choices": [
+      "Ağız",
+      "İnce bağırsak",
+      "Mide",
+      "Kalın bağırsak"
+    ],
+    "answer": 2,
+    "explanation": "Midede salgılanan mide özsuyundaki enzimler proteinlerin kimyasal sindirimini başlatır. Sindirim ince bağırsakta tamamlanır."
+  },
+  {
+    "id": "fen-7-3-e02",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yağların kimyasal sindirimi hangi organda başlar?",
+    "choices": [
+      "Ağız",
+      "Mide",
+      "Yemek borusu",
+      "İnce bağırsak"
+    ],
+    "answer": 3,
+    "explanation": "Yağların kimyasal sindirimi ince bağırsakta başlar ve orada tamamlanır. Safra yağları küçük damlacıklara ayırarak sindirimi kolaylaştırır."
+  },
+  {
+    "id": "fen-7-3-e03",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Besinleri kasılıp gevşeyerek yutaktan mideye ileten yapı hangisidir?",
+    "choices": [
+      "Soluk borusu",
+      "Yemek borusu",
+      "İnce bağırsak",
+      "Gırtlak"
+    ],
+    "answer": 1,
+    "explanation": "Yemek borusu, kaslı çeperinin dalga şeklindeki kasılmalarıyla lokmayı yutaktan mideye iletir. Bu sırada kimyasal sindirim olmaz."
+  },
+  {
+    "id": "fen-7-3-e04",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kalın bağırsağın temel görevi nedir?",
+    "choices": [
+      "Proteinlerin kimyasal sindirimini yapmak",
+      "Yağları sindiren safrayı üretmek",
+      "Besinleri çiğneyip yutmak",
+      "Su ve minerallerin emilimini sağlamak"
+    ],
+    "answer": 3,
+    "explanation": "Kalın bağırsakta sindirim enzimi salgılanmaz. Burada su ve bazı mineraller emilir, sindirilmeyen artıklar dışkı olarak atılır."
+  },
+  {
+    "id": "fen-7-3-e05",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dişlerin besinleri küçük parçalara ayırması hangi tür sindirimdir?",
+    "choices": [
+      "Mekanik sindirim",
+      "Kimyasal sindirim",
+      "Emilim",
+      "Boşaltım"
+    ],
+    "answer": 0,
+    "explanation": "Besinlerin enzim kullanılmadan, dişler ve mide hareketleriyle küçük parçalara ayrılmasına mekanik sindirim denir."
+  },
+  {
+    "id": "fen-7-3-e06",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnce bağırsağın iç yüzeyinde emilim yüzeyini artıran parmak şeklindeki çıkıntılara ne ad verilir?",
+    "choices": [
+      "Alveoller",
+      "Nefronlar",
+      "Bağırsak tüyleri (villus)",
+      "Bronşçuklar"
+    ],
+    "answer": 2,
+    "explanation": "Bağırsak tüyleri ince bağırsağın iç yüzeyini çok genişletir. Böylece besinlerin kana geçişi hızlanır."
+  },
+  {
+    "id": "fen-7-3-e07",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pankreasın sindirime katkısı nedir?",
+    "choices": [
+      "Karaciğerin ürettiği safrayı depolamak",
+      "Sindirilmiş besinleri kana emmek",
+      "Enzim içeren özsuyunu ince bağırsağa salgılamak",
+      "Sindirilmeyen artıkları dışarı atmak"
+    ],
+    "answer": 2,
+    "explanation": "Pankreas, karbonhidrat, protein ve yağları sindiren enzimleri içeren pankreas özsuyunu ince bağırsağa gönderir."
+  },
+  {
+    "id": "fen-7-3-e08",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Karaciğerde üretilen safra sıvısı nerede depolanır?",
+    "choices": [
+      "Pankreasta",
+      "Midede",
+      "Safra kesesinde",
+      "İnce bağırsakta"
+    ],
+    "answer": 2,
+    "explanation": "Safra karaciğerde üretilir ve safra kesesinde depolanır. Yağlı besin ince bağırsağa gelince safra buraya aktarılır."
+  },
+  {
+    "id": "fen-7-3-e09",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İnsan kalbi kaç odacıktan oluşur?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "İnsan kalbi iki kulakçık ve iki karıncık olmak üzere dört odacıktan oluşur."
+  },
+  {
+    "id": "fen-7-3-e10",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Vücuttan toplanan kirli kan kalbin hangi odacığına gelir?",
+    "choices": [
+      "Sol kulakçık",
+      "Sağ karıncık",
+      "Sol karıncık",
+      "Sağ kulakçık"
+    ],
+    "answer": 3,
+    "explanation": "Vücuttan gelen karbondioksitçe zengin kan toplardamarlarla sağ kulakçığa gelir. Buradan sağ karıncığa geçip akciğerlere gönderilir."
+  },
+  {
+    "id": "fen-7-3-e11",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Temiz kanı vücuda pompalayan büyük kan dolaşımı kalbin hangi odacığından başlar?",
+    "choices": [
+      "Sağ karıncık",
+      "Sol karıncık",
+      "Sol kulakçık",
+      "Sağ kulakçık"
+    ],
+    "answer": 1,
+    "explanation": "Büyük kan dolaşımı sol karıncıktan aort ile başlar, vücuda oksijen ve besin taşır ve sağ kulakçıkta sona erer."
+  },
+  {
+    "id": "fen-7-3-e12",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kalpten vücuda temiz kan taşıyan en büyük atardamar hangisidir?",
+    "choices": [
+      "Akciğer atardamarı",
+      "Aort",
+      "Üst ana toplardamar",
+      "Akciğer toplardamarı"
+    ],
+    "answer": 1,
+    "explanation": "Aort, sol karıncıktan çıkan ve oksijence zengin kanı vücuda dağıtan en büyük atardamardır."
+  },
+  {
+    "id": "fen-7-3-e13",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kan ile doku hücreleri arasında madde alışverişinin gerçekleştiği damarlar hangileridir?",
+    "choices": [
+      "Kılcal damarlar",
+      "Atardamarlar",
+      "Toplardamarlar",
+      "Aort"
+    ],
+    "answer": 0,
+    "explanation": "Kılcal damarların çeperi tek hücre kalınlığındadır. Bu ince çeperden oksijen, besin ve atık maddeler alınıp verilir."
+  },
+  {
+    "id": "fen-7-3-e14",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kan pulcuklarının görevi nedir?",
+    "choices": [
+      "Kanın pıhtılaşmasını sağlamak",
+      "Oksijen taşımak",
+      "Mikroplarla savaşmak",
+      "Besinleri sindirmek"
+    ],
+    "answer": 0,
+    "explanation": "Kan pulcukları (trombositler) yaralanmalarda kanın pıhtılaşmasını sağlayarak kan kaybını önler."
+  },
+  {
+    "id": "fen-7-3-e15",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kanın sıvı kısmına ne ad verilir?",
+    "choices": [
+      "Alyuvar",
+      "Kan plazması",
+      "Akyuvar",
+      "Kan pulcuğu"
+    ],
+    "answer": 1,
+    "explanation": "Kan plazması büyük ölçüde sudan oluşur. İçinde besin, hormon, mineral ve atık maddeler taşınır."
+  },
+  {
+    "id": "fen-7-3-e16",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bütün kan gruplarına kan verebildiği için genel verici olarak bilinen kan grubu hangisidir?",
+    "choices": [
+      "AB Rh(+)",
+      "A Rh(+)",
+      "B Rh(−)",
+      "0 Rh(−)"
+    ],
+    "answer": 3,
+    "explanation": "0 Rh(−) kan grubunda alyuvarlar A, B ve Rh antijeni taşımaz; bu yüzden genel vericidir. AB Rh(+) ise genel alıcıdır."
+  },
+  {
+    "id": "fen-7-3-e17",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Solunan havanın akciğerlere ulaşırken izlediği yol hangi seçenekte doğru sıradadır?",
+    "choices": [
+      "Burun - bronş - soluk borusu - bronşçuk - alveol",
+      "Burun - soluk borusu - bronşçuk - bronş - alveol",
+      "Burun - alveol - bronşçuk - bronş - soluk borusu",
+      "Burun - soluk borusu - bronş - bronşçuk - alveol"
+    ],
+    "answer": 3,
+    "explanation": "Hava burun, yutak ve gırtlaktan soluk borusuna geçer; soluk borusu bronşlara, bronşlar bronşçuklara ayrılır ve hava alveollere ulaşır."
+  },
+  {
+    "id": "fen-7-3-e18",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Burun boşluğundaki kılların ve mukusun görevi nedir?",
+    "choices": [
+      "Havadaki toz ve mikropları tutmak",
+      "Oksijeni kana geçirmek",
+      "Sesi oluşturmak",
+      "Karbondioksit üretmek"
+    ],
+    "answer": 0,
+    "explanation": "Burundaki kıllar ve mukus havadaki toz ve mikropları tutarak süzer. Burun ayrıca havayı ısıtır ve nemlendirir."
+  },
+  {
+    "id": "fen-7-3-e19",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Alveollerde gaz alışverişi sırasında kandan alveole hangi gaz geçer?",
+    "choices": [
+      "Karbondioksit",
+      "Oksijen",
+      "Azot",
+      "Hidrojen"
+    ],
+    "answer": 0,
+    "explanation": "Alveollerde oksijen havadan kana, karbondioksit ise kandan alveole geçer ve soluk verme ile dışarı atılır."
+  },
+  {
+    "id": "fen-7-3-e20",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi solunum sistemi hastalığıdır?",
+    "choices": [
+      "Gastrit",
+      "Astım",
+      "Böbrek taşı",
+      "Varis"
+    ],
+    "answer": 1,
+    "explanation": "Astım, bronşların daralmasıyla nefes darlığına yol açan bir solunum sistemi hastalığıdır. Gastrit sindirim, varis dolaşım sistemiyle ilgilidir."
+  },
+  {
+    "id": "fen-7-3-e21",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Böbreklerde oluşan idrar, idrar kesesine hangi yapı ile taşınır?",
+    "choices": [
+      "İdrar borusu (üretra)",
+      "Böbrek atardamarı",
+      "Böbrek toplardamarı",
+      "İdrar kanalı (üreter)"
+    ],
+    "answer": 3,
+    "explanation": "İdrar böbreklerden idrar kanalları (üreter) ile idrar kesesine taşınır, burada biriktirilir ve idrar borusu (üretra) ile dışarı atılır."
+  },
+  {
+    "id": "fen-7-3-e22",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ter yoluyla vücuttan su, tuz ve az miktarda üre atan organ hangisidir?",
+    "choices": [
+      "Kalp",
+      "Mide",
+      "Pankreas",
+      "Deri"
+    ],
+    "answer": 3,
+    "explanation": "Deri, ter bezleriyle su, tuz ve az miktarda üreyi atarak boşaltıma yardımcı olur. Terleme vücut sıcaklığının düzenlenmesine de katkı sağlar."
+  },
+  {
+    "id": "fen-7-3-e23",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Boşaltım sisteminin sağlığını korumak için hangisi yapılmalıdır?",
+    "choices": [
+      "Aşırı tuz tüketmek",
+      "İdrarı uzun süre tutmak",
+      "Yeterli miktarda su içmek",
+      "Gün boyu çok az sıvı almak"
+    ],
+    "answer": 2,
+    "explanation": "Yeterli su içmek böbreklerin atıkları kolayca uzaklaştırmasına yardım eder ve böbrek taşı oluşumunu azaltır."
+  },
+  {
+    "id": "fen-7-3-e24",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnsan vücudundaki en uzun kemik hangisidir?",
+    "choices": [
+      "Kol kemiği",
+      "Köprücük kemiği",
+      "Kaburga kemiği",
+      "Uyluk kemiği"
+    ],
+    "answer": 3,
+    "explanation": "Uyluk kemiği kalça ile diz arasında bulunur ve vücudun en uzun ve en sağlam kemiğidir."
+  },
+  {
+    "id": "fen-7-3-e25",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kalp kası için hangisi doğrudur?",
+    "choices": [
+      "İstemli çalışır",
+      "İstemsiz çalışır",
+      "Kemiklere bağlıdır",
+      "Mide çeperinde bulunur"
+    ],
+    "answer": 1,
+    "explanation": "Kalp kası isteğimiz dışında, ömür boyu durmadan kasılıp gevşer. Görünüşü çizgili olsa da istemsiz çalışır."
+  },
+  {
+    "id": "fen-7-3-e26",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İki ya da daha fazla kemiğin birleştiği yere ne ad verilir?",
+    "choices": [
+      "Kıkırdak",
+      "Kemik iliği",
+      "Eklem",
+      "Kas"
+    ],
+    "answer": 2,
+    "explanation": "Kemiklerin birleşme yerlerine eklem denir. Diz ve dirsek oynar eklemlere, kafatası kemikleri arası ise oynamaz eklemlere örnektir."
+  },
+  {
+    "id": "fen-7-3-e27",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kırmızı kemik iliğinin görevi nedir?",
+    "choices": [
+      "Safra üretmek",
+      "Besinleri sindirmek",
+      "İdrarı süzmek",
+      "Kan hücrelerini üretmek"
+    ],
+    "answer": 3,
+    "explanation": "Kırmızı kemik iliği alyuvar, akyuvar ve kan pulcuklarını üretir."
+  },
+  {
+    "id": "fen-7-3-e28",
+    "unit": "fen-7-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kalp kapakçıklarının görevi nedir?",
+    "choices": [
+      "Kanı temizlemek",
+      "Kan hücrelerini üretmek",
+      "Kana oksijen vermek",
+      "Kanın geri akmasını önlemek"
+    ],
+    "answer": 3,
+    "explanation": "Kapakçıklar kulakçıklarla karıncıklar arasında ve büyük atardamarların çıkışında bulunur; kanın tek yönde akmasını sağlar."
+  },
+  {
+    "id": "fen-7-4-e01",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Işığın en hızlı yayıldığı ortam hangisidir?",
+    "choices": [
+      "Boşluk",
+      "Su",
+      "Cam",
+      "Elmas"
+    ],
+    "answer": 0,
+    "explanation": "Işık boşlukta yaklaşık 300 000 km/s ile en hızlı yayılır. Su, cam ve elmas gibi ortamlarda hızı azalır."
+  },
+  {
+    "id": "fen-7-4-e02",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Işık havadan cama geçerken hızı nasıl değişir?",
+    "choices": [
+      "Artar",
+      "Değişmez",
+      "Azalır",
+      "Sıfır olur"
+    ],
+    "answer": 2,
+    "explanation": "Işık, havaya göre optik olarak daha yoğun olan camda daha yavaş yayılır. Bu yüzden havadan cama geçerken hızı azalır."
+  },
+  {
+    "id": "fen-7-4-e03",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Işık havadan suya ve cama aynı gelme açısıyla geçiyor; camda daha çok kırılıyor. Bunun nedeni nedir?",
+    "choices": [
+      "Camın sudan daha sıcak olması",
+      "Işığın camda daha hızlı yayılması",
+      "Işığın camda sudan daha yavaş yayılması",
+      "Camın ışığı tamamen yansıtması"
+    ],
+    "answer": 2,
+    "explanation": "Işığın hızı iki ortam arasında ne kadar çok değişirse kırılma o kadar fazla olur. Işık camda sudan daha yavaş yayıldığı için camda daha çok kırılır."
+  },
+  {
+    "id": "fen-7-4-e04",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gökkuşağı hangi olay sonucunda oluşur?",
+    "choices": [
+      "Işığın bulutlar tarafından soğurulması",
+      "Güneş'in gün içinde renk değiştirmesi",
+      "Işığın deniz yüzeyinden yansıması",
+      "Işığın yağmur damlalarında kırılıp renklere ayrılması"
+    ],
+    "answer": 3,
+    "explanation": "Güneş ışığı yağmur damlalarına girerken ve çıkarken kırılır, içinde yansır. Her renk farklı kırıldığı için ışık renklere ayrılır."
+  },
+  {
+    "id": "fen-7-4-e05",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Beyaz ışık prizmadan geçerken renklere ayrılmasının nedeni nedir?",
+    "choices": [
+      "Prizmanın renkleri üretmesi",
+      "Işığın prizmada soğurulması",
+      "Her rengin farklı miktarda kırılması",
+      "Bütün renklerin eşit kırılması"
+    ],
+    "answer": 2,
+    "explanation": "Beyaz ışığı oluşturan renkler prizmada farklı açılarla kırılır. Bu yüzden ışık prizmadan çıkarken renklere ayrılır."
+  },
+  {
+    "id": "fen-7-4-e06",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Beyaz ışık bir prizmadan geçerken en çok kırılan renk hangisidir?",
+    "choices": [
+      "Kırmızı",
+      "Mor",
+      "Sarı",
+      "Yeşil"
+    ],
+    "answer": 1,
+    "explanation": "Prizmada mor ışık en çok, kırmızı ışık en az kırılır. Bu yüzden tayfta kırmızı bir uçta, mor diğer uçta yer alır."
+  },
+  {
+    "id": "fen-7-4-e07",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sıcak yaz günlerinde asfalt yolda ileride su birikintisi varmış gibi görünmesinin nedeni nedir?",
+    "choices": [
+      "Asfaltın suyu buharlaştırması",
+      "Işığın asfaltta soğurulması",
+      "Işığın farklı sıcaklıktaki hava katmanlarında kırılması",
+      "Yoldaki gerçek suyun ışığı yansıtması"
+    ],
+    "answer": 2,
+    "explanation": "Yola yakın sıcak hava ile üstteki serin hava katmanlarında ışığın hızı farklıdır. Gökyüzünden gelen ışık kırılarak göze ulaşır ve serap oluşur."
+  },
+  {
+    "id": "fen-7-4-e08",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yıldızların gökyüzünde titreşiyormuş gibi görünmesinin nedeni nedir?",
+    "choices": [
+      "Yıldızların sürekli sönüp yanması",
+      "Işığın atmosfer katmanlarında kırılması",
+      "Yıldızların hızla dönmesi",
+      "Işığın Ay'dan yansıması"
+    ],
+    "answer": 1,
+    "explanation": "Yıldız ışığı, sıcaklığı ve yoğunluğu sürekli değişen atmosfer katmanlarından geçerken farklı miktarlarda kırılır. Bu yüzden yıldızlar titrek görünür."
+  },
+  {
+    "id": "fen-7-4-e09",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ortası kenarlarından kalın olan mercek hangisidir?",
+    "choices": [
+      "Kalın kenarlı mercek",
+      "Düz ayna",
+      "Çukur ayna",
+      "İnce kenarlı mercek"
+    ],
+    "answer": 3,
+    "explanation": "İnce kenarlı merceklerin ortası kalın, kenarları incedir. Kalın kenarlı merceklerde ise ortası ince, kenarları kalındır."
+  },
+  {
+    "id": "fen-7-4-e10",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Büyüteçle yakından bakılan bir yazının görüntüsü nasıldır?",
+    "choices": [
+      "Küçük ve düz",
+      "Büyük ve ters",
+      "Küçük ve ters",
+      "Büyük ve düz"
+    ],
+    "answer": 3,
+    "explanation": "Büyüteç ince kenarlı bir mercektir. Merceğe yakın tutulan cisimlerin görüntüsü büyük ve düz olur."
+  },
+  {
+    "id": "fen-7-4-e11",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Miyop göz kusuru hangi mercekle düzeltilir?",
+    "choices": [
+      "Kalın kenarlı mercek",
+      "İnce kenarlı mercek",
+      "Çukur ayna",
+      "Düz cam"
+    ],
+    "answer": 0,
+    "explanation": "Miyop gözde görüntü ağ tabakanın önünde oluşur. Işığı dağıtan kalın kenarlı mercek görüntüyü ağ tabaka üzerine taşır."
+  },
+  {
+    "id": "fen-7-4-e12",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hipermetrop bir gözde yakındaki cisimlerin görüntüsü nerede oluşur?",
+    "choices": [
+      "Ağ tabakanın önünde",
+      "Tam ağ tabakanın üzerinde",
+      "Göz merceğinin önünde",
+      "Ağ tabakanın arkasında"
+    ],
+    "answer": 3,
+    "explanation": "Hipermetrop gözde ışınlar ağ tabakanın arkasında toplanır, bu yüzden yakın cisimler bulanık görünür. İnce kenarlı mercekli gözlükle düzeltilir."
+  },
+  {
+    "id": "fen-7-4-e13",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Miyop olan bir kişi hangi cisimleri net göremez?",
+    "choices": [
+      "Uzaktaki cisimleri",
+      "Yakındaki cisimleri",
+      "Renkli cisimleri",
+      "Hareketsiz cisimleri"
+    ],
+    "answer": 0,
+    "explanation": "Miyop kişiler yakını iyi görür, uzaktaki cisimleri bulanık görür. Hipermetroplar ise yakını net göremez."
+  },
+  {
+    "id": "fen-7-4-e14",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Gözümüzde ışığı kırarak ağ tabaka üzerinde görüntü oluşturan, ince kenarlı mercek gibi çalışan yapı hangisidir?",
+    "choices": [
+      "Göz merceği",
+      "Ağ tabaka",
+      "Göz bebeği",
+      "Gözyaşı bezi"
+    ],
+    "answer": 0,
+    "explanation": "Göz merceği ince kenarlı mercek gibi ışığı kırar ve ağ tabakada (retina) görüntü oluşturur. Görüntü buradan sinirlerle beyne iletilir."
+  },
+  {
+    "id": "fen-7-4-e15",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Merceklerin yapımında kullanılan cam ve plastik gibi maddelerin ortak özelliği nedir?",
+    "choices": [
+      "Opak olmaları",
+      "Işığı tamamen yansıtmaları",
+      "Elektriği iletmeleri",
+      "Saydam olmaları"
+    ],
+    "answer": 3,
+    "explanation": "Mercek, ışığı geçirip kıran saydam bir maddeden yapılır. Işığı geçirmeyen opak maddelerden mercek yapılamaz."
+  },
+  {
+    "id": "fen-7-4-e16",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kapı dürbünlerinde dışarıyı geniş açıyla görmek için hangi mercek kullanılır?",
+    "choices": [
+      "İnce kenarlı mercek",
+      "Çukur ayna",
+      "Düz ayna",
+      "Kalın kenarlı mercek"
+    ],
+    "answer": 3,
+    "explanation": "Kalın kenarlı mercekler cisimleri küçük ve düz gösterir, geniş bir alanı görmeyi sağlar. Bu yüzden kapı dürbünlerinde kullanılır."
+  },
+  {
+    "id": "fen-7-4-e17",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kalın kenarlı bir mercekten bakılan yazı nasıl görünür?",
+    "choices": [
+      "Olduğundan büyük ve düz",
+      "Olduğundan küçük ve düz",
+      "Büyük ve ters",
+      "Aynı boyda ve ters"
+    ],
+    "answer": 1,
+    "explanation": "Kalın kenarlı mercekler her zaman cisimden küçük ve düz görüntü oluşturur."
+  },
+  {
+    "id": "fen-7-4-e18",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Işığın çarptığı yüzeye dik olarak çizilen hayali çizgiye ne ad verilir?",
+    "choices": [
+      "Odak",
+      "Normal",
+      "Asal eksen",
+      "Işın"
+    ],
+    "answer": 1,
+    "explanation": "Gelme ve kırılma açıları, yüzeye dik çizilen ve normal adı verilen hayali çizgiye göre ölçülür."
+  },
+  {
+    "id": "fen-7-4-e19",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kırılan ışın ile normal arasındaki açıya ne ad verilir?",
+    "choices": [
+      "Kırılma açısı",
+      "Gelme açısı",
+      "Yansıma açısı",
+      "Dik açı"
+    ],
+    "answer": 0,
+    "explanation": "Gelen ışın ile normal arasındaki açı gelme açısı, kırılan ışın ile normal arasındaki açı ise kırılma açısıdır."
+  },
+  {
+    "id": "fen-7-4-e20",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İnce kenarlı merceğe paralel gelen ışınların kırıldıktan sonra toplandığı noktaya ne ad verilir?",
+    "choices": [
+      "Kırılma noktası",
+      "Odak noktası",
+      "Normal",
+      "Tepe noktası"
+    ],
+    "answer": 1,
+    "explanation": "İnce kenarlı mercek paralel ışınları kırarak odak noktasında toplar. Güneş ışınları bu noktada toplanınca kâğıt yanabilir."
+  },
+  {
+    "id": "fen-7-4-e21",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "İnce kenarlı merceğin odak noktasına konan bir lambadan çıkan ışınlar mercekten geçtikten sonra nasıl ilerler?",
+    "choices": [
+      "Birbirine paralel olarak",
+      "Yeniden aynı noktada toplanarak",
+      "Merceğe geri dönerek",
+      "Her yöne dağılarak"
+    ],
+    "answer": 0,
+    "explanation": "Paralel gelen ışınlar odakta toplandığına göre, odaktan çıkan ışınlar da mercekte kırılıp paralel ilerler. El fenerlerinde bu özellikten yararlanılır."
+  },
+  {
+    "id": "fen-7-4-e22",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Işık bir ortamdan diğerine geçerken hızı hiç değişmezse ne olur?",
+    "choices": [
+      "Normale yaklaşarak kırılır",
+      "Kırılmadan yoluna devam eder",
+      "Normalden uzaklaşarak kırılır",
+      "Tamamen geri yansır"
+    ],
+    "answer": 1,
+    "explanation": "Kırılmanın nedeni ışığın farklı ortamlarda farklı hızlarda yayılmasıdır. Hız değişmezse ışık doğrultusunu değiştirmez."
+  },
+  {
+    "id": "fen-7-4-e23",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yaprak üzerindeki su damlasının altındaki yaprak damarlarını büyük göstermesinin nedeni nedir?",
+    "choices": [
+      "Damlanın kalın kenarlı mercek gibi davranması",
+      "Damlanın ince kenarlı mercek gibi davranması",
+      "Damlanın ışığı soğurması",
+      "Damlanın düz ayna gibi yansıtması"
+    ],
+    "answer": 1,
+    "explanation": "Su damlasının ortası kenarlarından kalındır ve ince kenarlı mercek gibi ışığı kırar. Bu yüzden altındaki damarlar büyük görünür."
+  },
+  {
+    "id": "fen-7-4-e24",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Göz merceğinin ağ tabaka üzerinde oluşturduğu görüntü nasıldır?",
+    "choices": [
+      "Düz ve büyük",
+      "Düz ve küçük",
+      "Ters ve küçük",
+      "Ters ve büyük"
+    ],
+    "answer": 2,
+    "explanation": "Göz merceği uzaktaki cisimlerin ağ tabakada ters ve küçük görüntüsünü oluşturur. Beyin bu görüntüyü düz olarak yorumlar."
+  },
+  {
+    "id": "fen-7-4-e25",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi ışığın kırılmasına örnek değildir?",
+    "choices": [
+      "Gökkuşağının oluşması",
+      "Aynada görüntümüzü görmemiz",
+      "Büyüteçle yazının büyük görünmesi",
+      "Sudaki kalemin kırık görünmesi"
+    ],
+    "answer": 1,
+    "explanation": "Aynada görüntü oluşması ışığın yansımasıyla açıklanır. Diğerleri ışığın farklı ortamlara geçerken kırılmasının sonucudur."
+  },
+  {
+    "id": "fen-7-4-e26",
+    "unit": "fen-7-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Işığın boşluktaki hızı yaklaşık ne kadardır?",
+    "choices": [
+      "340 m/s",
+      "300 km/s",
+      "300 000 km/s",
+      "3000 km/s"
+    ],
+    "answer": 2,
+    "explanation": "Işık boşlukta saniyede yaklaşık 300 000 km yol alır. 340 m/s ise sesin havadaki yaklaşık hızıdır."
+  },
+  {
+    "id": "fen-7-5-e01",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atomun çekirdeğinde bulunan yüksüz tanecik hangisidir?",
+    "choices": [
+      "Proton",
+      "Elektron",
+      "Nötron",
+      "Molekül"
+    ],
+    "answer": 2,
+    "explanation": "Atom çekirdeğinde pozitif yüklü protonlar ve yüksüz nötronlar bulunur. Negatif yüklü elektronlar çekirdeğin çevresinde hareket eder."
+  },
+  {
+    "id": "fen-7-5-e02",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir elementin atom numarası neyi gösterir?",
+    "choices": [
+      "Atomdaki nötron sayısını",
+      "Atomdaki toplam tanecik sayısını",
+      "Atomdaki proton sayısını",
+      "Atomun büyüklüğünü"
+    ],
+    "answer": 2,
+    "explanation": "Atom numarası çekirdekteki proton sayısıdır. Her elementin atom numarası farklıdır ve elementi tanımlar."
+  },
+  {
+    "id": "fen-7-5-e03",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Demir elementinin sembolü hangisidir?",
+    "choices": [
+      "D",
+      "De",
+      "F",
+      "Fe"
+    ],
+    "answer": 3,
+    "explanation": "Demirin sembolü Latince adı Ferrum'dan gelen Fe'dir. F ise flor elementinin sembolüdür."
+  },
+  {
+    "id": "fen-7-5-e04",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Element sembolleri yazılırken hangi kurala uyulur?",
+    "choices": [
+      "Bütün harfler büyük yazılır",
+      "İlk harf büyük, varsa ikinci harf küçük yazılır",
+      "Bütün harfler küçük yazılır",
+      "İlk harf küçük, ikinci harf büyük yazılır"
+    ],
+    "answer": 1,
+    "explanation": "Sembolün ilk harfi her zaman büyük, ikinci harfi küçük yazılır. Bu yüzden Co kobaltı gösterir; CO ise karbon monoksit bileşiğidir."
+  },
+  {
+    "id": "fen-7-5-e05",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi bir elementtir?",
+    "choices": [
+      "Altın",
+      "Su",
+      "Sofra tuzu",
+      "Karbondioksit"
+    ],
+    "answer": 0,
+    "explanation": "Altın yalnızca altın atomlarından oluşan bir elementtir. Su, tuz ve karbondioksit farklı atomlardan oluşan bileşiklerdir."
+  },
+  {
+    "id": "fen-7-5-e06",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi heterojen bir karışımdır?",
+    "choices": [
+      "Zeytinyağı ile su",
+      "Şekerli su",
+      "Tuzlu su",
+      "Kolonya"
+    ],
+    "answer": 0,
+    "explanation": "Zeytinyağı ile su birbiri içinde dağılmaz; iki ayrı katman oluşturur ve her yerinde aynı özelliği göstermez. Diğerleri homojen karışımdır."
+  },
+  {
+    "id": "fen-7-5-e07",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kum ile demir tozundan oluşan bir karışım en kolay hangi yöntemle ayrılır?",
+    "choices": [
+      "Mıknatısla",
+      "Süzme ile",
+      "Buharlaştırma ile",
+      "Damıtma ile"
+    ],
+    "answer": 0,
+    "explanation": "Demir tozu mıknatıs tarafından çekilir, kum çekilmez. Bu özellik farkıyla karışım kolayca ayrılır."
+  },
+  {
+    "id": "fen-7-5-e08",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tuzlu sudan tuzu elde etmek için hangi yöntem kullanılır?",
+    "choices": [
+      "Süzme",
+      "Buharlaştırma",
+      "Mıknatısla ayırma",
+      "Eleme"
+    ],
+    "answer": 1,
+    "explanation": "Tuzlu su ısıtıldığında su buharlaşır, tuz kapta kalır. Tuzlalarda deniz suyundan tuz bu yöntemle elde edilir."
+  },
+  {
+    "id": "fen-7-5-e09",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ham petrolün benzin, mazot ve gaz yağı gibi bileşenlerine ayrılmasında hangi yöntem kullanılır?",
+    "choices": [
+      "Süzme",
+      "Mıknatısla ayırma",
+      "Eleme",
+      "Ayrımsal damıtma"
+    ],
+    "answer": 3,
+    "explanation": "Ham petroldeki sıvıların kaynama noktaları farklıdır. Ayrımsal damıtmada her bileşen farklı sıcaklıkta buharlaşıp yoğunlaştırılarak ayrılır."
+  },
+  {
+    "id": "fen-7-5-e10",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Demlenen çayın çay yapraklarından ayrılması hangi yöntemle yapılır?",
+    "choices": [
+      "Buharlaştırma",
+      "Damıtma",
+      "Mıknatısla ayırma",
+      "Süzme"
+    ],
+    "answer": 3,
+    "explanation": "Süzgeç, sıvının geçmesine izin verip katı yaprakları tutar. Tanecik boyutu farkından yararlanılan bu yönteme süzme denir."
+  },
+  {
+    "id": "fen-7-5-e11",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bileşikleri karışımlardan ayıran özellik hangisidir?",
+    "choices": [
+      "Bileşenler fiziksel yollarla ayrılabilir",
+      "Bileşenler istenilen oranda bir araya gelir",
+      "Tek cins atomdan oluşur",
+      "Bileşenler kendi özelliklerini kaybeder"
+    ],
+    "answer": 3,
+    "explanation": "Bileşikte atomlar kimyasal bağlarla belirli oranlarda birleşir ve yeni özellikte bir madde oluşur. Karışımda ise bileşenler özelliklerini korur."
+  },
+  {
+    "id": "fen-7-5-e12",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atomun kütlesinin büyük kısmı nerede bulunur?",
+    "choices": [
+      "Elektron katmanlarında",
+      "Atomun dış yüzeyinde",
+      "Çekirdek ile elektronlar arasındaki boşlukta",
+      "Çekirdekte"
+    ],
+    "answer": 3,
+    "explanation": "Proton ve nötronların kütlesi elektronlara göre çok büyüktür. Bu tanecikler çekirdekte bulunduğu için atomun kütlesi çekirdekte toplanır."
+  },
+  {
+    "id": "fen-7-5-e13",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aşağıdakilerden hangisi aynı cins atomlardan oluşan bir moleküldür?",
+    "choices": [
+      "H₂O",
+      "CO₂",
+      "NH₃",
+      "O₂"
+    ],
+    "answer": 3,
+    "explanation": "O₂ iki oksijen atomundan oluşur; molekül yapılı bir elementtir. H₂O, CO₂ ve NH₃ farklı atomlardan oluşan bileşik molekülleridir."
+  },
+  {
+    "id": "fen-7-5-e14",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir amonyak (NH₃) molekülünde kaç hidrojen atomu bulunur?",
+    "choices": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "NH₃ formülündeki 3, hidrojen atomu sayısını gösterir. Amonyak molekülü 1 azot ve 3 hidrojen atomundan oluşur."
+  },
+  {
+    "id": "fen-7-5-e15",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şekerli suda çözücü olan madde hangisidir?",
+    "choices": [
+      "Şeker",
+      "Su",
+      "Şekerli su",
+      "Hava"
+    ],
+    "answer": 1,
+    "explanation": "Çözeltide miktarı genellikle fazla olan ve diğerini içinde dağıtan madde çözücüdür. Şekerli suda su çözücü, şeker çözünendir."
+  },
+  {
+    "id": "fen-7-5-e16",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdakilerden hangisi bir karışımdır?",
+    "choices": [
+      "Su",
+      "Hava",
+      "Oksijen",
+      "Demir"
+    ],
+    "answer": 1,
+    "explanation": "Hava azot, oksijen, argon, karbondioksit ve su buharı gibi gazların karışımıdır. Su bileşik, oksijen ve demir ise elementtir."
+  },
+  {
+    "id": "fen-7-5-e17",
+    "unit": "fen-7-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kum ile çakıl taşlarından oluşan karışım hangi yöntemle ayrılır?",
+    "choices": [
+      "Eleme",
+      "Buharlaştırma",
+      "Damıtma",
+      "Mıknatısla ayırma"
+    ],
+    "answer": 0,
+    "explanation": "Elek, küçük kum tanelerini geçirip büyük çakılları tutar. Tanecik boyutu farkından yararlanılır."
+  },
+  {
+    "id": "fen-7-6-e01",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Doğada kaç çeşit elektrik yükü vardır?",
+    "choices": [
+      "İki",
+      "Bir",
+      "Üç",
+      "Dört"
+    ],
+    "answer": 0,
+    "explanation": "Elektrik yükü pozitif (+) ve negatif (−) olmak üzere iki çeşittir."
+  },
+  {
+    "id": "fen-7-6-e02",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Atomda negatif yüklü olan tanecik hangisidir?",
+    "choices": [
+      "Proton",
+      "Nötron",
+      "Çekirdek",
+      "Elektron"
+    ],
+    "answer": 3,
+    "explanation": "Elektronlar negatif, protonlar pozitif yüklüdür; nötronlar ise yüksüzdür."
+  },
+  {
+    "id": "fen-7-6-e03",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Sürtünme ile elektriklenen iki cismin kazandığı yükler için hangisi doğrudur?",
+    "choices": [
+      "Aynı cins ve eşit miktardadır",
+      "Zıt cins ve farklı miktardadır",
+      "Aynı cins ve farklı miktardadır",
+      "Zıt cins ve eşit miktardadır"
+    ],
+    "answer": 3,
+    "explanation": "Bir cismin verdiği elektronları diğeri alır. Elektron veren cisim pozitif, alan cisim aynı miktarda negatif yüklenir."
+  },
+  {
+    "id": "fen-7-6-e04",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dokunma ile elektriklenmede nötr cisim hangi yükle yüklenir?",
+    "choices": [
+      "Dokunduğu yüklü cisme zıt yükle",
+      "Hiç yüklenmez",
+      "Dokunduğu yüklü cisimle aynı cins yükle",
+      "Hem pozitif hem negatif yükle"
+    ],
+    "answer": 2,
+    "explanation": "Yüklü cisim nötr cisme dokununca yükünün bir kısmını paylaşır. Bu yüzden iki cisim de aynı cins yükle yüklenir."
+  },
+  {
+    "id": "fen-7-6-e05",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Etki ile elektriklenmede yüklü cisim nötr iletkene nasıl yaklaştırılır?",
+    "choices": [
+      "Sürtülerek",
+      "Dokundurulmadan",
+      "Dokundurularak",
+      "Isıtılarak"
+    ],
+    "answer": 1,
+    "explanation": "Etki ile elektriklenmede yüklü cisim iletkene dokundurulmaz; yalnızca yaklaştırılarak iletkendeki yüklerin yer değiştirmesi sağlanır."
+  },
+  {
+    "id": "fen-7-6-e06",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Etki ile elektriklenmede nötr iletkenin yüklü cisme yakın ucunda hangi yük toplanır?",
+    "choices": [
+      "Yüklü cisimle aynı yük",
+      "Yüklü cisme zıt yük",
+      "Hiç yük toplanmaz",
+      "Yalnızca nötronlar"
+    ],
+    "answer": 1,
+    "explanation": "Yüklü cisim iletkendeki elektronları iter ya da çeker. Bu nedenle yakın uçta zıt yük, uzak uçta aynı cins yük toplanır."
+  },
+  {
+    "id": "fen-7-6-e07",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektroskobun yapraklarının açık olması neyi gösterir?",
+    "choices": [
+      "Elektroskobun nötr olduğunu",
+      "Yaprakların ısındığını",
+      "Elektroskobun yüklü olduğunu",
+      "Topuzun mıknatıslandığını"
+    ],
+    "answer": 2,
+    "explanation": "Yapraklar aynı cins yükle yüklendiğinde birbirini iter ve açılır. Nötr elektroskobun yaprakları kapalıdır."
+  },
+  {
+    "id": "fen-7-6-e08",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Nötr bir elektroskobun topuzuna pozitif yüklü bir çubuk dokunduruluyor. Elektroskobun yaprakları için hangisi doğrudur?",
+    "choices": [
+      "Pozitif yüklenir ve açılır",
+      "Negatif yüklenir ve açılır",
+      "Nötr kalır ve kapalı kalır",
+      "Pozitif yüklenir ve kapanır"
+    ],
+    "answer": 0,
+    "explanation": "Pozitif çubuk elektroskoptan elektron çeker. Elektroskop pozitif yüklenir; aynı cins yüklü yapraklar birbirini iterek açılır."
+  },
+  {
+    "id": "fen-7-6-e09",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pozitif yüklü bir elektroskobun topuzuna negatif yüklü bir çubuk dokundurulmadan yaklaştırılıyor. Yapraklarda ne gözlenir?",
+    "choices": [
+      "Biraz kapanır",
+      "Daha çok açılır",
+      "Hiç değişmez",
+      "Negatif yüklenip açılır"
+    ],
+    "answer": 0,
+    "explanation": "Negatif çubuk elektronları topuzdan yapraklara doğru iter. Yapraklara gelen elektronlar pozitif yükün bir kısmını nötrler ve yapraklar biraz kapanır."
+  },
+  {
+    "id": "fen-7-6-e10",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yüklü bir elektroskobun topuzuna elle dokunulursa ne olur?",
+    "choices": [
+      "Yükü toprağa aktarılır, yapraklar kapanır",
+      "Yapraklar daha çok açılır",
+      "Yaprakların yük cinsi değişir",
+      "Elektroskop mıknatıslanır"
+    ],
+    "answer": 0,
+    "explanation": "İnsan vücudu iletkendir. Elle dokunulunca elektroskobun yükü vücut üzerinden toprağa geçer ve elektroskop nötrlenir."
+  },
+  {
+    "id": "fen-7-6-e11",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Binaların tepesine yerleştirilen yıldırımsavarın (paratoner) görevi nedir?",
+    "choices": [
+      "Yıldırımın yükünü toprağa iletmek",
+      "Bulutlardaki yükleri artırmak",
+      "Binaya elektrik enerjisi sağlamak",
+      "Yağmur suyunu toplamak"
+    ],
+    "answer": 0,
+    "explanation": "Yıldırımsavar sivri uçlu bir metal çubuktur ve kalın bir iletkenle toprağa bağlanır. Yıldırımı üzerine çekip yükü binaya zarar vermeden toprağa iletir."
+  },
+  {
+    "id": "fen-7-6-e12",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yıldırımsavarı (paratoneri) icat eden bilim insanı kimdir?",
+    "choices": [
+      "Thomas Edison",
+      "Benjamin Franklin",
+      "Isaac Newton",
+      "Alessandro Volta"
+    ],
+    "answer": 1,
+    "explanation": "Benjamin Franklin, 18. yüzyılda uçurtma deneyiyle yıldırımın bir elektrik boşalması olduğunu göstermiş ve yıldırımsavarı geliştirmiştir."
+  },
+  {
+    "id": "fen-7-6-e13",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yıldırım tehlikesi olan fırtınalı bir havada hangisi yapılmalıdır?",
+    "choices": [
+      "Tek başına duran bir ağacın altına sığınmak",
+      "Açık arazide şemsiyeyle yürümek",
+      "Denizde yüzmeye devam etmek",
+      "Kapalı bir binaya ya da araca sığınmak"
+    ],
+    "answer": 3,
+    "explanation": "Yıldırım genellikle yüksek ve sivri noktalara düşer. Kapalı binalar ve metal gövdeli araçlar güvenlidir; yalnız ağaçlar ve açık alanlar tehlikelidir."
+  },
+  {
+    "id": "fen-7-6-e14",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Şimşeğin ışığını gök gürültüsünü duymadan önce görmemizin nedeni nedir?",
+    "choices": [
+      "Sesin ışıktan hızlı yayılması",
+      "Işığın sesten çok daha hızlı yayılması",
+      "Şimşeğin sesten önce oluşması",
+      "Gök gürültüsünün yerden çıkması"
+    ],
+    "answer": 1,
+    "explanation": "Şimşek ve gök gürültüsü aynı anda oluşur. Işık saniyede yaklaşık 300 000 km, ses ise havada yaklaşık 340 m yol aldığı için ışığı önce görürüz."
+  },
+  {
+    "id": "fen-7-6-e15",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zıt yüklü iki bulut arasında gerçekleşen elektrik boşalmasına ne ad verilir?",
+    "choices": [
+      "Şimşek",
+      "Yıldırım",
+      "Topraklama",
+      "Kısa devre"
+    ],
+    "answer": 0,
+    "explanation": "Bulutlar arasındaki elektrik boşalmasına şimşek, bulut ile yer arasındaki boşalmaya yıldırım denir."
+  },
+  {
+    "id": "fen-7-6-e16",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yün kazağı çıkarırken duyulan çıtırtı ve karanlıkta görülen küçük kıvılcımların nedeni nedir?",
+    "choices": [
+      "Kazağın ısınıp yanması",
+      "Sürtünmeyle biriken yüklerin boşalması",
+      "Kumaştaki mıknatısların etkisi",
+      "Havanın nemlenmesi"
+    ],
+    "answer": 1,
+    "explanation": "Kazak çıkarılırken saç ve tenle sürtünür ve yüklenir. Biriken yükler küçük kıvılcımlar ve çıtırtı şeklinde boşalır."
+  },
+  {
+    "id": "fen-7-6-e17",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Durgun elektrik (statik elektrik) günlük hayatta hangisinde işe yarar biçimde kullanılır?",
+    "choices": [
+      "Buzdolabının içini soğutması",
+      "Fotokopi makinesinde tonerin kâğıda tutunması",
+      "Su ısıtıcısının suyu kaynatması",
+      "Pusula iğnesinin kuzeyi göstermesi"
+    ],
+    "answer": 1,
+    "explanation": "Fotokopi makinelerinde ve lazer yazıcılarda yüklü toner tozları, zıt yüklenen bölgelere çekilerek kâğıda tutunur."
+  },
+  {
+    "id": "fen-7-6-e18",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yalıtkan bir cisim sürtünmeyle yüklendiğinde yükler nasıl davranır?",
+    "choices": [
+      "Cismin her yerine yayılır",
+      "Hemen toprağa akar",
+      "Sürtülen bölgede kalır",
+      "Cismin içinde yok olur"
+    ],
+    "answer": 2,
+    "explanation": "Yalıtkanlarda yükler serbestçe hareket edemez; bu yüzden sürtülen bölgede kalır. İletkenlerde ise yükler yüzeye yayılır."
+  },
+  {
+    "id": "fen-7-6-e19",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yalıtkan bir ayak üzerindeki metal küreye verilen yük nasıl dağılır?",
+    "choices": [
+      "Kürenin dış yüzeyine yayılır",
+      "Kürenin merkezinde toplanır",
+      "Yalnızca verildiği noktada kalır",
+      "Kürenin içinde yok olur"
+    ],
+    "answer": 0,
+    "explanation": "İletkenlerde aynı cins yükler birbirini iter ve birbirinden en uzak olacak şekilde dış yüzeye dağılır."
+  },
+  {
+    "id": "fen-7-6-e20",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrik yükünün birimi hangisidir?",
+    "choices": [
+      "Volt",
+      "Ohm",
+      "Amper",
+      "Coulomb"
+    ],
+    "answer": 3,
+    "explanation": "Elektrik yükü coulomb (C) birimiyle ölçülür. Volt gerilim, ohm direnç, amper ise akım birimidir."
+  },
+  {
+    "id": "fen-7-6-e21",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektriklenme sırasında yalnızca elektronların yer değiştirmesinin nedeni nedir?",
+    "choices": [
+      "Protonların çekirdekte sıkıca bağlı olması",
+      "Protonların yüksüz olması",
+      "Elektronların çekirdekte bulunması",
+      "Protonların elektronlardan hafif olması"
+    ],
+    "answer": 0,
+    "explanation": "Protonlar çekirdekte sıkıca tutulur. Çekirdeğin çevresindeki elektronlar ise bir cisimden diğerine daha kolay geçebilir."
+  },
+  {
+    "id": "fen-7-6-e22",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yükleri +6 ve −2 birim olan özdeş iki iletken küre birbirine dokundurulup ayrılıyor. Her kürenin son yükü kaç birimdir?",
+    "choices": [
+      "+4",
+      "+3",
+      "+2",
+      "−2"
+    ],
+    "answer": 2,
+    "explanation": "Toplam yük +6 + (−2) = +4 birimdir. Özdeş küreler bu yükü eşit paylaşır: her biri +4 ÷ 2 = +2 birim olur."
+  },
+  {
+    "id": "fen-7-6-e23",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Üçü de yüklü K, L ve M cisimlerinden K, L'yi çekiyor; L de M'yi itiyor. M negatif yüklü olduğuna göre K'nin yükü nedir?",
+    "choices": [
+      "Negatif",
+      "Pozitif",
+      "Önce pozitif sonra negatif",
+      "Pozitif ya da negatif olabilir"
+    ],
+    "answer": 1,
+    "explanation": "L, M'yi ittiğine göre M ile aynı yüklüdür, yani negatiftir. K, negatif L'yi çektiğine göre zıt yüklüdür, yani pozitiftir."
+  },
+  {
+    "id": "fen-7-6-e24",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yüklü bir cisim ile nötr bir cisim birbirine yaklaştırılırsa nasıl bir etkileşim olur?",
+    "choices": [
+      "Birbirini çeker",
+      "Birbirini iter",
+      "Hiç etkileşmez",
+      "Yalnızca ısı alışverişi olur"
+    ],
+    "answer": 0,
+    "explanation": "Yüklü cisim nötr cisimdeki yükleri yeniden dağıtır; yakın tarafta zıt yük toplanır. Bu yüzden nötr cisim yüklü cisme çekilir."
+  },
+  {
+    "id": "fen-7-6-e25",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evlerde prizlerdeki topraklama hattının amacı nedir?",
+    "choices": [
+      "Evin elektrik faturasını azaltmak",
+      "Kaçak akımı toprağa ileterek çarpılmayı önlemek",
+      "Cihazlara giden akımı artırmak",
+      "Cihazların motorunu soğutmak"
+    ],
+    "answer": 1,
+    "explanation": "Bir cihazın metal gövdesine elektrik kaçarsa topraklama hattı bu akımı toprağa iletir. Böylece cihaza dokunan kişi çarpılmaz."
+  },
+  {
+    "id": "fen-7-6-e26",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Pozitif yüklü bir cisim için hangisi doğrudur?",
+    "choices": [
+      "Proton sayısı elektron sayısından fazladır",
+      "Elektron sayısı proton sayısından fazladır",
+      "Proton ve elektron sayıları eşittir",
+      "Hiç elektronu yoktur"
+    ],
+    "answer": 0,
+    "explanation": "Elektron kaybeden cismin proton sayısı elektron sayısını geçer ve cisim pozitif yüklü olur."
+  },
+  {
+    "id": "fen-7-6-e27",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektroskoptaki topuz, çubuk ve yapraklar hangi tür maddeden yapılır?",
+    "choices": [
+      "İletken metal",
+      "Plastik",
+      "Cam",
+      "Tahta"
+    ],
+    "answer": 0,
+    "explanation": "Yükün topuzdan yapraklara geçebilmesi için bu parçalar iletken metalden yapılır. Elektroskobun gövdesi ise yalıtkan bir kap içindedir."
+  },
+  {
+    "id": "fen-7-6-e28",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yüne sürtülen ebonit çubuk hangi yükle yüklenir?",
+    "choices": [
+      "Pozitif",
+      "Nötr kalır",
+      "Negatif",
+      "Önce pozitif sonra negatif"
+    ],
+    "answer": 2,
+    "explanation": "Ebonit yüne sürtüldüğünde yünden elektron alır ve negatif yüklenir; yün ise pozitif yüklenir."
+  },
+  {
+    "id": "fen-7-6-e29",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Saça sürtülen plastik tarak negatif yükleniyor. Bu sırada saç için hangisi doğrudur?",
+    "choices": [
+      "Elektron kazanarak negatif yüklenir",
+      "Elektron kaybederek pozitif yüklenir",
+      "Proton kazanarak pozitif yüklenir",
+      "Nötr kalır"
+    ],
+    "answer": 1,
+    "explanation": "Tarak saçtan elektron almıştır. Elektron kaybeden saç pozitif yüklenir; bu yüzden saç teli tarağa doğru çekilir."
+  },
+  {
+    "id": "fen-7-6-e30",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektriklenme olayları neden nemli havada kuru havaya göre daha zor gözlenir?",
+    "choices": [
+      "Nemli hava elektron üretir",
+      "Nemli havada yükler kolayca boşalır",
+      "Kuru hava proton taşır",
+      "Nemli havada sürtünme olmaz"
+    ],
+    "answer": 1,
+    "explanation": "Havadaki nem yüzeylerde ince bir su tabakası oluşturur ve yüklerin cisimden uzaklaşmasını kolaylaştırır. Bu yüzden cisimler nemli havada yükünü çabuk kaybeder."
+  },
+  {
+    "id": "fen-7-6-e31",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir cismin elektrikle yüklenmesi ne anlama gelir?",
+    "choices": [
+      "Proton sayısının sıfırlanması",
+      "Nötron sayısının artması",
+      "Atom sayısının azalması",
+      "Proton ve elektron sayılarının farklı hâle gelmesi"
+    ],
+    "answer": 3,
+    "explanation": "Nötr cisimde proton ve elektron sayıları eşittir. Cisim elektron alır ya da verirse bu eşitlik bozulur ve cisim yüklenir."
+  },
+  {
+    "id": "fen-7-6-e32",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Negatif yüklü çubuk nötr bir metal küreye yaklaştırılıp küre bir süre topraklanıyor. Önce toprak bağlantısı, sonra çubuk uzaklaştırılıyor. Kürenin son yükü nedir?",
+    "choices": [
+      "Negatif",
+      "Nötr",
+      "Yarısı pozitif yarısı negatif",
+      "Pozitif"
+    ],
+    "answer": 3,
+    "explanation": "Negatif çubuk küredeki elektronları iter; topraklama sırasında bu elektronlar toprağa gider. Bağlantı kesilince küre elektron eksik kalır ve pozitif yüklenir."
+  },
+  {
+    "id": "fen-7-6-e33",
+    "unit": "fen-7-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Durgun elektrik (statik elektrik) neye denir?",
+    "choices": [
+      "Cisimlerde biriken, akmayan yüklere",
+      "Kablolarda sürekli akan yüklere",
+      "Pillerde depolanan kimyasal enerjiye",
+      "Mıknatısların oluşturduğu kuvvete"
+    ],
+    "answer": 0,
+    "explanation": "Sürtünme gibi yollarla cisimlerde biriken ve bir yere akmayan yüklere durgun elektrik denir. Yüklerin sürekli akışı ise elektrik akımıdır."
+  },
+  {
+    "id": "fen-7-7-e01",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hidroelektrik santrallerin çevreye olası olumsuz etkisi hangisidir?",
+    "choices": [
+      "Havaya çok miktarda karbondioksit salması",
+      "Radyoaktif atık üretmesi",
+      "Baraj gölünün tarım ve yaşam alanlarını su altında bırakması",
+      "Asit yağmurlarına yol açması"
+    ],
+    "answer": 2,
+    "explanation": "Hidroelektrik santraller yakıt yakmaz, ancak baraj gölü geniş alanları su altında bırakabilir; bu da tarım arazilerini, yerleşimleri ve canlıların yaşam alanlarını etkiler."
+  },
+  {
+    "id": "fen-7-7-e02",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fosil yakıtlar neyin kalıntılarından oluşmuştur?",
+    "choices": [
+      "Yer altındaki volkanik kayaçların",
+      "Milyonlarca yıl önce yaşamış canlıların",
+      "Okyanuslardaki deniz tuzunun",
+      "Dünya'ya düşen meteorların"
+    ],
+    "answer": 1,
+    "explanation": "Kömür, petrol ve doğal gaz; milyonlarca yıl önce yaşamış bitki ve hayvan kalıntılarının yer altında basınç ve sıcaklıkla dönüşmesiyle oluşmuştur."
+  },
+  {
+    "id": "fen-7-7-e03",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgâr türbininde kanatların hareket enerjisini elektrik enerjisine dönüştüren parça hangisidir?",
+    "choices": [
+      "Pil",
+      "Sigorta",
+      "Ampul",
+      "Jeneratör (üreteç)"
+    ],
+    "answer": 3,
+    "explanation": "Kanatların dönmesiyle jeneratör içindeki mıknatıs ve bobinler hareket eder ve elektrik üretilir. Hidroelektrik ve termik santrallerde de jeneratör kullanılır."
+  },
+  {
+    "id": "fen-7-7-e04",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuzey Yarım Küre'deki Türkiye'de çatıya yerleştirilen güneş panelleri en çok ışık alması için hangi yöne bakmalıdır?",
+    "choices": [
+      "Kuzey",
+      "Doğu",
+      "Güney",
+      "Batı"
+    ],
+    "answer": 2,
+    "explanation": "Kuzey Yarım Küre'de Güneş gün boyunca güney gökyüzünde hareket eder. Bu yüzden güneye bakan paneller günün büyük bölümünde daha çok ışık alır."
+  },
+  {
+    "id": "fen-7-7-e05",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Deniz suyunun düzenli olarak yükselip alçalmasından elde edilen enerjiye ne ad verilir?",
+    "choices": [
+      "Jeotermal enerji",
+      "Biyokütle enerjisi",
+      "Nükleer enerji",
+      "Gelgit enerjisi"
+    ],
+    "answer": 3,
+    "explanation": "Ay'ın ve Güneş'in çekim etkisiyle deniz seviyesi düzenli olarak yükselir ve alçalır. Bu su hareketinden elde edilen enerjiye gelgit enerjisi denir."
+  },
+  {
+    "id": "fen-7-7-e06",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Nükleer santrallerde yakıt olarak kullanılan element hangisidir?",
+    "choices": [
+      "Kömür",
+      "Doğal gaz",
+      "Biyogaz",
+      "Uranyum"
+    ],
+    "answer": 3,
+    "explanation": "Nükleer santrallerde uranyum atomlarının çekirdeklerinin parçalanmasıyla açığa çıkan enerji elektriğe dönüştürülür."
+  },
+  {
+    "id": "fen-7-7-e07",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'nin ilk nükleer güç santrali hangi ilimizde kurulmaktadır?",
+    "choices": [
+      "Sinop",
+      "Mersin",
+      "Zonguldak",
+      "Kırklareli"
+    ],
+    "answer": 1,
+    "explanation": "Türkiye'nin ilk nükleer güç santrali Mersin'in Gülnar ilçesindeki Akkuyu'da kurulmaktadır."
+  },
+  {
+    "id": "fen-7-7-e08",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Türkiye'de jeotermal enerji kaynakları bakımından en zengin bölge hangisidir?",
+    "choices": [
+      "Karadeniz Bölgesi",
+      "Güneydoğu Anadolu Bölgesi",
+      "Ege Bölgesi",
+      "Marmara Bölgesi"
+    ],
+    "answer": 2,
+    "explanation": "Fay hatlarının yoğun olduğu Ege Bölgesi'nde, özellikle Denizli, Aydın ve Manisa'da jeotermal kaynaklar çoktur."
+  },
+  {
+    "id": "fen-7-7-e09",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hidroelektrik santralinde enerji dönüşümü hangi sırayla gerçekleşir?",
+    "choices": [
+      "Kinetik enerji → potansiyel enerji → elektrik enerjisi",
+      "Elektrik enerjisi → kinetik enerji → potansiyel enerji",
+      "Kimyasal enerji → ısı enerjisi → elektrik enerjisi",
+      "Potansiyel enerji → kinetik enerji → elektrik enerjisi"
+    ],
+    "answer": 3,
+    "explanation": "Barajda yüksekte tutulan suyun potansiyel enerjisi, su aşağı akarken kinetik enerjiye dönüşür. Türbini döndüren su ile jeneratörde elektrik üretilir."
+  },
+  {
+    "id": "fen-7-7-e10",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Atık bitkisel yağların işlenmesiyle elde edilen ve dizel motorlarda kullanılabilen yakıt hangisidir?",
+    "choices": [
+      "Benzin",
+      "Biyodizel",
+      "Doğal gaz",
+      "Kömür"
+    ],
+    "answer": 1,
+    "explanation": "Biyodizel, bitkisel yağlardan ve atık kızartma yağlarından üretilir. Fosil yakıtların aksine yenilenebilir kaynaklardan elde edilir."
+  },
+  {
+    "id": "fen-7-7-e11",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Aşağıdakilerden hangisi bir sera gazıdır?",
+    "choices": [
+      "Oksijen",
+      "Azot",
+      "Metan",
+      "Argon"
+    ],
+    "answer": 2,
+    "explanation": "Metan, karbondioksit ve su buharı gibi sera gazları ısıyı atmosferde tutar. Bu gazların artması küresel ısınmayı hızlandırır."
+  },
+  {
+    "id": "fen-7-7-e12",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kömürle çalışan termik santrallerin çevreye verdiği zarar hangisidir?",
+    "choices": [
+      "Çevreye hiç atık bırakmamaları",
+      "Yer altı su kaynaklarını artırmaları",
+      "Hava kirliliğine ve asit yağmurlarına yol açmaları",
+      "Ozon tabakasının incelmesini önlemeleri"
+    ],
+    "answer": 2,
+    "explanation": "Kömür yanınca karbondioksit, kükürt dioksit ve kül açığa çıkar. Bu atıklar hava kirliliğine ve asit yağmurlarına neden olur."
+  },
+  {
+    "id": "fen-7-7-e13",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Evlerde akkor ampul yerine LED ampul kullanılmasının yararı nedir?",
+    "choices": [
+      "Çalışırken daha çok ısı üretmesi",
+      "Aynı aydınlatma için daha çok elektrik harcaması",
+      "Aynı aydınlatma için daha az elektrik harcaması",
+      "Akkor ampulden daha kısa ömürlü olması"
+    ],
+    "answer": 2,
+    "explanation": "LED ampuller elektriğin büyük kısmını ışığa dönüştürür; akkor ampuller ise çoğunu ısı olarak kaybeder. LED hem tasarruf sağlar hem uzun ömürlüdür."
+  },
+  {
+    "id": "fen-7-7-e14",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Beyaz eşya alırken enerji etiketinde en verimli sınıfta olan ürünü tercih etmenin yararı nedir?",
+    "choices": [
+      "Daha az elektrik tüketmesi",
+      "Daha ağır olması",
+      "Daha çok ses çıkarması",
+      "Daha hızlı ısınması"
+    ],
+    "answer": 0,
+    "explanation": "Enerji etiketi cihazın ne kadar verimli olduğunu gösterir. Verimli cihazlar aynı işi daha az elektrikle yapar."
+  },
+  {
+    "id": "fen-7-7-e15",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Binaların dış duvarlarına ısı yalıtımı (mantolama) yapılmasının amacı nedir?",
+    "choices": [
+      "Binanın dayanıklılığını azaltmak",
+      "Dış duvarların rengini korumak",
+      "Binanın kullandığı elektriği üretmek",
+      "Isı kaybını azaltarak enerji tasarrufu sağlamak"
+    ],
+    "answer": 3,
+    "explanation": "Yalıtım malzemeleri ısının dışarı kaçmasını azaltır. Böylece ısınma için daha az yakıt harcanır."
+  },
+  {
+    "id": "fen-7-7-e16",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Özel araç yerine toplu taşıma kullanılmasının çevreye yararı nedir?",
+    "choices": [
+      "Fosil yakıt tüketimini ve hava kirliliğini azaltması",
+      "Trafikteki araç sayısını artırması",
+      "Yakıt tüketimini artırması",
+      "Gürültüyü artırması"
+    ],
+    "answer": 0,
+    "explanation": "Toplu taşıma, kişi başına düşen yakıt tüketimini azaltır. Böylece karbondioksit salımı ve hava kirliliği azalır."
+  },
+  {
+    "id": "fen-7-7-e17",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgâr santralinin kurulacağı yer seçilirken en önemli ölçüt hangisidir?",
+    "choices": [
+      "Bölgenin bol yağış alması",
+      "Yer altında sıcak su bulunması",
+      "Bölgede kömür yatağı bulunması",
+      "Rüzgârın sürekli ve güçlü esmesi"
+    ],
+    "answer": 3,
+    "explanation": "Türbinlerin verimli çalışması için rüzgârın sık ve güçlü esmesi gerekir. Bu yüzden rüzgâr santralleri genellikle kıyılarda ve yüksek tepelerde kurulur."
+  },
+  {
+    "id": "fen-7-7-e18",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kişinin etkinlikleri sonucunda atmosfere salınan sera gazı miktarına ne ad verilir?",
+    "choices": [
+      "Su ayak izi",
+      "Karbon ayak izi",
+      "Biyoçeşitlilik",
+      "Enerji verimliliği"
+    ],
+    "answer": 1,
+    "explanation": "Karbon ayak izi; ulaşım, ısınma, elektrik ve tüketim alışkanlıklarımızın atmosfere saldığı sera gazı miktarını gösterir."
+  },
+  {
+    "id": "fen-7-7-e19",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çatılardaki güneş enerjili su ısıtıcılarında (güneş kolektörü) hangi enerji dönüşümü gerçekleşir?",
+    "choices": [
+      "Elektrik enerjisi → ışık enerjisi",
+      "Kimyasal enerji → ısı enerjisi",
+      "Hareket enerjisi → elektrik enerjisi",
+      "Işık enerjisi → ısı enerjisi"
+    ],
+    "answer": 3,
+    "explanation": "Güneş kolektörlerindeki koyu renkli yüzeyler Güneş ışığını soğurup ısıya dönüştürür ve içlerinden geçen suyu ısıtır."
+  },
+  {
+    "id": "fen-7-7-e20",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kömür yandığında hangi enerji dönüşümü gerçekleşir?",
+    "choices": [
+      "Kimyasal enerji → ısı ve ışık enerjisi",
+      "Isı enerjisi → kimyasal enerji",
+      "Elektrik enerjisi → ısı enerjisi",
+      "Işık enerjisi → kimyasal enerji"
+    ],
+    "answer": 0,
+    "explanation": "Yakıtlarda depolanmış kimyasal enerji yanma sırasında ısı ve ışık enerjisi olarak açığa çıkar."
+  },
+  {
+    "id": "fen-7-7-e21",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hava koşullarından etkilenmeden gece gündüz kesintisiz elektrik üretebilen yenilenebilir kaynak hangisidir?",
+    "choices": [
+      "Güneş enerjisi",
+      "Rüzgâr enerjisi",
+      "Dalga enerjisi",
+      "Jeotermal enerji"
+    ],
+    "answer": 3,
+    "explanation": "Jeotermal enerji yer altındaki sıcak su ve buhardan elde edilir; Güneş'e ya da rüzgâra bağlı olmadığı için sürekli üretim sağlar."
+  },
+  {
+    "id": "fen-7-7-e22",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Aşağıdaki davranışlardan hangisi enerji israfına yol açar?",
+    "choices": [
+      "Televizyonu bekleme modunda bırakmak",
+      "Şarjı biten cihazın fişini çekmek",
+      "Gün ışığından yararlanmak",
+      "Çamaşır makinesini tam dolu çalıştırmak"
+    ],
+    "answer": 0,
+    "explanation": "Bekleme modundaki cihazlar kapalı görünse de elektrik harcamaya devam eder. Kullanılmayan cihazları tamamen kapatmak tasarruf sağlar."
+  },
+  {
+    "id": "fen-7-7-e23",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Enerji kaynaklarının sürdürülebilir kullanımı için hangisi yapılmalıdır?",
+    "choices": [
+      "Daha çok kömürlü termik santral kurmak",
+      "Ormanları yakacak elde etmek için kesmek",
+      "Yenilenebilir kaynaklardan elektrik üretimini artırmak",
+      "Fosil yakıt tüketimini artırmak"
+    ],
+    "answer": 2,
+    "explanation": "Yenilenebilir kaynaklar tükenmez ve daha az sera gazı salar. Bu kaynakların payının artması gelecek nesillerin enerji ihtiyacını da korur."
+  },
+  {
+    "id": "fen-7-7-e24",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kömürle çalışan bir termik santralde enerji dönüşümleri hangi sırayla gerçekleşir?",
+    "choices": [
+      "Isı → kimyasal → hareket → elektrik",
+      "Kimyasal → ısı → hareket → elektrik",
+      "Kimyasal → hareket → ısı → elektrik",
+      "Hareket → ısı → kimyasal → elektrik"
+    ],
+    "answer": 1,
+    "explanation": "Kömürün kimyasal enerjisi yanmayla ısıya dönüşür; ısı suyu buhara çevirir, buhar türbini döndürür (hareket) ve jeneratörde elektrik üretilir."
+  },
+  {
+    "id": "fen-7-7-e25",
+    "unit": "fen-7-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Fabrika bacalarına filtre takılmasının amacı nedir?",
+    "choices": [
+      "Fabrikanın üretimini artırmak",
+      "Bacanın daha hızlı ısınmasını sağlamak",
+      "Fabrikanın elektriğini üretmek",
+      "Havaya salınan zararlı gaz ve tozları azaltmak"
+    ],
+    "answer": 3,
+    "explanation": "Baca filtreleri yanma sonucu oluşan toz ve zararlı gazların bir kısmını tutarak hava kirliliğini azaltır."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "dkab-8-2-e01",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"Zekât\" kelimesinin anlamlarından biri hangisidir?",
+    "choices": [
+      "Yolculuk ve göç",
+      "Savaş ve barış",
+      "Bekleme ve sabır",
+      "Arınma ve bereket"
+    ],
+    "answer": 3,
+    "explanation": "Zekât; temizlenme, arınma, artma ve bereket anlamlarına gelir."
+  },
+  {
+    "id": "dkab-8-2-e02",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zekâtın verileceği yerleri bildiren ayet hangi surede yer alır?",
+    "choices": [
+      "Fâtiha",
+      "İhlas",
+      "Tevbe",
+      "Yusuf"
+    ],
+    "answer": 2,
+    "explanation": "Tevbe Suresi'nin 60. ayeti zekâtın verileceği yerleri sayar."
+  },
+  {
+    "id": "dkab-8-2-e03",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tevbe Suresi'nde sayılanlara göre zekât kime verilebilir?",
+    "choices": [
+      "Borcunu ödeyemeyen borçluya",
+      "Zengin bir akrabaya",
+      "Kendi annesine",
+      "Kendi çocuğuna"
+    ],
+    "answer": 0,
+    "explanation": "Borçlu, fakir, yolda kalmış gibi kişiler zekât alabilir. Kişi anne babasına ve çocuklarına zekât veremez; onlara bakmakla zaten yükümlüdür."
+  },
+  {
+    "id": "dkab-8-2-e04",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Zekât kime verilemez?",
+    "choices": [
+      "Fakir bir komşuya",
+      "Yolda kalmış bir yolcuya",
+      "Borçlu birine",
+      "Kendi anne ve babasına"
+    ],
+    "answer": 3,
+    "explanation": "Kişi bakmakla yükümlü olduğu anne baba ve çocuklarına zekât veremez; onlara yardımını zekât dışında yapar."
+  },
+  {
+    "id": "dkab-8-2-e05",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zekât hangi dönemde farz kılınmıştır?",
+    "choices": [
+      "Mekke'nin ilk yılları",
+      "Hz. Ömer dönemi",
+      "Medine dönemi",
+      "Hz. Osman dönemi"
+    ],
+    "answer": 2,
+    "explanation": "Zekât, Hicret'ten sonra Medine döneminde farz kılınmıştır."
+  },
+  {
+    "id": "dkab-8-2-e06",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "\"Sadaka\" kelimesi hangi kelimeyle aynı köktendir?",
+    "choices": [
+      "Sıdk (doğruluk)",
+      "Sabır",
+      "Selam",
+      "Sefer"
+    ],
+    "answer": 0,
+    "explanation": "Sadaka, doğruluk anlamındaki sıdk kökünden gelir. Sadaka, kişinin imanındaki samimiyetini gösterir."
+  },
+  {
+    "id": "dkab-8-2-e07",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hz. Muhammed (sav) \"Veren el, alan elden üstündür.\" buyurmuştur. Bu söz neyi teşvik eder?",
+    "choices": [
+      "Çalışıp başkalarına yardım etmeyi",
+      "Sürekli yardım beklemeyi",
+      "Malı biriktirip saklamayı",
+      "Kimseye bir şey vermemeyi"
+    ],
+    "answer": 0,
+    "explanation": "Bu hadis, çalışıp kazanmayı ve kazandığından başkalarına vermeyi teşvik eder."
+  },
+  {
+    "id": "dkab-8-2-e08",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hz. Muhammed'in (sav) \"Her iyilik sadakadır.\" sözüne göre hangisi sadakadır?",
+    "choices": [
+      "Yol soran birine yolu tarif etmek",
+      "Arkadaşıyla alay etmek",
+      "Sırada araya girmek",
+      "Yüksek sesle müzik dinlemek"
+    ],
+    "answer": 0,
+    "explanation": "Güzel söz, yol göstermek, yoldan engeli kaldırmak gibi her iyilik sadakadır."
+  },
+  {
+    "id": "dkab-8-2-e09",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an'a göre sadakanın sevabını yok eden davranış hangisidir?",
+    "choices": [
+      "Başa kakmak ve gönül incitmek",
+      "Gizlice vermek",
+      "Helal maldan vermek",
+      "Güler yüzle vermek"
+    ],
+    "answer": 0,
+    "explanation": "Bakara Suresi'nde sadakaların başa kakılarak ve incitilerek boşa çıkarılmaması öğütlenir."
+  },
+  {
+    "id": "dkab-8-2-e10",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yardım ederken gösterişten uzak durmanın en iyi yolu hangisidir?",
+    "choices": [
+      "Yardımı herkese duyurmak",
+      "Yardım edileni teşhir etmek",
+      "Fotoğraf çekip paylaşmak",
+      "Yardımı gizlice yapmak"
+    ],
+    "answer": 3,
+    "explanation": "Gizli yapılan yardım, gösterişten uzak ve yardım alanın onurunu koruyan bir davranıştır."
+  },
+  {
+    "id": "dkab-8-2-e11",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zekât vermek zekât veren kişiye ne kazandırır?",
+    "choices": [
+      "Daha çok mal biriktirmeyi",
+      "Kibirlenmeyi",
+      "Başkalarına üstünlük taslamayı",
+      "Cimrilik ve mal hırsından arınmayı"
+    ],
+    "answer": 3,
+    "explanation": "Zekât, kişiyi cimrilik ve mal hırsından arındırır, paylaşma duygusunu geliştirir."
+  },
+  {
+    "id": "dkab-8-2-e12",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Zekât ve sadaka olarak verilen mal nasıl kazanılmış olmalıdır?",
+    "choices": [
+      "Hile yoluyla",
+      "Helal yoldan",
+      "Kumarla",
+      "Başkasının hakkı yenerek"
+    ],
+    "answer": 1,
+    "explanation": "Allah yalnızca helal yoldan kazanılan malla yapılan yardımları kabul eder."
+  },
+  {
+    "id": "dkab-8-2-e13",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Allah rızası için malı hayır yollarında harcamaya ne ad verilir?",
+    "choices": [
+      "İsraf",
+      "İhtikâr",
+      "İtikâf",
+      "İnfak"
+    ],
+    "answer": 3,
+    "explanation": "İnfak, Allah rızası için ihtiyaç sahiplerine ve hayır işlerine harcama yapmaktır."
+  },
+  {
+    "id": "dkab-8-2-e14",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tebük Seferi için yapılan yardımlarda malının tamamını getiren sahabi kimdir?",
+    "choices": [
+      "Hz. Ömer",
+      "Hz. Hamza",
+      "Hz. Ali",
+      "Hz. Ebubekir"
+    ],
+    "answer": 3,
+    "explanation": "Hz. Ebubekir, Tebük Seferi'nde malının tamamını getirmiş; Hz. Ömer ise yarısını getirmiştir."
+  },
+  {
+    "id": "dkab-8-2-e15",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fitrenin en geç ne zamana kadar verilmesi tavsiye edilir?",
+    "choices": [
+      "Kurban Bayramı'ndan sonra",
+      "Yılbaşına kadar",
+      "Bayram namazından önce",
+      "Ramazan bittikten bir ay sonra"
+    ],
+    "answer": 2,
+    "explanation": "Fitrenin bayram namazından önce verilmesi, yoksulların da bayrama hazırlanmasını sağlar."
+  },
+  {
+    "id": "dkab-8-2-e16",
+    "unit": "dkab-8-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İhtiyaç sahiplerine yardım etmek toplumda neyi azaltır?",
+    "choices": [
+      "Dayanışmayı",
+      "Sevgiyi",
+      "Kıskançlık ve kini",
+      "Kardeşliği"
+    ],
+    "answer": 2,
+    "explanation": "Yardımlaşma, zengin ile yoksul arasındaki kin ve kıskançlığı azaltır."
+  },
+  {
+    "id": "dkab-8-3-e01",
+    "unit": "dkab-8-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İslam dininin iki temel kaynağı hangileridir?",
+    "choices": [
+      "Gelenek ve görenek",
+      "Şiir ve hikâye",
+      "Kur'an ve sünnet",
+      "Destan ve efsane"
+    ],
+    "answer": 2,
+    "explanation": "İslam'ın temel kaynakları Kur'an-ı Kerim ve Hz. Muhammed'in (sav) sünnetidir."
+  },
+  {
+    "id": "dkab-8-3-e02",
+    "unit": "dkab-8-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dinin bireye kazandırdığı en önemli şeylerden biri hangisidir?",
+    "choices": [
+      "Hayata anlam ve amaç kazandırması",
+      "İnsanı başkalarından üstün kılması",
+      "Çalışmayı gereksiz kılması",
+      "Düşünmeyi engellemesi"
+    ],
+    "answer": 0,
+    "explanation": "Din, insana nereden gelip nereye gittiğini düşündürür ve hayatına anlam kazandırır."
+  },
+  {
+    "id": "dkab-8-4-e01",
+    "unit": "dkab-8-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Torunu namazda sırtına çıktığında Hz. Muhammed'in (sav) secdeyi uzatması hangi özelliğini gösterir?",
+    "choices": [
+      "Sabırsızlığını",
+      "Katılığını",
+      "Çocuklara şefkatini",
+      "Öfkesini"
+    ],
+    "answer": 2,
+    "explanation": "Peygamberimiz torunu sırtından inene kadar secdede beklemiş, çocuklara olan şefkatini göstermiştir."
+  },
+  {
+    "id": "dkab-8-4-e02",
+    "unit": "dkab-8-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hz. Muhammed'in (sav) Necranlı Hristiyanların Mescid-i Nebevi'de kendi ibadetlerini yapmalarına izin vermesi neyi gösterir?",
+    "choices": [
+      "Ticarete önem vermesini",
+      "Savaşa hazırlığını",
+      "Farklı inançlara saygısını",
+      "Mescidin küçüklüğünü"
+    ],
+    "answer": 2,
+    "explanation": "Peygamberimiz farklı inançtan insanlara hoşgörü ve saygıyla davranmıştır."
+  },
+  {
+    "id": "dkab-8-5-e01",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kur'an-ı Kerim'in en uzun suresi hangisidir?",
+    "choices": [
+      "Fâtiha",
+      "Bakara",
+      "Kevser",
+      "Yasin"
+    ],
+    "answer": 1,
+    "explanation": "Bakara Suresi 286 ayetle Kur'an'ın en uzun suresidir."
+  },
+  {
+    "id": "dkab-8-5-e02",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kur'an-ı Kerim'in eşit sayılabilecek otuz bölümünden her birine ne ad verilir?",
+    "choices": [
+      "Ayet",
+      "Cüz",
+      "Sure",
+      "Meal"
+    ],
+    "answer": 1,
+    "explanation": "Kur'an-ı Kerim otuz cüzden oluşur. Her cüz yaklaşık yirmi sayfadır."
+  },
+  {
+    "id": "dkab-8-5-e03",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mekke döneminde inen surelere ne ad verilir?",
+    "choices": [
+      "Medeni",
+      "Kudsi",
+      "Mekki",
+      "Nebevi"
+    ],
+    "answer": 2,
+    "explanation": "Hicretten önce inen surelere Mekki, sonra inenlere Medeni sure denir."
+  },
+  {
+    "id": "dkab-8-5-e04",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Mekki surelerde en çok işlenen konu hangisidir?",
+    "choices": [
+      "Miras hukuku",
+      "Savaş kuralları",
+      "İnanç esasları",
+      "Ticaret kuralları"
+    ],
+    "answer": 2,
+    "explanation": "Mekke döneminde inen ayetler daha çok Allah'ın birliği, ahiret ve peygamberlik gibi inanç konularını işler."
+  },
+  {
+    "id": "dkab-8-5-e05",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim'in tamamını ezberleyen kişiye ne ad verilir?",
+    "choices": [
+      "Hafız",
+      "Müezzin",
+      "Hattat",
+      "Müfessir"
+    ],
+    "answer": 0,
+    "explanation": "Kur'an'ı ezberleyen kişiye hafız denir. Hafızlık geleneği Peygamberimiz döneminden beri sürmektedir."
+  },
+  {
+    "id": "dkab-8-5-e06",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim'i açıklayıp yorumlayan bilim dalına ne ad verilir?",
+    "choices": [
+      "Tecvid",
+      "Hat",
+      "Tefsir",
+      "Siyer"
+    ],
+    "answer": 2,
+    "explanation": "Tefsir, Kur'an ayetlerinin anlamını açıklayan ilimdir. Tefsir yapan kişiye müfessir denir."
+  },
+  {
+    "id": "dkab-8-5-e07",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kur'an-ı Kerim'i harflerin özelliklerine uyarak doğru ve güzel okuma bilgisine ne ad verilir?",
+    "choices": [
+      "Tefsir",
+      "Meal",
+      "Siyer",
+      "Tecvid"
+    ],
+    "answer": 3,
+    "explanation": "Tecvid, Kur'an'ın kurallarına uygun ve güzel okunmasını sağlayan bilgidir."
+  },
+  {
+    "id": "dkab-8-5-e08",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elmalılı Muhammed Hamdi Yazır'ın TBMM'nin görevlendirmesiyle yazdığı tefsirin adı nedir?",
+    "choices": [
+      "Hak Dini Kur'an Dili",
+      "Mesnevi",
+      "Divan-ı Hikmet",
+      "Vesiletü'n-Necat"
+    ],
+    "answer": 0,
+    "explanation": "Hak Dini Kur'an Dili, Cumhuriyet döneminde TBMM kararıyla Elmalılı Hamdi Yazır'a yazdırılan Türkçe tefsirdir."
+  },
+  {
+    "id": "dkab-8-5-e09",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Asr Suresi'ne göre ziyanda olmayanlar kimlerdir?",
+    "choices": [
+      "İman edip iyi işler yapan, hakkı ve sabrı tavsiye edenler",
+      "Çok mal biriktirenler",
+      "Uzun yaşayanlar",
+      "Hiç konuşmayanlar"
+    ],
+    "answer": 0,
+    "explanation": "Asr Suresi, zamanı iyi değerlendirmeyen insanın ziyanda olduğunu; iman edip iyi işler yapanların ise kurtulduğunu bildirir."
+  },
+  {
+    "id": "dkab-8-5-e10",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kur'an-ı Kerim'in indirilmeye başlandığı gece hangisidir?",
+    "choices": [
+      "Regaip Kandili",
+      "Berat Kandili",
+      "Arefe Gecesi",
+      "Kadir Gecesi"
+    ],
+    "answer": 3,
+    "explanation": "Kadir Suresi'nde Kur'an'ın Kadir Gecesi indirildiği ve bu gecenin bin aydan hayırlı olduğu bildirilir."
+  },
+  {
+    "id": "dkab-8-5-e11",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kur'an-ı Kerim'de \"Biz, Kur'an'ı öğüt almak için kolaylaştırdık.\" ayeti hangi özelliğini vurgular?",
+    "choices": [
+      "Yalnızca bilginlere hitap etmesini",
+      "Anlaşılır ve öğüt verici olmasını",
+      "Yalnızca bir döneme ait olmasını",
+      "Okunmasının yasak olmasını"
+    ],
+    "answer": 1,
+    "explanation": "Kamer Suresi'nde tekrarlanan bu ayet, Kur'an'ın herkesin öğüt alabileceği bir kitap olduğunu bildirir."
+  },
+  {
+    "id": "dkab-8-5-e12",
+    "unit": "dkab-8-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Medine döneminde inen surelere ne ad verilir?",
+    "choices": [
+      "Mekki",
+      "Medeni",
+      "Kudsi",
+      "Hanif"
+    ],
+    "answer": 1,
+    "explanation": "Hicretten sonra inen surelere Medeni sure denir. Bu surelerde ibadet ve toplumsal hayatla ilgili hükümler çoktur."
+  }
+]

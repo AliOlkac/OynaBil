@@ -211,6 +211,25 @@ Bu dersler yardımcı yazarlarla hazırlandı. Her biri şema testinden geçer; 
 - 5-7 temaları (School Life, Classroom Life, Personal Life, Family Life, Life in the Neighbourhood & City, Life in the World, Life in Nature, Life in the Universe & Future) arama özetlerinden; sıra ve 7. sınıf adları tahmin; dil bilgisi dağılımı tahmin.
 - Bakılacaklar: ing-5-6-*, ing-5-7-*, ing-5-8-*; ing-5-8-03, ing-6-5-*, ing-6-4-*, ing-6-6-04/05/06; ing-7-7-07, ing-7-8-04, ing-7-8-07; ing-8-7-06; ing-8-9-02, ing-8-9-04, ing-8-9-lgs-01; ing-8-10-lgs-02; ing-5-2-dersler; ing-8-6-sporlar.
 
+## Ek sorular (`sorular/<sınıf>-ek.json`)
+
+Telefonda ve tahtada aynı sorular birkaç oyunda bir tekrar ettiği için her ünite en az 40 ayrı bilgiyi soran
+çoktan seçmeli soruya tamamlandı (kurallar: `docs/SORU-YAZIMI.md`, eksik listesi: `docs/soru-ihtiyaci.tsv`).
+Yazan her ders için mevcut soruları ve kartları okuyup aynı bilgiyi tekrar etmedi, sayısal cevapları betikle yeniden
+hesapladı. İçerik testleri şemayı, uzunlukları, aynı kökün iki kez yazılmamasını ve şıkların tekrar etmemesini denetler.
+Rastgele seçilen 40 soru (her dosyadan bir) ayrıca okunarak kontrol edildi; hata bulunmadı.
+
+**Bu sorular henüz cevap anahtarını görmeyen ayrı denetçilere çözdürülmedi.** Oyuncu bildirimleri ("Bu soruda hata
+var") ilk aylarda özellikle izlenmeli. Yazarların işaret ettiği, program sınırında olabilecek konular:
+
+- Matematik: 1. sınıfta yarım saatler; 2. sınıfta tek-çift sayılar ve ayların gün sayıları; 3. sınıfta beşgen,
+  altıgen, kare piramit ve ağaç şeması; 4. sınıfta iki basamaklı sayıya bölme.
+- Fen: 3. sınıf 2. ünitede duyu organları, 3. ünitede deprem güvenliği; 4. sınıf geri dönüşüm kutularının renkleri
+  (belediyeye göre değişebilir); 5. sınıf ilk Türk astronot (Alper Gezeravcı, 2024).
+- Sosyal Bilgiler: milletvekili seçilme yaşı (18) ve seçim aralığı (5 yıl), ilk Türk astronot.
+- Din Kültürü: mezhebe göre değişen konular (abdestin farzları, vitir, kunut, sübhaneke) bilerek sorulmadı.
+- Zorluk dağılımı birçok ünitede "orta" ağırlıklıdır; öğretmen zorlukları gerçek cevap verisine göre düzeltebilir.
+
 ## Yazım tercihleri
 - Peygamber adlarında Diyanet yazımı kullanıldı: Davud, Yakub, Şuayb, Eyyub.
 - Ek getirilirken ek, parantezden önce gelir: "Hz. Muhammed'in (sav)".

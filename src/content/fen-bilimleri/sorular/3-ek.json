@@ -1,0 +1,3583 @@
+[
+  {
+    "id": "fen-3-1-e01",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Küçük bir böceğin ayrıntılarını daha büyük görmek için hangi araç kullanılır?",
+    "choices": [
+      "Büyüteç",
+      "Terazi",
+      "Termometre",
+      "Pusula"
+    ],
+    "answer": 0,
+    "explanation": "Büyüteç, cisimleri olduğundan daha büyük gösterir. Böcek, yaprak, taş gibi küçük şeylerin ayrıntılarını incelemek için kullanılır."
+  },
+  {
+    "id": "fen-3-1-e02",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir kalemin uzunluğunu ölçmek için hangi araç kullanılır?",
+    "choices": [
+      "Terazi",
+      "Cetvel",
+      "Termometre",
+      "Saat"
+    ],
+    "answer": 1,
+    "explanation": "Uzunluk cetvel ya da metreyle ölçülür. Termometre sıcaklığı, terazi ağırlığı, saat zamanı ölçer."
+  },
+  {
+    "id": "fen-3-1-e03",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ayşe, deneyinde elde ettiği sonuçları tablo hâlinde yazıyor. Bunun en önemli yararı nedir?",
+    "choices": [
+      "Deney malzemelerinin azalması",
+      "Deneyin daha kısa sürmesi",
+      "Sonuçların kendiliğinden değişmesi",
+      "Verileri düzenli görüp karşılaştırmayı kolaylaştırması"
+    ],
+    "answer": 3,
+    "explanation": "Tablo, toplanan verileri düzenli gösterir. Böylece sonuçlar kolayca okunur ve birbiriyle karşılaştırılır."
+  },
+  {
+    "id": "fen-3-1-e04",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir deneyden önce, sonucun ne olabileceğine dair yapılan akla yatkın öneriye ne denir?",
+    "choices": [
+      "Ölçüm",
+      "Sonuç",
+      "Tahmin",
+      "Gözlem"
+    ],
+    "answer": 2,
+    "explanation": "Deneyden önce sonucu kestirmeye tahmin denir. Deney yapılınca tahminin doğru olup olmadığı anlaşılır."
+  },
+  {
+    "id": "fen-3-1-e05",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Deney yaparken gözlerimizi korumak için ne kullanmalıyız?",
+    "choices": [
+      "Güneş şapkası",
+      "Dürbün",
+      "Koruyucu gözlük",
+      "Büyüteç"
+    ],
+    "answer": 2,
+    "explanation": "Koruyucu gözlük, deney sırasında sıçrayabilecek sıvı ve parçalara karşı gözlerimizi korur."
+  },
+  {
+    "id": "fen-3-1-e06",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir gözlem değil, bir tahmindir?",
+    "choices": [
+      "Yarın yağmur yağacak.",
+      "Kedi şu anda miyavlıyor.",
+      "Bardaktaki çay sıcaktır.",
+      "Bu yaprak yeşil renklidir."
+    ],
+    "answer": 0,
+    "explanation": "Gözlem, duyu organlarımızla şu anda algıladığımız bilgidir. Yarın ne olacağını henüz algılayamayız; bu yüzden \"Yarın yağmur yağacak.\" bir tahmindir."
+  },
+  {
+    "id": "fen-3-1-e07",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bilim insanları bir deneyi neden birden fazla kez tekrarlar?",
+    "choices": [
+      "Deney malzemelerini bitirmek için",
+      "Farklı bir soru sormak için",
+      "Deneyi daha eğlenceli hâle getirmek için",
+      "Sonucun güvenilir olup olmadığını anlamak için"
+    ],
+    "answer": 3,
+    "explanation": "Bir deney tekrarlandığında hep aynı sonuç çıkıyorsa sonuç güvenilirdir. Tek deneme yanıltıcı olabilir."
+  },
+  {
+    "id": "fen-3-1-e08",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Laboratuvarda deney yaparken hangisi doğru bir davranıştır?",
+    "choices": [
+      "Deney masasında yemek yemek",
+      "Öğretmenin yönergelerine uymak",
+      "Cam malzemelerle oyun oynamak",
+      "Malzemeleri izinsiz karıştırmak"
+    ],
+    "answer": 1,
+    "explanation": "Laboratuvarda güvenlik için öğretmenin yönergelerine uyulur. İzinsiz karıştırma, yemek yemek ve cam malzemelerle oynamak kazalara yol açabilir."
+  },
+  {
+    "id": "fen-3-1-e09",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Zeynep, buzun hangi ortamda daha çabuk eridiğini merak ediyor. Aynı büyüklükteki iki buz küpünden birini güneşe, birini gölgeye koyuyor. Bu deneyde değiştirdiği nedir?",
+    "choices": [
+      "Buz küplerinin büyüklüğü",
+      "Buz küplerinin konduğu kaplar",
+      "Buzun yapıldığı su",
+      "Buzun bulunduğu ortam"
+    ],
+    "answer": 3,
+    "explanation": "Zeynep yalnızca buzların bulunduğu ortamı (güneş ya da gölge) değiştirmiştir. Büyüklük, kap ve su aynı tutulmuştur; böylece farkın ortamdan kaynaklandığı anlaşılır."
+  },
+  {
+    "id": "fen-3-1-e10",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "2015 yılında Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?",
+    "choices": [
+      "Uluğ Bey",
+      "Aziz Sancar",
+      "Cahit Arf",
+      "Ali Kuşçu"
+    ],
+    "answer": 1,
+    "explanation": "Aziz Sancar, hücrelerin bozulan DNA'yı nasıl onardığı üzerine yaptığı çalışmalarla 2015 yılında Nobel Kimya Ödülü'nü kazanmıştır."
+  },
+  {
+    "id": "fen-3-1-e11",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Su ile çalışan saatler ve kendi kendine çalışan makineler tasarlayan, robot biliminin öncülerinden sayılan bilim insanı kimdir?",
+    "choices": [
+      "El-Cezeri",
+      "Aziz Sancar",
+      "İbn-i Sina",
+      "Piri Reis"
+    ],
+    "answer": 0,
+    "explanation": "El-Cezeri, yaklaşık 800 yıl önce su saatleri ve kendi kendine çalışan düzenekler tasarlamıştır. Bu yüzden robot biliminin öncülerinden sayılır."
+  },
+  {
+    "id": "fen-3-1-e12",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Çizdiği dünya haritasıyla tanınan Osmanlı denizcisi kimdir?",
+    "choices": [
+      "El-Cezeri",
+      "Cahit Arf",
+      "Piri Reis",
+      "Uluğ Bey"
+    ],
+    "answer": 2,
+    "explanation": "Piri Reis, 1513 yılında çizdiği dünya haritası ve denizcilik kitabı Kitab-ı Bahriye ile tanınan bir Osmanlı denizcisidir."
+  },
+  {
+    "id": "fen-3-1-e13",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gökyüzündeki yıldızları ve gezegenleri inceleyen bilim insanına ne ad verilir?",
+    "choices": [
+      "Gök bilimci",
+      "Yer bilimci",
+      "Bitki bilimci",
+      "Hayvan bilimci"
+    ],
+    "answer": 0,
+    "explanation": "Gök cisimlerini inceleyen bilim insanlarına gök bilimci (astronom) denir. Teleskopla yıldızları, gezegenleri ve Ay'ı gözlemlerler."
+  },
+  {
+    "id": "fen-3-1-e14",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bitkileri inceleyen bilim insanlarına ne ad verilir?",
+    "choices": [
+      "Meteorolog",
+      "Jeolog",
+      "Astronom",
+      "Botanikçi"
+    ],
+    "answer": 3,
+    "explanation": "Bitkileri inceleyen bilim insanlarına botanikçi denir. Astronom gök cisimlerini, meteorolog hava olaylarını, jeolog kayaçları inceler."
+  },
+  {
+    "id": "fen-3-1-e15",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hava olaylarını inceleyen ve hava durumunu tahmin eden bilim insanına ne denir?",
+    "choices": [
+      "Veteriner",
+      "Botanikçi",
+      "Meteorolog",
+      "Paleontolog"
+    ],
+    "answer": 2,
+    "explanation": "Meteorologlar sıcaklık, rüzgâr, bulut ve yağış gibi hava olaylarını inceler; bu verilerle hava durumunu tahmin ederler."
+  },
+  {
+    "id": "fen-3-1-e16",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Murat, şekerin sıcak suda soğuk sudan daha hızlı çözündüğünü düşünüyor. Bunu sınamak için hangisi en uygun yoldur?",
+    "choices": [
+      "Sıcak suya tuz, soğuk suya şeker atıp hangisinin önce çözündüğüne bakmak",
+      "Eşit şekeri eşit miktarda sıcak ve soğuk suya atıp karşılaştırmak",
+      "Yalnızca soğuk suya şeker atıp ne kadar sürede çözündüğüne bakmak",
+      "Sıcak suya bir kaşık, soğuk suya üç kaşık şeker atıp karşılaştırmak"
+    ],
+    "answer": 1,
+    "explanation": "Güvenilir bir deneyde yalnızca araştırılan şey (suyun sıcaklığı) değiştirilir. Şekerin ve suyun miktarı aynı tutulmalıdır; yoksa farkın nedeni anlaşılamaz."
+  },
+  {
+    "id": "fen-3-1-e17",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ali, bir çiçeğin her gün kaç tomurcuğunun açtığını sayıp defterine yazıyor. Ali'nin topladığı bu bilgilere ne ad verilir?",
+    "choices": [
+      "Tahmin",
+      "Merak",
+      "Veri",
+      "Soru"
+    ],
+    "answer": 2,
+    "explanation": "Gözlem ve ölçümle toplanan bilgilere veri denir. Ali saydığı tomurcukları kaydederek veri toplamaktadır."
+  },
+  {
+    "id": "fen-3-1-e18",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bilimsel bilgi için hangisi doğrudur?",
+    "choices": [
+      "Yeni kanıtlar bulundukça değişebilir",
+      "Yalnızca kitaplarda yazanlardan oluşur",
+      "Herkesin düşüncesine göre farklıdır",
+      "Bir kez bulunduktan sonra asla değişmez"
+    ],
+    "answer": 0,
+    "explanation": "Bilimsel bilgi kanıtlara dayanır. Yeni gözlem ve deneyler yeni kanıtlar ortaya koyduğunda bilimsel bilgi değişebilir ya da gelişebilir."
+  },
+  {
+    "id": "fen-3-1-e19",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bilim insanlarının birlikte çalışmasının en önemli yararı nedir?",
+    "choices": [
+      "Sonuçları gizli tutabilmeleri",
+      "Farklı bilgi ve becerileri birleştirebilmeleri",
+      "Deneyleri hiç tekrarlamamaları",
+      "Daha az soru sormaları"
+    ],
+    "answer": 1,
+    "explanation": "İş birliği yapan bilim insanları bilgi ve becerilerini birleştirir. Böylece zor sorulara daha hızlı ve doğru cevaplar bulabilirler."
+  },
+  {
+    "id": "fen-3-1-e20",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir karpuzun ne kadar ağır olduğunu anlamak için hangi araç kullanılır?",
+    "choices": [
+      "Cetvel",
+      "Büyüteç",
+      "Termometre",
+      "Terazi"
+    ],
+    "answer": 3,
+    "explanation": "Terazi, cisimlerin ne kadar ağır olduğunu ölçmeye yarar. Manavlar meyve ve sebzeleri terazide tartar."
+  },
+  {
+    "id": "fen-3-1-e21",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bilimsel bilgilerden yararlanarak yaşamı kolaylaştıran araç ve gereçler geliştirilmesine ne denir?",
+    "choices": [
+      "Teknoloji",
+      "Tahmin",
+      "Gözlem",
+      "Deney"
+    ],
+    "answer": 0,
+    "explanation": "Teknoloji, bilimsel bilgilerin yaşamı kolaylaştıran ürünlere dönüştürülmesidir. Telefon, bilgisayar ve gözlük teknolojik ürünlerdir."
+  },
+  {
+    "id": "fen-3-1-e22",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi insanlar tarafından yapılmış teknolojik bir ürün değildir?",
+    "choices": [
+      "Gözlük",
+      "Bisiklet",
+      "Buzdolabı",
+      "Deniz kabuğu"
+    ],
+    "answer": 3,
+    "explanation": "Deniz kabuğu doğada kendiliğinden oluşur. Gözlük, bisiklet ve buzdolabı ise insanların bilimsel bilgilerle geliştirdiği teknolojik ürünlerdir."
+  },
+  {
+    "id": "fen-3-1-e23",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir öğrenci, hangi renk tişörtün güneşte daha çok ısındığını araştırıyor. Deneyde aynı tutması gereken nedir?",
+    "choices": [
+      "Tişörtlerin rengi",
+      "Tişörtlerin güneşte kalma süresi",
+      "Tişörtlerin ölçülen sıcaklığı",
+      "Hangi tişörtün daha çok ısındığı"
+    ],
+    "answer": 1,
+    "explanation": "Araştırılan şey renk olduğu için yalnızca renk değiştirilir. Güneşte kalma süresi aynı tutulmalıdır; ölçülen sıcaklık ise deneyin sonucudur."
+  },
+  {
+    "id": "fen-3-1-e24",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Merak ettiğimiz bir konuda güvenilir bilgiye nereden ulaşabiliriz?",
+    "choices": [
+      "Kulaktan dolma söylentilerden",
+      "Rastgele yapılan tahminlerden",
+      "Ansiklopedi ve bilimsel kaynaklardan",
+      "Ürün reklamlarından"
+    ],
+    "answer": 2,
+    "explanation": "Ansiklopediler ve bilimsel kaynaklar uzmanlarca hazırlanır ve kanıta dayanır. Söylentiler, reklamlar ve rastgele tahminler güvenilir değildir."
+  },
+  {
+    "id": "fen-3-1-e25",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Deneyin sonucu, yapılan tahminle uyuşmazsa ne yapılır?",
+    "choices": [
+      "Sonuç değiştirilip tahmine uydurulur",
+      "Tahminin yine de doğru olduğu söylenir",
+      "Deneyin kayıtları silinir",
+      "Tahmin gözden geçirilip yeni bir araştırma yapılır"
+    ],
+    "answer": 3,
+    "explanation": "Bilimde sonuçlar değiştirilmez. Tahmin sonuçla uyuşmuyorsa tahmin gözden geçirilir, gerekirse yeni bir tahminle araştırma sürdürülür."
+  },
+  {
+    "id": "fen-3-1-e26",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elinizi suya soktuğunuzda suyun sıcaklığını tam olarak bilemezsiniz. Suyun sıcaklığını kesin olarak öğrenmek için ne yapmalısınız?",
+    "choices": [
+      "Suyun rengine bakmak",
+      "Termometreyle ölçmek",
+      "Suyu karıştırmak",
+      "Suyu koklamak"
+    ],
+    "answer": 1,
+    "explanation": "Duyu organlarımız bazen yanılabilir. Termometre sıcaklığı sayıyla, kesin olarak ölçer; bu yüzden bilim insanları ölçme araçları kullanır."
+  },
+  {
+    "id": "fen-3-1-e27",
+    "unit": "fen-3-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bilim insanlarının deney yaptığı, deney araç gereçlerinin bulunduğu ortama ne ad verilir?",
+    "choices": [
+      "Müze",
+      "Stadyum",
+      "Laboratuvar",
+      "Kütüphane"
+    ],
+    "answer": 2,
+    "explanation": "Laboratuvar, deney yapmak için gerekli araç gereçlerin bulunduğu çalışma ortamıdır."
+  },
+  {
+    "id": "fen-3-2-e01",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Canlıların kendilerine benzer yeni canlılar meydana getirmesine ne denir?",
+    "choices": [
+      "Çoğalma",
+      "Solunum",
+      "Beslenme",
+      "Boşaltım"
+    ],
+    "answer": 0,
+    "explanation": "Canlıların yavru, tohum ya da yumurta ile kendilerine benzer yeni canlılar oluşturmasına çoğalma (üreme) denir."
+  },
+  {
+    "id": "fen-3-2-e02",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Canlıların yaşamak için hava alıp vermesine ne ad verilir?",
+    "choices": [
+      "Büyüme",
+      "Çoğalma",
+      "Solunum",
+      "Beslenme"
+    ],
+    "answer": 2,
+    "explanation": "Bütün canlılar solunum yapar. İnsanlar ve hayvanlar soluk alıp verir; bitkiler de havayı yapraklarındaki küçük açıklıklarla alır."
+  },
+  {
+    "id": "fen-3-2-e03",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elimiz sıcak bir yüzeye değince hemen geri çekeriz. Bu, canlıların hangi özelliğine örnektir?",
+    "choices": [
+      "Besin alma",
+      "Uyarılara tepki verme",
+      "Yavru oluşturma",
+      "Büyüyüp gelişme"
+    ],
+    "answer": 1,
+    "explanation": "Canlılar sıcaklık, ışık, ses gibi çevredeki değişiklikleri algılar ve bunlara tepki verir. Elimizi çekmek bizi yanmaktan korur."
+  },
+  {
+    "id": "fen-3-2-e04",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pencere kenarındaki saksı bitkisinin zamanla ışığa doğru eğilmesi canlıların hangi özelliğine örnektir?",
+    "choices": [
+      "Çoğalma",
+      "Boşaltım",
+      "Solunum",
+      "Tepki verme"
+    ],
+    "answer": 3,
+    "explanation": "Bitkiler de çevrelerine tepki verir. Saksıdaki bitki, ışığı daha iyi alabilmek için ışık gelen yöne doğru büyür."
+  },
+  {
+    "id": "fen-3-2-e05",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bitkinin toprağa tutunmasını sağlayan ve topraktan su alan kısmı hangisidir?",
+    "choices": [
+      "Yaprak",
+      "Kök",
+      "Çiçek",
+      "Meyve"
+    ],
+    "answer": 1,
+    "explanation": "Kök, bitkiyi toprağa sabitler ve topraktaki suyu ve mineralleri alır."
+  },
+  {
+    "id": "fen-3-2-e06",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bitkide yaprakları ve çiçekleri taşıyan, suyu kökten yapraklara ileten kısım hangisidir?",
+    "choices": [
+      "Tohum",
+      "Kök",
+      "Gövde",
+      "Meyve"
+    ],
+    "answer": 2,
+    "explanation": "Gövde bitkiyi dik tutar, yaprak ve çiçekleri taşır. Kökün aldığı su gövde içindeki borucuklarla yapraklara taşınır."
+  },
+  {
+    "id": "fen-3-2-e07",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bitkinin meyve ve tohum oluşturmasını sağlayan kısmı hangisidir?",
+    "choices": [
+      "Çiçek",
+      "Yaprak",
+      "Gövde",
+      "Kök"
+    ],
+    "answer": 0,
+    "explanation": "Çiçekli bitkilerde meyve ve tohum çiçekten oluşur. Tohumlardan da yeni bitkiler gelişir."
+  },
+  {
+    "id": "fen-3-2-e08",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bitkiler besinlerini nasıl elde eder?",
+    "choices": [
+      "Küçük hayvanları avlayarak beslenirler",
+      "Başka bitkilerden besin alırlar",
+      "Topraktaki hazır besini yerler",
+      "Güneş ışığından yararlanarak kendi besinlerini üretirler"
+    ],
+    "answer": 3,
+    "explanation": "Bitkiler besinlerini kendileri üretir. Bunun için yapraklarında Güneş ışığından, havadan ve kökleriyle aldıkları sudan yararlanırlar."
+  },
+  {
+    "id": "fen-3-2-e09",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi yumurtlayarak çoğalan bir hayvandır?",
+    "choices": [
+      "İnek",
+      "Köpek",
+      "Tavuk",
+      "Kedi"
+    ],
+    "answer": 2,
+    "explanation": "Tavuk yumurtlar; civcivler yumurtadan çıkar. Kedi, inek ve köpek ise yavrularını doğurur."
+  },
+  {
+    "id": "fen-3-2-e10",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi yavrusunu doğurarak çoğalır?",
+    "choices": [
+      "Serçe",
+      "Koyun",
+      "Kurbağa",
+      "Kaplumbağa"
+    ],
+    "answer": 1,
+    "explanation": "Koyun yavrusunu (kuzuyu) doğurur. Kaplumbağa, kurbağa ve serçe yumurtlayarak çoğalır."
+  },
+  {
+    "id": "fen-3-2-e11",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Balıklar suda hangi yapılarıyla solunum yapar?",
+    "choices": [
+      "Solungaç",
+      "Yüzgeç",
+      "Akciğer",
+      "Pul"
+    ],
+    "answer": 0,
+    "explanation": "Balıklar suda çözünmüş oksijeni solungaçlarıyla alır. Yüzgeçler yüzmeye yarar, pullar vücudu korur."
+  },
+  {
+    "id": "fen-3-2-e12",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yılan nasıl hareket eder?",
+    "choices": [
+      "Zıplayarak",
+      "Yürüyerek",
+      "Uçarak",
+      "Sürünerek"
+    ],
+    "answer": 3,
+    "explanation": "Yılanın bacakları yoktur. Gövdesini kıvırarak yerde sürünür."
+  },
+  {
+    "id": "fen-3-2-e13",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi yalnızca bitkilerle beslenen bir hayvandır?",
+    "choices": [
+      "Aslan",
+      "İnek",
+      "Kartal",
+      "Kurt"
+    ],
+    "answer": 1,
+    "explanation": "İnek ot ve yem gibi bitkilerle beslenir. Aslan, kurt ve kartal başka hayvanları avlayarak beslenir."
+  },
+  {
+    "id": "fen-3-2-e14",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi başka hayvanları avlayarak beslenir?",
+    "choices": [
+      "Zürafa",
+      "Tavşan",
+      "Koyun",
+      "Kurt"
+    ],
+    "answer": 3,
+    "explanation": "Kurt, başka hayvanları avlayarak beslenir. Koyun, tavşan ve zürafa ise bitkilerle beslenir."
+  },
+  {
+    "id": "fen-3-2-e15",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hem bitkilerle hem de hayvanlarla beslenen bir canlı hangisidir?",
+    "choices": [
+      "Ayı",
+      "Keçi",
+      "İnek",
+      "Aslan"
+    ],
+    "answer": 0,
+    "explanation": "Ayı hem meyve, kök ve bal gibi bitkisel besinler hem de balık gibi hayvansal besinlerle beslenir. İnek ve keçi yalnızca bitki, aslan yalnızca et yer."
+  },
+  {
+    "id": "fen-3-2-e16",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Canlıların vücutlarında oluşan atık maddeleri dışarı atmasına ne denir?",
+    "choices": [
+      "Solunum",
+      "Beslenme",
+      "Boşaltım",
+      "Çoğalma"
+    ],
+    "answer": 2,
+    "explanation": "Canlılar vücutlarında oluşan atıkları dışarı atar. Buna boşaltım denir; terleme ve idrar yapma buna örnektir."
+  },
+  {
+    "id": "fen-3-2-e17",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir zamanlar canlı olan ama artık canlılık özelliği göstermeyen varlık hangisidir?",
+    "choices": [
+      "Taş",
+      "Kuru yaprak",
+      "Bulut",
+      "Cam şişe"
+    ],
+    "answer": 1,
+    "explanation": "Kuru yaprak bir ağacın parçasıydı; artık beslenmez, büyümez. Taş, cam şişe ve bulut ise hiçbir zaman canlı olmamıştır."
+  },
+  {
+    "id": "fen-3-2-e18",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kelebek yumurtadan çıktığında hangi hâldedir?",
+    "choices": [
+      "Koza",
+      "Yetişkin kelebek",
+      "İribaş",
+      "Tırtıl"
+    ],
+    "answer": 3,
+    "explanation": "Kelebeğin yumurtasından tırtıl çıkar. Tırtıl beslenip büyür, kozaya girer ve sonunda kelebeğe dönüşür."
+  },
+  {
+    "id": "fen-3-2-e19",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kurbağanın suda yaşayan, kuyruklu yavrusuna ne ad verilir?",
+    "choices": [
+      "İribaş",
+      "Civciv",
+      "Tırtıl",
+      "Kuzu"
+    ],
+    "answer": 0,
+    "explanation": "Kurbağa yumurtalarından iribaş çıkar. İribaş suda yaşar, zamanla bacakları çıkar, kuyruğu kaybolur ve kurbağaya dönüşür."
+  },
+  {
+    "id": "fen-3-2-e20",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir bitkidir?",
+    "choices": [
+      "Kelebek",
+      "Solucan",
+      "Lale",
+      "Salyangoz"
+    ],
+    "answer": 2,
+    "explanation": "Lale toprağa kökleriyle bağlı yaşayan, çiçek açan bir bitkidir. Salyangoz, solucan ve kelebek birer hayvandır."
+  },
+  {
+    "id": "fen-3-2-e21",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Canlıların yaşam süreci için hangisi doğrudur?",
+    "choices": [
+      "Hiç değişmeden yaşar",
+      "Doğar, büyür, çoğalabilir ve ölür",
+      "Büyür ama hiç ölmez",
+      "Doğduğu büyüklükte kalır"
+    ],
+    "answer": 1,
+    "explanation": "Bütün canlılar bir yaşam süreci geçirir: doğar ya da çimlenir, büyür, çoğalabilir ve sonunda ölür."
+  },
+  {
+    "id": "fen-3-2-e22",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuşları diğer hayvanlardan ayıran özellik hangisidir?",
+    "choices": [
+      "Yumurtlayarak çoğalmaları",
+      "Yer değiştirebilmeleri",
+      "Solunum yapmaları",
+      "Vücutlarının tüylerle kaplı olması"
+    ],
+    "answer": 3,
+    "explanation": "Vücudu tüylerle kaplı tek hayvan grubu kuşlardır. Yumurtlama, yer değiştirme ve solunum başka hayvanlarda da görülür."
+  },
+  {
+    "id": "fen-3-2-e23",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Saksıdaki bir bitki uzun süre karanlık bir dolapta kalırsa ne olur?",
+    "choices": [
+      "Sararıp zayıflar",
+      "Hiç etkilenmez",
+      "Daha çok çiçek açar",
+      "Daha hızlı büyür"
+    ],
+    "answer": 0,
+    "explanation": "Bitkiler besin üretmek için ışığa ihtiyaç duyar. Işıksız kalan bitki besin üretemez, sararır ve zayıflar."
+  },
+  {
+    "id": "fen-3-2-e24",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tat almamızı sağlayan duyu organımız hangisidir?",
+    "choices": [
+      "Burun",
+      "Deri",
+      "Dil",
+      "Kulak"
+    ],
+    "answer": 2,
+    "explanation": "Dil, besinlerin tatlı, tuzlu, ekşi ya da acı olduğunu algılamamızı sağlar."
+  },
+  {
+    "id": "fen-3-2-e25",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sesleri hangi duyu organımızla algılarız?",
+    "choices": [
+      "Burun",
+      "Kulak",
+      "Dil",
+      "Göz"
+    ],
+    "answer": 1,
+    "explanation": "Kulaklarımız çevremizdeki sesleri algılar. Göz görmeyi, dil tat almayı, burun koku almayı sağlar."
+  },
+  {
+    "id": "fen-3-2-e26",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir cismin sıcak ya da soğuk olduğunu hangi duyu organımızla anlarız?",
+    "choices": [
+      "Burun",
+      "Kulak",
+      "Dil",
+      "Deri"
+    ],
+    "answer": 3,
+    "explanation": "Deri dokunma duyumuzu sağlar. Sıcak, soğuk, sert, yumuşak, pürüzlü gibi özellikleri derimizle algılarız."
+  },
+  {
+    "id": "fen-3-2-e27",
+    "unit": "fen-3-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Gözlerimizi korumak için hangisini yapmalıyız?",
+    "choices": [
+      "Ekrana çok yakından bakmak",
+      "Karanlıkta kitap okumak",
+      "Güneşe çıplak gözle bakmamak",
+      "Gözleri kirli elle ovuşturmak"
+    ],
+    "answer": 2,
+    "explanation": "Güneşe doğrudan bakmak gözlere kalıcı zarar verebilir. Loş ışıkta okumak, ekrana çok yakından bakmak ve gözleri kirli elle ovmak da göz sağlığına zararlıdır."
+  },
+  {
+    "id": "fen-3-3-e01",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'nın küçültülmüş, yuvarlak modeline ne ad verilir?",
+    "choices": [
+      "Dürbün",
+      "Pusula",
+      "Takvim",
+      "Yer küre modeli"
+    ],
+    "answer": 3,
+    "explanation": "Yer küre modeli, Dünya'nın küçültülmüş ve yuvarlak bir benzeridir. Üzerinde karalar ve sular gösterilir."
+  },
+  {
+    "id": "fen-3-3-e02",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi su kürenin bir parçasıdır?",
+    "choices": [
+      "Ova",
+      "Dağ",
+      "Göl",
+      "Kayaç"
+    ],
+    "answer": 2,
+    "explanation": "Su küre okyanus, deniz, göl, akarsu ve buzullardaki sulardan oluşur. Dağ, ova ve kayaç taş kürede yer alır."
+  },
+  {
+    "id": "fen-3-3-e03",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgâr ve bulutlar Dünya'nın hangi katmanında oluşur?",
+    "choices": [
+      "Hava küre",
+      "Taş küre",
+      "Su küre"
+    ],
+    "answer": 0,
+    "explanation": "Rüzgâr havanın hareketidir; bulutlar da havadaki su damlacıklarından oluşur. Bu olaylar Dünya'yı saran hava kürede gerçekleşir."
+  },
+  {
+    "id": "fen-3-3-e04",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'daki suların büyük bölümü nerede bulunur?",
+    "choices": [
+      "Okyanus ve denizlerde",
+      "Yer altında",
+      "Göllerde",
+      "Akarsularda"
+    ],
+    "answer": 0,
+    "explanation": "Dünya'daki suların çok büyük bölümü okyanus ve denizlerdedir. Bu sular tuzludur."
+  },
+  {
+    "id": "fen-3-3-e05",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir tatlı su kaynağıdır?",
+    "choices": [
+      "Deniz",
+      "Tuz Gölü",
+      "Okyanus",
+      "Irmak"
+    ],
+    "answer": 3,
+    "explanation": "Irmaklar tatlı su taşır. Okyanus ve deniz suları tuzludur; Tuz Gölü de adından anlaşılacağı gibi çok tuzludur."
+  },
+  {
+    "id": "fen-3-3-e06",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dünya'daki suların yalnızca küçük bir bölümü içilebilir tatlı sudur. Bu yüzden ne yapmalıyız?",
+    "choices": [
+      "Suyu tasarruflu kullanmalıyız",
+      "Yalnızca deniz suyu içmeliyiz",
+      "Suyu istediğimiz kadar harcayabiliriz",
+      "Göllerin suyunu boşaltmalıyız"
+    ],
+    "answer": 0,
+    "explanation": "Tatlı su kaynakları sınırlıdır. Suyu boşa akıtmamak ve tasarruflu kullanmak gerekir."
+  },
+  {
+    "id": "fen-3-3-e07",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dört tarafı sularla çevrili kara parçasına ne denir?",
+    "choices": [
+      "Dağ",
+      "Vadi",
+      "Ada",
+      "Ova"
+    ],
+    "answer": 2,
+    "explanation": "Dört bir yanı sularla çevrili kara parçasına ada denir. Büyükada ve Gökçeada ülkemizdeki adalara örnektir."
+  },
+  {
+    "id": "fen-3-3-e08",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çevresine göre çok yüksek olan yer şekline ne denir?",
+    "choices": [
+      "Vadi",
+      "Dağ",
+      "Göl",
+      "Ova"
+    ],
+    "answer": 1,
+    "explanation": "Çevresine göre çok yüksekte kalan yer şekillerine dağ denir. Ağrı Dağı ülkemizin en yüksek dağıdır."
+  },
+  {
+    "id": "fen-3-3-e09",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Geniş, düz ve tarıma elverişli alçak alanlara ne ad verilir?",
+    "choices": [
+      "Yayla",
+      "Tepe",
+      "Ova",
+      "Dağ"
+    ],
+    "answer": 2,
+    "explanation": "Ovalar geniş ve düz alanlardır; toprakları genellikle verimli olduğu için tarım yapılır. Yaylalar ise yüksekte bulunan düzlüklerdir."
+  },
+  {
+    "id": "fen-3-3-e10",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Akarsuların aktığı, iki yamaç arasında uzanan çukur alana ne denir?",
+    "choices": [
+      "Vadi",
+      "Ada",
+      "Ova",
+      "Tepe"
+    ],
+    "answer": 0,
+    "explanation": "Akarsular aktıkları yeri uzun zamanda aşındırarak oyar. İki yamaç arasında kalan bu çukur alanlara vadi denir."
+  },
+  {
+    "id": "fen-3-3-e11",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kayaçları ve yer kabuğunu inceleyen bilim insanına ne ad verilir?",
+    "choices": [
+      "Botanikçi",
+      "Jeolog",
+      "Astronom",
+      "Veteriner"
+    ],
+    "answer": 1,
+    "explanation": "Jeologlar yer bilimcidir. Kayaçları, toprağı, dağların ve depremlerin oluşumunu inceler."
+  },
+  {
+    "id": "fen-3-3-e12",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Fosilleri inceleyerek geçmişte yaşamış canlılar hakkında bilgi edinen bilim insanına ne denir?",
+    "choices": [
+      "Botanikçi",
+      "Astronom",
+      "Meteorolog",
+      "Paleontolog"
+    ],
+    "answer": 3,
+    "explanation": "Paleontologlar fosilleri inceler. Böylece çok eskiden yaşamış canlıların nasıl göründüğünü ve nasıl yaşadığını öğrenirler."
+  },
+  {
+    "id": "fen-3-3-e13",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Fosiller bize en çok hangi konuda bilgi verir?",
+    "choices": [
+      "Geçmişte yaşamış canlılar",
+      "Gelecekteki depremler",
+      "Yarınki hava durumu",
+      "Ay'ın evreleri"
+    ],
+    "answer": 0,
+    "explanation": "Fosiller çok eski zamanlarda yaşamış canlıların kalıntı ve izleridir. Bu canlıların yapısı ve yaşadıkları ortam hakkında bilgi verir."
+  },
+  {
+    "id": "fen-3-3-e14",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Fosiller en çok nerede bulunur?",
+    "choices": [
+      "Bulutların içinde",
+      "Ağaçların yapraklarında",
+      "Deniz suyunun yüzeyinde",
+      "Kayaç katmanlarının arasında"
+    ],
+    "answer": 3,
+    "explanation": "Fosiller, canlı kalıntılarının çamur ve kumla örtülüp uzun zamanda taşlaşmasıyla oluşur. Bu yüzden kayaç katmanlarının arasında bulunur."
+  },
+  {
+    "id": "fen-3-3-e15",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yüksek bir dağın tepesindeki kayaçlarda deniz kabuğu fosilleri bulunmuştur. Bu durum neyi gösterir?",
+    "choices": [
+      "Dağda hiç canlı yaşamadığını",
+      "Bu bölgenin çok eskiden deniz olduğunu",
+      "Deniz canlılarının karada yaşadığını",
+      "Dağın çok yeni oluştuğunu"
+    ],
+    "answer": 1,
+    "explanation": "Deniz kabukları denizde yaşayan canlılara aittir. Fosillerinin dağda bulunması, bu yerin çok uzun zaman önce deniz olduğunu gösterir."
+  },
+  {
+    "id": "fen-3-3-e16",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mutfak tezgâhlarında ve binaların süslenmesinde kullanılan, parlatılabilen kayaç hangisidir?",
+    "choices": [
+      "Kil",
+      "Kum",
+      "Mermer",
+      "Kömür"
+    ],
+    "answer": 2,
+    "explanation": "Mermer sert ve parlatılabilen bir kayaçtır. Tezgâh, basamak ve heykel yapımında kullanılır."
+  },
+  {
+    "id": "fen-3-3-e17",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kayaçların zamanla ufalanmasına neler yol açar?",
+    "choices": [
+      "Rüzgâr, akan su ve sıcaklık değişimleri",
+      "Gökkuşağı ve bulutların rengi",
+      "Sesler ve yankılar",
+      "Ay ışığı ve yıldızlar"
+    ],
+    "answer": 0,
+    "explanation": "Rüzgâr, akan su, donma-çözülme ve sıcaklık değişimleri kayaçları uzun zamanda ufalar. Ufalanan parçalar toprağın oluşumuna katkı sağlar."
+  },
+  {
+    "id": "fen-3-3-e18",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dünya'nın yüzeyinin yaklaşık ne kadarı sularla kaplıdır?",
+    "choices": [
+      "Yarısı",
+      "Dörtte biri",
+      "Tamamı",
+      "Dörtte üçü"
+    ],
+    "answer": 3,
+    "explanation": "Dünya yüzeyinin yaklaşık dörtte üçü okyanus, deniz ve göllerle kaplıdır; karalar yalnızca dörtte bir kadardır."
+  },
+  {
+    "id": "fen-3-3-e19",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dünya'nın küre şeklinde olduğunu en açık biçimde gösteren kanıt hangisidir?",
+    "choices": [
+      "Dağların yüksek olması",
+      "Uzaydan çekilen fotoğraflar",
+      "Rüzgârın esmesi",
+      "Denizlerin tuzlu olması"
+    ],
+    "answer": 1,
+    "explanation": "Uzaydan çekilen fotoğraflarda Dünya'nın yuvarlak olduğu açıkça görülür."
+  },
+  {
+    "id": "fen-3-3-e20",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir uçak hep aynı yöne uçarak yeterince uzun yol alırsa ne olur?",
+    "choices": [
+      "Yerinden hiç ayrılmamış olur",
+      "Dünya'nın kenarından düşer",
+      "Başladığı yere geri döner",
+      "Uzaya çıkar"
+    ],
+    "answer": 2,
+    "explanation": "Dünya küre şeklinde olduğu için hep aynı yöne gidilirse Dünya'nın çevresi dolaşılıp başlanan yere dönülür. Kâşifler gemilerle bunu başarmıştır."
+  },
+  {
+    "id": "fen-3-3-e21",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hava kürenin canlılar için en önemli yararı hangisidir?",
+    "choices": [
+      "Denizleri tuzlu yapması",
+      "Toprağı verimli hâle getirmesi",
+      "Solunum için gerekli havayı sağlaması",
+      "Karaları oluşturması"
+    ],
+    "answer": 2,
+    "explanation": "Hava küre, canlıların solunum için ihtiyaç duyduğu havayı içerir. Hava küre olmasaydı canlılar yaşayamazdı."
+  },
+  {
+    "id": "fen-3-3-e22",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hava küre bizi aşağıdakilerden hangisine karşı korur?",
+    "choices": [
+      "Toprak kaymalarına",
+      "Sellere",
+      "Depremlere",
+      "Güneş'in zararlı ışınlarına"
+    ],
+    "answer": 3,
+    "explanation": "Hava küre Güneş'ten gelen zararlı ışınların bir bölümünü tutar ve gece ile gündüz arasındaki aşırı sıcaklık farkını önler."
+  },
+  {
+    "id": "fen-3-3-e23",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi taş küre ile ilgili değildir?",
+    "choices": [
+      "Bulut",
+      "Ova",
+      "Kayaç",
+      "Dağ"
+    ],
+    "answer": 0,
+    "explanation": "Taş küre kayaçlardan ve karalardan oluşur; dağ ve ova taş kürenin yer şekilleridir. Bulut ise hava kürede oluşur."
+  },
+  {
+    "id": "fen-3-3-e24",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kutuplarda ve çok yüksek dağlarda bulunan, donmuş sulardan oluşan büyük kütlelere ne denir?",
+    "choices": [
+      "Kaynak",
+      "Buzul",
+      "Göl",
+      "Bulut"
+    ],
+    "answer": 1,
+    "explanation": "Buzullar donmuş tatlı sudan oluşur ve su kürenin bir parçasıdır. Kutuplarda ve yüksek dağların tepelerinde bulunur."
+  },
+  {
+    "id": "fen-3-3-e25",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yer altından kendiliğinden çıkan suya ne ad verilir?",
+    "choices": [
+      "Kaynak",
+      "Deniz",
+      "Buzul",
+      "Göl"
+    ],
+    "answer": 0,
+    "explanation": "Yer altındaki suların yeryüzüne kendiliğinden çıktığı yerlere kaynak denir. Kaynak suları tatlıdır."
+  },
+  {
+    "id": "fen-3-3-e26",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Deprem anında sınıftaysak ne yapmalıyız?",
+    "choices": [
+      "Asansöre binmek",
+      "Çök-kapan-tutun hareketini yapmak",
+      "Pencereden atlamak",
+      "Merdivenlere doğru koşmak"
+    ],
+    "answer": 1,
+    "explanation": "Deprem sırasında sıranın yanına çöküp başımızı ve boynumuzu korumalı, sağlam bir yere tutunmalıyız. Koşmak, pencereden atlamak ve asansör çok tehlikelidir."
+  },
+  {
+    "id": "fen-3-3-e27",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Toprak, Dünya'nın hangi katmanının en üst kısmında bulunur?",
+    "choices": [
+      "Taş küre",
+      "Su küre",
+      "Hava küre"
+    ],
+    "answer": 0,
+    "explanation": "Toprak, kayaçların ufalanmasıyla oluşur ve taş kürenin en üst kısmını örter."
+  },
+  {
+    "id": "fen-3-3-e28",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Okyanus ve denizlerdeki suyun buharlaşarak havaya karışması neyi gösterir?",
+    "choices": [
+      "Su kürenin giderek büyüdüğünü",
+      "Hava kürenin yalnızca sudan oluştuğunu",
+      "Katmanların birbirini etkilediğini",
+      "Katmanların birbirinden tamamen ayrı olduğunu"
+    ],
+    "answer": 2,
+    "explanation": "Su küredeki su buharlaşıp hava küreye geçer, sonra yağmur olarak taş küreye düşer. Bu, Dünya'nın katmanlarının birbiriyle etkileşim içinde olduğunu gösterir."
+  },
+  {
+    "id": "fen-3-3-e29",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi insanlar tarafından yapılmış bir su birikintisidir?",
+    "choices": [
+      "Baraj gölü",
+      "Deniz",
+      "Buzul",
+      "Okyanus"
+    ],
+    "answer": 0,
+    "explanation": "Baraj gölleri, akarsuların önüne baraj yapılarak insanlar tarafından oluşturulur. Okyanus, deniz ve buzullar doğaldır."
+  },
+  {
+    "id": "fen-3-3-e30",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Karadeniz, Akdeniz ve Ege Denizi su kürenin hangi bölümüne örnektir?",
+    "choices": [
+      "Akarsulara",
+      "Denizlere",
+      "Buzullara",
+      "Göllere"
+    ],
+    "answer": 1,
+    "explanation": "Karadeniz, Akdeniz, Ege ve Marmara ülkemizi çevreleyen denizlerdir; su kürenin bir parçasıdır."
+  },
+  {
+    "id": "fen-3-3-e31",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Fırat ve Kızılırmak su kürenin hangi bölümüne örnektir?",
+    "choices": [
+      "Göllere",
+      "Okyanuslara",
+      "Denizlere",
+      "Akarsulara"
+    ],
+    "answer": 3,
+    "explanation": "Fırat ve Kızılırmak, yataklarında sürekli akan akarsulardır. Kızılırmak ülkemizin en uzun akarsuyudur."
+  },
+  {
+    "id": "fen-3-3-e32",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Dört tarafı karalarla çevrili büyük su birikintisine ne denir?",
+    "choices": [
+      "Okyanus",
+      "Akarsu",
+      "Göl",
+      "Buzul"
+    ],
+    "answer": 2,
+    "explanation": "Çevresi karalarla çevrili, durgun su birikintilerine göl denir. Van Gölü ülkemizin en büyük gölüdür."
+  },
+  {
+    "id": "fen-3-3-e33",
+    "unit": "fen-3-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi fosil değildir?",
+    "choices": [
+      "Taşlaşmış dinozor kemiği",
+      "Reçine içinde korunmuş çok eski bir böcek",
+      "Kayaçta kalmış eski bir yaprak izi",
+      "Yeni kırılmış bir ağaç dalı"
+    ],
+    "answer": 3,
+    "explanation": "Fosil, çok eski zamanlarda yaşamış canlıların kalıntı ya da izleridir. Yeni kırılmış bir dal yakın zamana aittir; fosil değildir."
+  },
+  {
+    "id": "fen-3-4-e01",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Lastik bir top sıkılınca şekli değişir, bırakılınca eski hâline döner. Bu özelliğe ne denir?",
+    "choices": [
+      "Esneklik",
+      "Pürüzlülük",
+      "Kırılganlık",
+      "Sertlik"
+    ],
+    "answer": 0,
+    "explanation": "Kuvvet uygulanınca şekli değişen, kuvvet kalkınca eski hâline dönen maddeler esnektir. Lastik ve sünger esnek maddelerdir."
+  },
+  {
+    "id": "fen-3-4-e02",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi kırılgan bir maddedir?",
+    "choices": [
+      "Yün kazak",
+      "Cam bardak",
+      "Lastik eldiven",
+      "Pamuk"
+    ],
+    "answer": 1,
+    "explanation": "Cam darbe alınca kolayca kırılır; bu yüzden kırılgandır. Yün, lastik ve pamuk kırılmaz."
+  },
+  {
+    "id": "fen-3-4-e03",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Zımpara kâğıdının yüzeyi nasıldır?",
+    "choices": [
+      "Pürüzsüz",
+      "Saydam",
+      "Pürüzlü",
+      "Esnek"
+    ],
+    "answer": 2,
+    "explanation": "Zımpara kâğıdının yüzeyinde çok sayıda küçük çıkıntı vardır. Dokunduğumuzda pürüzlü olduğunu hissederiz."
+  },
+  {
+    "id": "fen-3-4-e04",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Limonun tadı nasıldır?",
+    "choices": [
+      "Tuzlu",
+      "Acı",
+      "Tatlı",
+      "Ekşi"
+    ],
+    "answer": 3,
+    "explanation": "Limon ekşi bir tada sahiptir. Tat, maddeleri tanımamızı sağlayan özelliklerden biridir; ancak tanımadığımız maddelerin tadına bakılmaz."
+  },
+  {
+    "id": "fen-3-4-e05",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi suya bırakıldığında dibe batar?",
+    "choices": [
+      "Kuru yaprak",
+      "Mantar tıpa",
+      "Tahta kalem",
+      "Demir çivi"
+    ],
+    "answer": 3,
+    "explanation": "Demir çivi suya bırakılınca batar. Tahta, mantar ve kuru yaprak ise suyun yüzeyinde yüzer."
+  },
+  {
+    "id": "fen-3-4-e06",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kum ile talaşı ayırmak için yüzdürme yöntemi kullanılır. Bu yöntem maddelerin hangi özelliğinden yararlanır?",
+    "choices": [
+      "Mıknatısla çekilme durumlarının farklı olması",
+      "Suda batma ya da yüzme durumlarının farklı olması",
+      "Kokularının birbirinden farklı olması",
+      "Renklerinin birbirinden farklı olması"
+    ],
+    "answer": 1,
+    "explanation": "Talaş suda yüzer, kum ise batar. Yüzdürme, karışımdaki maddelerin suda batma ve yüzme durumlarının farklı olmasından yararlanır."
+  },
+  {
+    "id": "fen-3-4-e07",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Eleme yöntemiyle ayrılan maddelerin hangi özelliği birbirinden farklıdır?",
+    "choices": [
+      "Tanecik büyüklükleri",
+      "Renkleri",
+      "Tatları",
+      "Kokuları"
+    ],
+    "answer": 0,
+    "explanation": "Elekte küçük taneler deliklerden geçer, büyük taneler üstte kalır. Eleme, tanecik büyüklükleri farklı katıları ayırır."
+  },
+  {
+    "id": "fen-3-4-e08",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Katı maddeler için hangisi doğrudur?",
+    "choices": [
+      "Musluktan akabilirler",
+      "Konuldukları kabın şeklini alırlar",
+      "Belirli bir şekilleri vardır",
+      "Bulundukları ortama yayılırlar"
+    ],
+    "answer": 2,
+    "explanation": "Katıların belirli bir şekli vardır; bir kaptan ötekine konduklarında şekilleri değişmez. Taş, tahta ve demir katıdır."
+  },
+  {
+    "id": "fen-3-4-e09",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şişirilmiş bir balon patlayınca içindeki havaya ne olur?",
+    "choices": [
+      "Yok olur",
+      "Sıvıya dönüşür",
+      "Yere düşüp birikir",
+      "Bulunduğu ortama yayılır"
+    ],
+    "answer": 3,
+    "explanation": "Hava bir gazdır. Gazlar bulundukları ortama yayılır; balon patlayınca içindeki hava odadaki havaya karışır, yok olmaz."
+  },
+  {
+    "id": "fen-3-4-e10",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi sıvı bir maddedir?",
+    "choices": [
+      "Meyve suyu",
+      "Kum",
+      "Buz",
+      "Tuz"
+    ],
+    "answer": 0,
+    "explanation": "Meyve suyu akar ve konulduğu kabın şeklini alır; sıvıdır. Tuz, buz ve kum katıdır."
+  },
+  {
+    "id": "fen-3-4-e11",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi gaz hâlindedir?",
+    "choices": [
+      "Kum",
+      "Şeker",
+      "Su buharı",
+      "Zeytinyağı"
+    ],
+    "answer": 2,
+    "explanation": "Kaynayan suyun üstünden yükselen su buharı gaz hâlindedir. Şeker ve kum katı, zeytinyağı sıvıdır."
+  },
+  {
+    "id": "fen-3-4-e12",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Birden fazla maddenin, özelliklerini kaybetmeden bir araya gelmesiyle oluşan maddeye ne denir?",
+    "choices": [
+      "Gaz",
+      "Karışım",
+      "Katı",
+      "Sıvı"
+    ],
+    "answer": 1,
+    "explanation": "Karışımı oluşturan maddeler kendi özelliklerini korur. Bu yüzden karışımlar uygun yöntemlerle yeniden ayrılabilir."
+  },
+  {
+    "id": "fen-3-4-e13",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir karışımdır?",
+    "choices": [
+      "Buz küpü",
+      "Şeker",
+      "Bakır tel",
+      "Meyve salatası"
+    ],
+    "answer": 3,
+    "explanation": "Meyve salatası farklı meyvelerin bir araya gelmesiyle oluşur; her meyve kendi tadını ve rengini korur. Bu yüzden karışımdır."
+  },
+  {
+    "id": "fen-3-4-e14",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Pirincin içindeki küçük taşları temizlemek için hangi yöntem kullanılır?",
+    "choices": [
+      "Mıknatısla ayırma",
+      "Yüzdürme",
+      "Elle ayıklama",
+      "Süzme"
+    ],
+    "answer": 2,
+    "explanation": "Pirinçteki taşlar gözle kolayca seçilebilir. Bu taşlar elle tek tek ayıklanarak temizlenir."
+  },
+  {
+    "id": "fen-3-4-e15",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Demlenen çayın yapraklarını çaydan ayırmak için hangi yöntem kullanılır?",
+    "choices": [
+      "Eleme",
+      "Süzme",
+      "Mıknatısla ayırma",
+      "Yüzdürme"
+    ],
+    "answer": 1,
+    "explanation": "Çay süzgecinden sıvı geçer, yapraklar süzgeçte kalır. Katı ile sıvıdan oluşan karışımlar süzme ile ayrılır."
+  },
+  {
+    "id": "fen-3-4-e16",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mıknatıs, hangi karışımı ayırmada kullanılabilir?",
+    "choices": [
+      "Toplu iğne ve pirinç",
+      "Kum ve çakıl",
+      "Su ve zeytinyağı",
+      "Un ve şeker"
+    ],
+    "answer": 0,
+    "explanation": "Mıknatıs demirden yapılmış toplu iğneleri çeker, pirinci çekmez. Öteki karışımlarda mıknatısın çektiği bir madde yoktur."
+  },
+  {
+    "id": "fen-3-4-e17",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kum, çakıl ve demir tozundan oluşan bir karışımı ayırmak için hangi iki yöntem birlikte kullanılabilir?",
+    "choices": [
+      "Yüzdürme ve süzme",
+      "Süzme ve yüzdürme",
+      "Mıknatısla ayırma ve eleme",
+      "Süzme ve elle ayıklama"
+    ],
+    "answer": 2,
+    "explanation": "Mıknatıs demir tozunu çeker. Geriye kalan kum ve çakıl ise tanecik büyüklükleri farklı olduğu için elekle ayrılır."
+  },
+  {
+    "id": "fen-3-4-e18",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Tuzlu sudaki tuzu geri elde etmek için ne yapılabilir?",
+    "choices": [
+      "Suyu buharlaştırmak",
+      "Suyu elekten geçirmek",
+      "Suyu süzgeçten geçirmek",
+      "Suya mıknatıs daldırmak"
+    ],
+    "answer": 0,
+    "explanation": "Tuz suda çözündüğü için süzgeçte ya da elekte kalmaz. Su ısıtılıp buharlaştırılırsa tuz kabın dibinde kalır."
+  },
+  {
+    "id": "fen-3-4-e19",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şeker suya atılıp karıştırılınca gözden kaybolur. Bu olaya ne denir?",
+    "choices": [
+      "Buharlaşma",
+      "Çözünme",
+      "Erime",
+      "Donma"
+    ],
+    "answer": 1,
+    "explanation": "Şeker suyun içinde çok küçük parçalara ayrılıp dağılır; buna çözünme denir. Şeker yok olmaz, suyun tadı tatlanır."
+  },
+  {
+    "id": "fen-3-4-e20",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir maddenin kokusunu güvenli şekilde anlamak için nasıl davranmalıyız?",
+    "choices": [
+      "Maddeyi avucumuza dökmeliyiz",
+      "Kabı burnumuza dayayıp derin nefes almalıyız",
+      "Maddeyi ısıtıp buharını solumalıyız",
+      "Elimizle havayı burnumuza doğru yelpazelemeliyiz"
+    ],
+    "answer": 3,
+    "explanation": "Bazı maddelerin kokusu zararlı olabilir. Kabı burnumuza yaklaştırmadan, elimizle havayı burnumuza doğru yelpazeleyerek koklamalıyız."
+  },
+  {
+    "id": "fen-3-4-e21",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir maddenin hangi özelliğini dokunarak anlayamayız?",
+    "choices": [
+      "Sertliğini",
+      "Islak ya da kuru olduğunu",
+      "Pürüzlü olup olmadığını",
+      "Rengini"
+    ],
+    "answer": 3,
+    "explanation": "Sertlik, pürüzlülük ve ıslaklık dokunma duyumuzla anlaşılır. Renk ise ancak gözlerimizle algılanır."
+  },
+  {
+    "id": "fen-3-4-e22",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir maddenin rengini hangi duyu organımızla anlarız?",
+    "choices": [
+      "Kulak",
+      "Burun",
+      "Göz",
+      "Deri"
+    ],
+    "answer": 2,
+    "explanation": "Renkleri gözlerimizle görürüz. Kulak ses, burun koku, deri dokunma duyusunu sağlar."
+  },
+  {
+    "id": "fen-3-4-e23",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tahta, demir ve taşın ortak özelliği hangisidir?",
+    "choices": [
+      "Katı hâlde olmaları",
+      "Kırılgan olmaları",
+      "Suda yüzmeleri",
+      "Mıknatısla çekilmeleri"
+    ],
+    "answer": 0,
+    "explanation": "Tahta, demir ve taş katıdır. Ancak demir ve taş suda batar, yalnızca demir mıknatısla çekilir."
+  },
+  {
+    "id": "fen-3-4-e24",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir sünger sıkılınca küçülüp bırakılınca eski hâline döner; bir kurabiye ise sıkılınca ufalanır. Kurabiyenin bu özelliğine ne denir?",
+    "choices": [
+      "Pürüzsüzlük",
+      "Kırılganlık",
+      "Esneklik",
+      "Akışkanlık"
+    ],
+    "answer": 1,
+    "explanation": "Kuvvet uygulanınca kırılıp parçalanan maddeler kırılgandır. Kurabiye kırılgan, sünger ise esnektir."
+  },
+  {
+    "id": "fen-3-4-e25",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıvıların hangi özelliği sayesinde musluktan akabilirler?",
+    "choices": [
+      "Sert olmaları",
+      "Kırılgan olmaları",
+      "Akışkan olmaları",
+      "Belirli bir şekillerinin olması"
+    ],
+    "answer": 2,
+    "explanation": "Sıvılar akışkandır; bu yüzden akar, dökülür ve konuldukları kabın şeklini alırlar."
+  },
+  {
+    "id": "fen-3-4-e26",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bahçe toprağındaki iri taşları ayırmak için hangi araç kullanılır?",
+    "choices": [
+      "Kalbur",
+      "Mıknatıs",
+      "Huni",
+      "Pipet"
+    ],
+    "answer": 0,
+    "explanation": "Kalbur büyük delikli bir elektir. İnce toprak deliklerden geçer, iri taşlar kalburun üstünde kalır."
+  },
+  {
+    "id": "fen-3-4-e27",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kumlu su, içine süzgeç kâğıdı yerleştirilmiş bir huniden geçiriliyor. Kum nerede kalır?",
+    "choices": [
+      "Huninin dışında",
+      "Süzülen suyun içinde",
+      "Suda çözünmüş hâlde",
+      "Süzgeç kâğıdının üstünde"
+    ],
+    "answer": 3,
+    "explanation": "Süzgeç kâğıdının gözenekleri suyu geçirir ama kum tanelerini geçirmez. Kum kâğıdın üstünde kalır, berrak su aşağı süzülür."
+  },
+  {
+    "id": "fen-3-4-e28",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi parlak bir yüzeye sahiptir?",
+    "choices": [
+      "Tahta kaşık",
+      "Yeni bir metal kaşık",
+      "Karton kutu",
+      "Kumaş peçete"
+    ],
+    "answer": 1,
+    "explanation": "Metaller ışığı iyi yansıttığı için parlak görünür. Tahta, kumaş ve karton mat görünür."
+  },
+  {
+    "id": "fen-3-4-e29",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kokusundan kolayca tanıyabileceğimiz madde hangisidir?",
+    "choices": [
+      "Kum",
+      "Sirke",
+      "Cam bilye",
+      "Demir çivi"
+    ],
+    "answer": 1,
+    "explanation": "Sirkenin keskin ve kendine özgü bir kokusu vardır. Cam, demir ve kumun belirgin bir kokusu yoktur."
+  },
+  {
+    "id": "fen-3-4-e30",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Zeytinyağı ile su karıştırılıp bir süre bekletilirse yağ nerede toplanır?",
+    "choices": [
+      "Kabın dışında",
+      "Suyun içine dağılmış olarak",
+      "Kabın dibinde",
+      "Suyun üstünde"
+    ],
+    "answer": 3,
+    "explanation": "Zeytinyağı suyla karışmaz ve suyun üstüne çıkar. Bu yüzden bekletilen karışımda yağ üstte, su altta toplanır."
+  },
+  {
+    "id": "fen-3-4-e31",
+    "unit": "fen-3-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir bardak su derin bir tabağa boşaltılırsa suyun nesi değişir?",
+    "choices": [
+      "Hem şekli hem miktarı",
+      "Yalnızca rengi",
+      "Yalnızca şekli",
+      "Yalnızca miktarı"
+    ],
+    "answer": 2,
+    "explanation": "Sıvılar konuldukları kabın şeklini alır. Su tabağa boşaltılınca şekli değişir ama miktarı aynı kalır."
+  },
+  {
+    "id": "fen-3-5-e01",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Alışveriş arabasını önümüze doğru hareket ettirirken hangi kuvveti uygularız?",
+    "choices": [
+      "Sallanma",
+      "Dönme",
+      "İtme",
+      "Çekme"
+    ],
+    "answer": 2,
+    "explanation": "Bir cismi kendimizden uzaklaştıracak şekilde uyguladığımız kuvvet itmedir. Alışveriş arabasını önümüze doğru iteriz."
+  },
+  {
+    "id": "fen-3-5-e02",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kovayı ipiyle kuyudan yukarı çıkarırken hangi kuvveti uygularız?",
+    "choices": [
+      "Çekme",
+      "Sallanma",
+      "Dönme",
+      "İtme"
+    ],
+    "answer": 0,
+    "explanation": "Bir cismi kendimize doğru yaklaştıran kuvvet çekmedir. Kovayı ipten tutup kendimize doğru çekeriz."
+  },
+  {
+    "id": "fen-3-5-e03",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisinde itme kuvveti uygulanır?",
+    "choices": [
+      "Çekmeceyi açmak",
+      "Fişi prizden çıkarmak",
+      "Halat çekmek",
+      "Kapı zilinin düğmesine basmak"
+    ],
+    "answer": 3,
+    "explanation": "Zilin düğmesine basarken düğmeyi kendimizden uzaklaştırırız; bu itmedir. Öteki eylemlerde cismi kendimize doğru çekeriz."
+  },
+  {
+    "id": "fen-3-5-e04",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisinde çekme kuvveti uygulanır?",
+    "choices": [
+      "Bebek arabasını önümüzde sürmek",
+      "Elmayı daldan koparmak",
+      "Klavyenin tuşuna basmak",
+      "Topa tekme atmak"
+    ],
+    "answer": 1,
+    "explanation": "Elmayı koparırken onu kendimize doğru çekeriz. Tekme atmak, arabayı sürmek ve tuşa basmak itmedir."
+  },
+  {
+    "id": "fen-3-5-e05",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Duvar saatinin akrep ve yelkovanı hangi hareketi yapar?",
+    "choices": [
+      "Sallanma",
+      "Yavaşlama",
+      "Dönme",
+      "Hızlanma"
+    ],
+    "answer": 2,
+    "explanation": "Akrep ve yelkovan saatin ortasındaki bir merkezin etrafında döner. Bu harekete dönme denir."
+  },
+  {
+    "id": "fen-3-5-e06",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eski tip bir duvar saatinin sarkacı hangi hareketi yapar?",
+    "choices": [
+      "Yön değiştirmeden düz gitme",
+      "Sallanma",
+      "Hızlanma",
+      "Dönme"
+    ],
+    "answer": 1,
+    "explanation": "Sarkaç bir noktaya asılıdır ve sağa sola gidip gelir. Bu harekete sallanma denir."
+  },
+  {
+    "id": "fen-3-5-e07",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir topa daha büyük bir kuvvetle vurulursa ne olması beklenir?",
+    "choices": [
+      "Top daha kısa yol alır",
+      "Top hiç hareket etmez",
+      "Top daha yavaş gider",
+      "Top daha hızlı gider"
+    ],
+    "answer": 3,
+    "explanation": "Bir cisme uygulanan kuvvet büyüdükçe cisim daha hızlı hareket eder ve daha uzağa gider."
+  },
+  {
+    "id": "fen-3-5-e08",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir koşucu yarışın sonuna doğru daha hızlı koşmaya başlıyor. Koşucunun hareketindeki değişiklik hangisidir?",
+    "choices": [
+      "Hızlanma",
+      "Dönme",
+      "Yavaşlama",
+      "Sallanma"
+    ],
+    "answer": 0,
+    "explanation": "Hareket eden bir varlığın giderek daha hızlı gitmesine hızlanma denir."
+  },
+  {
+    "id": "fen-3-5-e09",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yokuş yukarı yuvarlanan bir top giderek yavaşlıyor, durup geri yuvarlanmaya başlıyor. Topun hareketinde hangi değişiklikler olmuştur?",
+    "choices": [
+      "Yavaşlama ve yön değiştirme",
+      "Hızlanma ve sallanma",
+      "Yalnızca sallanma",
+      "Yalnızca hızlanma"
+    ],
+    "answer": 0,
+    "explanation": "Top yokuş çıkarken yavaşlamış, durduktan sonra ters yöne yuvarlanmıştır. Yani hem yavaşlama hem yön değiştirme olmuştur."
+  },
+  {
+    "id": "fen-3-5-e10",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi hareket eden bir varlıktır?",
+    "choices": [
+      "Duvardaki tablo",
+      "Uçmakta olan kuş",
+      "Masadaki vazo",
+      "Raftaki kitap"
+    ],
+    "answer": 1,
+    "explanation": "Uçan kuşun yeri zamanla değişir; bu yüzden hareket hâlindedir. Vazo, tablo ve kitap yerinde durmaktadır."
+  },
+  {
+    "id": "fen-3-5-e11",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir varlığın hareket edip etmediğini anlamak için neye bakarız?",
+    "choices": [
+      "Büyüklüğüne",
+      "Ses çıkarıp çıkarmadığına",
+      "Renginin değişip değişmediğine",
+      "Zamanla yerinin değişip değişmediğine"
+    ],
+    "answer": 3,
+    "explanation": "Bir varlığın yeri zamanla değişiyorsa hareket ediyordur. Renk, büyüklük ve ses hareketi göstermez."
+  },
+  {
+    "id": "fen-3-5-e12",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi hem itme hem de çekme kuvveti uygulanarak yapılır?",
+    "choices": [
+      "Halat çekmek",
+      "Topa tekme atmak",
+      "Testereyle tahta kesmek",
+      "Kapı ziline basmak"
+    ],
+    "answer": 2,
+    "explanation": "Testereyle keserken testereyi ileri iter, sonra geri çekeriz. Öteki eylemlerde yalnızca itme ya da yalnızca çekme vardır."
+  },
+  {
+    "id": "fen-3-5-e13",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgâr estiğinde yelkenli tekne hareket eder. Rüzgâr tekneye ne yapmıştır?",
+    "choices": [
+      "Çekmiştir",
+      "Durdurmuştur",
+      "İtmiştir",
+      "Döndürmüştür"
+    ],
+    "answer": 2,
+    "explanation": "Rüzgâr yelkene çarparak tekneyi önüne katar ve iter. Bu itme kuvveti tekneyi hareket ettirir."
+  },
+  {
+    "id": "fen-3-5-e14",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Daldan kopan bir elma yere düşerken hareketi nasıl değişir?",
+    "choices": [
+      "Önce durur sonra düşer",
+      "Giderek hızlanır",
+      "Giderek yavaşlar",
+      "Hep aynı hızda gider"
+    ],
+    "answer": 1,
+    "explanation": "Düşen cisimler yere yaklaştıkça giderek hızlanır. Bu yüzden yüksekten düşen cisimler yere daha hızlı çarpar."
+  },
+  {
+    "id": "fen-3-5-e15",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Karşıdan karşıya geçmeden önce yolun iki yanına neden dikkatle bakmalıyız?",
+    "choices": [
+      "Yaklaşan araçları görmek için",
+      "Yolun genişliğini ölçmek için",
+      "Kaldırımın temizliğine bakmak için",
+      "Trafik levhalarını okumak için"
+    ],
+    "answer": 0,
+    "explanation": "Hareket eden araçlar yayalar için tehlikelidir. Yola çıkmadan önce iki yöne de bakarak yaklaşan araç olup olmadığını kontrol etmeliyiz."
+  },
+  {
+    "id": "fen-3-5-e16",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sürücü fren yaptığında araç hemen durmaz, bir süre daha ilerler. Bu nedenle yayalar ne yapmalıdır?",
+    "choices": [
+      "Park etmiş aracın arkasından aniden çıkmalıdır",
+      "Araçların önünden koşarak geçmelidir",
+      "Yolun ortasında beklemelidir",
+      "Yaklaşan araç durmadan karşıya geçmemelidir"
+    ],
+    "answer": 3,
+    "explanation": "Hızla giden bir araç frenlense de hemen duramaz. Yayalar aracın tamamen durmasını beklemeli, yola aniden çıkmamalıdır."
+  },
+  {
+    "id": "fen-3-5-e17",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Oyun parkında hangisi kazaları önlemeye yönelik bir davranıştır?",
+    "choices": [
+      "Kaykayla yokuştan korumasız inmek",
+      "Sallanan salıncağın önünden geçmemek",
+      "Tahterevallinin altına girmek",
+      "Top oynarken yola koşmak"
+    ],
+    "answer": 1,
+    "explanation": "Hareket eden salıncak çarptığında yaralanmalara yol açabilir. Hareketli oyun araçlarının önünden ve arkasından geçilmemelidir."
+  },
+  {
+    "id": "fen-3-5-e18",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bisiklet sürerken kask takmanın amacı nedir?",
+    "choices": [
+      "Düşme ve çarpmalarda başı korumak",
+      "Bisikleti hızlandırmak",
+      "Yolu daha iyi görmek",
+      "Bisikleti hafifletmek"
+    ],
+    "answer": 0,
+    "explanation": "Kask, düşme ya da çarpma anında başımızı darbelere karşı korur."
+  },
+  {
+    "id": "fen-3-5-e19",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi sallanma hareketine örnek değildir?",
+    "choices": [
+      "Sarkaç",
+      "Salıncak",
+      "Karda kayan kızak",
+      "Beşik"
+    ],
+    "answer": 2,
+    "explanation": "Beşik, salıncak ve sarkaç bir noktaya bağlı olarak ileri geri gidip gelir. Kızak ise kar üstünde kayarak ilerler."
+  },
+  {
+    "id": "fen-3-5-e20",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Masada ilerleyen oyuncak araba, önündeki kitaba çarpıp duruyor. Kitap arabaya ne yapmıştır?",
+    "choices": [
+      "Arabayı hızlandırmıştır",
+      "Arabayı sallamıştır",
+      "Arabayı döndürmüştür",
+      "Arabayı durdurmuştur"
+    ],
+    "answer": 3,
+    "explanation": "Kitap, hareket eden arabaya karşı bir kuvvet uygulayarak onu durdurmuştur."
+  },
+  {
+    "id": "fen-3-5-e21",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Aynı anda aynı çizgiden koşmaya başlayan Ece ve Can'dan Ece bitiş çizgisine daha önce ulaşıyor. Hangisi söylenebilir?",
+    "choices": [
+      "Ece daha hızlı koşmuştur",
+      "Ece daha uzun yol koşmuştur",
+      "Can daha hızlı koşmuştur",
+      "İkisi aynı hızda koşmuştur"
+    ],
+    "answer": 0,
+    "explanation": "İkisi aynı yolu koşmuş ve aynı anda başlamıştır. Bu yolu daha kısa sürede bitiren Ece daha hızlı koşmuştur."
+  },
+  {
+    "id": "fen-3-5-e22",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi en hızlı hareket eder?",
+    "choices": [
+      "Bisiklet",
+      "Yürüyen insan",
+      "Uçak",
+      "Kaplumbağa"
+    ],
+    "answer": 2,
+    "explanation": "Uçaklar saatte yüzlerce kilometre yol alır. Bisiklet, yürüyen insan ve kaplumbağa çok daha yavaştır."
+  },
+  {
+    "id": "fen-3-5-e23",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Halat çekme oyununda iki takım ipi kendi tarafına çekiyor. Genellikle hangi takım kazanır?",
+    "choices": [
+      "Önce bağırmaya başlayan takım",
+      "İpin ortasına daha yakın duran takım",
+      "Kırmızı forma giyen takım",
+      "Daha büyük kuvvetle çeken takım"
+    ],
+    "answer": 3,
+    "explanation": "İpi daha büyük kuvvetle çeken takım ipi kendi tarafına doğru hareket ettirir ve oyunu kazanır."
+  },
+  {
+    "id": "fen-3-5-e24",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bowling topu labutlara çarpınca labutlar devriliyor. Labutlarda hangi değişiklik olmuştur?",
+    "choices": [
+      "Renkleri değişmiştir",
+      "Dururken harekete geçmişlerdir",
+      "Hızlanırken yavaşlamışlardır",
+      "Hareket ederken durmuşlardır"
+    ],
+    "answer": 1,
+    "explanation": "Labutlar başta duruyordu. Topun çarpmasıyla onlara kuvvet uygulandı ve harekete geçip devrildiler."
+  },
+  {
+    "id": "fen-3-5-e25",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Virajı dönerken yavaşlayan bir otobüsün hareketinde neler değişir?",
+    "choices": [
+      "Hem hızı hem yönü",
+      "Yalnızca hızı",
+      "Yalnızca yönü"
+    ],
+    "answer": 0,
+    "explanation": "Otobüs yavaşladığı için hızı, virajı döndüğü için de gittiği yön değişir."
+  },
+  {
+    "id": "fen-3-5-e26",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Topa ayakla vurduğumuzda topa hangi kuvveti uygularız?",
+    "choices": [
+      "İtme",
+      "Dönme",
+      "Sallanma",
+      "Çekme"
+    ],
+    "answer": 0,
+    "explanation": "Tekme atarken topu kendimizden uzaklaştırırız. Bu bir itme kuvvetidir."
+  },
+  {
+    "id": "fen-3-5-e27",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mıknatısın bir ataşı kendine doğru hareket ettirmesi hangi kuvvete örnektir?",
+    "choices": [
+      "İtme",
+      "Sallanma",
+      "Dönme",
+      "Çekme"
+    ],
+    "answer": 3,
+    "explanation": "Mıknatıs ataşı kendine doğru yaklaştırır. Bir cismi kendine doğru getiren kuvvet çekmedir."
+  },
+  {
+    "id": "fen-3-5-e28",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Yuvarlanarak size doğru gelen bir topu durdurmak için ne yapmalısınız?",
+    "choices": [
+      "Topu gittiği yönde arkasından itmek",
+      "Topun etrafında dönmek",
+      "Topu geldiği yönün tersine doğru itmek",
+      "Topun önünden çekilmek"
+    ],
+    "answer": 2,
+    "explanation": "Hareket eden bir cismi durdurmak için ona hareket yönünün tersine kuvvet uygulanır. Arkasından itmek topu hızlandırır."
+  },
+  {
+    "id": "fen-3-5-e29",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi yön değiştirme hareketine örnektir?",
+    "choices": [
+      "Beşiğin ileri geri gitmesi",
+      "Durağa yaklaşan trenin yavaşlaması",
+      "Bilardo topunun masanın kenarından sekmesi",
+      "Kalkışa geçen uçağın hızlanması"
+    ],
+    "answer": 2,
+    "explanation": "Bilardo topu masanın kenarına çarpınca başka bir yöne gider; bu yön değiştirmedir."
+  },
+  {
+    "id": "fen-3-5-e30",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangisi bir canlının kendi kuvvetiyle hareket etmesine örnektir?",
+    "choices": [
+      "Rüzgârın sürüklediği yaprak",
+      "Akıntıda sürüklenen dal",
+      "Yokuştan yuvarlanan taş",
+      "Kuşun kanat çırparak uçması"
+    ],
+    "answer": 3,
+    "explanation": "Kuş, kaslarının gücüyle kanat çırparak kendi kendine hareket eder. Yaprak, dal ve taş ise rüzgâr, su ya da eğim etkisiyle hareket eder."
+  },
+  {
+    "id": "fen-3-5-e31",
+    "unit": "fen-3-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Araçlarda emniyet kemeri takmanın amacı nedir?",
+    "choices": [
+      "Sürücünün yolu daha iyi görmesini sağlamak",
+      "Araç aniden durduğunda öne savrulmayı önlemek",
+      "Aracın daha hızlı gitmesini sağlamak",
+      "Aracın yakıt harcamasını azaltmak"
+    ],
+    "answer": 1,
+    "explanation": "Hareket eden araç aniden durduğunda içindekiler öne doğru savrulur. Emniyet kemeri bizi koltukta tutarak yaralanmayı önler."
+  },
+  {
+    "id": "fen-3-6-e01",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi şehir elektriğiyle çalışır?",
+    "choices": [
+      "Kol saati",
+      "El feneri",
+      "Oyuncak araba",
+      "Bulaşık makinesi"
+    ],
+    "answer": 3,
+    "explanation": "Bulaşık makinesi fişi prize takılarak şehir elektriğiyle çalışır. Kol saati, oyuncak araba ve el feneri genellikle pille çalışır."
+  },
+  {
+    "id": "fen-3-6-e02",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi genellikle pille çalışan bir araçtır?",
+    "choices": [
+      "Duvar saati",
+      "Fırın",
+      "Klima",
+      "Bulaşık makinesi"
+    ],
+    "answer": 0,
+    "explanation": "Duvar saatleri az elektrik harcar ve genellikle kalem pille çalışır. Fırın, bulaşık makinesi ve klima şehir elektriğiyle çalışır."
+  },
+  {
+    "id": "fen-3-6-e03",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ütü, elektrik enerjisini hangi amaçla kullanır?",
+    "choices": [
+      "Soğutmak",
+      "Isı elde etmek",
+      "Aydınlatmak",
+      "Ses çıkarmak"
+    ],
+    "answer": 1,
+    "explanation": "Ütü elektrik enerjisiyle ısınır ve bu ısıyla giysilerin kırışıklıklarını giderir."
+  },
+  {
+    "id": "fen-3-6-e04",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi elektrikli araç soğutmak amacıyla kullanılır?",
+    "choices": [
+      "Saç kurutma makinesi",
+      "Ütü",
+      "Derin dondurucu",
+      "Tost makinesi"
+    ],
+    "answer": 2,
+    "explanation": "Derin dondurucu elektrik enerjisini kullanarak içindeki besinleri soğutur ve dondurur. Öteki araçlar ısı üretir."
+  },
+  {
+    "id": "fen-3-6-e05",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi elektrikli araç aydınlatma amacıyla kullanılır?",
+    "choices": [
+      "Radyo",
+      "Masa lambası",
+      "Mikser",
+      "Çamaşır makinesi"
+    ],
+    "answer": 1,
+    "explanation": "Masa lambası elektrik enerjisini ışığa dönüştürerek çevreyi aydınlatır."
+  },
+  {
+    "id": "fen-3-6-e06",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Radyo ve hoparlör elektrik enerjisini ne elde etmek için kullanır?",
+    "choices": [
+      "Işık",
+      "Isı",
+      "Ses",
+      "Soğukluk"
+    ],
+    "answer": 2,
+    "explanation": "Radyo ve hoparlör elektrik enerjisini sese dönüştürür."
+  },
+  {
+    "id": "fen-3-6-e07",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mikser ve blender elektrik enerjisini hangi amaçla kullanır?",
+    "choices": [
+      "Isınma",
+      "Aydınlatma",
+      "Soğutma",
+      "Hareket"
+    ],
+    "answer": 3,
+    "explanation": "Mikser ve blenderin bıçakları elektrik enerjisiyle döner. Yani bu araçlar elektriği hareket için kullanır."
+  },
+  {
+    "id": "fen-3-6-e08",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektriğin kullanılmadığı eski zamanlarda insanlar evlerini nasıl aydınlatırdı?",
+    "choices": [
+      "Gaz lambası ve mumla",
+      "LED ampulle",
+      "Floresan lambayla",
+      "El feneriyle"
+    ],
+    "answer": 0,
+    "explanation": "Elektrikten önce ateşten yararlanan gaz lambası, kandil ve mum kullanılırdı. LED ampul, floresan lamba ve el feneri elektrikle çalışır."
+  },
+  {
+    "id": "fen-3-6-e09",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şarj edilebilir pillerin en önemli yararı hangisidir?",
+    "choices": [
+      "Islanınca da güvenli olmaları",
+      "Hiç bitmemeleri",
+      "Şehir elektriğinden güçlü olmaları",
+      "Tekrar tekrar kullanılarak daha az atık oluşturmaları"
+    ],
+    "answer": 3,
+    "explanation": "Şarj edilebilir piller dolduruldukça yeniden kullanılır. Böylece daha az pil atılır, çevre daha az kirlenir."
+  },
+  {
+    "id": "fen-3-6-e10",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Cep telefonu hangi elektrik kaynağıyla çalışır?",
+    "choices": [
+      "Düğme pil",
+      "Şarj edilebilir pil",
+      "Doğrudan şehir elektriği",
+      "Otomobil aküsü"
+    ],
+    "answer": 1,
+    "explanation": "Cep telefonlarında şarj edilebilir bir pil (batarya) bulunur. Bu pil şarj aletiyle şehir elektriğinden doldurulur."
+  },
+  {
+    "id": "fen-3-6-e11",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi elektrik çarpmasına yol açabilecek tehlikeli bir davranıştır?",
+    "choices": [
+      "Elektrik direğine tırmanmak",
+      "Kuru elle düğmeye basmak",
+      "Prize koruyucu kapak takmak",
+      "Fişi prizden tutarak çekmek"
+    ],
+    "answer": 0,
+    "explanation": "Elektrik direklerindeki tellerde çok yüksek elektrik vardır. Direğe tırmanmak ölümcül çarpılmalara yol açabilir."
+  },
+  {
+    "id": "fen-3-6-e12",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Küçük çocukların bulunduğu evlerde prizlere ne takılmalıdır?",
+    "choices": [
+      "Ampul",
+      "Uzatma kablosu",
+      "Priz koruyucu kapak",
+      "Çoklu priz"
+    ],
+    "answer": 2,
+    "explanation": "Priz koruyucu kapaklar, çocukların prizin deliklerine parmak ya da cisim sokmasını engelleyerek elektrik çarpmasını önler."
+  },
+  {
+    "id": "fen-3-6-e13",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Uçurtma uçururken nelere dikkat edilmelidir?",
+    "choices": [
+      "Elektrik direklerinin arasında uçurmaya",
+      "Takılırsa direğe tırmanıp kurtarmaya",
+      "Elektrik tellerinden uzak bir yerde uçurmaya",
+      "Trafo binasının yanında uçurmaya"
+    ],
+    "answer": 2,
+    "explanation": "Uçurtma elektrik tellerine takılırsa ip üzerinden çarpılma tehlikesi olur. Uçurtmalar tellerden uzak, açık alanlarda uçurulmalıdır."
+  },
+  {
+    "id": "fen-3-6-e14",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elektrik çarpmasına uğramış birine yardım ederken ilk olarak ne yapılmalıdır?",
+    "choices": [
+      "Kişiyi kolundan çekmek",
+      "Elektriği sigortadan kesmek",
+      "Kişiye çıplak elle dokunmak",
+      "Kişinin üzerine su dökmek"
+    ],
+    "answer": 1,
+    "explanation": "Elektrik kesilmeden kişiye dokunan da çarpılabilir. Önce elektrik sigortadan kesilmeli, sonra yardım istenmelidir."
+  },
+  {
+    "id": "fen-3-6-e15",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elektrik tasarrufu için hangisi yapılmalıdır?",
+    "choices": [
+      "Odadan çıkarken ışığı kapatmak",
+      "Buzdolabını sık sık açıp kapamak",
+      "Gündüz perdeleri kapatıp lamba yakmak",
+      "Televizyonu açık bırakıp uyumak"
+    ],
+    "answer": 0,
+    "explanation": "Kullanılmayan lambaları kapatmak gereksiz elektrik harcanmasını önler."
+  },
+  {
+    "id": "fen-3-6-e16",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elektriği tasarruflu kullanmanın yararı hangisidir?",
+    "choices": [
+      "Evdeki elektrik faturasını artırır",
+      "Elektrikli araçların daha çabuk bozulmasını sağlar",
+      "Pillerin daha çabuk bitmesine yol açar",
+      "Doğal kaynakların korunmasına katkı sağlar"
+    ],
+    "answer": 3,
+    "explanation": "Elektrik üretmek için doğal kaynaklar kullanılır. Elektriği tasarruflu kullanmak bu kaynakları korur ve ailenin bütçesine katkı sağlar."
+  },
+  {
+    "id": "fen-3-6-e17",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pillerin üzerindeki + ve - işaretleri neyi gösterir?",
+    "choices": [
+      "Pilin kutuplarını",
+      "Pilin üretim tarihini",
+      "Pilin rengini",
+      "Pilin ağırlığını"
+    ],
+    "answer": 0,
+    "explanation": "Pillerin artı (+) ve eksi (-) olmak üzere iki kutbu vardır. Pil, araca bu işaretlere dikkat edilerek takılır."
+  },
+  {
+    "id": "fen-3-6-e18",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Pilin şehir elektriğine göre üstünlüğü hangisidir?",
+    "choices": [
+      "Daha güçlü olması",
+      "Kolayca taşınabilmesi",
+      "Fazla kablo gerektirmesi",
+      "Hiç bitmemesi"
+    ],
+    "answer": 1,
+    "explanation": "Piller küçük ve taşınabilirdir; kumanda, saat, el feneri gibi taşınan araçlarda kullanılır. Ancak şehir elektriği kadar güçlü değildir ve zamanla biter."
+  },
+  {
+    "id": "fen-3-6-e19",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Şehir elektriği evlerimize nasıl ulaşır?",
+    "choices": [
+      "Rüzgârla havada taşınarak",
+      "Yağmur sularıyla birlikte akarak",
+      "Santrallerde üretilip tellerle iletilerek",
+      "Pillerle doldurulup kamyonlarla taşınarak"
+    ],
+    "answer": 2,
+    "explanation": "Şehir elektriği santrallerde üretilir. Elektrik direklerindeki teller ve yer altı kablolarıyla evlerimize kadar iletilir."
+  },
+  {
+    "id": "fen-3-6-e20",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir elektrik kaynağı değildir?",
+    "choices": [
+      "Pil",
+      "Güneş paneli",
+      "Akü",
+      "Ampul"
+    ],
+    "answer": 3,
+    "explanation": "Pil, akü ve Güneş paneli elektrik sağlar. Ampul ise elektrik kaynağı değil, elektriği kullanarak ışık veren bir araçtır."
+  },
+  {
+    "id": "fen-3-6-e21",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Güneş panelleri hangi enerjiden elektrik üretir?",
+    "choices": [
+      "Güneş ışığından",
+      "Akan sudan",
+      "Rüzgârdan",
+      "Kömürden"
+    ],
+    "answer": 0,
+    "explanation": "Güneş panelleri üzerine düşen Güneş ışığını elektrik enerjisine dönüştürür."
+  },
+  {
+    "id": "fen-3-6-e22",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir çoklu prize aynı anda çok sayıda elektrikli araç takılırsa ne olabilir?",
+    "choices": [
+      "Araçlar daha az elektrik harcar",
+      "Elektrik faturası azalır",
+      "Priz daha güvenli olur",
+      "Isınarak yangına yol açabilir"
+    ],
+    "answer": 3,
+    "explanation": "Çoklu prize çok fazla araç takılırsa priz ve kablolar aşırı ısınır. Bu durum yangına yol açabilir."
+  },
+  {
+    "id": "fen-3-6-e23",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi elektrikle çalışan bir ulaşım aracıdır?",
+    "choices": [
+      "Kayık",
+      "Tramvay",
+      "Bisiklet",
+      "Yelkenli"
+    ],
+    "answer": 1,
+    "explanation": "Tramvay elektrikle çalışır. Bisiklet kas gücüyle, yelkenli rüzgârla, kayık kürekle hareket eder."
+  },
+  {
+    "id": "fen-3-6-e24",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yağmurlu havada yere kopmuş bir elektrik teli gören bir çocuk ne yapmalıdır?",
+    "choices": [
+      "Teli kuru bir sopayla yolun kenarına çekmek",
+      "Telin üstünden atlayarak yoluna devam etmek",
+      "Uzaklaşıp hemen bir yetişkine haber vermek",
+      "Teli eliyle tutup kenara kaldırmak"
+    ],
+    "answer": 2,
+    "explanation": "Kopan tellerde elektrik olabilir; ıslak zemin tehlikeyi artırır. Tele yaklaşılmamalı, hemen bir yetişkine ve yetkililere haber verilmelidir."
+  },
+  {
+    "id": "fen-3-6-e25",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi elektrikli araçların yaşamımızı kolaylaştırdığına örnektir?",
+    "choices": [
+      "Çamaşırların kazanda kaynatılarak yıkanması",
+      "Çamaşırların makinede kısa sürede yıkanması",
+      "Çamaşırların tokmakla dövülerek yıkanması",
+      "Çamaşırların dere kenarında elle yıkanması"
+    ],
+    "answer": 1,
+    "explanation": "Çamaşır makinesi elektrikle çalışarak çamaşırları kısa sürede ve az emekle yıkar. Eskiden bu iş saatlerce elle yapılırdı."
+  },
+  {
+    "id": "fen-3-6-e26",
+    "unit": "fen-3-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kullanılmayan elektrikli araçların fişini prizden çekmek neden önemlidir?",
+    "choices": [
+      "Aracın daha hızlı çalışması için",
+      "Prizin renginin solmaması için",
+      "Boşa elektrik harcanmasını önlemek için",
+      "Aracın ağırlığının azalması için"
+    ],
+    "answer": 2,
+    "explanation": "Bazı araçlar kapalıyken de prize takılı kaldıkça az da olsa elektrik harcar. Fişi çekmek israfı önler ve daha güvenlidir."
+  },
+  {
+    "id": "fen-3-7-e01",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ekilen ürünlerin olgunlaştıktan sonra toplanmasına ne denir?",
+    "choices": [
+      "Ekim",
+      "Sulama",
+      "Hasat",
+      "Gübreleme"
+    ],
+    "answer": 2,
+    "explanation": "Olgunlaşan ürünlerin tarladan, bahçeden ya da ağaçtan toplanmasına hasat denir."
+  },
+  {
+    "id": "fen-3-7-e02",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Toprağı sürmek için kullanılan tarım aracı hangisidir?",
+    "choices": [
+      "Orak",
+      "Sepet",
+      "Hortum",
+      "Pulluk"
+    ],
+    "answer": 3,
+    "explanation": "Pulluk, toprağı derinlemesine sürüp altüst eder. Orak ekin biçmeye, hortum sulamaya, sepet ürün taşımaya yarar."
+  },
+  {
+    "id": "fen-3-7-e03",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rüzgâr ve yağmur sularının verimli toprağı taşıyıp götürmesine ne ad verilir?",
+    "choices": [
+      "Erozyon",
+      "Hasat",
+      "Deprem",
+      "Kuraklık"
+    ],
+    "answer": 0,
+    "explanation": "Toprağın rüzgâr ve sularla taşınıp götürülmesine erozyon denir. Erozyon verimli toprakların kaybolmasına yol açar."
+  },
+  {
+    "id": "fen-3-7-e04",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Erozyonu önlemek için hangisi yapılmalıdır?",
+    "choices": [
+      "Toprağı çıplak bırakmak",
+      "Ağaç dikmek",
+      "Bitki örtüsünü yok etmek",
+      "Ormanları kesmek"
+    ],
+    "answer": 1,
+    "explanation": "Ağaçlar ve bitkiler toprağı köklerleriyle tutar. Ağaç dikmek erozyonu önlemenin en etkili yoludur."
+  },
+  {
+    "id": "fen-3-7-e05",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ağaçların kökleri erozyonu nasıl önler?",
+    "choices": [
+      "Yağmurun yağmasını durdurur",
+      "Toprağı kurutur",
+      "Toprağı ısıtır",
+      "Toprağı tutarak taşınmasını engeller"
+    ],
+    "answer": 3,
+    "explanation": "Kökler toprağı bir ağ gibi sarar ve bir arada tutar. Böylece yağmur ve rüzgâr toprağı kolayca taşıyamaz."
+  },
+  {
+    "id": "fen-3-7-e06",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Solucanlar toprağa nasıl yarar sağlar?",
+    "choices": [
+      "Tüneller açarak toprağın havalanmasını sağlar",
+      "Toprağı sıkıştırıp sertleştirir",
+      "Topraktaki bütün suyu tüketir",
+      "Bitkilerin köklerini yiyip bitirir"
+    ],
+    "answer": 0,
+    "explanation": "Solucanlar toprakta tüneller açar; böylece toprağa hava ve su girer. Bıraktıkları atıklar da toprağı verimli hâle getirir."
+  },
+  {
+    "id": "fen-3-7-e07",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir avuç kuru toprak suya atılınca su yüzeyine kabarcıklar çıkıyor. Bu durum toprakta ne bulunduğunu gösterir?",
+    "choices": [
+      "Şeker",
+      "Demir",
+      "Hava",
+      "Tuz"
+    ],
+    "answer": 2,
+    "explanation": "Toprak taneleri arasında küçük boşluklar vardır ve bu boşluklarda hava bulunur. Su bu boşluklara girince hava kabarcık olarak dışarı çıkar."
+  },
+  {
+    "id": "fen-3-7-e08",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Toprağın oluşması için hangisi doğrudur?",
+    "choices": [
+      "Birkaç günde oluşur",
+      "Çok uzun yıllar içinde oluşur",
+      "Fabrikalarda üretilir",
+      "Bir yağmurla hemen oluşur"
+    ],
+    "answer": 1,
+    "explanation": "Kayaçların ufalanıp bitki ve hayvan kalıntılarıyla karışarak toprağa dönüşmesi yüzlerce, binlerce yıl sürer. Bu yüzden toprak çok değerlidir."
+  },
+  {
+    "id": "fen-3-7-e09",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kurak bölgelerde suyu tasarruflu kullanmak için hangi sulama yöntemi en uygundur?",
+    "choices": [
+      "Damla sulama",
+      "Öğle sıcağında hortumla sulama",
+      "Tarlayı suyla doldurup göllendirme",
+      "Tarlaya her gün kanaldan su salma"
+    ],
+    "answer": 0,
+    "explanation": "Damla sulamada su, borulardan damla damla doğrudan bitkinin köküne verilir. Böylece su boşa akmaz ve az buharlaşır."
+  },
+  {
+    "id": "fen-3-7-e10",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bitkileri sulamak için neden sabah erken ya da akşam saatleri tercih edilir?",
+    "choices": [
+      "Suyun daha çabuk ısınması için",
+      "Toprağın daha çabuk kuruması için",
+      "Suyun daha az buharlaşması için",
+      "Bitkilerin daha çok güneş alması için"
+    ],
+    "answer": 2,
+    "explanation": "Öğle sıcağında suyun büyük kısmı buharlaşır. Serin saatlerde sulandığında su toprağa işler ve bitkiler daha çok yararlanır."
+  },
+  {
+    "id": "fen-3-7-e11",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hayvan gübresi ve bitki artıklarından elde edilen gübreye ne ad verilir?",
+    "choices": [
+      "Kimyasal gübre",
+      "Böcek ilacı",
+      "Yabani ot",
+      "Doğal gübre"
+    ],
+    "answer": 3,
+    "explanation": "Hayvan gübresi ve çürümüş bitki artıkları doğal (organik) gübredir. Toprağı besin maddelerince zenginleştirir."
+  },
+  {
+    "id": "fen-3-7-e12",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tarımda gereğinden fazla ilaç ve kimyasal gübre kullanmanın zararı hangisidir?",
+    "choices": [
+      "Toprağı havalandırır",
+      "Toprağı ve suları kirletir",
+      "Toprağı daha uzun süre verimli tutar",
+      "Ürünleri daha sağlıklı yapar"
+    ],
+    "answer": 1,
+    "explanation": "Aşırı kullanılan ilaç ve kimyasal gübreler toprağa ve yer altı sularına karışarak onları kirletir; topraktaki yararlı canlılara da zarar verir."
+  },
+  {
+    "id": "fen-3-7-e13",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sebzelerin soğuk mevsimde de yetiştirilebildiği, üstü cam ya da naylonla örtülü yapılara ne denir?",
+    "choices": [
+      "Ambar",
+      "Ahır",
+      "Sera",
+      "Kümes"
+    ],
+    "answer": 2,
+    "explanation": "Seralar Güneş ışığını içeri alır ve içerisini sıcak tutar. Böylece sebzeler kışın da yetiştirilebilir."
+  },
+  {
+    "id": "fen-3-7-e14",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi bir tarım ürünüdür?",
+    "choices": [
+      "Kömür",
+      "Buğday",
+      "Mermer",
+      "Demir"
+    ],
+    "answer": 1,
+    "explanation": "Buğday tarlada yetiştirilen bir tarım ürünüdür. Demir, mermer ve kömür yer altından çıkarılır."
+  },
+  {
+    "id": "fen-3-7-e15",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ekmek yapımında kullanılan un en çok hangi tarım ürününden elde edilir?",
+    "choices": [
+      "Buğday",
+      "Şeker pancarı",
+      "Ayçiçeği",
+      "Pamuk"
+    ],
+    "answer": 0,
+    "explanation": "Buğday taneleri değirmende öğütülerek un elde edilir; ekmek bu undan yapılır."
+  },
+  {
+    "id": "fen-3-7-e16",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Pamuk en çok hangi amaçla yetiştirilir?",
+    "choices": [
+      "Un yapımı için",
+      "Şeker yapımı için",
+      "Yağ yapımı için",
+      "Kumaş ve giysi yapımı için"
+    ],
+    "answer": 3,
+    "explanation": "Pamuk bitkisinin lifleri iplik hâline getirilir ve kumaş yapılır. Tişört, havlu ve çarşaf gibi pek çok ürün pamuktan üretilir."
+  },
+  {
+    "id": "fen-3-7-e17",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ülkemizde toz şeker en çok hangi bitkiden elde edilir?",
+    "choices": [
+      "Buğday",
+      "Şeker pancarı",
+      "Patates",
+      "Pamuk"
+    ],
+    "answer": 1,
+    "explanation": "Ülkemizde toz şeker, şeker pancarının kökünden elde edilir."
+  },
+  {
+    "id": "fen-3-7-e18",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ayçiçeği tarlalarda en çok neyi elde etmek için yetiştirilir?",
+    "choices": [
+      "Yağ",
+      "Un",
+      "Kumaş lifi",
+      "Şeker"
+    ],
+    "answer": 0,
+    "explanation": "Ayçiçeğinin tohumları sıkılarak ayçiçek yağı elde edilir."
+  },
+  {
+    "id": "fen-3-7-e19",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir çiftçi aynı tarlaya her yıl farklı bir ürün ekiyor. Bunun en önemli yararı nedir?",
+    "choices": [
+      "Toprağın sertleşmesini sağlamak",
+      "Erozyonu artırmak",
+      "Toprağın verimini korumak",
+      "Tarlanın daha az su almasını sağlamak"
+    ],
+    "answer": 2,
+    "explanation": "Her bitki topraktan farklı besinler alır. Ürünler sırayla değiştirildiğinde toprak tek tür besin açısından tükenmez, verimi korunur."
+  },
+  {
+    "id": "fen-3-7-e20",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi toprak kirliliğine yol açan bir davranıştır?",
+    "choices": [
+      "Atıkları ayrı toplamak",
+      "Ağaç dikmek",
+      "Mutfak artıklarından gübre yapmak",
+      "Toprağa plastik çöp gömmek"
+    ],
+    "answer": 3,
+    "explanation": "Plastik toprakta yüzlerce yıl bozulmadan kalır ve toprağı kirletir. Gübre yapmak, ağaç dikmek ve atıkları ayırmak toprağı korur."
+  },
+  {
+    "id": "fen-3-7-e21",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Toprakların su geçirgenliği deneyinde, üzerine aynı miktarda su dökülen hangi toprağın altındaki kapta en az su birikir?",
+    "choices": [
+      "Çakıllı toprak",
+      "Kumlu toprak",
+      "Killi toprak"
+    ],
+    "answer": 2,
+    "explanation": "Killi toprağın taneleri çok ince ve sıkıdır; suyu tutar, az geçirir. Kumlu ve çakıllı topraklar ise suyu hızla geçirir."
+  },
+  {
+    "id": "fen-3-7-e22",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tohumun toprakta filizlenmeye başlamasına ne denir?",
+    "choices": [
+      "Gübreleme",
+      "Çimlenme",
+      "Budama",
+      "Hasat"
+    ],
+    "answer": 1,
+    "explanation": "Uygun su ve sıcaklıkta tohumun kabuğu çatlar, kök ve filiz çıkar. Buna çimlenme denir."
+  },
+  {
+    "id": "fen-3-7-e23",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ağaçların kuru, hastalıklı ve fazla dallarının kesilmesine ne denir?",
+    "choices": [
+      "Hasat",
+      "Aşılama",
+      "Budama",
+      "Sulama"
+    ],
+    "answer": 2,
+    "explanation": "Budama ile kuru ve fazla dallar kesilir. Böylece ağaç daha sağlıklı büyür ve daha iyi ürün verir."
+  },
+  {
+    "id": "fen-3-7-e24",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bitkilerin dibindeki toprağın kabartılıp yabani otların temizlenmesine ne denir?",
+    "choices": [
+      "Çapalama",
+      "Budama",
+      "Hasat",
+      "Ekim"
+    ],
+    "answer": 0,
+    "explanation": "Çapalama ile toprak kabartılır, havalanır ve bitkilerin suyunu paylaşan yabani otlar temizlenir."
+  },
+  {
+    "id": "fen-3-7-e25",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Tarım arazilerine fabrika ve bina yapılması hangi soruna yol açar?",
+    "choices": [
+      "Verimli tarım topraklarının azalması",
+      "Erozyonun tamamen durması",
+      "Toprağın daha verimli olması",
+      "Tarım ürünlerinin artması"
+    ],
+    "answer": 0,
+    "explanation": "Verimli topraklar binalarla kaplanınca o alanlarda bir daha tarım yapılamaz. Toprak çok uzun sürede oluştuğu için bu kayıp kolay telafi edilemez."
+  },
+  {
+    "id": "fen-3-7-e26",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi toprağın altında tüneller kazarak yaşayan bir hayvandır?",
+    "choices": [
+      "Yunus",
+      "Martı",
+      "Köstebek",
+      "Kartal"
+    ],
+    "answer": 2,
+    "explanation": "Köstebek toprağın altında tüneller kazarak yaşar ve topraktaki böceklerle beslenir."
+  },
+  {
+    "id": "fen-3-7-e27",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Arılar tarıma nasıl yarar sağlar?",
+    "choices": [
+      "Yabani otları yiyerek temizlerler",
+      "Köklere su taşıyarak bitkiyi sularlar",
+      "Toprağı kazarak havalandırırlar",
+      "Polen taşıyarak meyve oluşumuna yardım ederler"
+    ],
+    "answer": 3,
+    "explanation": "Arılar çiçekten çiçeğe konarken polen taşır. Bu sayede çiçekler tozlaşır ve meyve oluşur."
+  },
+  {
+    "id": "fen-3-7-e28",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Süt, yumurta ve et elde etmek için hayvan yetiştirilmesine ne denir?",
+    "choices": [
+      "Madencilik",
+      "Hayvancılık",
+      "Balıkçılık",
+      "Ormancılık"
+    ],
+    "answer": 1,
+    "explanation": "Süt, et, yumurta ve yün gibi ürünler için hayvan beslenmesine hayvancılık denir."
+  },
+  {
+    "id": "fen-3-7-e29",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kumlu toprağa ekilen bir bitkinin yaprakları sık sık soluyor. Bunun en olası nedeni nedir?",
+    "choices": [
+      "Toprağın çok fazla su tutması",
+      "Toprağın çürümüş kalıntılarca çok zengin olması",
+      "Toprağın suyu tutamaması",
+      "Toprağın çok yapışkan olması"
+    ],
+    "answer": 2,
+    "explanation": "Kumlu toprağın taneleri iridir ve aralarındaki boşluklardan su hızla süzülür. Bitki ihtiyacı olan suyu bulamaz ve solar."
+  },
+  {
+    "id": "fen-3-7-e30",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Olgunlaşan buğdayı biçip tanelerini saplarından ayıran tarım makinesi hangisidir?",
+    "choices": [
+      "Pulluk",
+      "Tohum ekme makinesi",
+      "Su pompası",
+      "Biçerdöver"
+    ],
+    "answer": 3,
+    "explanation": "Biçerdöver hasat zamanı buğdayı biçer ve tanelerini saplarından ayırır. Böylece hasat kısa sürede yapılır."
+  },
+  {
+    "id": "fen-3-7-e31",
+    "unit": "fen-3-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mutfak artıklarından yapılan kompostun toprağa yararı nedir?",
+    "choices": [
+      "Toprağı sertleştirir",
+      "Toprağı besin maddelerince zenginleştirir",
+      "Toprağı kirletir",
+      "Topraktaki solucanları yok eder"
+    ],
+    "answer": 1,
+    "explanation": "Sebze ve meyve artıkları çürüyerek kompost denen doğal gübreye dönüşür. Kompost toprağı besin maddelerince zenginleştirir."
+  },
+  {
+    "id": "fen-3-8-e01",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir canlının beslendiği, barındığı ve çoğaldığı ortama ne ad verilir?",
+    "choices": [
+      "Yapay çevre",
+      "Mevsim",
+      "İklim",
+      "Yaşam alanı"
+    ],
+    "answer": 3,
+    "explanation": "Canlıların besin, su ve barınak bulduğu, yavrularını yetiştirdiği yere yaşam alanı denir."
+  },
+  {
+    "id": "fen-3-8-e02",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi doğal bir çevredir?",
+    "choices": [
+      "Stadyum",
+      "Mağara",
+      "Fabrika",
+      "Hastane"
+    ],
+    "answer": 1,
+    "explanation": "Mağara doğada kendiliğinden oluşmuştur. Hastane, fabrika ve stadyum insanların yaptığı yapay çevrelerdir."
+  },
+  {
+    "id": "fen-3-8-e03",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Yarasalar gündüzleri genellikle nerede barınır?",
+    "choices": [
+      "Kutup buzullarında",
+      "Okyanus diplerinde",
+      "Mağaralarda",
+      "Göl yüzeylerinde"
+    ],
+    "answer": 2,
+    "explanation": "Yarasalar gündüz karanlık mağaralarda baş aşağı asılı olarak dinlenir, geceleri beslenmeye çıkar."
+  },
+  {
+    "id": "fen-3-8-e04",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kartallar yuvalarını genellikle nereye yapar?",
+    "choices": [
+      "Yüksek kayalıklara",
+      "Toprak altındaki tünellere",
+      "Göl kenarındaki sazlıklara",
+      "Deniz dibine"
+    ],
+    "answer": 0,
+    "explanation": "Kartallar yuvalarını yüksek kayalıklara ve ağaçların tepelerine yapar. Buradan avlarını kolayca görebilir."
+  },
+  {
+    "id": "fen-3-8-e05",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ördeklerin doğal yaşam alanı hangisidir?",
+    "choices": [
+      "Kutuplardaki buzullar",
+      "Karanlık mağaralar",
+      "Kurak ve sıcak çöller",
+      "Göl kıyıları ve sulak alanlar"
+    ],
+    "answer": 3,
+    "explanation": "Ördekler göl, gölet ve sazlık gibi sulak alanlarda yaşar; suda yüzer ve sudaki bitkilerle beslenir."
+  },
+  {
+    "id": "fen-3-8-e06",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ördeğin parmakları arasındaki perde ona ne sağlar?",
+    "choices": [
+      "Suda kolayca yüzmesini",
+      "Ağaçlara tırmanmasını",
+      "Toprağı kazmasını",
+      "Kumda hızlı koşmasını"
+    ],
+    "answer": 0,
+    "explanation": "Perdeli ayaklar kürek gibi çalışır ve suyu iterek ördeğin kolayca yüzmesini sağlar."
+  },
+  {
+    "id": "fen-3-8-e07",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Develerin hörgücünde ne depolanır?",
+    "choices": [
+      "Kum",
+      "Hava",
+      "Yağ",
+      "Su"
+    ],
+    "answer": 2,
+    "explanation": "Hörgüçte su değil yağ depolanır. Deve besin bulamadığında bu yağı kullanarak uzun süre yaşayabilir."
+  },
+  {
+    "id": "fen-3-8-e08",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kaktüslerin çölde yaşayabilmesini sağlayan özellik hangisidir?",
+    "choices": [
+      "Yalnızca gölgede yetişmeleri",
+      "Gövdelerinde su depolamaları",
+      "Geniş ve ince yapraklarının olması",
+      "Çok su istemeleri"
+    ],
+    "answer": 1,
+    "explanation": "Kaktüslerin kalın, etli gövdeleri su depolar. Böylece yağmurun az yağdığı çölde uzun süre susuz kalabilirler."
+  },
+  {
+    "id": "fen-3-8-e09",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kaktüslerin yapraklarının diken şeklinde olması onlara ne sağlar?",
+    "choices": [
+      "Daha çok su buharlaştırmak",
+      "Daha hızlı büyümek",
+      "Su kaybını azaltmak",
+      "Daha çok çiçek açmak"
+    ],
+    "answer": 2,
+    "explanation": "Geniş yapraklardan çok su buharlaşır. Kaktüslerin yaprakları ince dikenlere dönüşmüştür; bu da su kaybını azaltır ve hayvanlardan korur."
+  },
+  {
+    "id": "fen-3-8-e10",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kutup tilkisinin kışın beyaz kürklü olması ona ne sağlar?",
+    "choices": [
+      "Suda yüzmesini",
+      "Karda kolayca gizlenmesini",
+      "Daha az beslenmesini",
+      "Daha hızlı koşmasını"
+    ],
+    "answer": 1,
+    "explanation": "Beyaz kürk karla kaplı ortamda tilkinin fark edilmesini zorlaştırır. Böylece hem avlanırken hem de tehlikeden saklanırken gizlenebilir."
+  },
+  {
+    "id": "fen-3-8-e11",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Balıkların suda kolayca hareket etmesini sağlayan yapılar hangileridir?",
+    "choices": [
+      "Bacaklar",
+      "Tüyler",
+      "Kanatlar",
+      "Yüzgeçler"
+    ],
+    "answer": 3,
+    "explanation": "Balıklar yüzgeçlerini kullanarak suda yüzer, yön değiştirir ve dengede kalır."
+  },
+  {
+    "id": "fen-3-8-e12",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ağaçkakan ağaç gövdesini gagalayarak ne yapar?",
+    "choices": [
+      "Kabuğun altındaki böcekleri arar",
+      "Ağacın köklerini sular",
+      "Ağacın meyvelerini düşürür",
+      "Ağacın yapraklarını toplar"
+    ],
+    "answer": 0,
+    "explanation": "Ağaçkakan güçlü gagasıyla ağaç kabuğunu deler ve altındaki böcek ve kurtçukları yakalar. Ağaç gövdesinde yuva da oyar."
+  },
+  {
+    "id": "fen-3-8-e13",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kutup ayıları hangi bölgede yaşar?",
+    "choices": [
+      "Çöllerde",
+      "Güney Kutbu'nda",
+      "Tropikal ormanlarda",
+      "Kuzey Kutbu'nda"
+    ],
+    "answer": 3,
+    "explanation": "Kutup ayıları yalnızca Kuzey Kutbu çevresindeki buzullarda yaşar. Penguenler ise Güney Kutbu'nda yaşar; bu iki canlı doğada karşılaşmaz."
+  },
+  {
+    "id": "fen-3-8-e14",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Mercanlar ve deniz yıldızları hangi yaşam alanında yaşar?",
+    "choices": [
+      "Mağara",
+      "Deniz",
+      "Çöl",
+      "Orman"
+    ],
+    "answer": 1,
+    "explanation": "Mercanlar ve deniz yıldızları tuzlu deniz suyunda, deniz tabanında yaşar."
+  },
+  {
+    "id": "fen-3-8-e15",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir canlının yaşam alanında bulabilmesi gereken temel ihtiyaçlar hangileridir?",
+    "choices": [
+      "Besin, su ve barınak",
+      "Yalnızca bol güneş",
+      "Gürültü ve ışık",
+      "Yalnızca geniş bir alan"
+    ],
+    "answer": 0,
+    "explanation": "Canlıların yaşayabilmesi için yaşam alanlarında besin, su ve barınak bulunmalıdır."
+  },
+  {
+    "id": "fen-3-8-e16",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Soğuk bölgelerde yaşayan bazı ayılar kışı nasıl geçirir?",
+    "choices": [
+      "Suya girerek",
+      "Sıcak ülkelere göç ederek",
+      "Kış uykusuna yatarak",
+      "Tüylerini dökerek"
+    ],
+    "answer": 2,
+    "explanation": "Kışın besin bulmak zorlaşır. Boz ayı gibi bazı ayılar inlerine çekilip kış uykusuna yatar ve vücutlarında depoladıkları yağı kullanır."
+  },
+  {
+    "id": "fen-3-8-e17",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Leylekler sonbaharda daha sıcak bölgelere gider. Bu davranışa ne ad verilir?",
+    "choices": [
+      "Avlanma",
+      "Kış uykusu",
+      "Göç",
+      "Kuluçka"
+    ],
+    "answer": 2,
+    "explanation": "Bazı hayvanların mevsimlere göre besin ve uygun sıcaklık bulmak için başka bölgelere gitmesine göç denir."
+  },
+  {
+    "id": "fen-3-8-e18",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi canlıların yaşam alanlarına zarar veren bir insan etkinliğidir?",
+    "choices": [
+      "Çöplerin toplanması",
+      "Sulak alanların kurutulması",
+      "Milli park kurulması",
+      "Ağaçlandırma yapılması"
+    ],
+    "answer": 1,
+    "explanation": "Sulak alanlar kurutulunca orada yaşayan kuşlar, balıklar ve kurbağalar yaşam alanlarını kaybeder."
+  },
+  {
+    "id": "fen-3-8-e19",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doğal yaşam alanlarını ve buradaki canlıları korumak için koruma altına alınan alanlara ne denir?",
+    "choices": [
+      "Milli park",
+      "Otopark",
+      "Alışveriş merkezi",
+      "Sanayi bölgesi"
+    ],
+    "answer": 0,
+    "explanation": "Milli parklar, doğal güzellikleri ve canlıları korumak için koruma altına alınmış alanlardır."
+  },
+  {
+    "id": "fen-3-8-e20",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Nesli tehlike altında olan ve ülkemizde Akdeniz kıyılarındaki kumsallara yumurtlayan canlı hangisidir?",
+    "choices": [
+      "Kutup ayısı",
+      "Deve",
+      "Penguen",
+      "Deniz kaplumbağası"
+    ],
+    "answer": 3,
+    "explanation": "Caretta caretta gibi deniz kaplumbağaları yumurtalarını Akdeniz kumsallarına bırakır. Nesilleri tehlikede olduğu için bu kumsallar korunur."
+  },
+  {
+    "id": "fen-3-8-e21",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir canlı türünün yeryüzünde hiç bireyinin kalmamasına ne denir?",
+    "choices": [
+      "Kış uykusu",
+      "Göç",
+      "Çoğalma",
+      "Neslinin tükenmesi"
+    ],
+    "answer": 3,
+    "explanation": "Bir türün bütün bireyleri öldüğünde o türün nesli tükenmiş olur. Nesli tükenen canlılar bir daha geri gelmez."
+  },
+  {
+    "id": "fen-3-8-e22",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Denize atılan plastik poşetler en çok hangi canlılara zarar verir?",
+    "choices": [
+      "Deniz kaplumbağaları",
+      "Dağ keçileri",
+      "Çöl kertenkeleleri",
+      "Orman sincapları"
+    ],
+    "answer": 0,
+    "explanation": "Denizdeki plastik poşetler deniz canlılarınca besin sanılıp yutulabilir ya da canlılar bunlara dolanabilir."
+  },
+  {
+    "id": "fen-3-8-e23",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi kuşların yaşamını destekleyen bir davranıştır?",
+    "choices": [
+      "Yuvalarını bozmak",
+      "Kışın yem ve su bırakmak",
+      "Yumurtalarını toplamak",
+      "Yuva yaptıkları ağaçları kesmek"
+    ],
+    "answer": 1,
+    "explanation": "Kışın besin bulmak zorlaşır. Kuşlar için yem ve su bırakmak onların yaşamını destekler."
+  },
+  {
+    "id": "fen-3-8-e24",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir ormanın ortasından geçen yeni bir otoyol yapılması orada yaşayan hayvanları nasıl etkiler?",
+    "choices": [
+      "Yaşam alanları genişler",
+      "Besin bulmaları kolaylaşır",
+      "Yaşam alanları daralır ve bölünür",
+      "Hiç etkilenmezler"
+    ],
+    "answer": 2,
+    "explanation": "Otoyol ormanı ikiye böler; hayvanların yaşam alanı daralır. Yolun öbür tarafına geçmeye çalışan hayvanlar araçların çarpma tehlikesiyle karşılaşır."
+  },
+  {
+    "id": "fen-3-8-e25",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi canlı hem karada hem suda yaşayabilir?",
+    "choices": [
+      "Kartal",
+      "Kurbağa",
+      "Deve",
+      "Köpek balığı"
+    ],
+    "answer": 1,
+    "explanation": "Kurbağa hem suda yüzebilir hem karada yaşayabilir. Yumurtalarını suya bırakır."
+  },
+  {
+    "id": "fen-3-8-e26",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çöl tilkisinin büyük kulakları, sıcak çölde yaşamasına nasıl yardım eder?",
+    "choices": [
+      "Vücut ısısını atıp serinlemesine",
+      "Kumda daha hızlı koşmasına",
+      "Vücudunda su depolamasına",
+      "Soğuk gecelerde ısınmasına"
+    ],
+    "answer": 0,
+    "explanation": "Çöl tilkisinin büyük kulaklarından vücut ısısı dışarı atılır. Bu, tilkinin sıcak çölde serinlemesine yardım eder."
+  },
+  {
+    "id": "fen-3-8-e27",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Karanlık mağaralarda yaşayan bazı balıkların gözlerinin çok az gelişmiş olmasının nedeni nedir?",
+    "choices": [
+      "Mağaraların çok gürültülü olması",
+      "Mağaraların çok sıcak olması",
+      "Mağaraların karanlık olması",
+      "Mağaralarda çok besin bulunması"
+    ],
+    "answer": 2,
+    "explanation": "Tamamen karanlık mağaralarda gözler işe yaramaz. Bu ortamda yaşayan bazı balıkların gözleri az gelişmiştir; yollarını diğer duyularıyla bulurlar."
+  },
+  {
+    "id": "fen-3-8-e28",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Arıların barındığı, insanlar tarafından yapılan yere ne ad verilir?",
+    "choices": [
+      "Ahır",
+      "Kümes",
+      "Ağıl",
+      "Kovan"
+    ],
+    "answer": 3,
+    "explanation": "Arıcılar bal arılarını kovanlarda barındırır. Ahırda inekler, kümeste tavuklar, ağılda koyunlar barınır."
+  },
+  {
+    "id": "fen-3-8-e29",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hayvanat bahçesindeki hayvanlar için hangisi söylenebilir?",
+    "choices": [
+      "Doğal yaşam alanlarında yaşarlar",
+      "Hiç beslenmeye ihtiyaç duymazlar",
+      "Yapay bir çevrede yaşarlar",
+      "Hepsi aynı iklimden gelmiştir"
+    ],
+    "answer": 2,
+    "explanation": "Hayvanat bahçeleri insanların yaptığı yapay çevrelerdir. Buradaki hayvanlar doğal yaşam alanlarından farklı bir ortamda bakılır."
+  },
+  {
+    "id": "fen-3-8-e30",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sincaplar sonbaharda kışa nasıl hazırlanır?",
+    "choices": [
+      "Sıcak bölgelere göç ederek gider",
+      "Fındık ve ceviz gibi besinleri depolar",
+      "Kalın tüylerini tamamen döker",
+      "Göl kenarlarına taşınıp yaşar"
+    ],
+    "answer": 1,
+    "explanation": "Sincaplar sonbaharda fındık, ceviz ve palamut toplayıp saklar. Kışın besin azalınca bu depoları kullanır."
+  },
+  {
+    "id": "fen-3-8-e31",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kırlangıçlar çamurdan yaptıkları yuvaları çoğunlukla nereye kurar?",
+    "choices": [
+      "Binaların saçak altlarına",
+      "Toprak altındaki tünellere",
+      "Deniz dibine",
+      "Çöldeki kum tepelerine"
+    ],
+    "answer": 0,
+    "explanation": "Kırlangıçlar çamurdan yaptıkları yuvaları genellikle binaların saçak altlarına kurar. Bu, bazı canlıların yapay çevreleri de kullandığını gösterir."
+  },
+  {
+    "id": "fen-3-8-e32",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sıcak çölde yaşayan bir hayvan kutup bölgesine götürülürse ne olması beklenir?",
+    "choices": [
+      "Soğuktan hiç etkilenmeden yaşar",
+      "Çölde olduğundan daha sağlıklı yaşar",
+      "Hemen kalın bir kürk geliştirir",
+      "Soğuğa uyum sağlayamadığı için yaşamakta zorlanır"
+    ],
+    "answer": 3,
+    "explanation": "Her canlı kendi yaşam alanının koşullarına uygun özelliklere sahiptir. Çöl hayvanı kutbun soğuğuna dayanacak özelliklere sahip değildir."
+  },
+  {
+    "id": "fen-3-8-e33",
+    "unit": "fen-3-8",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Yaşlı bir ağaç hangi canlıya barınak sağlamaz?",
+    "choices": [
+      "Baykuş",
+      "Sincap",
+      "Yunus",
+      "Ağaçkakan"
+    ],
+    "answer": 2,
+    "explanation": "Ağaçlar baykuş, sincap ve ağaçkakan gibi birçok canlıya barınak olur. Yunus ise denizde yaşar."
+  }
+]

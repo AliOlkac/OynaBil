@@ -91,6 +91,37 @@ for (const { subject } of FOUND) {
       });
     });
 
+    describe(`${subject.name} sorular/${grade}-ek.json`, () => {
+      const raw = readJson(join(base, "sorular", `${grade}-ek.json`));
+      it("geçerli bir liste", () => expect(Array.isArray(raw)).toBe(true));
+      raw.forEach((item, i) => {
+        const label = `sorular/${grade}-ek.json[${i}] ${(item as { id?: string }).id ?? ""}`;
+        it(label, () => {
+          const q = questionSchema.parse(item);
+          expect(q.type, `${label}: ek dosyada yalnızca çoktan seçmeli sorular olur`).toBe("multiple-choice");
+          checkQuestion(q, label, unitIds, prefix);
+          claim(q.id, label);
+        });
+      });
+    });
+
+    // Aynı soru kökü bir sınıfın elle yazılan dosyalarında iki kez geçmez (ek sorular eskileri tekrar etmesin).
+    describe(`${subject.name} ${grade}. sınıf tekrar eden soru`, () => {
+      it("aynı kök ve aynı doğru cevap iki kez yazılmamış", () => {
+        const files = [`${grade}.json`, `${grade}-ek.json`].map((f) => readJson(join(base, "sorular", f)) as Question[]);
+        const key = (q: Question) => {
+          const answer = q.type === "true-false" ? String(q.answer) : q.choices[q.answer];
+          return `${q.prompt.trim().toLocaleLowerCase("tr")}|${answer.trim().toLocaleLowerCase("tr")}`;
+        };
+        const seenKeys = new Map<string, string>();
+        for (const q of files.flat()) {
+          const k = key(q);
+          expect(seenKeys.has(k), `aynı soru iki kez: ${q.id} ve ${seenKeys.get(k)} ("${q.prompt}")`).toBe(false);
+          seenKeys.set(k, q.id);
+        }
+      });
+    });
+
     describe(`${subject.name} kartlar/${grade}.json`, () => {
       const raw = readJson(join(base, "kartlar", `${grade}.json`));
       it("geçerli bir liste", () => expect(Array.isArray(raw)).toBe(true));

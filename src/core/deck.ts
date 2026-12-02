@@ -60,6 +60,7 @@ export type DeckOptions = {
  * Seçilen ünitelerden, oyunun desteklediği tiplerde bir deste sırası kurar ve soru kimliklerini döner.
  *
  * - Daha önce sorulmamış sorular önce gelir; sorulmuş olanlar en eski sorulandan başlayarak sona dizilir.
+ *   Aynı gruptan bir soru sorulduysa grubun öteki soruları da sorulmuş sayılır.
  * - Üniteler sırayla harmanlanır ki tek bir ünite destenin başını doldurmasın.
  * - Her ünitede yeni sorular kabaca kolaydan zora ilerler; komşu zorluktakiler karışır (her oyun farklı açılır).
  * - Aynı bilgiyi soran sorular (aynı `group`) bir oyunda yan yana gelmez: ikincisi destenin sonuna kalır.
@@ -70,6 +71,14 @@ export function buildDeckIds(pool: readonly Question[], options: DeckOptions): s
   const types = new Set(options.types);
   const seen = options.seen ?? {};
   const eligible = pool.filter((q) => units.has(q.unit) && types.has(q.type));
+  // Aynı bilgiyi soran sorular (aynı grup) birlikte hatırlanır: biri sorulduysa öteki de "görülmüş" sayılır,
+  // yoksa "Tevrat kime indirildi?" ile "Hz. Musa'ya hangi kitap indirildi?" art arda oyunlarda gelir.
+  const groupSeen = new Map<string, number>();
+  for (const q of pool) {
+    const at = seen[q.id];
+    if (q.group && at) groupSeen.set(q.group, Math.max(groupSeen.get(q.group) ?? 0, at));
+  }
+  const seenAt = (q: Question) => Math.max(seen[q.id] ?? 0, q.group ? (groupSeen.get(q.group) ?? 0) : 0);
 
   const byUnit = new Map<string, Question[]>();
   for (const q of shuffle(eligible, rng)) {
@@ -81,8 +90,8 @@ export function buildDeckIds(pool: readonly Question[], options: DeckOptions): s
     // Yeni sorular kabaca kolaydan zora dizilir; aynı zorluktaki ve komşu zorluktaki sorular karışır ki
     // her oyun aynı kolay sorularla açılmasın.
     const rank = new Map(list.map((q) => [q.id, q.difficulty + rng() * 1.6]));
-    const fresh = list.filter((q) => !seen[q.id]).sort((a, b) => rank.get(a.id)! - rank.get(b.id)!);
-    const old = list.filter((q) => seen[q.id]).sort((a, b) => seen[a.id] - seen[b.id]);
+    const fresh = list.filter((q) => !seenAt(q)).sort((a, b) => rank.get(a.id)! - rank.get(b.id)!);
+    const old = list.filter((q) => seenAt(q)).sort((a, b) => seenAt(a) - seenAt(b));
     return [...fresh, ...old];
   });
 

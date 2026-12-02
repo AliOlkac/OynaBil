@@ -30,6 +30,7 @@ import { PowerMeter } from "./PowerMeter";
 import type { BasketSceneInput, SceneTeam } from "./scene/types";
 import { BasketStage, preloadBasketStage } from "./scene3d/BasketStage";
 import { RESULT_TEXT } from "./timeline";
+import { TURN_WINDOW_MS, TurnCountdown, useStageGuard } from "@/games/shared/guard";
 
 /** Atış bittikten sonra sıradaki soruya kendiliğinden geçiş; açıklama okunur. */
 const AFTER_SHOT_MS = 5_000;
@@ -183,12 +184,26 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
     dispatch({ type: "shoot", pressAt, now });
   }, [canShoot, pressAt, dispatch, solo, s.meterStart, s.asked, coach]);
   const next = useCallback(() => dispatch({ type: "next", now: clock() }), [dispatch]);
+  // Telefonda süresinde seçmeyen ve atmayan oyuncu için: önce yakın mesafe seçilir, sonra top bırakılır (kısa kalır).
+  const myAim = Boolean(solo) && !botTurn && aiming;
+  useStageGuard(myAim && s.range === null, `mesafe:${s.asked}`, () => pick(2), TURN_WINDOW_MS);
+  useStageGuard(myAim && s.meterStart !== null && pressAt === null, `atis:${s.asked}`, () => {
+    if (s.meterStart === null) return;
+    const now = clock();
+    const at = now - 80;
+    recordMove(solo, `atis:${s.asked}`, at - s.meterStart, [80]);
+    dispatch({ type: "shoot", pressAt: at, now });
+  }, TURN_WINDOW_MS - 4000);
   const onContact = useCallback((index: number) => setContacted((n) => Math.max(n, index + 1)), []);
   const onShotDone = useCallback((index: number) => {
     setContacted((n) => Math.max(n, index + 1));
     setShotDone((n) => Math.max(n, index + 1));
   }, []);
   const onFinale = useCallback(() => setFinaleDone(true), []);
+  // Sahne olayı gelmezse oyun takılı kalmaz: atış gösterisi, final ve (telefonda) sonuç ekranı kendiliğinden gelir.
+  useStageGuard(shotDone < s.shots.length, s.shots.length, () => onShotDone(s.shots.length - 1), 9000);
+  useStageGuard(s.phase === "finished" && !finaleDone, "final", onFinale, 6000);
+  useStageGuard(Boolean(solo) && s.phase === "finished" && finaleDone && !showResults, "sonuc", () => setShowResults(true), 3500);
 
   // Klavye: 2 ya da 3 mesafeyi seçer, boşluk/Enter atar ya da hemen sonraki soruya geçer, P duraklatır.
   useEffect(() => {
@@ -303,6 +318,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
       >
         <BasketStage input={sceneInput} teams={sceneTeams} reducedMotion={reducedMotion} onContact={onContact} onShotDone={onShotDone} onFinale={onFinale} />
         {coach.show && pressAt === null && <Coach mode="hold" to={[50, 60]} label="Basılı tut, iğne yeşildeyken bırak" />}
+        {myAim && pressAt === null && <TurnCountdown startAt={s.meterStart !== null ? s.meterStart - 4000 : s.aimStart} now={now} />}
         <Scoreboard teams={teams} score={shownScore} shots={s.shots.slice(0, contacted)} label={s.overtime ? "UZATMA" : `Soru ${s.asked}/${settings.questions}`} compact={!expanded} />
         <AnimatePresence>
           {s.phase === "finished" && finaleDone && (

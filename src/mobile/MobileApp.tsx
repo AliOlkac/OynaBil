@@ -21,7 +21,7 @@ import { setStage3dPref, useStage3d } from "@/games/shared/stage3d/support";
 import { TEAM_ORDER, TEAM_STYLES } from "@/games/teams";
 import type { GameConfig, TeamColor } from "@/games/types";
 import { cssColor } from "@/lib/color";
-import { getSeen, memoryScope } from "@/lib/memory";
+import { getSeen, memoryScope, recentSeen } from "@/lib/memory";
 import { ease, spring } from "@/lib/motion";
 import { newSessionId } from "@/lib/session";
 import { isSoundOn, setSoundOn, sfx } from "@/lib/sound";
@@ -105,13 +105,29 @@ type LiveFriend = Pick<FriendRow, "friend_id" | "nickname" | "color">;
 
 const subjectsFor = (grade: Grade) => SUBJECTS.filter((s) => s.grades.includes(grade) && unitsFor(s, grade).length > 0);
 const isChoice = (q: Question) => q.type === "multiple-choice";
+/** Bir maçın destesi: en çok bu kadar soru (kayıt sunucuya bu boyutla yazılır; Kule 40 soruya kadar sürer). */
+const DECK_MAX = 120;
+/** Kayıtlı rakibin sorularının bu oranı son günlerde görüldüyse o kayıt yerine yeni sorularla maç kurulur. */
+const STALE_RIVAL_RATIO = 0.4;
+const RECENT_MS = 21 * 24 * 3600_000;
+
+/** Kayıtlı rakibin maçında sorulacak soruların ne kadarını oyuncu son günlerde gördü. */
+function staleRatio(p: Profile, rival: OnlineRival): number {
+  const game = getGame(rival.gameId);
+  if (!game) return 1;
+  const asked = rival.config.deckIds.slice(0, Math.max(6, game.questionsNeeded(rival.config.settings, 2)));
+  const seen = getSeen(memoryScope(rival.subjectId, rival.grade ?? p.grade, SECTION));
+  const since = Date.now() - RECENT_MS;
+  return asked.filter((id) => (seen[id] ?? 0) > since).length / asked.length;
+}
 
 /** Yeni bir maç kurar: önce gerçek rakip aranır, yoksa bilgisayara karşı bir maç kurulur. */
 async function createMatch(p: Profile): Promise<ActiveMatch | null> {
   // Tek bir konu seçildiyse kayıtlı rakip aranmaz (kayıtlar dersin bütün konularından olabilir).
   if (p.online && onlineConfigured() && !(p.subject !== "karisik" && p.unit !== "hepsi")) {
     const rival = await findRival(p.grade, p.game === "sirayla" ? null : p.game, p.subject === "karisik" ? null : p.subject);
-    const match = rival && (await matchFromRival(p, rival));
+    // Soruları yakın zamanda görülmüş kayıt oynatılmaz: aynı sorular art arda gelmesin.
+    const match = rival && staleRatio(p, rival) < STALE_RIVAL_RATIO && (await matchFromRival(p, rival));
     if (match) return match;
   }
   return createBotMatch(p);
@@ -195,7 +211,7 @@ async function createBotMatch(p: Profile): Promise<ActiveMatch | null> {
     const allUnits = unitsFor(subject, p.grade).map((u) => u.id);
     const chosen = subject.id === p.subject && allUnits.includes(p.unit) ? p.unit : null;
     const unitIds = chosen && pool.filter((q) => q.unit === chosen).length >= Math.max(6, perMatch) ? [chosen] : allUnits;
-    const deckIds = buildDeckIds(pool, { unitIds, types: ["multiple-choice"], seed, seen: getSeen(memoryScope(subject.id, p.grade, SECTION)) });
+    const deckIds = buildDeckIds(pool, { unitIds, types: ["multiple-choice"], seed, seen: getSeen(memoryScope(subject.id, p.grade, SECTION)) }).slice(0, DECK_MAX);
     const opponent = BOT_NAMES[Math.floor(rng() * BOT_NAMES.length)];
     const config: GameConfig = {
       gameId,
@@ -313,7 +329,8 @@ export function MobileApp() {
   const acceptInvite = async (inv: Invite | null = invite) => {
     if (!inv || !myId) return;
     setJoining("busy");
-    const joined = await joinLive(inv, me(myId));
+    // Kurana bu ders ve sınıfta son gördüğüm soruları yollarım: deste ikimizin de görmediği sorularla kurulur.
+    const joined = await joinLive(inv, me(myId), inv.subject && inv.grade ? recentSeen(memoryScope(inv.subject, inv.grade, SECTION)) : []);
     const active = joined && (await matchFromLive(getProfile(), joined.start, inv.room));
     if (!joined || !active) {
       joined?.session.end(true);
@@ -336,7 +353,19 @@ export function MobileApp() {
     const active = await createBotMatch({ ...getProfile(), game });
     if (!active || !myId) return null;
     const start: LiveStart = { gameId: game, subjectId: active.config.subjectId, grade: active.config.grade, config: recordedConfig(active.config), host: me(myId) };
-    return { active, start };
+    // Arkadaş katılınca deste, onun da son gördüğü sorular sona kalacak biçimde yeniden kurulur.
+    const adapt = async (guestSeen: string[]): Promise<LiveStart> => {
+      if (guestSeen.length === 0) return start;
+      const { subjectId, grade, unitIds, seed } = active.config;
+      const pool = (await loadPool(subjectId, grade)).filter(isChoice);
+      const seen: Record<string, number> = { ...getSeen(memoryScope(subjectId, grade, SECTION)) };
+      // Arkadaşın listesi en yeniden eskiye gelir; sırası korunarak yakın zamana yerleştirilir.
+      const now = Date.now();
+      guestSeen.forEach((id, i) => (seen[id] = Math.max(seen[id] ?? 0, now - i * 1000)));
+      const deckIds = buildDeckIds(pool, { unitIds, types: ["multiple-choice"], seed, seen }).slice(0, DECK_MAX);
+      return { ...start, config: { ...start.config, deckIds } };
+    };
+    return { active, start, adapt };
   };
 
   // Android geri tuşu: açık ekrana göre bir adım geri gider; ana ekrandaysa uygulama arka plana alınır.

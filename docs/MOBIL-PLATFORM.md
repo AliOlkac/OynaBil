@@ -129,6 +129,10 @@ Rekabetçi oyunda soru hatası maçın sonucunu değiştirir; tahtadan daha da �
    - Bir oyuncuya aynı soru, havuz tükenmeden bir daha gelmez.
    - Düelloda iki oyuncunun da daha önce görmediği sorular seçilir.
    - (Tahta sürümünde bu sorun düzeltildi: soru ekrana geldiği anda hafızaya yazılıyor.)
+   - **Bugün (0.10.0):** Gördüğü sorular telefonda tutulur ve yeni maçta sona kalır; aynı bilgiyi soran sorular
+     (aynı grup) birlikte görülmüş sayılır. Canlı maçta katılan, o ders ve sınıfta son gördüğü en çok 400 sorunun
+     kimliğini kurana yollar; deste ikisinin de görmediği sorularla yeniden kurulur. Kayıtlı rakibin sorularının
+     %40'ı son 21 günde görüldüyse o kayıt oynatılmaz, yeni sorularla bilgisayara karşı maç kurulur.
 2. **Gerçek zorluk ölçümü:**
    - Her sorunun kaç kişi tarafından ne kadar sürede doğru cevaplandığı tutulur. Yazarın verdiği zorluk (1–3) birkaç yüz cevaptan sonra gerçek veriyle güncellenir.
    - Düelloda iki tarafa denk zorlukta sorular gelir.
@@ -136,7 +140,8 @@ Rekabetçi oyunda soru hatası maçın sonucunu değiştirir; tahtadan daha da �
 4. **Oyuncu bildirimi:** Maç sonunda "Bu soruda hata var" düğmesi bugün de var. Mobilde bildirimler öğretmen ve editör kuyruğuna gider.
 5. **Editör onayı:** Yeni sorular önce antrenman modunda kullanılır, dereceli maça yalnızca istatistiği temiz çıkınca girer.
 6. **Havuzu büyütmek:**
-   - Rekabetçi oyunda havuz hızlı tükenir. Bugün 281 ünitede 10.682 soru var, ünite başına ortalama 38.
+   - Rekabetçi oyunda havuz hızlı tükenir. 0.10.0 ile her ünite en az 40 ayrı bilgiyi soran çoktan seçmeli soruya
+     tamamlandı (`sorular/<sınıf>-ek.json`, bkz. `docs/SORU-YAZIMI.md`).
    - Hedef, ünite başına en az 120 soru, LGS sınıflarında daha fazlası.
    - Mevcut soru üretim hattı (`scripts/` ve `docs/ICERIK-KONTROLU.md`) bunun için kullanılır.
 
@@ -217,3 +222,18 @@ Kapalı beta en önemli adımdır. Okullarda gerçek çocuklarla oynatıp eşle�
 - **Günlük seri** (`src/mobile/rewards.ts`): üst üste maç oynanan gün sayısı. Lobide alevle görünür; bugün oynanmadıysa alev soluktur ve uyarı çıkar.
 - **Sandık:** her üç galibiyet ve serinin 3., 7., 14. ve 30. günü bir sandık kazandırır. Sandıktan koleksiyon parçası çıkar: 12 unvan ve 6 amblem çerçevesi (sıradan, nadir, efsane). Parçalar yalnızca görünüştür. Koleksiyon tamamlanınca sandıktan kalkan çıkar. Seçim Profil'deki Koleksiyon bölümünden yapılır.
 
+
+## Takılmayan maç (0.10.0)
+
+Arkadaş maçlarında bir oyuncunun hamle yapmaması ya da telefonun animasyonu durdurması oyunu bekletmemeli.
+
+- **Atış süresi:** Telefonda atış sırası gelen oyuncunun 12 saniyesi vardır (`TURN_WINDOW_MS`, `src/games/shared/guard.tsx`).
+  Son 5 saniyede sahnede "Atış için N sn" sayacı görünür. Süre dolunca zayıf bir atış kendiliğinden yapılır ve
+  canlı maçta normal hamle gibi rakibe gider: basketbolda yakın mesafe seçilip top bırakılır (kısa kalır), okçulukta
+  ok gerilmeden çıkar, Kule Yıkmaca'da taş en zayıf güçle atılır.
+- **Penaltı:** Seçim süresi 5 saniyedir. Şut çekilmezse penaltı kaçar: top kalecinin durduğu yere yavaşça gider ve
+  kaleci tutar ("Şut yok!"). Önceden yavaş top ortaya gidiyor, kaleci köşeye atladıysa gol oluyordu.
+- **Bilgi Yarışması:** Çalma hakkı oyuncudaysa ve 15 saniyede seçmezse soru geçer.
+- **Sahne güvencesi:** Oyun bir sahne olayını (top ağa girdi, şut gösterisi bitti, final) 9 saniye içinde
+  alamazsa kendiliğinden devam eder; final gösterisi 6 saniyede biter. Telefonda maç bitince sonuç ekranı
+  "Sonuçlar" düğmesine basılmasa da 3,5 saniye sonra gelir (`useStageGuard`).

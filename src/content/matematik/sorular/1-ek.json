@@ -1,0 +1,2912 @@
+[
+  {
+    "id": "mat-1-1-e01",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kitap masanın üstünde, top masanın altında. Top masaya göre nerededir?",
+    "choices": [
+      "Üstünde",
+      "İçinde",
+      "Altında",
+      "Önünde"
+    ],
+    "answer": 2,
+    "explanation": "Top masanın altında duruyor. Kitap ise masanın üstündedir."
+  },
+  {
+    "id": "mat-1-1-e02",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kutunun içinde bir kalem var. Silgi, cetvel ve defter kutunun dışında. Hangisi kutunun içindedir?",
+    "choices": [
+      "Silgi",
+      "Cetvel",
+      "Kalem",
+      "Defter"
+    ],
+    "answer": 2,
+    "explanation": "Kutunun içinde yalnızca kalem vardır. Silgi, cetvel ve defter kutunun dışındadır."
+  },
+  {
+    "id": "mat-1-1-e03",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sırada önde Ada, onun arkasında Efe duruyor. Efe, Ada'nın neresindedir?",
+    "choices": [
+      "Önünde",
+      "Arkasında",
+      "Üstünde",
+      "Altında"
+    ],
+    "answer": 1,
+    "explanation": "Ada öndeyse Efe onun arkasında kalır. Ada da Efe'nin önündedir."
+  },
+  {
+    "id": "mat-1-1-e04",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kuş ağacın tepesinde, kedi ağacın dibinde. Kuş, kediye göre nerededir?",
+    "choices": [
+      "Aşağısında",
+      "İçinde",
+      "Yukarısında",
+      "Arkasında"
+    ],
+    "answer": 2,
+    "explanation": "Ağacın tepesi dibinden yukarıdadır. Bu yüzden kuş, kedinin yukarısındadır."
+  },
+  {
+    "id": "mat-1-1-e05",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Evden okula 3 dakikada, parka 10 dakikada, markete 5 dakikada, kütüphaneye 15 dakikada yürünüyor. Eve en yakın yer hangisidir?",
+    "choices": [
+      "Okul",
+      "Market",
+      "Park",
+      "Kütüphane"
+    ],
+    "answer": 0,
+    "explanation": "En kısa sürede varılan yer en yakındır. 3 dakika en kısa süre olduğu için okul eve en yakındır."
+  },
+  {
+    "id": "mat-1-1-e06",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi şeklin 3 köşesi vardır?",
+    "choices": [
+      "Kare",
+      "Dikdörtgen",
+      "Daire",
+      "Üçgen"
+    ],
+    "answer": 3,
+    "explanation": "Üçgenin 3 köşesi vardır. Kare ve dikdörtgenin 4 köşesi vardır, dairenin köşesi yoktur."
+  },
+  {
+    "id": "mat-1-1-e07",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi nesne daireye benzer?",
+    "choices": [
+      "Kitap kapağı",
+      "Bisiklet tekerleği",
+      "Kapı",
+      "Pencere camı"
+    ],
+    "answer": 1,
+    "explanation": "Bisiklet tekerleği yuvarlaktır, köşesi yoktur; daireye benzer."
+  },
+  {
+    "id": "mat-1-1-e08",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Trafikteki 'Dikkat' levhası hangi şekle benzer?",
+    "choices": [
+      "Kare",
+      "Üçgen",
+      "Daire",
+      "Dikdörtgen"
+    ],
+    "answer": 1,
+    "explanation": "Dikkat (uyarı) levhaları üçgen biçimindedir; 3 kenarı ve 3 köşesi vardır."
+  },
+  {
+    "id": "mat-1-1-e09",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi şeklin 4 kenarı vardır ama kenarlarının hepsi eşit değildir?",
+    "choices": [
+      "Kare",
+      "Üçgen",
+      "Dikdörtgen",
+      "Daire"
+    ],
+    "answer": 2,
+    "explanation": "Dikdörtgenin 4 kenarı vardır; karşılıklı kenarları eşittir ama uzun ve kısa kenarları vardır. Karenin 4 kenarı eşittir."
+  },
+  {
+    "id": "mat-1-1-e10",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İki üçgenin toplam kaç köşesi vardır?",
+    "choices": [
+      "3",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Bir üçgenin 3 köşesi vardır. İki üçgenin 3 + 3 = 6 köşesi olur."
+  },
+  {
+    "id": "mat-1-1-e11",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir kare ile bir dikdörtgenin toplam kaç kenarı vardır?",
+    "choices": [
+      "8",
+      "4",
+      "7",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Karenin 4, dikdörtgenin 4 kenarı vardır. 4 + 4 = 8 kenar eder."
+  },
+  {
+    "id": "mat-1-1-e12",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "3 üçgen ve 1 karenin toplam kaç köşesi vardır?",
+    "choices": [
+      "12",
+      "7",
+      "16",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "3 üçgenin 3 + 3 + 3 = 9 köşesi, karenin 4 köşesi vardır. 9 + 4 = 13 köşe eder."
+  },
+  {
+    "id": "mat-1-1-e13",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Rafta yukarıdan aşağıya sırayla top, araba, bebek ve ayıcık var. Arabanın hemen altında hangisi vardır?",
+    "choices": [
+      "Bebek",
+      "Top",
+      "Ayıcık",
+      "Tren"
+    ],
+    "answer": 0,
+    "explanation": "Sıra yukarıdan aşağıya top, araba, bebek, ayıcıktır. Arabanın hemen altında bebek vardır."
+  },
+  {
+    "id": "mat-1-1-e14",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ada, Efe, Can ve Mina bu sırayla yan yana duruyor. Efe ile Mina'nın arasında kim vardır?",
+    "choices": [
+      "Can",
+      "Ada",
+      "Efe",
+      "Mina"
+    ],
+    "answer": 0,
+    "explanation": "Sıra Ada, Efe, Can, Mina'dır. Efe ile Mina'nın arasında Can durur."
+  },
+  {
+    "id": "mat-1-1-e15",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Balık akvaryumda yüzüyor. Balık akvaryuma göre nerededir?",
+    "choices": [
+      "Dışında",
+      "İçinde",
+      "Üstünde",
+      "Arkasında"
+    ],
+    "answer": 1,
+    "explanation": "Balık akvaryumun suyunun içinde yüzer."
+  },
+  {
+    "id": "mat-1-1-e16",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Okula giderken fırın sağımızda kalıyor. Aynı yoldan eve dönerken fırın hangi tarafımızda kalır?",
+    "choices": [
+      "Solumuzda",
+      "Sağımızda",
+      "Önümüzde",
+      "Arkamızda"
+    ],
+    "answer": 0,
+    "explanation": "Geri dönerken yüzümüz ters yöne bakar. Bu yüzden gidişte sağımızda kalan fırın dönüşte solumuzda kalır."
+  },
+  {
+    "id": "mat-1-1-e17",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kırmızı top, kırmızı kalem, mavi top, sarı silgi ve yeşil defter var. Renge göre gruplarsak kırmızı top hangisiyle aynı gruba girer?",
+    "choices": [
+      "Mavi top",
+      "Kırmızı kalem",
+      "Sarı silgi",
+      "Yeşil defter"
+    ],
+    "answer": 1,
+    "explanation": "Renge göre gruplarken aynı renkteki nesneler bir araya gelir. Kırmızı top, kırmızı kalemle aynı gruptadır."
+  },
+  {
+    "id": "mat-1-1-e18",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kırmızı top, mavi top, kırmızı kalem, sarı silgi ve yeşil defter var. Şekle göre gruplarsak kırmızı top hangisiyle aynı gruba girer?",
+    "choices": [
+      "Kırmızı kalem",
+      "Mavi top",
+      "Sarı silgi",
+      "Yeşil defter"
+    ],
+    "answer": 1,
+    "explanation": "Şekle göre gruplarken rengin önemi yoktur. Kırmızı top, şekli aynı olan mavi topla aynı gruptadır."
+  },
+  {
+    "id": "mat-1-1-e19",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Elma, armut, muz ve kalemden hangisi meyve grubuna girmez?",
+    "choices": [
+      "Elma",
+      "Kalem",
+      "Armut",
+      "Muz"
+    ],
+    "answer": 1,
+    "explanation": "Elma, armut ve muz meyvedir. Kalem bir okul eşyasıdır."
+  },
+  {
+    "id": "mat-1-1-e20",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kare bir kâğıdı bir köşesinden karşı köşesine düz keserek ikiye ayırırsak hangi şekiller oluşur?",
+    "choices": [
+      "İki kare",
+      "İki dikdörtgen",
+      "İki daire",
+      "İki üçgen"
+    ],
+    "answer": 3,
+    "explanation": "Köşeden karşı köşeye kesilen karenin her parçasının 3 kenarı ve 3 köşesi olur; yani iki üçgen oluşur."
+  },
+  {
+    "id": "mat-1-1-e21",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kare bir kâğıdı karşılıklı iki kenarının ortasından düz keserek ikiye ayırırsak hangi şekiller oluşur?",
+    "choices": [
+      "İki dikdörtgen",
+      "İki üçgen",
+      "İki kare",
+      "İki daire"
+    ],
+    "answer": 0,
+    "explanation": "Kenarların ortasından kesilen karenin her parçası uzun ve kısa kenarları olan bir dikdörtgendir."
+  },
+  {
+    "id": "mat-1-1-e22",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Satranç tahtasındaki küçük bölmelerin her biri hangi şekildedir?",
+    "choices": [
+      "Üçgen",
+      "Daire",
+      "Kare",
+      "Dikdörtgen"
+    ],
+    "answer": 2,
+    "explanation": "Satranç tahtasındaki bölmelerin 4 kenarı da eşittir; bu bölmeler karedir."
+  },
+  {
+    "id": "mat-1-1-e23",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir karenin bir kenarı 4 kibrit çöpü uzunluğunda. Başka bir kenarı kaç kibrit çöpü uzunluğundadır?",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Karenin bütün kenarları eşittir. Bir kenarı 4 çöp ise diğer kenarları da 4 çöp uzunluğundadır."
+  },
+  {
+    "id": "mat-1-1-e24",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Her kenarına 1 kibrit çöpü koyarak bir kare yapacağız. Kaç çöp gerekir?",
+    "choices": [
+      "3",
+      "8",
+      "1",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Karenin 4 kenarı vardır. Her kenara 1 çöp koyunca 4 çöp gerekir."
+  },
+  {
+    "id": "mat-1-1-e25",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Her kenarına 2 kibrit çöpü koyarak bir üçgen yapacağız. Kaç çöp gerekir?",
+    "choices": [
+      "6",
+      "3",
+      "5",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Üçgenin 3 kenarı vardır. Her kenara 2 çöp gerekir: 2 + 2 + 2 = 6 çöp."
+  },
+  {
+    "id": "mat-1-1-e26",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Resim duvarda, kanepenin hemen yukarısında asılı. Kanepe, resme göre nerededir?",
+    "choices": [
+      "Yukarısında",
+      "Aşağısında",
+      "İçinde",
+      "Önünde"
+    ],
+    "answer": 1,
+    "explanation": "Resim kanepenin yukarısındaysa kanepe de resmin aşağısında kalır."
+  },
+  {
+    "id": "mat-1-1-e27",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kenarı düz olmayan, yuvarlak çizgiden oluşan şekil hangisidir?",
+    "choices": [
+      "Kare",
+      "Daire",
+      "Üçgen",
+      "Dikdörtgen"
+    ],
+    "answer": 1,
+    "explanation": "Daire kıvrımlı bir çizgiden oluşur. Kare, üçgen ve dikdörtgen düz kenarlardan oluşur."
+  },
+  {
+    "id": "mat-1-1-e28",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tahtaya 2 kare ve 3 daire çizildi. Tahtada kaç şekil vardır?",
+    "choices": [
+      "5",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "2 kare ve 3 daire birlikte 2 + 3 = 5 şekil eder."
+  },
+  {
+    "id": "mat-1-1-e29",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir resimde 4 üçgen, 2 kare ve 3 daire var. Köşesi olan kaç şekil vardır?",
+    "choices": [
+      "6",
+      "9",
+      "4",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Üçgen ve karenin köşesi vardır, dairenin yoktur. 4 + 2 = 6 şeklin köşesi vardır."
+  },
+  {
+    "id": "mat-1-1-e30",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Rafta 5 kitap yan yana duruyor. Mavi kitap soldan 2. sırada. Mavi kitap sağdan kaçıncı sıradadır?",
+    "choices": [
+      "2.",
+      "4.",
+      "3.",
+      "5."
+    ],
+    "answer": 1,
+    "explanation": "5 kitap vardır. Soldan 2. kitabın sağında 3 kitap kalır; bu yüzden sağdan 4. sıradadır."
+  },
+  {
+    "id": "mat-1-1-e31",
+    "unit": "mat-1-1",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Merdivenin alttan 3. basamağında kedi oturuyor. Köpek, kedinin 2 basamak yukarısında. Köpek alttan kaçıncı basamaktadır?",
+    "choices": [
+      "1.",
+      "2.",
+      "5.",
+      "6."
+    ],
+    "answer": 2,
+    "explanation": "Yukarı çıktıkça basamak sayısı artar. 3. basamaktan 2 basamak yukarısı 3 + 2 = 5. basamaktır."
+  },
+  {
+    "id": "mat-1-2-e01",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "13'ten bir önceki sayı hangisidir?",
+    "choices": [
+      "14",
+      "12",
+      "11",
+      "31"
+    ],
+    "answer": 1,
+    "explanation": "Sayarken 12'den sonra 13 gelir. Bu yüzden 13'ten bir önceki sayı 12'dir."
+  },
+  {
+    "id": "mat-1-2-e02",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "16'dan bir sonraki sayı kaçtır?",
+    "choices": [
+      "15",
+      "17",
+      "18",
+      "61"
+    ],
+    "answer": 1,
+    "explanation": "16'ya 1 eklersek 17 olur. 16'dan sonra 17 gelir."
+  },
+  {
+    "id": "mat-1-2-e03",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"On sekiz\" diye okunan sayı rakamla nasıl yazılır?",
+    "choices": [
+      "18",
+      "81",
+      "108",
+      "80"
+    ],
+    "answer": 0,
+    "explanation": "On sekiz, 1 onluk ve 8 birliktir; 18 diye yazılır."
+  },
+  {
+    "id": "mat-1-2-e04",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "13 sayısı nasıl okunur?",
+    "choices": [
+      "Otuz",
+      "On üç",
+      "Otuz bir",
+      "On iki"
+    ],
+    "answer": 1,
+    "explanation": "13 sayısı 1 onluk ve 3 birlikten oluşur; \"on üç\" diye okunur."
+  },
+  {
+    "id": "mat-1-2-e05",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sayı 10'dan büyük, 12'den küçüktür?",
+    "choices": [
+      "10",
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "10 ile 12 arasında yalnızca 11 vardır. 11, 10'dan büyük ve 12'den küçüktür."
+  },
+  {
+    "id": "mat-1-2-e06",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sayı en küçüktür?",
+    "choices": [
+      "16",
+      "9",
+      "12",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "6, tek basamaklı ve diğerlerinden daha azdır. Sıralama 6, 9, 12, 16'dır."
+  },
+  {
+    "id": "mat-1-2-e07",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sınıfta 12 sıra var. Bir sıra daha getirilirse kaç sıra olur?",
+    "choices": [
+      "13",
+      "11",
+      "14",
+      "22"
+    ],
+    "answer": 0,
+    "explanation": "12'nin bir fazlası 13'tür."
+  },
+  {
+    "id": "mat-1-2-e08",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Koşu yarışında Elif 3. oldu. Elif'ten hemen önce bitiş çizgisine gelen kaçıncı oldu?",
+    "choices": [
+      "4.",
+      "1.",
+      "5.",
+      "2."
+    ],
+    "answer": 3,
+    "explanation": "3.'den hemen önce gelen sıra 2.'dir. Elif'ten hemen sonra gelen ise 4. olur."
+  },
+  {
+    "id": "mat-1-2-e09",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kuyrukta en öndeki kişiden saymaya başlayınca Can 5. sırada. Can'ın önünde kaç kişi vardır?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Can 5. sıradaysa ondan önce 1., 2., 3. ve 4. sıradakiler vardır; yani 4 kişi."
+  },
+  {
+    "id": "mat-1-2-e10",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sayı 15'ten küçüktür?",
+    "choices": [
+      "15",
+      "17",
+      "12",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "12, 15'ten önce gelir; bu yüzden 15'ten küçüktür. 15 kendisine eşittir, 17 ve 19 büyüktür."
+  },
+  {
+    "id": "mat-1-2-e11",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "17, 19, 14 ve 20 sayılarının büyükten küçüğe sıralanışı hangisidir?",
+    "choices": [
+      "14, 17, 19, 20",
+      "20, 19, 17, 14",
+      "20, 17, 19, 14",
+      "19, 20, 17, 14"
+    ],
+    "answer": 1,
+    "explanation": "En büyük 20, sonra 19, sonra 17, en küçük 14'tür."
+  },
+  {
+    "id": "mat-1-2-e12",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sayının 1 fazlası 20'dir. Bu sayı kaçtır?",
+    "choices": [
+      "19",
+      "21",
+      "18",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "19'a 1 eklersek 20 olur. Bu yüzden sayı 19'dur."
+  },
+  {
+    "id": "mat-1-2-e13",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "9'un 2 fazlası kaçtır?",
+    "choices": [
+      "7",
+      "10",
+      "12",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "9'dan sonra iki sayı ileri sayarız: 10, 11. Cevap 11'dir."
+  },
+  {
+    "id": "mat-1-2-e14",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "14'ün 2 eksiği kaçtır?",
+    "choices": [
+      "16",
+      "13",
+      "12",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "14'ten iki sayı geri sayarız: 13, 12. Cevap 12'dir."
+  },
+  {
+    "id": "mat-1-2-e15",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "İki elimizde toplam kaç parmak vardır?",
+    "choices": [
+      "5",
+      "20",
+      "8",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Bir elde 5 parmak vardır. İki elde 5 + 5 = 10 parmak olur."
+  },
+  {
+    "id": "mat-1-2-e16",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ellerimizdeki ve ayaklarımızdaki parmakların toplam sayısı kaçtır?",
+    "choices": [
+      "10",
+      "20",
+      "15",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Ellerde 10, ayaklarda 10 parmak vardır. Toplam 20 parmak eder."
+  },
+  {
+    "id": "mat-1-2-e17",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "\"On\" diye okunan sayı hangisidir?",
+    "choices": [
+      "10",
+      "1",
+      "100",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "On, 1 onluktur ve 10 diye yazılır."
+  },
+  {
+    "id": "mat-1-2-e18",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "12 ile 16 arasında kaç sayı vardır?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "12 ile 16 arasında 13, 14 ve 15 vardır. 12 ve 16 sayılmaz; yani 3 sayı vardır."
+  },
+  {
+    "id": "mat-1-2-e19",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi sayı 15'e en yakındır?",
+    "choices": [
+      "11",
+      "19",
+      "10",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "14, 15'ten yalnızca 1 eksiktir. 11 ve 19, 15'ten 4; 10 ise 5 uzaktır."
+  },
+  {
+    "id": "mat-1-2-e20",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kerem 7 yaşında. Ablası ondan 1 yaş büyük. Ablası kaç yaşındadır?",
+    "choices": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "1 yaş büyük demek 1 fazlası demektir. 7'nin bir fazlası 8'dir."
+  },
+  {
+    "id": "mat-1-2-e21",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Masada 6 kalem var. Kaç kalem daha gelirse masada 7 kalem olur?",
+    "choices": [
+      "1",
+      "2",
+      "6",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "6'dan sonra 7 gelir. 6'ya 1 kalem eklenirse 7 kalem olur."
+  },
+  {
+    "id": "mat-1-2-e22",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "11 ile 19 arasındaki sayılardan kaç tanesi 15'ten büyüktür?",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "11 ile 19 arasında 15'ten büyük olanlar 16, 17 ve 18'dir; 3 tane vardır."
+  },
+  {
+    "id": "mat-1-2-e23",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Masada 18 ceviz var. Hangi tahmin gerçek sayıya en yakındır?",
+    "choices": [
+      "10",
+      "5",
+      "30",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "18 ile 20 arasında yalnızca 2 fark vardır. Diğer tahminler 18'den çok uzaktır."
+  },
+  {
+    "id": "mat-1-2-e24",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "\"On dört\" sayısından sonra gelen sayı nasıl okunur?",
+    "choices": [
+      "On üç",
+      "Kırk",
+      "On altı",
+      "On beş"
+    ],
+    "answer": 3,
+    "explanation": "On dörtten sonra on beş gelir. On üç ise on dörtten önce gelir."
+  },
+  {
+    "id": "mat-1-2-e25",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sayı 18 ile 20'nin arasındadır?",
+    "choices": [
+      "19",
+      "17",
+      "21",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "18'den sonra 19, 19'dan sonra 20 gelir. Arada 19 vardır."
+  },
+  {
+    "id": "mat-1-2-e26",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ada'nın 13, Efe'nin 16, Mina'nın 11, Can'ın 18 kalemi var. Kalemleri çoktan aza sıralarsak 2. sırada kim olur?",
+    "choices": [
+      "Can",
+      "Efe",
+      "Ada",
+      "Mina"
+    ],
+    "answer": 1,
+    "explanation": "Çoktan aza sıralama: Can 18, Efe 16, Ada 13, Mina 11. İkinci sırada Efe vardır."
+  },
+  {
+    "id": "mat-1-2-e27",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir sayı 19'dan büyük, 21'den küçüktür. Bu sayı kaçtır?",
+    "choices": [
+      "19",
+      "21",
+      "20",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "19 ile 21 arasında yalnızca 20 vardır."
+  },
+  {
+    "id": "mat-1-2-e28",
+    "unit": "mat-1-2",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıfta 5 kız var. Erkeklerin sayısı kızlardan 1 fazla. Sınıfta kaç erkek vardır?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "5'in 1 fazlası 6'dır. Sınıfta 6 erkek vardır."
+  },
+  {
+    "id": "mat-1-3-e01",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "2 onluk kaç birlik eder?",
+    "choices": [
+      "2",
+      "20",
+      "12",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "1 onluk 10 birliktir. 2 onluk 10 + 10 = 20 birlik eder."
+  },
+  {
+    "id": "mat-1-3-e02",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1 onluk ve 9 birlik hangi sayıdır?",
+    "choices": [
+      "91",
+      "19",
+      "10",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "1 onluk 10'dur. 10 ile 9 birlik birlikte 19 sayısını oluşturur."
+  },
+  {
+    "id": "mat-1-3-e03",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "15 sayısının birler basamağında hangi rakam vardır?",
+    "choices": [
+      "1",
+      "15",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "15 sayısında 1 onluk ve 5 birlik vardır. Birler basamağında 5 rakamı bulunur."
+  },
+  {
+    "id": "mat-1-3-e04",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "12 sayısı kaç onluk ve kaç birlikten oluşur?",
+    "choices": [
+      "2 onluk 1 birlik",
+      "1 onluk 2 birlik",
+      "12 onluk",
+      "1 onluk 12 birlik"
+    ],
+    "answer": 1,
+    "explanation": "12 sayısında onlar basamağında 1, birler basamağında 2 vardır: 1 onluk 2 birlik."
+  },
+  {
+    "id": "mat-1-3-e05",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntü: 1, 3, 5, 7, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "9",
+      "8",
+      "10",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "Sayılar ikişer artıyor: 1, 3, 5, 7. 7'den sonra 7 + 2 = 9 gelir."
+  },
+  {
+    "id": "mat-1-3-e06",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Beşer sayıyoruz: 25, 30, 35, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "40",
+      "36",
+      "45",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "Beşer sayarken her seferinde 5 ekleriz. 35'ten sonra 40 gelir."
+  },
+  {
+    "id": "mat-1-3-e07",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Geriye doğru onar sayıyoruz: 90, 80, 70, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "50",
+      "60",
+      "69",
+      "71"
+    ],
+    "answer": 1,
+    "explanation": "Geriye onar sayarken her seferinde 10 azaltırız. 70'ten sonra 60 gelir."
+  },
+  {
+    "id": "mat-1-3-e08",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Geriye doğru beşer sayıyoruz: 50, 45, 40, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "30",
+      "39",
+      "35",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "Geriye beşer sayarken her seferinde 5 azaltırız. 40'tan sonra 35 gelir."
+  },
+  {
+    "id": "mat-1-3-e09",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "5'ten başlayıp beşer sayarak 30'a kadar kaç sayı söyleriz?",
+    "choices": [
+      "6",
+      "5",
+      "30",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "5, 10, 15, 20, 25, 30 diye sayarız. Toplam 6 sayı söyleriz."
+  },
+  {
+    "id": "mat-1-3-e10",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir destede 10 kalem var. 3 deste kaç kalemdir?",
+    "choices": [
+      "13",
+      "3",
+      "10",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Her deste 10 kalemdir. 3 deste 10, 20, 30 diye sayılır; 30 kalemdir."
+  },
+  {
+    "id": "mat-1-3-e11",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ayşe'nin 1 deste ve 6 tane boncuğu var. Bir deste 10 tanedir. Ayşe'nin kaç boncuğu vardır?",
+    "choices": [
+      "61",
+      "16",
+      "7",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "1 deste 10 boncuktur. 10 ile 6 boncuk birlikte 16 eder."
+  },
+  {
+    "id": "mat-1-3-e12",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "14 yumurtanın 10 tanesi bir kutuya konuldu. Kutunun dışında kaç yumurta kaldı?",
+    "choices": [
+      "10",
+      "14",
+      "24",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "14 sayısı 1 onluk ve 4 birliktir. 10 yumurta kutuya girince 4 yumurta dışarıda kalır."
+  },
+  {
+    "id": "mat-1-3-e13",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "1 onluk ve 12 birlik kaçtır?",
+    "choices": [
+      "112",
+      "13",
+      "21",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "12 birlik, 1 onluk ve 2 birliktir. 1 onluk + 1 onluk + 2 birlik = 2 onluk 2 birlik, yani 22 eder."
+  },
+  {
+    "id": "mat-1-3-e14",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "4 onluk hangi sayıdır?",
+    "choices": [
+      "4",
+      "14",
+      "44",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "Onar sayarak 10, 20, 30, 40 deriz. 4 onluk 40'tır."
+  },
+  {
+    "id": "mat-1-3-e15",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "İkişer sayarken 20'den sonra hangi sayı gelir?",
+    "choices": [
+      "21",
+      "30",
+      "24",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "İkişer sayarken her seferinde 2 ekleriz. 20 + 2 = 22'dir."
+  },
+  {
+    "id": "mat-1-3-e16",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Onar sayarken 20'den sonra hangi sayı gelir?",
+    "choices": [
+      "21",
+      "40",
+      "22",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Onar sayarken her seferinde 10 ekleriz. 20'den sonra 30 gelir."
+  },
+  {
+    "id": "mat-1-3-e17",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "5 çift çorapta toplam kaç tek çorap vardır?",
+    "choices": [
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Her çiftte 2 çorap vardır. İkişer sayarız: 2, 4, 6, 8, 10."
+  },
+  {
+    "id": "mat-1-3-e18",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Üç arkadaşın birer elindeki parmakları beşer sayıyoruz. Toplam kaç parmak eder?",
+    "choices": [
+      "8",
+      "10",
+      "15",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Her elde 5 parmak vardır. Beşer sayarız: 5, 10, 15."
+  },
+  {
+    "id": "mat-1-3-e19",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "0'dan başlayıp ikişer ileri sayarken hangi sayı söylenmez?",
+    "choices": [
+      "8",
+      "10",
+      "12",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "0, 2, 4, 6, 8, 10, 12 diye sayarız. 7 bu sayılar arasında yoktur."
+  },
+  {
+    "id": "mat-1-3-e20",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "1 onluğu ve 0 birliği olan sayı kaçtır?",
+    "choices": [
+      "1",
+      "0",
+      "10",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "1 onluk 10'dur. Hiç birlik yoksa sayı 10'dur."
+  },
+  {
+    "id": "mat-1-3-e21",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangi sayıda 1 onluk ve 1 birlik vardır?",
+    "choices": [
+      "2",
+      "11",
+      "10",
+      "101"
+    ],
+    "answer": 1,
+    "explanation": "1 onluk 10'dur, 1 birlik eklenince 11 olur."
+  },
+  {
+    "id": "mat-1-3-e22",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Elif onar sayıyor: 10, 20, 30, ... Elif'in söylediği 6. sayı kaçtır?",
+    "choices": [
+      "50",
+      "16",
+      "60",
+      "70"
+    ],
+    "answer": 2,
+    "explanation": "10, 20, 30, 40, 50, 60 diye sayar. 6. sayı 60'tır."
+  },
+  {
+    "id": "mat-1-3-e23",
+    "unit": "mat-1-3",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Geriye doğru ikişer sayıyoruz: 12, 10, 8, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "6",
+      "4",
+      "7",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Geriye ikişer sayarken her seferinde 2 azaltırız. 8'den sonra 6 gelir."
+  },
+  {
+    "id": "mat-1-4-e01",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "6 + 7 kaç eder?",
+    "choices": [
+      "12",
+      "14",
+      "1",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "6'ya 7 eklersek 13 olur. 6 + 4 = 10, 10 + 3 = 13 diye de düşünebiliriz."
+  },
+  {
+    "id": "mat-1-4-e02",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "14 − 6 kaç eder?",
+    "choices": [
+      "9",
+      "7",
+      "8",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "14'ten 4 çıkarırsak 10, 2 daha çıkarırsak 8 kalır."
+  },
+  {
+    "id": "mat-1-4-e03",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "9 + 9 kaç eder?",
+    "choices": [
+      "18",
+      "17",
+      "19",
+      "81"
+    ],
+    "answer": 0,
+    "explanation": "9 + 9 = 18'dir. 10 + 9 = 19'dan 1 eksiktir."
+  },
+  {
+    "id": "mat-1-4-e04",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "? − 5 = 8 eşitliğinde soru işareti yerine hangi sayı gelir?",
+    "choices": [
+      "3",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "5 çıkarınca 8 kalıyorsa sayı 8 + 5 = 13'tür."
+  },
+  {
+    "id": "mat-1-4-e05",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Otobüste 11 yolcu vardı. Durakta 4 yolcu indi, 3 yolcu bindi. Otobüste kaç yolcu oldu?",
+    "choices": [
+      "4",
+      "18",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "11 − 4 = 7 yolcu kaldı. 3 yolcu binince 7 + 3 = 10 yolcu oldu."
+  },
+  {
+    "id": "mat-1-4-e06",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "8 + 5 işleminin sonucu hangisinin sonucuna eşittir?",
+    "choices": [
+      "10 + 5",
+      "10 + 3",
+      "8 + 3",
+      "9 + 3"
+    ],
+    "answer": 1,
+    "explanation": "8 + 5 = 13'tür. 10 + 3 de 13 eder. Diğerleri 15, 11 ve 12'dir."
+  },
+  {
+    "id": "mat-1-4-e07",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elif 15 sayfalık kitabının 9 sayfasını okudu. Okuması gereken kaç sayfa kaldı?",
+    "choices": [
+      "24",
+      "7",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Kalan sayfayı bulmak için çıkarırız: 15 − 9 = 6 sayfa."
+  },
+  {
+    "id": "mat-1-4-e08",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir sayıdan 0 çıkarırsak sonuç ne olur?",
+    "choices": [
+      "0",
+      "Sayının kendisi",
+      "Sayının 1 eksiği",
+      "Sayının 1 fazlası"
+    ],
+    "answer": 1,
+    "explanation": "Hiçbir şey eksiltmezsek sayı değişmez. Örneğin 7 − 0 = 7'dir."
+  },
+  {
+    "id": "mat-1-4-e09",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "4 + 9 işleminin sonucu hangisinin sonucuyla aynıdır?",
+    "choices": [
+      "4 + 8",
+      "9 − 4",
+      "9 + 4",
+      "13 + 4"
+    ],
+    "answer": 2,
+    "explanation": "Toplamada sayıların yeri değişirse sonuç değişmez: 4 + 9 = 9 + 4 = 13."
+  },
+  {
+    "id": "mat-1-4-e10",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Can'ın 6 bilyesi var. Efe'nin bilyesi Can'ınkinden 5 fazla. İkisinin toplam kaç bilyesi vardır?",
+    "choices": [
+      "11",
+      "17",
+      "16",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Efe'nin 6 + 5 = 11 bilyesi vardır. İkisinin toplamı 6 + 11 = 17 bilyedir."
+  },
+  {
+    "id": "mat-1-4-e11",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "12 − ? = 7 eşitliğinde soru işareti yerine hangi sayı gelir?",
+    "choices": [
+      "19",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "12'den 5 çıkarınca 7 kalır. 7 + 5 = 12 ile de kontrol edebiliriz."
+  },
+  {
+    "id": "mat-1-4-e12",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Tabakta 10 kurabiye vardı. Hepsi yendi. Tabakta kaç kurabiye kaldı?",
+    "choices": [
+      "10",
+      "0",
+      "1",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Bir sayıdan kendisini çıkarırsak 0 kalır: 10 − 10 = 0."
+  },
+  {
+    "id": "mat-1-4-e13",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ada 7 yaşında. Ablası Ada'dan 6 yaş büyük. Ablası kaç yaşındadır?",
+    "choices": [
+      "1",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Büyük olanın yaşını bulmak için toplarız: 7 + 6 = 13."
+  },
+  {
+    "id": "mat-1-4-e14",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "3 + 4 + 5 kaç eder?",
+    "choices": [
+      "11",
+      "7",
+      "9",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Önce 3 + 4 = 7, sonra 7 + 5 = 12 bulunur."
+  },
+  {
+    "id": "mat-1-4-e15",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Hangi eşitlik doğrudur?",
+    "choices": [
+      "7 + 8 = 9 + 6",
+      "7 + 8 = 9 + 5",
+      "6 + 6 = 5 + 8",
+      "10 − 2 = 4 + 5"
+    ],
+    "answer": 0,
+    "explanation": "7 + 8 = 15 ve 9 + 6 = 15'tir; iki taraf eşittir. Diğerlerinde iki tarafın sonucu farklıdır."
+  },
+  {
+    "id": "mat-1-4-e16",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kumbarada 18 lira vardı. Mert bunun 9 lirasını harcadı. Kumbarada kaç lira kaldı?",
+    "choices": [
+      "27",
+      "8",
+      "11",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Harcanan para çıkarılır: 18 − 9 = 9 lira kalır."
+  },
+  {
+    "id": "mat-1-4-e17",
+    "unit": "mat-1-4",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ece 8 yıldız çizdi. Kaç yıldız daha çizerse 15 yıldızı olur?",
+    "choices": [
+      "7",
+      "23",
+      "8",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "8'den 15'e kadar ileri sayarız ya da 15 − 8 = 7 buluruz."
+  },
+  {
+    "id": "mat-1-5-e01",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kitap 9, defter 7, kalem 5, cetvel 8 ataç uzunluğunda. En uzun hangisidir?",
+    "choices": [
+      "Cetvel",
+      "Defter",
+      "Kalem",
+      "Kitap"
+    ],
+    "answer": 3,
+    "explanation": "Aynı birimle ölçülen nesnelerden en çok ataç gelen en uzundur. 9 ataç en fazladır."
+  },
+  {
+    "id": "mat-1-5-e02",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Masanın boyu babanın karışıyla 6 karış geldi. Eli daha küçük olan kardeş aynı masayı ölçerse ne olur?",
+    "choices": [
+      "Daha fazla karış gelir",
+      "Daha az karış gelir",
+      "Yine 6 karış gelir",
+      "Yarısı kadar karış gelir"
+    ],
+    "answer": 0,
+    "explanation": "Karış küçüldükçe aynı uzunluğa daha çok karış sığar. Bu yüzden kardeşin ölçümünde sayı artar."
+  },
+  {
+    "id": "mat-1-5-e03",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yılın ilk ayı hangisidir?",
+    "choices": [
+      "Şubat",
+      "Aralık",
+      "Eylül",
+      "Ocak"
+    ],
+    "answer": 3,
+    "explanation": "Yıl ocak ayıyla başlar, aralık ayıyla biter."
+  },
+  {
+    "id": "mat-1-5-e04",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir yılın son ayı hangisidir?",
+    "choices": [
+      "Ocak",
+      "Aralık",
+      "Kasım",
+      "Haziran"
+    ],
+    "answer": 1,
+    "explanation": "Yılın 12. ve son ayı aralıktır. Aralıktan sonra yeni yılın ocak ayı gelir."
+  },
+  {
+    "id": "mat-1-5-e05",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Saatin kısa kolu 7'yi, uzun kolu 12'yi gösteriyor. Saat kaçtır?",
+    "choices": [
+      "Saat 12",
+      "Saat 6",
+      "Saat 8",
+      "Saat 7"
+    ],
+    "answer": 3,
+    "explanation": "Uzun kol 12'deyse saat tamdır. Kısa kol saati gösterir: saat 7."
+  },
+  {
+    "id": "mat-1-5-e06",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Saatin kısa kolu 9 ile 10'un tam ortasında, uzun kolu 6'nın üstünde. Saat kaçtır?",
+    "choices": [
+      "On buçuk",
+      "Saat 6",
+      "Dokuz buçuk",
+      "Altı buçuk"
+    ],
+    "answer": 2,
+    "explanation": "Uzun kol 6'da ise saat buçuktur. Kısa kol 9'u geçmiş ama 10'a gelmemiş; saat dokuz buçuktur."
+  },
+  {
+    "id": "mat-1-5-e07",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saat tam 4'ü gösterirken uzun kol hangi sayının üzerindedir?",
+    "choices": [
+      "4",
+      "6",
+      "12",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Saat tamken uzun kol her zaman 12'nin üzerindedir. Kısa kol ise 4'ü gösterir."
+  },
+  {
+    "id": "mat-1-5-e08",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi en ağırdır?",
+    "choices": [
+      "Elma",
+      "Çilek",
+      "Karpuz",
+      "Ceviz"
+    ],
+    "answer": 2,
+    "explanation": "Karpuz, elma, çilek ve cevizden çok daha büyük ve ağırdır."
+  },
+  {
+    "id": "mat-1-5-e09",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bugün pazartesi. Dün hangi gündü?",
+    "choices": [
+      "Salı",
+      "Pazar",
+      "Cumartesi",
+      "Cuma"
+    ],
+    "answer": 1,
+    "explanation": "Haftada pazar gününden sonra pazartesi gelir. Bugün pazartesiyse dün pazardı."
+  },
+  {
+    "id": "mat-1-5-e10",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bugün çarşamba. 3 gün sonra hangi gün olur?",
+    "choices": [
+      "Cuma",
+      "Pazar",
+      "Salı",
+      "Cumartesi"
+    ],
+    "answer": 3,
+    "explanation": "Çarşambadan sonra perşembe, cuma, cumartesi gelir. 3 gün sonra cumartesidir."
+  },
+  {
+    "id": "mat-1-5-e11",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bugün cuma. Tam bir hafta sonra hangi gün olur?",
+    "choices": [
+      "Cuma",
+      "Cumartesi",
+      "Perşembe",
+      "Pazar"
+    ],
+    "answer": 0,
+    "explanation": "Bir hafta 7 gündür. 7 gün sonra yine aynı güne geliriz: cuma."
+  },
+  {
+    "id": "mat-1-5-e12",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi kâğıt paradır?",
+    "choices": [
+      "1 lira",
+      "50 kuruş",
+      "25 kuruş",
+      "20 lira"
+    ],
+    "answer": 3,
+    "explanation": "20 lira kâğıt paradır. 1 lira, 50 kuruş ve 25 kuruş madenî paradır."
+  },
+  {
+    "id": "mat-1-5-e13",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "1 lira kaç kuruştur?",
+    "choices": [
+      "10",
+      "100",
+      "50",
+      "1000"
+    ],
+    "answer": 1,
+    "explanation": "1 lira 100 kuruşa eşittir. İki tane 50 kuruş da 1 lira eder."
+  },
+  {
+    "id": "mat-1-5-e14",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Ali'nin iki tane 10 lirası var. Ali'nin kaç lirası vardır?",
+    "choices": [
+      "20",
+      "10",
+      "12",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "10 + 10 = 20 lira eder."
+  },
+  {
+    "id": "mat-1-5-e15",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elif 15 liralık bir oyuncak almak istiyor. 10 lirası var. Kaç lira daha gerekir?",
+    "choices": [
+      "25",
+      "15",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "15 liraya ulaşmak için 15 − 10 = 5 lira daha gerekir."
+  },
+  {
+    "id": "mat-1-5-e16",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Can'ın bir tane 20 lirası var. 7 liralık meyve suyu alırsa kaç lira para üstü alır?",
+    "choices": [
+      "27",
+      "13",
+      "12",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Para üstü, verilen paradan fiyat çıkarılarak bulunur: 20 − 7 = 13 lira."
+  },
+  {
+    "id": "mat-1-5-e17",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisinin uzunluğunu adımla ölçmek en uygundur?",
+    "choices": [
+      "Silginin boyu",
+      "Kalemin boyu",
+      "Sınıfın boyu",
+      "Defterin eni"
+    ],
+    "answer": 2,
+    "explanation": "Adım büyük bir birimdir; sınıf gibi uzun yerleri ölçmeye uygundur. Küçük nesneler için ataç ya da parmak kullanılır."
+  },
+  {
+    "id": "mat-1-5-e18",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi en çok su alır?",
+    "choices": [
+      "Bardak",
+      "Çay kaşığı",
+      "Fincan",
+      "Kova"
+    ],
+    "answer": 3,
+    "explanation": "Kova, bardak, fincan ve kaşıktan çok daha büyüktür; en çok suyu kova alır."
+  },
+  {
+    "id": "mat-1-5-e19",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir ayda yaklaşık kaç hafta vardır?",
+    "choices": [
+      "4",
+      "7",
+      "12",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "Bir ay yaklaşık 30 gündür. 7 günlük haftalardan yaklaşık 4 tane eder."
+  },
+  {
+    "id": "mat-1-5-e20",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Ali saat 9'da parka gitti ve 2 saat oynadı. Ali parktan saat kaçta ayrıldı?",
+    "choices": [
+      "Saat 7",
+      "Saat 10",
+      "Saat 11",
+      "Saat 2"
+    ],
+    "answer": 2,
+    "explanation": "Saat 9'dan 2 saat sonrası için ileri sayarız: 10, 11. Ali saat 11'de ayrıldı."
+  },
+  {
+    "id": "mat-1-5-e21",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi en kısadır?",
+    "choices": [
+      "Kapı",
+      "Silgi",
+      "Masa",
+      "Sınıf tahtası"
+    ],
+    "answer": 1,
+    "explanation": "Silgi avucumuza sığacak kadar küçüktür; diğerlerinden çok daha kısadır."
+  },
+  {
+    "id": "mat-1-5-e22",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Eşit kollu terazinin bir kefesinde 3 elma, diğerinde 1 elma var. Elmalar aynı büyüklükte. Ne olur?",
+    "choices": [
+      "1 elmalı kefe aşağı iner",
+      "3 elmalı kefe aşağı iner",
+      "Kefeler dengede kalır",
+      "İki kefe de aşağı iner"
+    ],
+    "answer": 1,
+    "explanation": "Aynı büyüklükte 3 elma, 1 elmadan ağırdır. Ağır olan kefe aşağı iner."
+  },
+  {
+    "id": "mat-1-5-e23",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mart ayından sonra hangi ay gelir?",
+    "choices": [
+      "Şubat",
+      "Nisan",
+      "Mayıs",
+      "Haziran"
+    ],
+    "answer": 1,
+    "explanation": "Aylar ocak, şubat, mart, nisan, mayıs diye sıralanır. Marttan sonra nisan gelir."
+  },
+  {
+    "id": "mat-1-5-e24",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Defne'nin doğum günü 5 Mayıs. Bugün 2 Mayıs. Doğum gününe kaç gün var?",
+    "choices": [
+      "7",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "2 Mayıs'tan sonra 3, 4 ve 5 Mayıs gelir. 3 gün sonra doğum günüdür."
+  },
+  {
+    "id": "mat-1-5-e25",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir tane 10 lira, bir tane 5 lira ve bir tane 1 lira toplam kaç liradır?",
+    "choices": [
+      "16",
+      "15",
+      "11",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "10 + 5 = 15, 15 + 1 = 16 lira eder."
+  },
+  {
+    "id": "mat-1-5-e26",
+    "unit": "mat-1-5",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Saat 8 ile saat 10 arasında kaç saat vardır?",
+    "choices": [
+      "2",
+      "1",
+      "18",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Saat 8'den 9'a 1 saat, 9'dan 10'a 1 saat daha; toplam 2 saat geçer."
+  },
+  {
+    "id": "mat-1-6-e01",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Kalem pil hangi geometrik cisme benzer?",
+    "choices": [
+      "Küp",
+      "Küre",
+      "Silindir",
+      "Koni"
+    ],
+    "answer": 2,
+    "explanation": "Kalem pilin iki ucu düz ve yuvarlaktır, yan yüzeyi eğridir. Bu yüzden silindire benzer."
+  },
+  {
+    "id": "mat-1-6-e02",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Dondurma külahı hangi geometrik cisme benzer?",
+    "choices": [
+      "Koni",
+      "Silindir",
+      "Küp",
+      "Küre"
+    ],
+    "answer": 0,
+    "explanation": "Külahın bir ucu sivri, diğer ucu yuvarlak ve geniştir; koniye benzer."
+  },
+  {
+    "id": "mat-1-6-e03",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kibrit kutusu hangi geometrik cisme benzer?",
+    "choices": [
+      "Küp",
+      "Dikdörtgenler prizması",
+      "Küre",
+      "Silindir"
+    ],
+    "answer": 1,
+    "explanation": "Kibrit kutusunun 6 yüzü vardır ve yüzleri dikdörtgendir; dikdörtgenler prizmasına benzer."
+  },
+  {
+    "id": "mat-1-6-e04",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Küpün kaç yüzü vardır?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Küpün 6 yüzü vardır. Zarın 1'den 6'ya kadar numaralı 6 yüzünü düşünebiliriz."
+  },
+  {
+    "id": "mat-1-6-e05",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Küpün kaç köşesi vardır?",
+    "choices": [
+      "6",
+      "4",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Küpün üst yüzünde 4, alt yüzünde 4 köşe vardır. Toplam 8 köşesi olur."
+  },
+  {
+    "id": "mat-1-6-e06",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cisim hem kayabilir hem de yuvarlanabilir?",
+    "choices": [
+      "Silindir",
+      "Küp",
+      "Küre",
+      "Dikdörtgenler prizması"
+    ],
+    "answer": 0,
+    "explanation": "Silindir düz yüzü üzerinde kayar, eğri yüzü üzerinde yuvarlanır."
+  },
+  {
+    "id": "mat-1-6-e07",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi cisim yuvarlanmaz, yalnızca kayar?",
+    "choices": [
+      "Küre",
+      "Silindir",
+      "Koni",
+      "Küp"
+    ],
+    "answer": 3,
+    "explanation": "Küpün bütün yüzleri düzdür; bu yüzden yuvarlanmaz, kayar."
+  },
+  {
+    "id": "mat-1-6-e08",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Silindirin kaç düz yüzü vardır?",
+    "choices": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Silindirin altında ve üstünde birer düz yüzü vardır. Yan yüzeyi ise eğridir."
+  },
+  {
+    "id": "mat-1-6-e09",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Örüntü: üçgen, daire, üçgen, daire, ... Sıradaki şekil hangisidir?",
+    "choices": [
+      "Daire",
+      "Kare",
+      "Üçgen",
+      "Dikdörtgen"
+    ],
+    "answer": 2,
+    "explanation": "Örüntüde üçgen ve daire sırayla tekrar ediyor. Daireden sonra üçgen gelir."
+  },
+  {
+    "id": "mat-1-6-e10",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntü: kare, kare, daire, kare, kare, daire, kare, ... Sıradaki şekil hangisidir?",
+    "choices": [
+      "Daire",
+      "Kare",
+      "Üçgen",
+      "Dikdörtgen"
+    ],
+    "answer": 1,
+    "explanation": "Tekrar eden kısım 'kare, kare, daire'dir. Son yazılan ilk kare olduğu için sıradaki de karedir."
+  },
+  {
+    "id": "mat-1-6-e11",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Örüntü: 1, 2, 1, 2, 1, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "1 ve 2 sırayla tekrar ediyor. 1'den sonra 2 gelir."
+  },
+  {
+    "id": "mat-1-6-e12",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Örüntü: 3, 6, 9, 12, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "13",
+      "14",
+      "18",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "Sayılar üçer artıyor. 12 + 3 = 15'tir."
+  },
+  {
+    "id": "mat-1-6-e13",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Örüntü: 10, 9, 8, 7, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "5",
+      "6",
+      "8",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "Sayılar birer azalıyor. 7'den sonra 6 gelir."
+  },
+  {
+    "id": "mat-1-6-e14",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Örüntü: el çırp, ayak vur, el çırp, ayak vur, ... Sıradaki hareket hangisidir?",
+    "choices": [
+      "El çırp",
+      "Ayak vur",
+      "Zıpla",
+      "Otur"
+    ],
+    "answer": 0,
+    "explanation": "El çırpma ve ayak vurma sırayla tekrar ediyor. Ayak vurduktan sonra el çırpılır."
+  },
+  {
+    "id": "mat-1-6-e15",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntü: kırmızı, sarı, sarı, yeşil, kırmızı, sarı, sarı, yeşil, kırmızı, ... Sıradaki renk hangisidir?",
+    "choices": [
+      "Yeşil",
+      "Kırmızı",
+      "Mavi",
+      "Sarı"
+    ],
+    "answer": 3,
+    "explanation": "Tekrar eden kısım 'kırmızı, sarı, sarı, yeşil'dir. Kırmızıdan sonra sarı gelir."
+  },
+  {
+    "id": "mat-1-6-e16",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Örüntü: üçgen, kare, kare, üçgen, kare, kare, ... Bu örüntünün 7. şekli hangisidir?",
+    "choices": [
+      "Kare",
+      "Daire",
+      "Üçgen",
+      "Dikdörtgen"
+    ],
+    "answer": 2,
+    "explanation": "Üçgen 1., 4. ve 7. sıralarda yer alır. Bu yüzden 7. şekil üçgendir."
+  },
+  {
+    "id": "mat-1-6-e17",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntü: 10, 20, 30, 40, ... Bu örüntü nasıl ilerliyor?",
+    "choices": [
+      "Birer artarak",
+      "Onar azalarak",
+      "İkişer artarak",
+      "Onar artarak"
+    ],
+    "answer": 3,
+    "explanation": "Her sayı bir öncekinden 10 fazladır; örüntü onar artıyor."
+  },
+  {
+    "id": "mat-1-6-e18",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntü: 15, 13, 11, 9, ... Bu örüntü nasıl ilerliyor?",
+    "choices": [
+      "İkişer artarak",
+      "Birer azalarak",
+      "İkişer azalarak",
+      "Üçer azalarak"
+    ],
+    "answer": 2,
+    "explanation": "Her sayı bir öncekinden 2 eksiktir; örüntü ikişer azalıyor."
+  },
+  {
+    "id": "mat-1-6-e19",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hiç düz yüzü olmayan, bütün yüzeyi eğri olan cisim hangisidir?",
+    "choices": [
+      "Küp",
+      "Silindir",
+      "Küre",
+      "Dikdörtgenler prizması"
+    ],
+    "answer": 2,
+    "explanation": "Kürenin düz yüzü yoktur; her yönden yuvarlaktır. Silindirin 2 düz yüzü vardır."
+  },
+  {
+    "id": "mat-1-6-e20",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Silindirin düz yüzünü kâğıda koyup çevresini çizersek hangi şekil oluşur?",
+    "choices": [
+      "Kare",
+      "Üçgen",
+      "Dikdörtgen",
+      "Daire"
+    ],
+    "answer": 3,
+    "explanation": "Silindirin altındaki ve üstündeki düz yüzler yuvarlaktır; çizince daire oluşur."
+  },
+  {
+    "id": "mat-1-6-e21",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kibrit kutusunun bir yüzünü kâğıda koyup çevresini çizersek hangi şekil oluşur?",
+    "choices": [
+      "Daire",
+      "Üçgen",
+      "Dikdörtgen",
+      "Yarım daire"
+    ],
+    "answer": 2,
+    "explanation": "Kibrit kutusunun yüzleri dikdörtgendir. Çevresini çizince dikdörtgen oluşur."
+  },
+  {
+    "id": "mat-1-6-e22",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi küreye benzemez?",
+    "choices": [
+      "Misket",
+      "Kitap",
+      "Portakal",
+      "Basketbol topu"
+    ],
+    "answer": 1,
+    "explanation": "Misket, portakal ve basketbol topu yuvarlaktır, küreye benzer. Kitap ise dikdörtgenler prizmasına benzer."
+  },
+  {
+    "id": "mat-1-6-e23",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Hangisi silindire benzer?",
+    "choices": [
+      "Zar",
+      "Misket",
+      "Su borusu",
+      "Kibrit kutusu"
+    ],
+    "answer": 2,
+    "explanation": "Su borusunun yan yüzeyi eğri, uçları yuvarlaktır; silindire benzer. Zar küpe, misket küreye benzer."
+  },
+  {
+    "id": "mat-1-6-e24",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "4 eş küpü yüzleri tam çakışacak şekilde yan yana dizersek hangi cisme benzer bir şekil oluşur?",
+    "choices": [
+      "Küp",
+      "Küre",
+      "Silindir",
+      "Dikdörtgenler prizması"
+    ],
+    "answer": 3,
+    "explanation": "Yan yana dizilen küpler uzun bir kutu gibi görünür; bu da dikdörtgenler prizmasına benzer."
+  },
+  {
+    "id": "mat-1-6-e25",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "8 eş küple daha büyük bir küp yapıyoruz. Alt katta kaç küp olur?",
+    "choices": [
+      "2",
+      "8",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "8 küple 2 katlı büyük bir küp yapılır. Her katta 2 sıra, her sırada 2 küp olur: 4 küp."
+  },
+  {
+    "id": "mat-1-6-e26",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Masada 4 küp, 3 küre ve 2 silindir var. Yuvarlanabilen kaç cisim vardır?",
+    "choices": [
+      "5",
+      "3",
+      "9",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Küre ve silindir yuvarlanır, küp yuvarlanmaz. 3 + 2 = 5 cisim yuvarlanabilir."
+  },
+  {
+    "id": "mat-1-6-e27",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Örüntü: büyük top, küçük top, büyük top, küçük top, ... Sıradaki hangisidir?",
+    "choices": [
+      "Küçük top",
+      "Orta boy top",
+      "Büyük top",
+      "İki küçük top"
+    ],
+    "answer": 2,
+    "explanation": "Büyük ve küçük top sırayla tekrar ediyor. Küçük toptan sonra büyük top gelir."
+  },
+  {
+    "id": "mat-1-6-e28",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntü: 1, 1, 2, 1, 1, 2, 1, 1, ... Sıradaki sayı kaçtır?",
+    "choices": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Tekrar eden kısım '1, 1, 2'dir. İki tane 1'den sonra 2 gelir."
+  },
+  {
+    "id": "mat-1-6-e29",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntüde boş bırakılan yere hangi sayı gelir? 4, 8, ?, 16, 20",
+    "choices": [
+      "10",
+      "14",
+      "9",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Sayılar dörder artıyor. 8 + 4 = 12'dir; 12 + 4 = 16 ile de doğrulanır."
+  },
+  {
+    "id": "mat-1-6-e30",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Örüntüde boş bırakılan yere hangi sayı gelir? 30, 25, ?, 15, 10",
+    "choices": [
+      "22",
+      "18",
+      "21",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "Sayılar beşer azalıyor. 25 − 5 = 20'dir; 20 − 5 = 15 ile de doğrulanır."
+  },
+  {
+    "id": "mat-1-6-e31",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Silindirin kaç eğri yüzeyi vardır?",
+    "choices": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "Silindirin yan tarafında 1 eğri yüzeyi vardır. Alt ve üstteki 2 yüzü ise düzdür."
+  },
+  {
+    "id": "mat-1-6-e32",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir şekildir, geometrik cisim değildir?",
+    "choices": [
+      "Küp",
+      "Küre",
+      "Silindir",
+      "Kare"
+    ],
+    "answer": 3,
+    "explanation": "Kare kâğıt üzerinde çizilen düz bir şekildir. Küp, küre ve silindir ise elimize alabileceğimiz cisimlerdir."
+  },
+  {
+    "id": "mat-1-6-e33",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangisi bir geometrik cisimdir?",
+    "choices": [
+      "Kare",
+      "Üçgen",
+      "Daire",
+      "Küp"
+    ],
+    "answer": 3,
+    "explanation": "Küpün eni, boyu ve yüksekliği vardır; bir cisimdir. Kare, üçgen ve daire düz şekillerdir."
+  },
+  {
+    "id": "mat-1-6-e34",
+    "unit": "mat-1-6",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Örüntü: kare, üçgen, daire, kare, üçgen, ... Sıradaki şekil hangisidir?",
+    "choices": [
+      "Kare",
+      "Daire",
+      "Üçgen",
+      "Dikdörtgen"
+    ],
+    "answer": 1,
+    "explanation": "Tekrar eden kısım 'kare, üçgen, daire'dir. Üçgenden sonra daire gelir."
+  },
+  {
+    "id": "mat-1-7-e01",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Çetelede çizgiler 5'erli gruplanır. 2 tam grup ve 3 çizgi kaç kişiyi gösterir?",
+    "choices": [
+      "5",
+      "10",
+      "23",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "Her tam grup 5'tir. 5, 10 diye sayıp 3 ekleriz: 13 kişi."
+  },
+  {
+    "id": "mat-1-7-e02",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çetele tablosunda 9 kişiyi göstermek için kaç çizgi çizilir?",
+    "choices": [
+      "5",
+      "4",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Çetelede her çizgi 1 kişiyi gösterir. 9 kişi için 9 çizgi çizilir."
+  },
+  {
+    "id": "mat-1-7-e03",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Meyve seçimi: elma 6, muz 4, çilek 8, armut 3 kişi. En az seçilen meyve hangisidir?",
+    "choices": [
+      "Muz",
+      "Elma",
+      "Armut",
+      "Çilek"
+    ],
+    "answer": 2,
+    "explanation": "En küçük sayı 3'tür. Armudu 3 kişi seçmiştir; en az seçilen armuttur."
+  },
+  {
+    "id": "mat-1-7-e04",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Oyuncak seçimi: top 7, bebek 5, araba 9, ip 2 kişi. Topu seçenler ipi seçenlerden kaç kişi fazladır?",
+    "choices": [
+      "9",
+      "2",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Farkı bulmak için çıkarırız: 7 − 2 = 5 kişi."
+  },
+  {
+    "id": "mat-1-7-e05",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Renk seçimi: mavi 5, yeşil 5, sarı 3, kırmızı 4 kişi. Hangi iki rengi seçenlerin sayısı eşittir?",
+    "choices": [
+      "Mavi ve sarı",
+      "Mavi ve yeşil",
+      "Sarı ve kırmızı",
+      "Yeşil ve kırmızı"
+    ],
+    "answer": 1,
+    "explanation": "Maviyi de yeşili de 5 kişi seçmiştir; sayıları eşittir."
+  },
+  {
+    "id": "mat-1-7-e06",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Mevsim seçimi: yaz 9, kış 6, ilkbahar 4 kişi. Toplam kaç kişi seçim yaptı?",
+    "choices": [
+      "15",
+      "19",
+      "18",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "9 + 6 = 15, 15 + 4 = 19 kişi seçim yaptı."
+  },
+  {
+    "id": "mat-1-7-e07",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Nesne grafiğinde her elma resmi 1 elmayı gösteriyor. Ali'nin sırasında 6 elma resmi var. Ali'nin kaç elması vardır?",
+    "choices": [
+      "1",
+      "6",
+      "5",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Her resim 1 elma olduğuna göre 6 resim 6 elmayı gösterir."
+  },
+  {
+    "id": "mat-1-7-e08",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Veri toplamak için hangisi uygun bir sorudur?",
+    "choices": [
+      "En sevdiğin hayvan hangisi?",
+      "Bugün hava çok güzel.",
+      "Kapıyı kapat.",
+      "Ali okula gitti."
+    ],
+    "answer": 0,
+    "explanation": "Veri toplamak için herkesin cevaplayabileceği bir soru sorulur. Diğerleri soru değildir."
+  },
+  {
+    "id": "mat-1-7-e09",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Sınıfa 'Kaç kardeşin var?' diye soruldu. Hangisi bu soruya uygun bir cevaptır?",
+    "choices": [
+      "Mavi",
+      "2",
+      "Elma",
+      "Pazartesi"
+    ],
+    "answer": 1,
+    "explanation": "Bu soru bir sayı ister. 2 uygun bir cevaptır; diğerleri sayı değildir."
+  },
+  {
+    "id": "mat-1-7-e10",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Öğrenciler göz rengine göre gruplandı: kahverengi 10, mavi 3, yeşil 2. Sınıfta kaç öğrenci vardır?",
+    "choices": [
+      "15",
+      "13",
+      "12",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Bütün grupları toplarız: 10 + 3 + 2 = 15 öğrenci."
+  },
+  {
+    "id": "mat-1-7-e11",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Düğmeler renklerine göre ayrıldı: 4 kırmızı, 7 mavi, 3 sarı. Kırmızı ve sarı düğmeler birlikte kaç tanedir?",
+    "choices": [
+      "11",
+      "14",
+      "10",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Yalnızca kırmızı ve sarıyı toplarız: 4 + 3 = 7 düğme."
+  },
+  {
+    "id": "mat-1-7-e12",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hayvan seçimi: kedi 8, köpek 8, kuş 3, balık 1 kişi. Hangisi doğrudur?",
+    "choices": [
+      "En çok kuş seçilmiştir",
+      "Balığı seçen yoktur",
+      "Kedi ve köpeği seçenler eşittir",
+      "Kediyi seçenler köpeği seçenlerden fazladır"
+    ],
+    "answer": 2,
+    "explanation": "Kediyi de köpeği de 8 kişi seçmiştir; sayıları eşittir. Balığı 1 kişi seçmiştir."
+  },
+  {
+    "id": "mat-1-7-e13",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bir nesne grafiğinde topu seçenler 4, bebeği seçenler 6 resimle gösterilmiş. Bebeği seçenler kaç kişi fazladır?",
+    "choices": [
+      "10",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Farkı bulmak için çıkarırız: 6 − 4 = 2 kişi."
+  },
+  {
+    "id": "mat-1-7-e14",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sepette 5 elma, 3 armut ve 6 muz var. Meyveleri türlerine göre ayırırsak kaç grup oluşur?",
+    "choices": [
+      "14",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Elma, armut ve muz olmak üzere 3 tür meyve vardır; 3 grup oluşur."
+  },
+  {
+    "id": "mat-1-7-e15",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Kalem, silgi, elma, armut ve defter var. Bunlardan kaç tanesi okul eşyasıdır?",
+    "choices": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Kalem, silgi ve defter okul eşyasıdır. Elma ve armut meyvedir."
+  },
+  {
+    "id": "mat-1-7-e16",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Can arkadaşlarına teneffüste ne oynamayı sevdiklerini sordu: saklambaç 6, ip atlama 4, top 9 kişi. Kaç kişi cevap verdi?",
+    "choices": [
+      "19",
+      "15",
+      "10",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "6 + 4 = 10, 10 + 9 = 19 kişi cevap verdi."
+  },
+  {
+    "id": "mat-1-7-e17",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Okunan kitaplar: Ece 7, Ada 4, Efe 9 kitap. Efe, Ada'dan kaç kitap fazla okudu?",
+    "choices": [
+      "5",
+      "13",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "9 − 4 = 5 kitap fazla okudu."
+  },
+  {
+    "id": "mat-1-7-e18",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Okunan sayfalar: pazartesi 6, salı 9, çarşamba 4, perşembe 7. En az sayfa hangi gün okundu?",
+    "choices": [
+      "Pazartesi",
+      "Salı",
+      "Çarşamba",
+      "Perşembe"
+    ],
+    "answer": 2,
+    "explanation": "En küçük sayı 4'tür; çarşamba günü 4 sayfa okunmuştur."
+  },
+  {
+    "id": "mat-1-7-e19",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Bir kutuda 3 kırmızı, 5 mavi ve 2 yeşil kalem var. Hangi renkten en çok kalem vardır?",
+    "choices": [
+      "Kırmızı",
+      "Mavi",
+      "Yeşil",
+      "Sarı"
+    ],
+    "answer": 1,
+    "explanation": "5, diğer sayılardan büyüktür. En çok mavi kalem vardır."
+  },
+  {
+    "id": "mat-1-7-e20",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Kutuda 3 kırmızı, 5 mavi ve 2 yeşil kalem var. Kaç yeşil kalem eklenirse yeşil kalemler mavilerle eşit olur?",
+    "choices": [
+      "3",
+      "2",
+      "5",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Yeşil kalem 2, mavi kalem 5 tanedir. 2'den 5'e ulaşmak için 3 kalem eklenir."
+  },
+  {
+    "id": "mat-1-7-e21",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıfta gözlüklü 4, gözlüksüz 16 öğrenci var. Sınıfta kaç öğrenci vardır?",
+    "choices": [
+      "20",
+      "12",
+      "16",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "İki grubu toplarız: 16 + 4 = 20 öğrenci."
+  },
+  {
+    "id": "mat-1-7-e22",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bahçede 7 kırmızı ve 9 sarı çiçek var. Sarı çiçekler kırmızılardan kaç tane fazladır?",
+    "choices": [
+      "16",
+      "2",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Farkı bulmak için çıkarırız: 9 − 7 = 2."
+  },
+  {
+    "id": "mat-1-7-e23",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Nesne grafiğinde ayı 5, tavşan 3, kedi 7, köpek 6 resimle gösterilmiş. Hangi hayvan en azdır?",
+    "choices": [
+      "Ayı",
+      "Kedi",
+      "Köpek",
+      "Tavşan"
+    ],
+    "answer": 3,
+    "explanation": "En az resim tavşandadır: 3 tane."
+  },
+  {
+    "id": "mat-1-7-e24",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Taş toplama: Ali 6, Ece 6, Can 4, Efe 2 taş topladı. Toplam kaç taş toplandı?",
+    "choices": [
+      "16",
+      "12",
+      "14",
+      "18"
+    ],
+    "answer": 3,
+    "explanation": "6 + 6 = 12, 12 + 4 = 16, 16 + 2 = 18 taş."
+  },
+  {
+    "id": "mat-1-7-e25",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "12 öğrenciden 7'si sütü sevdiğini söyledi. Sütü sevmediğini söyleyen kaç öğrenci vardır?",
+    "choices": [
+      "5",
+      "19",
+      "7",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Sevmeyenleri bulmak için çıkarırız: 12 − 7 = 5 öğrenci."
+  },
+  {
+    "id": "mat-1-7-e26",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Oyuncaklar 'yuvarlanan' ve 'yuvarlanmayan' diye ayrılıyor. Hangisi yuvarlanan grubuna girer?",
+    "choices": [
+      "Küp blok",
+      "Top",
+      "Kitap",
+      "Kutu"
+    ],
+    "answer": 1,
+    "explanation": "Top yuvarlaktır ve yuvarlanır. Küp blok, kitap ve kutu yuvarlanmaz."
+  },
+  {
+    "id": "mat-1-7-e27",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Hangi grup renge göre oluşturulmuştur?",
+    "choices": [
+      "Elma, armut, muz",
+      "Top, küp, silindir",
+      "Kalem, silgi, defter",
+      "Kırmızı elma, kırmızı top, kırmızı kalem"
+    ],
+    "answer": 3,
+    "explanation": "İlk gruptaki nesnelerin hepsi kırmızıdır; ortak özellikleri renktir."
+  },
+  {
+    "id": "mat-1-7-e28",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Elma, muz, havuç ve patates meyve ve sebze diye iki gruba ayrılıyor. Gruplar nasıl olur?",
+    "choices": [
+      "Elma ve muz / havuç ve patates",
+      "Elma ve havuç / muz ve patates",
+      "Elma ve patates / muz ve havuç",
+      "Elma, muz ve havuç / patates"
+    ],
+    "answer": 0,
+    "explanation": "Elma ve muz meyvedir; havuç ve patates sebzedir."
+  },
+  {
+    "id": "mat-1-7-e29",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Bir haftanın 4 günü güneşli, 2 günü bulutlu, geri kalanı yağmurlu geçti. Kaç gün yağmurlu geçti?",
+    "choices": [
+      "2",
+      "3",
+      "1",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Haftada 7 gün vardır. 4 + 2 = 6 gün güneşli ya da bulutlu, 7 − 6 = 1 gün yağmurludur."
+  },
+  {
+    "id": "mat-1-7-e30",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 3,
+    "prompt": "Dondurma seçimi: çikolata 9, çilek 6, limon 2 kişi. En çok ve en az seçilen arasında kaç kişi fark var?",
+    "choices": [
+      "3",
+      "11",
+      "4",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "En çok çikolata 9, en az limon 2'dir. 9 − 2 = 7 kişi fark vardır."
+  },
+  {
+    "id": "mat-1-7-e31",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Ece, sınıfında kaç kişinin kedisi olduğunu öğrenmek istiyor. Ne yapmalıdır?",
+    "choices": [
+      "Yalnızca kendi kedisini saymalı",
+      "Sınıftaki sıraları saymalı",
+      "Okul bahçesindeki kedileri saymalı",
+      "Arkadaşlarına kedileri olup olmadığını sorup saymalı"
+    ],
+    "answer": 3,
+    "explanation": "Veri, sorunun cevabını bilen kişilere sorularak toplanır. Arkadaşlarına sorup cevapları saymalıdır."
+  },
+  {
+    "id": "mat-1-7-e32",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 1,
+    "prompt": "Çetelede 7 çizgi var. Bir kişi daha seçim yaparsa kaç çizgi olur?",
+    "choices": [
+      "6",
+      "1",
+      "17",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Her yeni kişi için bir çizgi eklenir: 7 + 1 = 8 çizgi."
+  },
+  {
+    "id": "mat-1-7-e33",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Sınıftaki 14 öğrenciden 6'sı kız. Erkek öğrenci sayısı kaçtır?",
+    "choices": [
+      "20",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Erkekleri bulmak için çıkarırız: 14 − 6 = 8."
+  },
+  {
+    "id": "mat-1-7-e34",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Doğum ayları: ocak 3, şubat 5, mart 2 kişi. Bu üç ayda toplam kaç kişi doğmuştur?",
+    "choices": [
+      "8",
+      "5",
+      "10",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "3 + 5 = 8, 8 + 2 = 10 kişi."
+  },
+  {
+    "id": "mat-1-7-e35",
+    "unit": "mat-1-7",
+    "type": "multiple-choice",
+    "difficulty": 2,
+    "prompt": "Bilye sayıları: Ali 8, Can 5, Efe 8. Hangisi doğrudur?",
+    "choices": [
+      "En çok bilye Can'dadır",
+      "Ali ile Efe'nin bilyesi eşittir",
+      "Can'ın bilyesi Efe'ninkinden fazladır",
+      "Üçünün bilyesi eşittir"
+    ],
+    "answer": 1,
+    "explanation": "Ali'nin de Efe'nin de 8 bilyesi vardır; eşittir. Can'ın 5 bilyesi en azdır."
+  }
+]
