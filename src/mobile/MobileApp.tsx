@@ -17,7 +17,7 @@ import { clock } from "@/lib/hooks";
 import { findUnit, getSubject, loadPool, unitsFor, useGradePool } from "@/core/repository";
 import { getGame } from "@/games/registry";
 import { GAME_SCREENS } from "@/games/screens";
-import type { Move, SoloMode, SoloResult } from "@/games/shared/solo";
+import { isSyncMove, type Move, type SoloMode, type SoloResult } from "@/games/shared/solo";
 import { setStage3dPref, useStage3d } from "@/games/shared/stage3d/support";
 import { TEAM_ORDER, TEAM_STYLES } from "@/games/teams";
 import type { GameConfig, TeamColor } from "@/games/types";
@@ -160,7 +160,7 @@ async function matchFromRival(p: Profile, rival: OnlineRival, friend = false): P
     ],
     // Kayıt eski sürümden gelse de bu sürümün kuralı geçerlidir (penaltıda kaleci seçimi).
     // Yedi Bölge'de rakip, kendi maçında başladığı kalede başlar (kayıttaki hamleleri o haritaya göredir).
-    settings: { ...rival.config.settings, ...(rival.gameId === "penalti" ? { keeperChoice: true } : {}), ...(rival.gameId === "yedi-bolge" ? { swap: !rival.config.settings.swap } : {}) },
+    settings: { ...rival.config.settings, ...(rival.gameId === "penalti" ? { keeperChoice: true } : {}), ...(rival.gameId === "yedi-bolge" ? { swap: !rival.config.settings.swap } : {}), ...(rival.gameId === "kule-yikmaca" ? { mirror: !rival.config.settings.mirror } : {}) },
     seed: rival.config.seed,
     deckIds: rival.config.deckIds,
     sessionId: newSessionId(),
@@ -188,7 +188,8 @@ async function matchFromLive(p: Profile, start: LiveStart, room: string): Promis
       { id: "rakip", name: start.host.name, color },
     ],
     // Yedi Bölge'de harita iki telefonda aynı olmalı: kuran batıda, katılan doğuda başlar.
-    settings: start.gameId === "yedi-bolge" ? { ...start.config.settings, swap: true } : start.config.settings,
+    // Kule Yıkmaca'da rüzgâr katılanın telefonunda ters eser: aynı taş iki telefonda aynı yere düşer.
+    settings: start.gameId === "yedi-bolge" ? { ...start.config.settings, swap: true } : start.gameId === "kule-yikmaca" ? { ...start.config.settings, mirror: true } : start.config.settings,
     seed: start.config.seed,
     deckIds: start.config.deckIds,
     sessionId: newSessionId(),
@@ -967,6 +968,8 @@ function Match({
         handlers.onResult({ ...r, trace: Object.fromEntries(trace) });
       },
       record: (key: string, move: Move) => {
+        // Eşgüdüm hamleleri (pas, onay, geç) yalnızca rakibe gider; maç kaydına yazılmaz.
+        if (isSyncMove(key)) return void session?.send(key, move);
         if (trace.has(key)) return;
         trace.set(key, move);
         session?.send(key, move);

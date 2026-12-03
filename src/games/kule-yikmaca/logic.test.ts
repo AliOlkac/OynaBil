@@ -233,3 +233,21 @@ describe("Kule Yıkmaca: düello sorusu", () => {
     expect(s.deadline).toBe(70_000);
   });
 });
+
+describe("canlı maçta aynalı sahne", () => {
+  it("aynı taş iki telefonda aynı yere düşer: katılanın telefonunda rüzgâr ters eser", async () => {
+    const { impactOf, windOf, windFor } = await import("./logic");
+    for (let round = 0; round < 30; round++) {
+      const seed = 4242 + round * 17;
+      const base = { seed, asked: round + 1 };
+      const host = windOf({ ...base, settings: { questions: 6, seconds: 15 } });
+      const guest = windOf({ ...base, settings: { questions: 6, seconds: 15, mirror: true } });
+      expect(host).toBe(windFor(seed, round));
+      expect(guest).toBe(host === 0 ? 0 : -host);
+      const launch = { angle: 0.7, power: 0.8 };
+      // Kuranın telefonunda soldaki (0) atıcı, katılanın telefonunda sağdadır (1); ve tersi.
+      expect(impactOf(launch, 0, host)).toBeCloseTo(impactOf(launch, 1, guest), 10);
+      expect(impactOf(launch, 1, host)).toBeCloseTo(impactOf(launch, 0, guest), 10);
+    }
+  });
+});

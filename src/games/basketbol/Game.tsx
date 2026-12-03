@@ -20,7 +20,7 @@ import { basketbol } from "../registry";
 import { difficultyOf } from "../shared/difficulty";
 import { optionOrder } from "../shared/duel";
 import { Coach, useCoach } from "../shared/coach";
-import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, isLive, recordMove, rivalMove, useBotAction, useLiveNext, useSolo } from "../shared/solo";
 import { botRange, botShot } from "./bot";
 import { basketAudio } from "./audio";
 import { TEAM_STYLES } from "../teams";
@@ -84,6 +84,9 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
     questionKey: String(s.asked),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
+    deadline: s.phase === "question" ? s.deadline : null,
+    // Canlı maçta süre iki tarafta da dolunca biter; rakibin süresi bu telefondakinden önce dolmuş olabilir.
+    timeout: () => dispatch({ type: "timeout", now: Math.max(clock(), s.deadline ?? 0) }),
   });
   const remaining = s.deadline !== null ? Math.max(0, s.deadline - now) : (s.remaining ?? settings.seconds * 1000);
   const canPick = !botTurn && aiming && s.range === null && now - s.aimStart! >= AIM_LOCK_MS;
@@ -120,7 +123,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
   for (let i = contacted; i < s.shots.length; i++) shownScore[s.shots[i].side] -= s.shots[i].points;
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+    if (s.phase === "question" && s.deadline !== null && !isLive(solo) && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
   }, [s.phase, s.deadline, now, dispatch, solo]);
 
   // Cevap sesleri: doğru cevapta zil, bir takım yanlış cevap verince kısa uyarı.
@@ -184,6 +187,8 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
     dispatch({ type: "shoot", pressAt, now });
   }, [canShoot, pressAt, dispatch, solo, s.meterStart, s.asked, coach]);
   const next = useCallback(() => dispatch({ type: "next", now: clock() }), [dispatch]);
+  // Canlı maçta sıradaki soruya iki oyuncu da geçmek isteyince geçilir: soru iki telefonda birlikte açılır.
+  const advance = useLiveNext(solo, String(s.asked), next);
   // Telefonda süresinde seçmeyen ve atmayan oyuncu için: önce yakın mesafe seçilir, sonra top bırakılır (kısa kalır).
   const myAim = Boolean(solo) && !botTurn && aiming;
   useStageGuard(myAim && s.range === null, `mesafe:${s.asked}`, () => pick(2), TURN_WINDOW_MS);
@@ -220,7 +225,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
         if (!e.repeat) press();
       } else if ((key === " " || key === "enter") && ((s.phase === "result" && shotDone >= s.shots.length) || s.phase === "reveal")) {
         e.preventDefault();
-        next();
+        advance.go();
       } else if (key === "p" && s.phase === "question" && !solo) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     const onKeyUp = (e: KeyboardEvent) => {
@@ -398,7 +403,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
                   </p>
                   <p className="min-w-0 flex-1 basis-72 text-lg leading-snug text-cream-dim">{q.explanation}</p>
                   <ReportButton onClick={() => setReporting(true)} />
-                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={next} />
+                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} />
                 </div>
               )}
             </motion.div>
@@ -486,7 +491,7 @@ export default function Basketbol({ config, deck, onRestart, solo }: GameProps) 
                   {s.phase === "result" && (
                     <>
                       <ReportButton onClick={() => setReporting(true)} />
-                      <AutoAdvance key={`shot-${s.shots.length}`} duration={AFTER_SHOT_MS} onDone={next} />
+                      <AutoAdvance key={`shot-${s.shots.length}`} duration={AFTER_SHOT_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} />
                     </>
                   )}
                   {s.phase === "finished" && finaleDone && (

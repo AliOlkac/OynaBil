@@ -85,6 +85,11 @@ export type SiegeSettings = {
    * deste biterse ya da `COLLAPSE_CAP` soruya ulaşılırsa kalan cana bakılır.
    */
   untilCollapse?: boolean;
+  /**
+   * Canlı maçta katılan oyuncunun telefonu: sahne aynalıdır (herkes kendini solda görür), rüzgâr da
+   * ters yönde eser. Böylece aynı taş iki telefonda aynı yere düşer.
+   */
+  mirror?: boolean;
 };
 
 /** Kule yıkılana kadar süren oyunda en fazla soru sayısı. */
@@ -208,6 +213,12 @@ export function windFor(seed: number, round: number): number {
   return (h >>> 8) & 1 ? strength : -strength;
 }
 
+/** Bu telefondaki rüzgâr: aynalı sahnede yönü terstir. */
+export function windOf(s: Pick<SiegeState, "seed" | "settings" | "asked">): number {
+  const wind = windFor(s.seed, Math.max(0, s.asked - 1));
+  return s.settings.mirror && wind !== 0 ? -wind : wind;
+}
+
 /** Atan taraf için rüzgârın yatay hıza etkisi (m/sn): sağa esen rüzgâr soldaki takımın taşını ileri taşır, sağdakininkini geri iter. */
 export function windShift(side: 0 | 1, wind: number): number {
   return wind * (side === 0 ? 1 : -1) * WIND_PUSH;
@@ -329,7 +340,7 @@ export function siegeReducer(deck: PlayableQuestion[]) {
         const target = (1 - shooter) as 0 | 1;
         if (!Number.isFinite(a.launch.angle) || !Number.isFinite(a.launch.power) || a.launch.power < MIN_PULL) return s;
         const launch = clampLaunch(a.launch);
-        const wind = windFor(s.seed, roundOf(s));
+        const wind = windOf(s);
         const aim = impactOf(launch, shooter, 0);
         const hit = impactOf(launch, shooter, wind);
         const zone = zoneAt(hit);

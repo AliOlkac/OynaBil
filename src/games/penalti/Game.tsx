@@ -18,7 +18,7 @@ import { dur, ease, spring } from "@/lib/motion";
 import { sfx } from "@/lib/sound";
 import { penalti } from "../registry";
 import { optionOrder } from "../shared/duel";
-import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, isLive, moveValue, recordMove, rivalMove, useBotAction, useLiveNext, useSolo } from "../shared/solo";
 import { botKick } from "./bot";
 import { Coach, useCoach } from "../shared/coach";
 import { penaltyAudio } from "./audio";
@@ -98,6 +98,9 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
     questionKey: String(s.asked),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
+    deadline: s.phase === "question" ? s.deadline : null,
+    // Canlı maçta süre iki tarafta da dolunca biter; rakibin süresi bu telefondakinden önce dolmuş olabilir.
+    timeout: () => dispatch({ type: "timeout", now: Math.max(clock(), s.deadline ?? 0) }),
   });
   const remaining = s.deadline !== null ? Math.max(0, s.deadline - now) : (s.remaining ?? settings.seconds * 1000);
   // Kaleci seçiminde şut çizildikten sonra yeni çizgi alınmaz (penaltı iki taraf seçince çekilir).
@@ -108,7 +111,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   for (let i = contacted; i < s.kicks.length; i++) if (s.kicks[i].result === "gol") shownGoals[s.kicks[i].side] -= 1;
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+    if (s.phase === "question" && s.deadline !== null && !isLive(solo) && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
   }, [s.phase, s.deadline, now, dispatch, solo]);
   // Kaleci seçiminde süre dolunca penaltı, kim seçtiyse onunla çekilir. Canlı maçta iki tarafın da
   // seçimi (ya da seçmediği) bilinene kadar beklenir: rakibin geç gelen seçimi sonucu değiştirmesin.
@@ -175,8 +178,10 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   const coach = useCoach("penalti-sut", Boolean(solo) && armed && !botTurn);
   // Kaydırmalı şut: sahnede kaleye doğru çizilen çizgi hedefi, gücü ve falsoyu verir (sayı tuşları da vurur).
   const shoot = useCallback(
-    (sw: Swipe) => {
+    (raw: Swipe) => {
       if (botTurn) return;
+      // Rakibe giden değerle aynı duyarlılık: iki telefon aynı şutu görür.
+      const sw: Swipe = { ...raw, x: moveValue(raw.x), y: moveValue(raw.y), power: moveValue(raw.power), curve: moveValue(raw.curve) };
       const now = clock();
       // Canlı maçta süre dolduktan sonra çizilen şut sayılmaz (iki telefon aynı sonucu görsün).
       if (liveKick && s.kickDeadline != null && now > s.kickDeadline) return;
@@ -230,6 +235,8 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
   const [trail, setTrail] = useState<{ points: [number, number][]; done: boolean } | null>(null);
   const tracing = useRef<number | null>(null);
   const next = useCallback(() => dispatch({ type: "next", now: clock() }), [dispatch]);
+  // Canlı maçta sıradaki soruya iki oyuncu da geçmek isteyince geçilir: soru iki telefonda birlikte açılır.
+  const advance = useLiveNext(solo, String(s.asked), next);
   const onContact = useCallback((index: number) => setContacted((n) => Math.max(n, index + 1)), []);
   const onKickDone = useCallback((index: number) => {
     setContacted((n) => Math.max(n, index + 1));
@@ -252,7 +259,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
         shoot({ x, y, power: POWER_SWEET, curve: 0 });
       } else if ((key === " " || key === "enter") && ((s.phase === "result" && kickDone >= s.kicks.length) || s.phase === "reveal")) {
         e.preventDefault();
-        next();
+        advance.go();
       } else if (key === "p" && s.phase === "question" && !solo) dispatch({ type: paused ? "resume" : "pause", now: clock() });
     };
     window.addEventListener("keydown", onKey);
@@ -439,7 +446,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
                   </p>
                   <p className="min-w-0 flex-1 basis-72 text-lg leading-snug text-cream-dim">{q.explanation}</p>
                   <ReportButton onClick={() => setReporting(true)} />
-                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={next} />
+                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} />
                 </div>
               )}
             </motion.div>
@@ -496,7 +503,7 @@ export default function Penalti({ config, deck, onRestart, solo }: GameProps) {
                   {s.phase === "result" && (
                     <>
                       <ReportButton onClick={() => setReporting(true)} />
-                      <AutoAdvance key={`kick-${s.kicks.length}`} duration={AFTER_KICK_MS} onDone={next} />
+                      <AutoAdvance key={`kick-${s.kicks.length}`} duration={AFTER_KICK_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} />
                     </>
                   )}
                   {s.phase === "finished" && finaleDone && (

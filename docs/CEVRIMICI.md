@@ -22,7 +22,20 @@ Sonraki adım canlı maçtır: aynı hamle biçimi Supabase Realtime kanalından
 
 - Bağlantı Supabase Realtime yayın kanallarıyladır, veritabanına yazılmaz (`src/online/live.ts`). `davet:<oyuncu>` kanalı davet kutusudur; `oda:<kod>` maçın kanalıdır (`katil`, `basla`, `hamle`, `nabiz`, `cik`).
 - Maçı kuran tarafın oyunu, dersi, sınıfı, tohumu ve destesi kullanılır; iki telefon aynı soruları aynı sırayla görür. Her telefonda oyuncu soldadır.
-- Hamlelerin biçimi kayıtlı düelloyla aynıdır. İki telefonun aynı sonucu görmesi için her cevap, sorunun açılışından cevap süresi artı 1,2 saniye sonra uygulanır (`LIVE_GRACE_MS`): rakibin daha erken verdiği cevap bu sürede yetişir ve iki telefonda da önce o işlenir. Oyuncu bu sürede seçtiği şıkkı "gönderildi" olarak görür. Soru süresi de bu kadar uzar.
+- Hamlelerin biçimi kayıtlı düelloyla aynıdır.
+- **Kim önce bildi (0.12.0):** İki telefonun saati ve sorunun açıldığı an aynı değildir. Karar mesajın varış sırasına
+  değil, cevap sürelerine (sorunun o telefonda açılışından cevaba kadar geçen süre) göre verilir ve bir cevap ancak
+  ötekinin daha hızlı bir cevabı olamayacağı kesinleşince uygulanır (`liveStep`, `src/games/shared/solo.ts`):
+  rakibin cevabı geldiyse kısa süre kazanır (eşitlikte maçı kuran); rakip "cevap vermedim" (`pas`) ya da "senin süreni
+  cevapsız geçtim" (`onay`) dediyse oyuncunun cevabı işlenir. Oyuncu bu arada seçtiği şıkkı "gönderildi" olarak görür.
+  Süre de iki tarafta dolunca biter. Eski kural (cevap + 1,2 sn pay) gecikmede ve soru iki telefonda farklı anda
+  açıldığında iki tarafı da "bilen" sayıyor, maç takılıyordu.
+- **Sıradaki soru (0.12.0):** İki oyuncu da "geç"e basınca (ya da ikisinin de bekleme süresi dolunca) açılır
+  (`useLiveNext`); ilk basan "Rakip bekleniyor…" yazısını görür. Soru iki telefonda birlikte açılır.
+- **Kural sürümü:** Davet ve katılma mesajı `LIVE_PROTOCOL` taşır; sürümler farklıysa maç başlamaz, ekranda
+  "uygulamayı güncelle" yazar.
+- Kule Yıkmaca'da katılanın telefonunda sahne aynalıdır; rüzgâr da ters eser (`mirror` ayarı), yoksa aynı taş iki
+  telefonda farklı yere düşer. Atış değerleri iki telefonda aynı duyarlılıkla (binde bir) kullanılır.
 - Penaltıda şutçu ve kaleci 5 saniyede gizlice seçer; süre dolunca seçmeyen taraf "seçmedim" bildirir, penaltı iki tarafın da durumu bilinince çekilir.
 - Yedi Bölge'de harita iki telefonda aynı olmalıdır: kuran batıda (Ege), katılan doğuda (Doğu Anadolu) başlar (`swap` ayarı); hamleler bölge numarasıyla gider.
 - Canlı maçta duraklatma yoktur. Kaybolan mesaj iki saniyede bir gelen nabızla yeniden gelir. 12 saniye ses gelmezse ya da rakip maçtan çıkarsa maç bilgisayarla sürer ve ekranda yazar. Gerçek sunucuda sınandı (0.11.0): rakip uygulamayı kapatınca maç bilgisayarla biter; 6 saniyelik kesintide iki telefon aynı sonucu görür; 20 saniyelik kesintide iki taraf da maçı bilgisayara karşı bitirir, sonuçlar ayrışabilir.

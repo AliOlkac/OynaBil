@@ -8,7 +8,7 @@ import { TeamEmblem } from "@/components/ui/TeamEmblem";
 import { getGame } from "@/games/registry";
 import { TEAM_STYLES } from "@/games/teams";
 import type { FriendRow } from "@/online/api";
-import { hostLive, isLiveGame, LIVE_GAMES, type Hosting, type Invite, type LiveGameId, type LivePlayer, type LiveSession, type LiveStart } from "@/online/live";
+import { hostLive, inviteCompatible, isLiveGame, LIVE_GAMES, type Hosting, type Invite, type LiveGameId, type LivePlayer, type LiveSession, type LiveStart } from "@/online/live";
 import { spring } from "@/lib/motion";
 import { GameButton, Panel, tap } from "./parts";
 import type { ActiveMatch, Profile } from "./profile";
@@ -37,7 +37,7 @@ export function LiveHost({
   onClose: () => void;
 }) {
   const [game, setGame] = useState<LiveGameId>(auto ?? (isLiveGame(p.game) ? p.game : "penalti"));
-  const [state, setState] = useState<"secim" | "hazirlaniyor" | "bekliyor" | "ret" | "sure" | "hata">("secim");
+  const [state, setState] = useState<"secim" | "hazirlaniyor" | "bekliyor" | "ret" | "sure" | "eski" | "hata">("secim");
   const hosting = useRef<Hosting | null>(null);
   useEffect(() => () => hosting.current?.cancel(), []);
   const friendStyle = TEAM_STYLES[friend.color];
@@ -137,7 +137,7 @@ export function LiveHost({
               </>
             ) : (
               <>
-                <p className="text-xl font-bold">{state === "ret" ? `${friend.nickname} daveti kabul etmedi.` : `${friend.nickname} cevap vermedi.`}</p>
+                <p className="text-xl font-bold">{state === "ret" ? `${friend.nickname} daveti kabul etmedi.` : state === "eski" ? `${friend.nickname} uygulamayı güncellemeli. Canlı maç için ikinizde de son sürüm olmalı.` : `${friend.nickname} cevap vermedi.`}</p>
                 <p className="text-base text-ink-300">Uygulaması açık değilse önce açmasını iste, sonra yeniden davet et.</p>
                 <GameButton onPress={() => setState("secim")}>Yeniden dene</GameButton>
               </>
@@ -175,14 +175,23 @@ export function InviteCard({ invite, busy, failed, onAccept, onDecline }: { invi
           </div>
         </div>
         {failed && <p className="text-base font-semibold text-mercan">Maça bağlanılamadı. Davet süresi dolmuş olabilir.</p>}
-        <div className="grid grid-cols-2 gap-2">
-          <GameButton tone="ghost" onPress={onDecline} disabled={busy}>
-            Hayır
-          </GameButton>
-          <GameButton tone="green" onPress={onAccept} disabled={busy}>
-            {busy ? "Bağlanıyor…" : "Katıl"}
-          </GameButton>
-        </div>
+        {inviteCompatible(invite) ? (
+          <div className="grid grid-cols-2 gap-2">
+            <GameButton tone="ghost" onPress={onDecline} disabled={busy}>
+              Hayır
+            </GameButton>
+            <GameButton tone="green" onPress={onAccept} disabled={busy}>
+              {busy ? "Bağlanıyor…" : "Katıl"}
+            </GameButton>
+          </div>
+        ) : (
+          <>
+            <p className="text-base font-semibold text-kehribar">Sürümleriniz farklı. Canlı maç için ikinizde de uygulamanın son sürümü olmalı.</p>
+            <GameButton tone="ghost" onPress={onDecline}>
+              Tamam
+            </GameButton>
+          </>
+        )}
       </motion.div>
     </div>
   );

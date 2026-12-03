@@ -39,21 +39,65 @@ export type SoloMode = {
   live?: { connected: boolean; host: boolean };
 };
 
-/**
- * Canlı maçta iki telefonun aynı sırayı görmesi için her cevap, sorunun açılışından cevap süresi artı bu
- * kadar sonra uygulanır: rakibin daha erken verdiği cevap bu sürede yetişir. Soru süresi de bu kadar uzar.
- */
-export const LIVE_GRACE_MS = 1200;
 /** Canlı maç sürüyor mu (bağlantı kopmadı). */
 export const isLive = (solo: SoloMode | undefined) => Boolean(solo?.live?.connected);
-/** Soru süresinin bitişine eklenecek pay: canlı maçta geç uygulanan cevaplar süre dolmadan işlensin. */
-export const liveLag = (solo: SoloMode | undefined) => (isLive(solo) ? LIVE_GRACE_MS + 150 : 0);
+
+/**
+ * Canlı maçta bir sorunun durumu. İki telefonun saati ve sorunun açıldığı an aynı değildir; bu yüzden
+ * "kim önce bildi" kararı varış sırasına değil, cevap sürelerine (`t`, sorunun o telefonda açılışından
+ * cevaba kadar geçen süre) bakılarak verilir ve bir cevap ancak ötekinin daha hızlı bir cevabı
+ * olamayacağı kesinleşince uygulanır:
+ *
+ * - Rakibin cevabı biliniyorsa süresi kısa olan önce uygulanır (eşitlikte maçı kuran).
+ * - Rakip "cevap vermedim" (`pas`) ya da "senin süreni cevapsız geçtim" (`onay`) dediyse oyuncunun cevabı uygulanır.
+ * - Oyuncu cevap vermediyse rakibin cevabı, oyuncunun kendi süresi o cevabın süresini geçince uygulanır
+ *   ve rakibe `onay` gider.
+ */
+export type LiveQuestion = {
+  /** Oyuncunun cevabının süresi; cevap vermediyse `null`. */
+  mine: number | null;
+  /** Oyuncu süreyi cevapsız bitirdi. */
+  minePass: boolean;
+  mineApplied: boolean;
+  rival: number | null;
+  rivalPass: boolean;
+  /** Rakip, oyuncunun cevap süresini cevapsız geçtiğini bildirdi. */
+  rivalAck: boolean;
+  rivalApplied: boolean;
+  host: boolean;
+  /** Sorunun bu telefonda açılışından beri geçen süre. */
+  elapsed: number;
+};
+
+/** Sıradaki adım: oyuncunun cevabını uygula, rakibinkini uygula, süreyi bitir ya da bekle (`null`). */
+export function liveStep(q: LiveQuestion): "mine" | "rival" | "timeout" | null {
+  if (q.mine !== null && !q.mineApplied) {
+    if (q.rival !== null) {
+      const mineFirst = q.mine < q.rival || (q.mine === q.rival && q.host);
+      return mineFirst || q.rivalApplied ? "mine" : "rival";
+    }
+    return q.rivalPass || q.rivalAck ? "mine" : null;
+  }
+  if (q.rival !== null && !q.rivalApplied) return q.mine !== null || q.minePass || q.elapsed >= q.rival ? "rival" : null;
+  const mineDone = q.minePass || q.mine !== null;
+  const rivalDone = q.rivalPass || q.rival !== null;
+  return mineDone && rivalDone ? "timeout" : null;
+}
+
+/** Yalnızca canlı maçın eşgüdümü için gönderilen hamleler; maç kaydına yazılmaz. */
+export const isSyncMove = (key: string) => /^(pas|onay|gec):/.test(key);
 
 export const BOT_SIDE = 1 as const;
 
+/**
+ * Hamle değerlerinin duyarlılığı. Atışı yapan telefon da değeri bu duyarlılıkla kullanmalıdır; yoksa rakibe
+ * giden yuvarlanmış değer sınırdaki bir atışta başka sonuç verebilir.
+ */
+export const moveValue = (n: number) => Math.round(n * 1000) / 1000;
+
 /** Oyuncunun bir hamlesini kaydeder: `t`, bağlı olduğu andan geçen süredir. */
 export function recordMove(solo: SoloMode | undefined, key: string, t: number, v: readonly number[] = []) {
-  solo?.record?.(key, { t: Math.max(0, Math.round(t)), v: v.map((n) => Math.round(n * 1000) / 1000) });
+  solo?.record?.(key, { t: Math.max(0, Math.round(t)), v: v.map(moveValue) });
 }
 
 /** Gerçek rakibin bu anahtardaki hamlesi; bilgisayar rakipte ya da kayıtta yoksa `undefined`. */
@@ -122,6 +166,10 @@ export function useSolo(
     questionKey: string;
     question: PlayableQuestion | undefined;
     answer: (option: number) => void;
+    /** Soru süresinin bittiği an (oyun durumundan); canlı maçta cevapsız geçen süre buradan ölçülür. */
+    deadline?: number | null;
+    /** Canlı maçta süre iki tarafta da dolunca (ya da cevaplar tükenince) çağrılır. */
+    timeout?: () => void;
   },
 ) {
   const live = useRef(o);
@@ -147,44 +195,149 @@ export function useSolo(
   const move = rivalMove(solo, `cevap:${o.questionKey}`);
   const canned = solo && o.question ? (move ? { delay: move.t, option: tracedOption(move, o.question) } : botAnswerPlan(o.seed, o.questionKey, solo.bot.skill, o.question)) : null;
   const onLine = isLive(solo);
-  // Canlı maçta rakibin cevabı geldiyse, açılıştan cevap süresi artı pay kadar sonra uygulanır; gelmediyse beklenir.
-  const liveAt = onLine && move && o.openedAt != null ? o.openedAt + move.t + LIVE_GRACE_MS : null;
-  useBotAction(Boolean(solo) && o.asking && (onLine ? liveAt !== null : canned !== null), `${o.questionKey}${onLine ? ":canli" : ""}`, onLine ? { at: liveAt ?? 0 } : { delay: canned?.delay ?? 0 }, () => canned && live.current.answer(canned.option));
+  // Bilgisayar ya da kayıtlı rakip: cevabı kendi gecikmesiyle gelir. Canlı maçta sıra aşağıda belirlenir.
+  useBotAction(Boolean(solo) && !onLine && o.asking && canned !== null, o.questionKey, { delay: canned?.delay ?? 0 }, () => canned && live.current.answer(canned.option));
 
-  // Canlı maçta oyuncunun cevabı da aynı payla uygulanır; o ana kadar seçtiği şık bekler.
+  // Canlı maç: bu sorudaki cevapların durumu (bkz. `liveStep`).
   const [pending, setPending] = useState<{ key: string; option: number } | null>(null);
-  const timer = useRef<number | null>(null);
+  const lq = useRef({ key: "", mine: null as number | null, apply: null as (() => void) | null, mineApplied: false, rivalApplied: false, pass: false, ack: false, timedOut: false });
+  /** Bu sorunun durumu; soru değiştiyse sıfırlanır. */
+  const liveQ = (key: string) => {
+    if (lq.current.key !== key) lq.current = { key, mine: null, apply: null, mineApplied: false, rivalApplied: false, pass: false, ack: false, timedOut: false };
+    return lq.current;
+  };
+  const rivalPass = rivalMove(solo, `pas:${o.questionKey}`) !== undefined;
+  const rivalAck = rivalMove(solo, `onay:${o.questionKey}`) !== undefined;
+  const wake = useRef<number | null>(null);
+  const pump = () => {
+    if (wake.current !== null) window.clearTimeout(wake.current);
+    wake.current = null;
+    const now = live.current;
+    if (!solo) return;
+    const L = liveQ(now.questionKey);
+    if (!isLive(solo)) {
+      // Bağlantı koptu: bekleyen cevap hemen uygulanır, maç bilgisayarla sürer.
+      if (L.mine !== null && !L.mineApplied) {
+        L.mineApplied = true;
+        L.apply?.();
+        setPending(null);
+      }
+      return;
+    }
+    if (now.openedAt == null) return;
+    const rival = rivalMove(solo, `cevap:${L.key}`);
+    const limit = now.deadline != null ? now.deadline - now.openedAt : Infinity;
+    for (let i = 0; i < 4; i++) {
+      const elapsed = Date.now() - now.openedAt;
+      if (L.mine === null && !L.pass && elapsed >= limit) {
+        L.pass = true;
+        recordMove(solo, `pas:${L.key}`, limit);
+      }
+      const step = liveStep({
+        mine: L.mine,
+        minePass: L.pass,
+        mineApplied: L.mineApplied,
+        rival: rival ? rival.t : null,
+        rivalPass: rivalMove(solo, `pas:${L.key}`) !== undefined,
+        rivalAck: rivalMove(solo, `onay:${L.key}`) !== undefined,
+        rivalApplied: L.rivalApplied,
+        host: Boolean(solo.live?.host),
+        elapsed,
+      });
+      if (step === "mine") {
+        L.mineApplied = true;
+        L.apply?.();
+        setPending(null);
+      } else if (step === "rival" && rival) {
+        L.rivalApplied = true;
+        if (L.mine === null && !L.ack) {
+          L.ack = true;
+          recordMove(solo, `onay:${L.key}`, rival.t);
+        }
+        if (now.question) now.answer(tracedOption(rival, now.question));
+      } else {
+        if (step === "timeout" && !L.timedOut) {
+          L.timedOut = true;
+          now.timeout?.();
+        }
+        break;
+      }
+    }
+    // Beklenen an: rakibin cevap süresinin ya da soru süresinin bu telefonda dolması.
+    const waits: number[] = [];
+    if (rival && !L.rivalApplied && L.mine === null) waits.push(now.openedAt + rival.t);
+    if (L.mine === null && !L.pass && Number.isFinite(limit)) waits.push(now.openedAt + limit);
+    if (waits.length) wake.current = window.setTimeout(() => pumpRef.current(), Math.max(0, Math.min(...waits) - Date.now()) + 5);
+  };
+  const pumpRef = useRef(pump);
+  useEffect(() => {
+    pumpRef.current = pump;
+  });
+  useEffect(() => {
+    pumpRef.current();
+  }, [onLine, o.questionKey, o.openedAt, o.deadline, move, rivalPass, rivalAck]);
   useEffect(
     () => () => {
-      if (timer.current !== null) window.clearTimeout(timer.current);
-      timer.current = null;
+      if (wake.current !== null) window.clearTimeout(wake.current);
+      wake.current = null;
     },
-    [o.questionKey],
+    [],
   );
+  /** Cevabı kaydeder (canlı maçta rakibe yollar); sorunun açılışından cevaba geçen süreyi döndürür. */
   const recordAnswer = (option: number) => {
     const q = live.current.question;
-    const at = openAt() ?? Date.now();
-    const t = Date.now() - at;
+    const t = Math.max(0, Math.round(Date.now() - (openAt() ?? Date.now())));
     if (q) recordMove(solo, `cevap:${live.current.questionKey}`, t, [option === q.correctIndex ? 1 : 0, option]);
-    return at + t;
+    return t;
   };
   return {
     /** Oyuncunun bu soruya verdiği cevabı kaydeder (cevabı oyun kendisi uygular). */
     answered: (option: number) => void recordAnswer(option),
-    /** Oyuncunun cevabı: kaydedilir ve uygulanır; canlı maçta pay kadar bekledikten sonra. */
+    /** Oyuncunun cevabı: kaydedilir ve uygulanır; canlı maçta sırası kesinleşince. */
     answer: (option: number, apply: () => void) => {
-      if (pending?.key === o.questionKey) return;
-      const answeredAt = recordAnswer(option);
+      const L = liveQ(o.questionKey);
+      if (L.mine !== null || L.pass) return;
+      const t = recordAnswer(option);
       if (!isLive(solo)) return apply();
-      const key = o.questionKey;
-      setPending({ key, option });
-      timer.current = window.setTimeout(() => {
-        timer.current = null;
-        apply();
-        setPending(null);
-      }, Math.max(0, answeredAt + LIVE_GRACE_MS - Date.now()));
+      L.mine = t;
+      L.apply = apply;
+      setPending({ key: o.questionKey, option });
+      pumpRef.current();
     },
     /** Canlı maçta gönderilmiş, henüz uygulanmamış cevap. */
     pending: pending?.key === o.questionKey ? pending.option : null,
+  };
+}
+
+/**
+ * Sıradaki soruya geçiş. Canlı maçta iki oyuncu da "geç" deyince (ya da ikisinin de bekleme süresi dolunca)
+ * geçilir; böylece soru iki telefonda aynı anda açılır, kimse soruyu ötekinden önce görmez. Bağlantı
+ * koparsa beklenmez.
+ */
+export function useLiveNext(solo: SoloMode | undefined, key: string, next: () => void) {
+  const [sent, setSent] = useState<string | null>(null);
+  const onLine = isLive(solo);
+  const rival = rivalMove(solo, `gec:${key}`) !== undefined;
+  const fired = useRef<string | null>(null);
+  const nextRef = useRef(next);
+  useEffect(() => {
+    nextRef.current = next;
+  });
+  useEffect(() => {
+    if (sent !== key || fired.current === key) return;
+    if (!onLine || rival) {
+      fired.current = key;
+      nextRef.current();
+    }
+  }, [sent, key, onLine, rival]);
+  return {
+    go: () => {
+      if (!isLive(solo)) return next();
+      if (sent === key) return;
+      recordMove(solo, `gec:${key}`, 0);
+      setSent(key);
+    },
+    /** Oyuncu geçmek istedi, rakip bekleniyor. */
+    waiting: onLine && sent === key,
   };
 }

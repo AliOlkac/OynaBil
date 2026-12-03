@@ -22,7 +22,7 @@ import { sfx } from "@/lib/sound";
 import { yediBolge } from "../registry";
 import { optionOrder } from "../shared/duel";
 import { useCoach } from "../shared/coach";
-import { BOT_SIDE, botRng, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, botRng, isLive, recordMove, rivalMove, useBotAction, useLiveNext, useSolo } from "../shared/solo";
 import { TEAM_STYLES } from "../teams";
 import type { GameProps, Team } from "../types";
 import {
@@ -90,10 +90,13 @@ export default function YediBolge({ config, deck, onRestart, solo }: GameProps) 
     questionKey: String(s.asked),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
+    deadline: s.phase === "question" ? s.deadline : null,
+    // Canlı maçta süre iki tarafta da dolunca biter; rakibin süresi bu telefondakinden önce dolmuş olabilir.
+    timeout: () => dispatch({ type: "timeout", now: Math.max(clock(), s.deadline ?? 0) }),
   });
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+    if (s.phase === "question" && s.deadline !== null && !isLive(solo) && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
   }, [s.phase, s.deadline, now, dispatch, solo]);
 
   // Rakibin hamlesi: gerçek rakipte kendi seçtiği bölge (bu haritada geçerliyse), yoksa bilgisayarın seçimi.
@@ -189,6 +192,8 @@ export default function YediBolge({ config, deck, onRestart, solo }: GameProps) 
   }, [s.phase]);
 
   const next = useCallback(() => dispatch({ type: "next", now: clock() }), [dispatch]);
+  // Canlı maçta sıradaki soruya iki oyuncu da geçmek isteyince geçilir: soru iki telefonda birlikte açılır.
+  const advance = useLiveNext(solo, String(s.asked), next);
 
   if (s.phase === "ready") {
     if (solo) return null;
@@ -312,7 +317,7 @@ export default function YediBolge({ config, deck, onRestart, solo }: GameProps) 
                   </p>
                   <p className="min-w-0 flex-1 basis-72 text-lg leading-snug text-cream-dim">{q.explanation}</p>
                   <ReportButton onClick={() => setReporting(true)} />
-                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={next} label={s.asked >= settings.questions ? "Sonuç" : "Sıradaki soru"} />
+                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} label={s.asked >= settings.questions ? "Sonuç" : "Sıradaki soru"} />
                 </div>
               )}
             </motion.div>
@@ -343,7 +348,7 @@ export default function YediBolge({ config, deck, onRestart, solo }: GameProps) 
               {s.phase === "march" && (
                 <>
                   <ReportButton onClick={() => setReporting(true)} />
-                  <AutoAdvance key={`move-${s.moves.length}`} duration={AFTER_MOVE_MS} onDone={next} label={s.asked >= settings.questions ? "Sonuç" : "Sıradaki soru"} />
+                  <AutoAdvance key={`move-${s.moves.length}`} duration={AFTER_MOVE_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} label={s.asked >= settings.questions ? "Sonuç" : "Sıradaki soru"} />
                 </>
               )}
               {s.phase === "finished" && finaleDone && (

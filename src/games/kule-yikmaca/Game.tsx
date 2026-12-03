@@ -1,7 +1,7 @@
 "use client";
 
 import { Coach, useCoach } from "../shared/coach";
-import { BOT_SIDE, isLive, liveLag, recordMove, rivalMove, useBotAction, useSolo } from "../shared/solo";
+import { BOT_SIDE, isLive, moveValue, recordMove, rivalMove, useBotAction, useLiveNext, useSolo } from "../shared/solo";
 import { botShot } from "./bot";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Check, Flag, Flame, Hand, Pause, Play, X } from "lucide-react";
@@ -38,7 +38,7 @@ import {
   siegeReducer,
   totalQuestions,
   TOWER_HP,
-  windFor,
+  windOf,
   ZONE_LABEL,
   type SiegeAction,
   type SiegeSettings,
@@ -98,7 +98,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   const pulling = !botTurn && aiming;
   const lastShot = s.shots[s.shots.length - 1];
   const impactShown = impacted >= s.shots.length;
-  const wind = windFor(s.seed, roundOf(s));
+  const wind = windOf(s);
   const ammo = ammoFor(q);
 
   const shownHp = [...s.hp] as [number, number];
@@ -109,7 +109,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   }
 
   useEffect(() => {
-    if (s.phase === "question" && s.deadline !== null && now >= s.deadline + liveLag(solo)) dispatch({ type: "timeout", now: clock() });
+    if (s.phase === "question" && s.deadline !== null && !isLive(solo) && now >= s.deadline) dispatch({ type: "timeout", now: clock() });
   }, [s.phase, s.deadline, now, dispatch, solo]);
 
   // Cevap sesleri
@@ -140,6 +140,9 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
     questionKey: String(roundOf(s)),
     question: q,
     answer: (option) => dispatch({ type: "answer", side: BOT_SIDE, option, now: clock() }),
+    deadline: s.phase === "question" ? s.deadline : null,
+    // Canlı maçta süre iki tarafta da dolunca biter; rakibin süresi bu telefondakinden önce dolmuş olabilir.
+    timeout: () => dispatch({ type: "timeout", now: Math.max(clock(), s.deadline ?? 0) }),
   });
   // Dev sapan çekilir: `pull` çekiş sürerken açı ve gücü taşır; sahne yolun başını çizer.
   const [pull, setPull] = useState<Launch | null>(null);
@@ -167,8 +170,10 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
   });
 
   const fire = useCallback(
-    (launch: Launch) => {
+    (raw: Launch) => {
       if (!pulling || s.aimStart === null) return;
+      // Rakibe giden değerle aynı duyarlılık: iki telefon aynı atışı görür.
+      const launch: Launch = { angle: moveValue(raw.angle), power: moveValue(raw.power) };
       // Kilit açılmadan bırakılan sapan, kilidin açıldığı anda atmış sayılır.
       const now = Math.max(clock(), s.aimStart + AIM_LOCK_MS);
       coach.done();
@@ -200,6 +205,8 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
     sfx.tap();
     dispatch({ type: "next", now: clock() });
   }, [dispatch]);
+  // Canlı maçta sıradaki soruya iki oyuncu da geçmek isteyince geçilir: soru iki telefonda birlikte açılır.
+  const advance = useLiveNext(solo, String(roundOf(s)), next);
 
   // Klavye: boşluk/Enter ateş ya da hemen sonraki soru, P duraklat.
   useEffect(() => {
@@ -215,7 +222,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
           }
         } else if ((s.phase === "shot" && impactShown) || s.phase === "reveal") {
           e.preventDefault();
-          next();
+          advance.go();
         }
       } else if (armed && key.startsWith("arrow")) {
         // Klavyeyle nişan: yukarı/aşağı açı, sol/sağ güç; boşluk ateşler.
@@ -447,7 +454,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                   <Button variant="quiet" size="lg" className="!px-4" icon={<Flag className="size-5" />} onClick={() => setReporting(true)} aria-label="Bu soruda hata bildir">
                     <span className="hidden xl:inline">Hata bildir</span>
                   </Button>
-                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={next} label={s.asked >= totalQuestions(s) ? "Sonuç" : "Sıradaki soru"} />
+                  <AutoAdvance key={`miss-${s.asked}`} duration={AFTER_MISS_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} label={s.asked >= totalQuestions(s) ? "Sonuç" : "Sıradaki soru"} />
                 </div>
               )}
             </motion.div>
@@ -515,7 +522,7 @@ export default function KuleYikmaca({ config, deck, onRestart, solo }: GameProps
                       <Button variant="quiet" size="lg" className="!px-4" icon={<Flag className="size-5" />} onClick={() => setReporting(true)} aria-label="Bu soruda hata bildir">
                         <span className="hidden xl:inline">Hata bildir</span>
                       </Button>
-                      <AutoAdvance key={`shot-${s.shots.length}`} duration={AFTER_SHOT_MS} onDone={next} label={s.asked >= totalQuestions(s) ? "Sonuç" : "Sıradaki soru"} />
+                      <AutoAdvance key={`shot-${s.shots.length}`} duration={AFTER_SHOT_MS} onDone={advance.go} live={isLive(solo)} waiting={advance.waiting} label={s.asked >= totalQuestions(s) ? "Sonuç" : "Sıradaki soru"} />
                     </>
                   )}
                   {s.phase === "finished" && finaleDone && (

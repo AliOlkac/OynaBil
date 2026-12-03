@@ -8,7 +8,21 @@ import { useNow } from "@/lib/hooks";
  * Devam düğmesinin yerine geçen otomatik geçiş: süre dolunca `onDone` bir kez çağrılır.
  * Öğretmen konuyu anlatmak isterse "Bekle" ile durdurur, "Geç" ile hemen geçer.
  */
-export function AutoAdvance({ duration, onDone, label = "Sıradaki soru" }: { duration: number; onDone: () => void; label?: string }) {
+export function AutoAdvance({
+  duration,
+  onDone,
+  label = "Sıradaki soru",
+  live = false,
+  waiting = false,
+}: {
+  duration: number;
+  onDone: () => void;
+  label?: string;
+  /** Canlı maç: bekletme düğmesi yoktur (rakip bekler). */
+  live?: boolean;
+  /** Canlı maç: oyuncu geçmek istedi, rakibin de geçmesi bekleniyor. */
+  waiting?: boolean;
+}) {
   const [startedAt, setStartedAt] = useState(() => Date.now());
   const [spent, setSpent] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -42,6 +56,14 @@ export function AutoAdvance({ duration, onDone, label = "Sıradaki soru" }: { du
     }
   };
 
+  if (waiting)
+    return (
+      <p className="flex shrink-0 items-center gap-2 rounded-lg bg-ink-800 px-4 py-3 text-base font-bold text-ink-300" role="status">
+        <span className="size-2.5 animate-pulse rounded-full bg-kehribar motion-reduce:animate-none" aria-hidden />
+        Rakip bekleniyor…
+      </p>
+    );
+
   return (
     <div className="flex shrink-0 items-center gap-2">
       <div className="hidden w-40 flex-col gap-1 sm:flex">
@@ -52,15 +74,17 @@ export function AutoAdvance({ duration, onDone, label = "Sıradaki soru" }: { du
           <div className="h-full origin-left rounded-full bg-kehribar transition-transform duration-100 ease-linear" style={{ transform: `scaleX(${left / duration})` }} />
         </div>
       </div>
-      <button
-        type="button"
-        onClick={toggle}
-        className="grid size-12 place-items-center rounded-lg bg-ink-800 text-cream hover:bg-ink-700"
-        aria-label={paused ? "Devam et" : "Bekle"}
-        title={paused ? "Devam et" : "Bekle: konuyu anlatın"}
-      >
-        {paused ? <Play className="size-6 fill-current" /> : <Pause className="size-6 fill-current" />}
-      </button>
+      {!live && (
+        <button
+          type="button"
+          onClick={toggle}
+          className="grid size-12 place-items-center rounded-lg bg-ink-800 text-cream hover:bg-ink-700"
+          aria-label={paused ? "Devam et" : "Bekle"}
+          title={paused ? "Devam et" : "Bekle: konuyu anlatın"}
+        >
+          {paused ? <Play className="size-6 fill-current" /> : <Pause className="size-6 fill-current" />}
+        </button>
+      )}
       <button
         type="button"
         onClick={() => {
