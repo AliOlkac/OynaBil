@@ -2014,7 +2014,7 @@
     "unit": "mat-4-6",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Sütun grafiğinde dikey eksen 0'dan başlayıp 20'şer artıyor. 140'ı gösteren sütun kaçıncı çizgiye kadar çizilir?",
+    "prompt": "Sütun grafiğinde dikey eksen 0'dan başlayıp 20'şer artıyor. 140'ı gösteren sütun, 0'dan sonraki kaçıncı çizgiye kadar çizilir?",
     "choices": [
       "14",
       "6",

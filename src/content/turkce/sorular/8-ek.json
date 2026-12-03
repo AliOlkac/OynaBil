@@ -214,7 +214,7 @@
     "unit": "tr-8-1",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "“Bu ödülü kazanmamda emeği geçen herkese minnettarım.” cümlesinde hangi duygu vardır?",
+    "prompt": "“Bu ödülü kazanmamda emeği geçen herkese ne kadar teşekkür etsem azdır.” cümlesinde hangi duygu vardır?",
     "choices": [
       "Öfke",
       "Kıskançlık",
@@ -1341,13 +1341,13 @@
     "difficulty": 2,
     "prompt": "Yanlış yazılmış sözcük hangisidir?",
     "choices": [
-      "mönü",
+      "şöför",
       "kuaför",
       "eşarp",
       "şemsiye"
     ],
     "answer": 0,
-    "explanation": "Doğru yazım “menü”dür."
+    "explanation": "Sözcüğün doğru yazımı “şoför”dür; öteki sözcükler doğru yazılmıştır."
   },
   {
     "id": "tr-8-4-e14",
@@ -2719,7 +2719,7 @@
     "unit": "tr-8-7",
     "type": "multiple-choice",
     "difficulty": 3,
-    "prompt": "“Kardeşim hem çalışkan hem de derslerine çok çalışıyor.” cümlesindeki anlatım bozukluğunun nedeni nedir?",
+    "prompt": "“Kardeşim çok çalışkan ve derslerini hiç aksatmazdı.” cümlesindeki anlatım bozukluğunun nedeni nedir?",
     "choices": [
       "Nesne eksikliği",
       "Gereksiz sözcük",
@@ -2727,7 +2727,7 @@
       "Ek fiil eksikliği"
     ],
     "answer": 3,
-    "explanation": "“Çalışkan” isim soylu olduğu için ek fiil almalıdır: Kardeşim hem çalışkandır hem de…"
+    "explanation": "“Çalışkan” sözcüğü ek fiil almadığı için “aksatmazdı” yüklemine bağlanamaz. Doğrusu: “Kardeşim çok çalışkandı ve derslerini hiç aksatmazdı.”"
   },
   {
     "id": "tr-8-7-e25",

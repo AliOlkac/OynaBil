@@ -1579,7 +1579,7 @@
     "unit": "mat-8-4",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Daire grafiğinde iki dilimin merkez açıları 72° ve 108°'dir. Bu dilimlerin gösterdiği veri sayılarının oranı kaçtır?",
+    "prompt": "Daire grafiğinde iki dilimin merkez açıları 72° ve 108°'dir. 72°'lik dilimin gösterdiği veri sayısının 108°'lik dilimin gösterdiği veri sayısına oranı kaçtır?",
     "choices": [
       "2/3",
       "3/2",

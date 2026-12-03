@@ -2122,12 +2122,12 @@
     "prompt": "Hangi sözcük yanlış yazılmıştır?",
     "choices": [
       "aşure",
-      "ahçı",
+      "kirbit",
       "kaşık",
       "mutfak"
     ],
     "answer": 1,
-    "explanation": "Doğru yazım “aşçı”dır."
+    "explanation": "Sözcüğün doğru yazımı “kibrit”tir; öteki sözcükler doğru yazılmıştır."
   },
   {
     "id": "tr-7-5-e23",

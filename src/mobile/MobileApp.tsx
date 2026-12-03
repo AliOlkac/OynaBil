@@ -13,6 +13,7 @@ import { SUBJECTS } from "@/content";
 import { buildDeckIds, deckFromIds, toPlayable, type PlayableQuestion } from "@/core/deck";
 import type { Grade, Question } from "@/core/model";
 import { createRng, randomSeed, shuffle } from "@/core/random";
+import { clock } from "@/lib/hooks";
 import { findUnit, getSubject, loadPool, unitsFor, useGradePool } from "@/core/repository";
 import { getGame } from "@/games/registry";
 import { GAME_SCREENS } from "@/games/screens";
@@ -34,6 +35,7 @@ import { CHEST_WINS, getItem, playedToday, shownStreak } from "./rewards";
 import { FriendsTab, OnlineBoard, OnlineSettings } from "./online";
 import { botSkill, GUARD_MATCHES, rankName, SAFE_BELOW, stepMmr, tierOf, TIERS, TOP_STEP, type Rank } from "./league";
 import { GameButton, LeagueShield, LpBar, Panel, Sheet, tap, Toggle } from "./parts";
+import { addMisses, dropReviews, dueCount, dueReviews, gradeReview, nextDue, reviewStore } from "./review";
 import {
   addStats,
   BOT_NAMES,
@@ -98,7 +100,7 @@ type Flow =
   | { kind: "search" }
   | { kind: "match" }
   | { kind: "result"; outcome: MatchOutcome; before: Rank; result: SoloResult; gameId: string; rival: TeamColor; /** Canlı maçın rakibi (rövanş için). */ friend?: LiveFriend }
-  | { kind: "practice"; unit: string }
+  | { kind: "practice"; /** `null`: yanlışların tekrarı (her dersten). */ unit: string | null }
   | { kind: "live-host"; friend: LiveFriend; /** Rövanş: bu oyunla davet hemen gider. */ auto?: LiveGameId };
 
 type LiveFriend = Pick<FriendRow, "friend_id" | "nickname" | "color">;
@@ -263,6 +265,10 @@ export function MobileApp() {
     return () => window.clearTimeout(id);
   }, [p.ready, p.online, p.name, p.grade, p.color]);
   const [tab, setTab] = useState<Tab>("ana");
+  // Tekrarı gelen yanlışlar: Çalış sekmesinde nokta olarak görünür.
+  const reviews = reviewStore.use();
+  const [bootAt] = useState(() => Date.now());
+  const reviewDue = dueCount(reviews, bootAt);
   const [flow, setFlow] = useState<Flow>(() => (getProfile().active ? { kind: "match" } : { kind: "tabs" }));
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
@@ -420,6 +426,9 @@ export function MobileApp() {
           const done = recordMatch(before, { sessionId: config.sessionId, gameId: config.gameId, subjectId: config.subjectId, opponent, online: Boolean(active.online), ...result }, Date.now());
           if (!done) return setFlow({ kind: "tabs" });
           profileStore.set(done.profile);
+          // Yanlış yapılan sorular ertesi gün Çalış bölümüne geri gelir.
+          const misses = result.log.filter((l) => l.teamId === PLAYER_ID && !l.correct).map((l) => ({ id: l.questionId, unit: l.unit }));
+          reviewStore.update((r) => addMisses(r, misses, Date.now()));
           if (before.online) void publishMatch(before, done.profile, active, result, done.outcome.record.outcome);
           setFlow({ kind: "result", outcome: done.outcome, before: before.rank, result, gameId: config.gameId, rival: config.teams[1].color, friend: active.live?.friend });
         }}
@@ -469,7 +478,7 @@ export function MobileApp() {
     return (
       <>
         {inviteCard}
-        <Practice unit={flow.unit} grade={p.grade} onClose={() => setFlow({ kind: "tabs" })} />
+        {flow.unit === null ? <ReviewPractice onClose={() => setFlow({ kind: "tabs" })} /> : <UnitPractice unit={flow.unit} grade={p.grade} onClose={() => setFlow({ kind: "tabs" })} />}
       </>
     );
   if (flow.kind === "live-host")
@@ -503,7 +512,7 @@ export function MobileApp() {
         <motion.div key={tab} className="min-h-full" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, ease }}>
           {tab === "ana" && <Lobby p={p} busy={busy} notice={notice} onPlay={() => void play()} />}
           {tab === "lig" && <LeagueTab p={p} />}
-          {tab === "calis" && <StudyTab p={p} onStudy={(unit) => setFlow({ kind: "practice", unit })} />}
+          {tab === "calis" && <StudyTab p={p} onStudy={(unit) => setFlow({ kind: "practice", unit })} onReview={() => setFlow({ kind: "practice", unit: null })} />}
           {tab === "profil" && <ProfileTab p={p} />}
           {tab === "arkadas" && <FriendsTab p={p} busy={busy} notice={notice} onLive={(friend) => setFlow({ kind: "live-host", friend })} />}
         </motion.div>
@@ -531,7 +540,10 @@ export function MobileApp() {
             }}
             className={`flex flex-col items-center gap-0.5 rounded-xl py-1.5 text-sm font-bold ${tab === id ? "text-kehribar" : "text-ink-400"}`}
           >
-            <Icon className="size-6" strokeWidth={tab === id ? 2.8 : 2} />
+            <span className="relative">
+              <Icon className="size-6" strokeWidth={tab === id ? 2.8 : 2} />
+              {id === "calis" && reviewDue > 0 && <span className="absolute -top-1 -right-1.5 size-3 rounded-full bg-kehribar outline-2 outline-ink-950" aria-label={`${reviewDue} yanlış tekrar bekliyor`} />}
+            </span>
             {label}
           </button>
         ))}
@@ -1181,6 +1193,7 @@ function MatchEnd({
         {missed.length > 0 && (
           <div className="flex flex-col gap-2">
             <p className="text-lg font-bold">Yanlışların ({missed.length})</p>
+            <p className="-mt-1 text-sm text-ink-300">Bu sorular yarın Çalış bölümünde yeniden karşına çıkacak.</p>
             {missed.map((q) => (
               <div key={q.id} className="rounded-2xl bg-ink-850 p-3.5">
                 <p className="text-base font-semibold">{q.prompt}</p>
@@ -1306,7 +1319,12 @@ function LeagueTab({ p }: { p: Profile }) {
   );
 }
 
-function StudyTab({ p, onStudy }: { p: Profile; onStudy: (unit: string) => void }) {
+function StudyTab({ p, onStudy, onReview }: { p: Profile; onStudy: (unit: string) => void; onReview: () => void }) {
+  const reviews = reviewStore.use();
+  const [now] = useState(() => Date.now());
+  const due = dueCount(reviews, now);
+  const waiting = Object.keys(reviews).length - due;
+  const next = nextDue(reviews, now);
   const weak = weakUnits(p.stats, 5).filter((w) => findUnit(w.unit));
   const subject = getSubject(p.subject) ?? subjectsFor(p.grade)[0];
   const units = subject ? unitsFor(subject, p.grade) : [];
@@ -1319,6 +1337,26 @@ function StudyTab({ p, onStudy }: { p: Profile; onStudy: (unit: string) => void 
           {PRACTICE_SIZE} soruluk bir çalışmada en az {PRACTICE_PASS} doğru yap, bir kalkan kazan. En fazla {MAX_SHIELDS} kalkan taşıyabilirsin.
         </p>
       </Panel>
+      {(due > 0 || waiting > 0) && (
+        <Panel className="flex flex-col gap-3">
+          <div className="flex items-center gap-3">
+            <RotateCcw className={`size-9 shrink-0 ${due > 0 ? "text-kehribar" : "text-ink-400"}`} />
+            <div className="min-w-0 flex-1">
+              <p className="text-lg leading-tight font-bold">{due > 0 ? `${due} yanlışın tekrar bekliyor` : "Yanlışların sırada"}</p>
+              <p className="text-sm text-ink-300">
+                {due > 0
+                  ? "Maçta yanlış yaptığın sorular. Üç kez doğru bilince listeden çıkar."
+                  : `${waiting} soru bekliyor; ilki ${next !== null && next - now < 36 * 60 * 60 * 1000 ? "yarın" : "birkaç gün sonra"} gelecek.`}
+              </p>
+            </div>
+          </div>
+          {due > 0 && (
+            <GameButton tone="green" className="w-full" onPress={onReview}>
+              Tekrar et
+            </GameButton>
+          )}
+        </Panel>
+      )}
       <h2 className="text-xl font-bold">Zayıf konuların</h2>
       {weak.length === 0 ? (
         <p className="text-base text-ink-300">Henüz zayıf konu görünmüyor. Birkaç maç oynayınca burada çıkar.</p>
@@ -1359,31 +1397,65 @@ function UnitRow({ unit, note, ratio, onStudy }: { unit: string; note: string; r
   );
 }
 
-function Practice({ unit, grade, onClose }: { unit: string; grade: Grade; onClose: () => void }) {
+function UnitPractice({ unit, grade, onClose }: { unit: string; grade: Grade; onClose: () => void }) {
   const info = findUnit(unit);
   const pool = useGradePool(info?.subject.id ?? "", info?.grade ?? grade);
   const [seed] = useState(randomSeed);
   const questions = useMemo<PlayableQuestion[] | null>(() => {
     if (!pool) return null;
     const own = pool.filter((q) => q.unit === unit && isChoice(q));
-    return shuffle(own, createRng(seed))
-      .slice(0, PRACTICE_SIZE)
-      .map((q) => toPlayable(q, seed));
+    // Bu ünitede tekrarı bekleyen yanlışlar önce gelir.
+    const waiting = reviewStore.get();
+    const mixed = shuffle(own, createRng(seed));
+    return [...mixed.filter((q) => q.id in waiting), ...mixed.filter((q) => !(q.id in waiting))].slice(0, PRACTICE_SIZE).map((q) => toPlayable(q, seed));
   }, [pool, unit, seed]);
+  if (!info || !questions) return <Frame className="items-center justify-center text-xl text-ink-300">Yükleniyor…</Frame>;
+  return <Practice title={info.title} questions={questions} onClose={onClose} />;
+}
+
+/** Yanlışların tekrarı: zamanı gelen sorular, hangi dersten olursa olsun. */
+function ReviewPractice({ onClose }: { onClose: () => void }) {
+  const [seed] = useState(randomSeed);
+  const [questions, setQuestions] = useState<PlayableQuestion[] | null>(null);
+  useEffect(() => {
+    let alive = true;
+    void (async () => {
+      const due = dueReviews(reviewStore.get(), Date.now());
+      const found: PlayableQuestion[] = [];
+      const gone: string[] = [];
+      for (const d of due) {
+        const u = findUnit(d.unit);
+        const q = u ? (await loadPool(u.subject.id, u.grade)).find((x) => x.id === d.id && isChoice(x)) : undefined;
+        if (q) found.push(toPlayable(q, seed));
+        else gone.push(d.id);
+      }
+      // Bankadan kalkan sorular listeden düşer.
+      if (gone.length) reviewStore.update((r) => dropReviews(r, gone));
+      if (alive) setQuestions(found);
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [seed]);
+  if (!questions) return <Frame className="items-center justify-center text-xl text-ink-300">Yükleniyor…</Frame>;
+  return <Practice title="Yanlışlarını tekrar et" questions={questions} review onClose={onClose} />;
+}
+
+function Practice({ title, questions, review = false, onClose }: { title: string; questions: PlayableQuestion[]; /** Yanlışların tekrarı: her sorunun kendi ünitesi görünür. */ review?: boolean; onClose: () => void }) {
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [answers, setAnswers] = useState<boolean[]>([]);
   const [reward, setReward] = useState<boolean | null>(null);
 
-  if (!info || !questions) return <Frame className="items-center justify-center text-xl text-ink-300">Yükleniyor…</Frame>;
   const q = questions[index];
   const right = answers.filter(Boolean).length;
 
   if (!q) {
     return (
       <Frame className="justify-center gap-5 px-6 text-center">
-        <p className="text-4xl font-bold">{questions.length === 0 ? "Bu ünitede soru yok" : `${right} / ${questions.length} doğru`}</p>
-        {reward !== null && (
+        <p className="text-4xl font-bold">{questions.length === 0 ? (review ? "Tekrar edilecek soru yok" : "Bu ünitede soru yok") : `${right} / ${questions.length} doğru`}</p>
+        {review && questions.length > 0 && <p className="text-lg text-ink-300">Doğru bildiklerin birkaç gün sonra bir kez daha gelecek; yanlışlar yarın yeniden karşına çıkar.</p>}
+        {reward !== null && (reward || !review) && (
           <motion.div className="flex flex-col items-center gap-2" initial={{ scale: 0.5, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={spring.celebrate}>
             <Shield className={`size-20 ${reward ? "fill-firuze text-firuze" : "text-ink-600"}`} />
             <p className="text-xl font-bold">{reward ? "Kalkan kazandın!" : right >= PRACTICE_PASS ? "Kalkan çantan dolu." : `Kalkan için ${PRACTICE_PASS} doğru gerek. Tekrar dene!`}</p>
@@ -1401,6 +1473,9 @@ function Practice({ unit, grade, onClose }: { unit: string; grade: Grade; onClos
     else sfx.wrong();
     setPicked(option);
     setAnswers((a) => [...a, ok]);
+    // Tekrarı bekleyen soru doğruysa aralığı açılır; yanlış yapılan soru yarın yeniden gelir.
+    const now = clock();
+    reviewStore.update((r) => (q.id in r ? gradeReview(r, q.id, ok, now) : ok ? r : addMisses(r, [{ id: q.id, unit: q.unit }], now)));
   };
   const next = () => {
     const last = index + 1 >= questions.length;
@@ -1410,7 +1485,7 @@ function Practice({ unit, grade, onClose }: { unit: string; grade: Grade; onClos
       updateProfile({
         stats: addStats(
           me.stats,
-          answers.map((correct) => ({ unit, correct })),
+          answers.map((correct, i) => ({ unit: questions[i].unit, correct })),
         ),
         shields: me.shields + (earned ? 1 : 0),
       });
@@ -1433,7 +1508,7 @@ function Practice({ unit, grade, onClose }: { unit: string; grade: Grade; onClos
         </p>
       </header>
       <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-4 py-4">
-        <p className="text-sm font-bold text-ink-400">{info.title}</p>
+        <p className="text-sm font-bold text-ink-400">{review ? (findUnit(q.unit)?.title ?? title) : title}</p>
         <h1 className={`leading-tight font-bold text-balance ${q.prompt.length > 90 ? "text-xl" : "text-2xl"}`}>{q.prompt}</h1>
         <div className="mt-1 flex flex-col gap-2.5">
           {q.options.map((text, i) => {

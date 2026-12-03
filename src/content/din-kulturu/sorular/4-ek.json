@@ -229,7 +229,7 @@
     "unit": "dkab-4-1",
     "type": "multiple-choice",
     "difficulty": 3,
-    "prompt": "Fâtiha Suresi hangi ayetle başlar?",
+    "prompt": "Fâtiha Suresi, besmeleden sonra hangi ayetle devam eder?",
     "choices": [
       "Elhamdülillahi rabbil âlemin",
       "Kul hüvallahü ehad",
@@ -949,12 +949,12 @@
     "unit": "dkab-4-3",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Kur'an-ı Kerim'e göre anne babaya karşı hangi söz söylenmemelidir?",
+    "prompt": "Kur'an-ı Kerim'e göre anne babaya hangi söz bile söylenmemelidir?",
     "choices": [
       "Teşekkür ederim.",
       "Sizi seviyorum.",
       "Nasılsınız?",
-      "Öf bile demeyin."
+      "Öf"
     ],
     "answer": 3,
     "explanation": "İsrâ Suresi'nde anne babaya \"öf\" bile denmemesi, onlara güzel söz söylenmesi öğütlenir."

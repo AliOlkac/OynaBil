@@ -233,3 +233,15 @@ var") ilk aylarda özellikle izlenmeli. Yazarların işaret ettiği, program sı
 ## Yazım tercihleri
 - Peygamber adlarında Diyanet yazımı kullanıldı: Davud, Yakub, Şuayb, Eyyub.
 - Ek getirilirken ek, parantezden önce gelir: "Hz. Muhammed'in (sav)".
+
+### Ek soruların kör çözümü (0.11.0)
+
+7 234 ek sorunun hepsi, cevap anahtarı ve açıklama gizlenerek bağımsız olarak yeniden çözüldü.
+
+- Çözüm ile anahtar 7 102 soruda aynı çıktı. Ayrışan 132 sorunun hepsi tek tek okundu: hepsinde anahtar doğru,
+  çözen taraf yanılmıştı. **Cevap anahtarı hatası bulunmadı.**
+- Çözenlerin "belirsiz" ya da "bozuk" diye işaretlediği sorulardan 35'i düzeltildi: cevabı soru kökünde yazan sorular
+  yeniden yazıldı, iki şıkkı savunulabilen sorular netleştirildi (ör. "40 ile 60 arasında" → "40'tan büyük, 60'tan küçük"),
+  TDK'de iki biçimi de geçen sözcükler (ahçı, mönü, Nu.) değiştirildi, üç şıklı dört Fen sorusuna dördüncü şık eklendi.
+- Sınır: soruları yazan da çözen de yapay zekâdır; aynı yanlış bilgiyi paylaşıyor olabilirler. Program sınırındaki
+  konular için yukarıdaki öğretmen kontrolü önerisi geçerlidir.

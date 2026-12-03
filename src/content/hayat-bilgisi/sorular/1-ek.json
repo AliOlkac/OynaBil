@@ -2449,11 +2449,11 @@
     "unit": "hb-1-6",
     "type": "multiple-choice",
     "difficulty": 1,
-    "prompt": "Şarkı söyleyen sanatçıya ne denir?",
+    "prompt": "Hangi sanatçı sanatını sesiyle yapar?",
     "choices": [
       "Ressam",
       "Heykeltıraş",
-      "Aşçı",
+      "Fotoğrafçı",
       "Şarkıcı"
     ],
     "answer": 3,
@@ -2479,7 +2479,7 @@
     "unit": "hb-1-6",
     "type": "multiple-choice",
     "difficulty": 3,
-    "prompt": "Heykel yapan sanatçıya ne denir?",
+    "prompt": "Taşı ya da çamuru yontarak ona şekil veren sanatçıya ne denir?",
     "choices": [
       "Heykeltıraş",
       "Ressam",
@@ -2614,7 +2614,7 @@
     "unit": "hb-1-6",
     "type": "multiple-choice",
     "difficulty": 1,
-    "prompt": "Kuklayı kim oynatır?",
+    "prompt": "Perdenin arkasından ipli bebekleri oynatan sanatçıya ne denir?",
     "choices": [
       "Kuklacı",
       "Pilot",

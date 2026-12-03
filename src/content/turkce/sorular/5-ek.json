@@ -379,15 +379,15 @@
     "unit": "tr-5-2",
     "type": "multiple-choice",
     "difficulty": 1,
-    "prompt": "“Sabır acıdır, meyvesi tatlıdır.” atasözü hangi konuyla ilgilidir?",
+    "prompt": "“Ak akçe kara gün içindir.” atasözü hangi konuyla ilgilidir?",
     "choices": [
       "Sabır",
       "Tutumluluk",
       "Dostluk",
       "Dürüstlük"
     ],
-    "answer": 0,
-    "explanation": "Atasözü, sabretmenin zor olduğunu ama sonunda güzel sonuçlar verdiğini anlatır."
+    "answer": 1,
+    "explanation": "Atasözü, kazanılan paranın zor günler için biriktirilmesini öğütler; konusu tutumluluktur."
   },
   {
     "id": "tr-5-2-e06",
@@ -2901,7 +2901,7 @@
     "difficulty": 2,
     "prompt": "“Numara” sözcüğünün kısaltması hangisidir?",
     "choices": [
-      "Nu.",
+      "Num.",
       "No.",
       "Nmr.",
       "Nr."

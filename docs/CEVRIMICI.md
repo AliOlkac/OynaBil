@@ -25,7 +25,7 @@ Sonraki adım canlı maçtır: aynı hamle biçimi Supabase Realtime kanalından
 - Hamlelerin biçimi kayıtlı düelloyla aynıdır. İki telefonun aynı sonucu görmesi için her cevap, sorunun açılışından cevap süresi artı 1,2 saniye sonra uygulanır (`LIVE_GRACE_MS`): rakibin daha erken verdiği cevap bu sürede yetişir ve iki telefonda da önce o işlenir. Oyuncu bu sürede seçtiği şıkkı "gönderildi" olarak görür. Soru süresi de bu kadar uzar.
 - Penaltıda şutçu ve kaleci 5 saniyede gizlice seçer; süre dolunca seçmeyen taraf "seçmedim" bildirir, penaltı iki tarafın da durumu bilinince çekilir.
 - Yedi Bölge'de harita iki telefonda aynı olmalıdır: kuran batıda (Ege), katılan doğuda (Doğu Anadolu) başlar (`swap` ayarı); hamleler bölge numarasıyla gider.
-- Canlı maçta duraklatma yoktur. Kaybolan mesaj iki saniyede bir gelen nabızla yeniden gelir. 12 saniye ses gelmezse ya da rakip maçtan çıkarsa maç bilgisayarla sürer ve ekranda yazar.
+- Canlı maçta duraklatma yoktur. Kaybolan mesaj iki saniyede bir gelen nabızla yeniden gelir. 12 saniye ses gelmezse ya da rakip maçtan çıkarsa maç bilgisayarla sürer ve ekranda yazar. Gerçek sunucuda sınandı (0.11.0): rakip uygulamayı kapatınca maç bilgisayarla biter; 6 saniyelik kesintide iki telefon aynı sonucu görür; 20 saniyelik kesintide iki taraf da maçı bilgisayara karşı bitirir, sonuçlar ayrışabilir.
 
 ### Çevrimiçi işareti ve rövanş
 

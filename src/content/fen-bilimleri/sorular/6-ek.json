@@ -1954,7 +1954,7 @@
     "unit": "fen-6-5",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Kış sabahları havadaki su buharının doğrudan buz kristallerine dönüşmesiyle kırağı oluşur. Bu hâl değişimine ne denir?",
+    "prompt": "Kış sabahları havadaki su buharı, sıvı hâle geçmeden doğrudan buz kristallerine dönüşür. Bu hâl değişimine ne denir?",
     "choices": [
       "Süblimleşme",
       "Kırağılaşma",

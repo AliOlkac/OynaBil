@@ -484,7 +484,7 @@
     "unit": "sos-6-1",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "\"Bir fincan kahvenin kırk yıl hatırı vardır.\" sözü hangi kültürel ögemizle ilgilidir?",
+    "prompt": "\"Kırk yıl hatırı vardır\" sözüyle anılan ve misafire ikram edilen geleneksel içeceğimiz hangisidir?",
     "choices": [
       "Çay",
       "Türk kahvesi",

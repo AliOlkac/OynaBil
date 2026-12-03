@@ -848,7 +848,8 @@
     "choices": [
       "Hava küre",
       "Taş küre",
-      "Su küre"
+      "Su küre",
+      "Ateş küre"
     ],
     "answer": 0,
     "explanation": "Rüzgâr havanın hareketidir; bulutlar da havadaki su damlacıklarından oluşur. Bu olaylar Dünya'yı saran hava kürede gerçekleşir."
@@ -1207,7 +1208,8 @@
     "choices": [
       "Taş küre",
       "Su küre",
-      "Hava küre"
+      "Hava küre",
+      "Ateş küre"
     ],
     "answer": 0,
     "explanation": "Toprak, kayaçların ufalanmasıyla oluşur ve taş kürenin en üst kısmını örter."
@@ -1550,7 +1552,7 @@
     "prompt": "Kum, çakıl ve demir tozundan oluşan bir karışımı ayırmak için hangi iki yöntem birlikte kullanılabilir?",
     "choices": [
       "Yüzdürme ve süzme",
-      "Süzme ve yüzdürme",
+      "Buharlaştırma ve süzme",
       "Mıknatısla ayırma ve eleme",
       "Süzme ve elle ayıklama"
     ],
@@ -2136,7 +2138,8 @@
     "choices": [
       "Hem hızı hem yönü",
       "Yalnızca hızı",
-      "Yalnızca yönü"
+      "Yalnızca yönü",
+      "Ne hızı ne yönü"
     ],
     "answer": 0,
     "explanation": "Otobüs yavaşladığı için hızı, virajı döndüğü için de gittiği yön değişir."
@@ -2193,7 +2196,7 @@
     "difficulty": 2,
     "prompt": "Hangisi yön değiştirme hareketine örnektir?",
     "choices": [
-      "Beşiğin ileri geri gitmesi",
+      "Yokuş aşağı inen bisikletin hızlanması",
       "Durağa yaklaşan trenin yavaşlaması",
       "Bilardo topunun masanın kenarından sekmesi",
       "Kalkışa geçen uçağın hızlanması"
@@ -2930,7 +2933,8 @@
     "choices": [
       "Çakıllı toprak",
       "Kumlu toprak",
-      "Killi toprak"
+      "Killi toprak",
+      "Humuslu toprak"
     ],
     "answer": 2,
     "explanation": "Killi toprağın taneleri çok ince ve sıkıdır; suyu tutar, az geçirir. Kumlu ve çakıllı topraklar ise suyu hızla geçirir."
@@ -3480,12 +3484,12 @@
     "unit": "fen-3-8",
     "type": "multiple-choice",
     "difficulty": 3,
-    "prompt": "Karanlık mağaralarda yaşayan bazı balıkların gözlerinin çok az gelişmiş olmasının nedeni nedir?",
+    "prompt": "Bazı mağara balıklarının gözleri çok az gelişmiştir. Bu durum, yaşadıkları ortamın hangi özelliğiyle ilgilidir?",
     "choices": [
-      "Mağaraların çok gürültülü olması",
-      "Mağaraların çok sıcak olması",
-      "Mağaraların karanlık olması",
-      "Mağaralarda çok besin bulunması"
+      "Çok gürültülü olması",
+      "Çok sıcak olması",
+      "Işık almaması",
+      "Bol besin bulunması"
     ],
     "answer": 2,
     "explanation": "Tamamen karanlık mağaralarda gözler işe yaramaz. Bu ortamda yaşayan bazı balıkların gözleri az gelişmiştir; yollarını diğer duyularıyla bulurlar."

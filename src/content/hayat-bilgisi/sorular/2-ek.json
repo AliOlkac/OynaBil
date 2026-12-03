@@ -608,7 +608,7 @@
     "choices": [
       "112",
       "155",
-      "110",
+      "118",
       "123"
     ],
     "answer": 0,
@@ -1069,7 +1069,7 @@
     "unit": "hb-2-3",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Bina ve köprü planlarını çizen kişi kimdir?",
+    "prompt": "Binaların planlarını çizen kişi kimdir?",
     "choices": [
       "Mimar",
       "Aşçı",
@@ -2179,7 +2179,7 @@
     "unit": "hb-2-6",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Bulaşıkları yıkayan makine hangisidir?",
+    "prompt": "Kirli tabakları ve bardakları hangi makine yıkar?",
     "choices": [
       "Bulaşık makinesi",
       "Çamaşır makinesi",
@@ -2464,7 +2464,7 @@
     "unit": "hb-2-6",
     "type": "multiple-choice",
     "difficulty": 1,
-    "prompt": "Fotoğraf çekmek için hangisi kullanılır?",
+    "prompt": "Gezide gördüğümüz yerlerin görüntüsünü saklamak için hangisini kullanırız?",
     "choices": [
       "Mikser",
       "Dikiş makinesi",

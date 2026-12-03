@@ -1129,15 +1129,15 @@
     "unit": "mat-5-3",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Çevresi 36 m olan kare bahçenin kenarlarına, köşelerden başlayarak 2 m arayla direk dikilecektir. Kaç direk gerekir?",
+    "prompt": "Çevresi 40 m olan kare bahçenin kenarlarına, köşelerden başlayarak 2 m arayla direk dikilecektir. Kaç direk gerekir?",
     "choices": [
+      "21",
+      "20",
       "19",
-      "18",
-      "17",
-      "9"
+      "10"
     ],
     "answer": 1,
-    "explanation": "Kapalı bir şeklin çevresinde direk sayısı, çevrenin aralık uzunluğuna bölümüdür: 36 ÷ 2 = 18 direk."
+    "explanation": "Kapalı bir şeklin çevresine dikilen direk sayısı aralık sayısına eşittir: 40 ÷ 2 = 20. Bir kenar 10 m olduğundan her köşeye de bir direk gelir."
   },
   {
     "id": "mat-5-3-e26",

@@ -874,7 +874,7 @@
     "unit": "hb-3-2",
     "type": "multiple-choice",
     "difficulty": 1,
-    "prompt": "Yangın söndürmek için kullanılan alete ne denir?",
+    "prompt": "Binalarda duvara asılı duran ve küçük alevlere ilk müdahalede kullanılan kırmızı tüpe ne denir?",
     "choices": [
       "Yangın söndürücü",
       "Termometre",
@@ -2404,7 +2404,7 @@
     "unit": "hb-3-6",
     "type": "multiple-choice",
     "difficulty": 3,
-    "prompt": "Dünyanın ilk haritalarından birini çizen Türk denizcisi kimdir?",
+    "prompt": "1513'te çizdiği dünya haritasıyla tanınan Türk denizcisi kimdir?",
     "choices": [
       "Barbaros",
       "Turgut Reis",
@@ -2569,7 +2569,7 @@
     "unit": "hb-3-6",
     "type": "multiple-choice",
     "difficulty": 2,
-    "prompt": "Matematikte \"Arf değişmezi\" ile tanınan Türk bilim insanı kimdir?",
+    "prompt": "10 liralık banknotun arka yüzünde resmi bulunan Türk matematikçi kimdir?",
     "choices": [
       "Aziz Sancar",
       "Oktay Sinanoğlu",
@@ -2577,7 +2577,7 @@
       "Mimar Sinan"
     ],
     "answer": 2,
-    "explanation": "Cahit Arf, ünlü Türk matematikçisidir. Portresi 10 liralık banknotlarda yer almıştır."
+    "explanation": "Cahit Arf, matematiğe yaptığı katkılarla dünyaca tanınan bir Türk bilim insanıdır. Resmi 10 liralık banknotun arka yüzünde yer alır."
   },
   {
     "id": "hb-3-6-e30",

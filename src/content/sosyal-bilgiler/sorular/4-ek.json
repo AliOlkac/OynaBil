@@ -559,7 +559,7 @@
     "unit": "sos-4-1",
     "type": "multiple-choice",
     "difficulty": 3,
-    "prompt": "Zaman şeridinde 2018 ile 2024 yılları arasında kaç yıl vardır?",
+    "prompt": "Zaman şeridinde 2018 yılından 2024 yılına kadar kaç yıl geçmiştir?",
     "choices": [
       "5",
       "6",

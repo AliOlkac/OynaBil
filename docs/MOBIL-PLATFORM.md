@@ -113,6 +113,10 @@ Oyunların telefondaki gerçek görüntüleri ve lobi, lig, maç sonu taslaklar�
 - **Zayıf konu takibi:** Her oyuncunun ünite bazında başarı oranı tutulur. Maç sonunda en zayıf konu önerilir.
 - **Çalışma ödülü:** Zayıf konudan 10 soruluk kısa bir çalışma bitiren oyuncu bir sonraki dereceli maçta "kalkan" kazanır: yenilirse daha az lig puanı kaybeder. Çalışmak böylece oyunda işe yarar.
 - **Tekrarlı öğrenme:** Yanlış yapılan sorular birkaç gün sonra çalışma moduna geri gelir.
+  - **Bugün (0.11.0):** Maçta ya da çalışmada yanlış yapılan soru ertesi gün Çalış bölümündeki "Yanlışlarını tekrar et"
+    kartına düşer (sekmede sarı nokta). Doğru bilindikçe aralık açılır (1, 3, 7 gün); üç kez üst üste doğru bilinen soru
+    listeden çıkar, yanlış yapılan baştan başlar. Ünite çalışmasında o ünitenin bekleyen yanlışları önce gelir.
+    Kod: `src/mobile/review.ts`; kayıt telefondadır (`oynabil.yanlislar.v1`).
 - **Günlük görevler:** "Bugün 3 maç", "Fen'den 2 galibiyet", "Bir zayıf konuyu çalış" gibi. Ödül görünüş eşyasıdır.
 - **Ders videoları (ileri aşama):**
   - Her ünite için 2–5 dakikalık kısa anlatımlar.

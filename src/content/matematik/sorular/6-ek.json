@@ -94,7 +94,7 @@
     "unit": "mat-6-1",
     "type": "multiple-choice",
     "difficulty": 1,
-    "prompt": "6'nın katlarından kaç tanesi 40 ile 60 arasındadır?",
+    "prompt": "6'nın katlarından kaç tanesi 40'tan büyük, 60'tan küçüktür?",
     "choices": [
       "4",
       "2",
